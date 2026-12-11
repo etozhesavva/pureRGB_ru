@@ -1,51 +1,51 @@
 _BluesHouseDaisyRivalAtLabText::
-	text "Hi <PLAYER>!"
-	line "<RIVAL> is out at"
-	cont "Grandpa's lab."
+	text "Эй <PLAYER>!"
+	line "<RIVAL> ушел"
+	cont "в лабораторию."
 	done
 
 _BluesHouseDaisyOfferMapText::
-	text "Grandpa asked you"
-	line "to run an errand?"
-	cont "Here, this will"
-	cont "help you!"
+	text "Дедушка попросил"
+	line "пойти куда-то?"
+	cont "Держи. Это тебе"
+	cont "поможет!"
 	prompt
 
 _GotMapText::
-	text "<PLAYER> got a"
-	line "TOWN MAP!@"
+	text "<PLAYER> получил"
+	line "КАРТУ!@"
 	text_end
 
 _MapHelpText::
-	text "Press SELECT"
-	line "when looking at"
-	cont "your POKéDEX to"
-	cont "view the TOWN"
-	cont "MAP. Easy!"
+	text "Нажми СЕЛЕКТ"
+	line "когда смотришь"
+	cont "в #ДЕКС чтобы"
+	cont "открыть КАРТУ."
+	cont "Вот так!"
 	done
 
 _Route1Youngster1NoRoomText::
 _BluesHouseDaisyBagFullText::
-	text "You have too much"
-	line "stuff with you."
+	text "У тебя все"
+	line "карманы забиты."
 	done
 
 _BluesHouseDaisyUseMapText::
-	text "Use the TOWN MAP"
-	line "to find out where"
-	cont "you are."
-	para "Just press SELECT"
-	line "in the POKéDEX!"
+	text "На КАРТЕ ты"
+	line "можешь понять"
+	cont "где ты."
+	para "Нажми СЕЛЕКТ"
+	line "в #ДЕКСе!"
 	done
 
 _BluesHouseDaisyWalkingText::
-	text "#MON are living"
-	line "things! If they"
-	cont "get tired, give"
-	cont "them a rest!"
+	text "#МОНы живые"
+	line "существа! Если"
+	cont "они устанут, дай"
+	cont "им отдохнуть!"
 	done
 
 _BluesHouseTownMapText::
-	text "It's a big map!"
-	line "This is useful!"
+	text "Большая карта!"
+	line "Это полезно!"
 	done

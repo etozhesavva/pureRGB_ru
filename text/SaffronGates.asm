@@ -1,38 +1,39 @@
 _SaffronGateGuardGeeImThirstyText::
-	text "I'm on guard duty."
-	line "Gee, I'm thirsty,"
-	cont "though!"
+	text "Я на посту."
+	line "Ох, как же мне"
+	cont "хочется пить!"
 
-	para "Oh wait there,"
-	line "the road's closed."
+	para "Постой-ка там,"
+	line "дорога закрыта."
 	done
 
 _SaffronGateGuardImParchedText::
-	text "Whoa, boy!"
-	line "I'm parched!"
-	cont "<...>"
-	cont "Huh? I can have"
-	cont "this drink?"
-	cont "Gee, thanks!@"
+	text "Ого, парень!"
+	line "В горле пересох-"
+	cont "ло! <...>"
+	cont "А? Мне можно"
+	cont "это выпить?"
+	cont "Вот спасибо!@"
 	text_end
 
 _SaffronGateGuardYouCanGoOnThroughText::
 	text_start
 
 	para "<...>"
-	line "Glug glug<...>"
+	line "Бульк-бульк<...>"
 	cont "<...>"
-	cont "Gulp<...>"
-	cont "If you want to go"
-	cont "to SAFFRON CITY<...>"
+	cont "Глоток<...>"
+	cont "Если хочешь"
+	cont "в ШАФРАН СИТИ<...>"
 	cont "<...>"
-	cont "You can go on"
-	cont "through. I'll"
-	cont "share this with"
-	cont "the other guards!"
+	cont "Можешь проходить"
+	cont "дальше. Я поде-"
+	cont "люсь с другими"
+	cont "охранниками!"
 	done
 
 _SaffronGateGuardThanksForTheDrinkText::
-	text "Hi, thanks for"
-	line "the cool drinks!"
+	text "Привет, спасибо"
+	line "за прохладные"
+	cont "напитки!"
 	done

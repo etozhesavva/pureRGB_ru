@@ -1,58 +1,58 @@
 _CopycatsHouse2FCopycatDoYouLikePokemonText::
-	text "<PLAYER>: Hi! Do"
-	line "you like #MON?"
+	text "<PLAYER>: Привет!"
+	line "Любишь #МОН?"
 
-	para "<PLAYER>: Uh no, I"
-	line "just asked you."
+	para "<PLAYER>: Э-э нет,"
+	line "я сам спросил."
 
-	para "<PLAYER>: Huh?"
-	line "You're strange!"
+	para "<PLAYER>: Хм?"
+	line "Ты странная!"
 
-	para "COPYCAT: Hmm?"
-	line "Quit mimicking?"
+	para "КОПИРКА: Хм?"
+	line "Не повторять?"
 
-	para "But, that's my"
-	line "favorite hobby!"
+	para "Но это же мое"
+	line "любимое хобби!"
 	done
 
 _CopycatsHouse2FCopycatGaveDollText::
-	text "Oh wow!"
-	line "A # DOLL!"
+	text "Ого, вау!"
+	line "# КУКЛА!"
 
-	para "For me?"
-	line "Thank you!"
+	para "Это мне?"
+	line "Спасибо!"
 	prompt
 
 _CopyCatsHouse2FCopycatILikeYouText::
-	text "I like you!"
-	line "Know what?"
+	text "Ты мне нравишься"
+	line "Знаешь что?"
 
-	para "I'll teach your"
-	line "#MON my"
-	cont "favorite move:"
-	para "MIMIC!"
-	para "Who should I"
-	line "teach it to?"
+	para "Я обучу твоего"
+	line "#МОНа моему"
+	cont "приему:"
+	para "ПОДРАЖАНИЕ!"
+	para "Кого мне"
+	line "ему обучить?"
 	prompt
 
 _CopycatsHouse2FCopycatCancelledFirstTimeText::
-	text "<PLAYER>: No way"
-	line "am I teaching my"
-	cont "#MON that"
-	cont "crummy move!"
-	para "<PLAYER>: Hey!"
-	line "I didn't say that!"
-	para "COPYCAT: But you"
-	line "were thinking it!"
-	para "Hehehe!"
+	text "<PLAYER>: Ни за"
+	line "что не обучу"
+	cont "своего #МОНа"
+	cont "этому отстою!"
+	para "<PLAYER>: Эй!"
+	line "Я этого не гово!"
+	para "КОПИРКА: Но ты"
+	line "подумал об этом!"
+	para "Хе-хе-хе!"
 	done
 
 _CopyCatsHouse2FCopycatDittoText::
-	text "COPYCAT: Is that a"
-	line "DITTO?!"
-	para "DITTO is the best"
-	line "copycat there is!"
-	para "Can I have it?"
+	text "КОПИРКА: Ого,"
+	line "это ДИТТО?!"
+	para "ДИТТО - лучший"
+	line "подражатель!"
+	para "Отдашь его мне?"
 	done
 
 ;_CopycatsHouse2FCopycatTM31Explanation1Text::
@@ -62,44 +62,46 @@ _CopyCatsHouse2FCopycatDittoText::
 ;	line "favorite, MIMIC!"
 ;
 ;	para "Use it on a good"
-;	line "#MON!@"
+;	line "#МОН!@"
 ;	text_end
 
 _CopycatsHouse2FCopycatSuccessText::
-	text "<PLAYER>: Thanks"
-	line "for teaching my"
-	cont "#MON MIMIC!"
+	text "<PLAYER>: Спасибо,"
+	line "что обучила"
+	cont "моего #МОНа"
+	cont "ПОДРАЖАНИЮ!"
 
-	para "<PLAYER>: Pardon?"
+	para "<PLAYER>: Прошу"
+	line "прощения?"
 
-	para "<PLAYER>: Is it"
-	line "that fun to mimic"
-	cont "my every move?"
+	para "<PLAYER>: Так"
+	line "весело копировать"
+	cont "меня?"
 
-	para "COPYCAT: You bet!"
-	line "It's a scream!"
+	para "КОПИРКА: Еще бы!"
+	line "Это умора!"
 
-	para "I'll teach MIMIC"
-	line "for you anytime!"
+	para "Я обучу тебя"
+	line "ПОДРАЖАНИЮ в"
+	cont "любое время!"
 	done
 
 _CopycatsHouse2FCopycatAgainText::
-	text "<PLAYER>: Hey,"
-	line "weirdo!"
-	para "I'm here to learn"
-	line "MIMIC again!"
-	para "<PLAYER>: Oh for"
-	line "crying out loud!"
-	cont "I'm not that rude!"
-	para "COPYCAT: Just"
-	line "teasing! Hehehe!"
-	para "Who should I"
-	line "teach?"
+	text "<PLAYER>: Привет,"
+	line "чудила!"
+	para "Я пришел снова"
+	line "учить приём!"
+	para "<PLAYER>: Ну"
+	line "боже мой, я не"
+	cont "настолько груб!"
+	para "КОПИРКА: Да я"
+	line "шучу! Хе-хе-хе!"
+	para "Кого мне"
+	line "обучить?"
 	prompt
 
 _CopycatsHouse2FCopycatCancelledAgainText::
-	text "Changed your"
-	line "mind?"
+	text "Передумал?"
 	done
 
 ;_CopycatsHouse2FCopycatTM31NoRoomText::
@@ -108,50 +110,53 @@ _CopycatsHouse2FCopycatCancelledAgainText::
 ;	text_end
 
 _CopycatsHouse2FDoduoText::
-	text "DODUO: Giiih!"
+	text "ДОДУО: Ги-и-их!"
 	done
 
 _CopycatsHouse2FDoduoText2::
-	text "MIRROR MIRROR ON"
-	line "THE WALL, WHO IS"
-	cont "THE FAIREST ONE"
-	cont "OF ALL?"
+	text "СВЕТ МОЙ, ЗЕРКА-"
+	line "ЛЬЦЕ, СКАЖИ,"
+	cont "КТО НА СВЕТЕ"
+	cont "ВСЕХ МИЛЕЕ?"
 	done
 
 _DoduoLearnsetText::
 	text "@"
 	text_ram wTrainerName
-	text ": That's"
-	line "KIWI, my DODUO."
-	para "I like how its"
-	line "heads copy"
-	cont "each other!"
+	text ": Это"
+	line "КИВИ, мой ДОДУО."
+	para "Мне нравится,"
+	line "как его головы"
+	cont "повторяют"
+	cont "друг за другом!"
 	prompt
 
 _CopycatsHouse2FRareDollText::
-	text "This is a rare"
-	line "#MON! Huh?"
-	cont "It's only a doll!"
+	text "Это же редкий"
+	line "#МОН! А, нет,"
+	cont "это просто"
+	cont "кукла!"
 	done
 
 _CopycatsHouse2FSNESText::
-	text "A game with MARIO"
-	line "wearing a bucket"
-	cont "on his head!"
+	text "Игра, где МАРИО"
+	line "бегает с ведром"
+	cont "на голове!"
 	done
 
 _CopycatsHouse2FPCMySecretsText::
 	text "<...>"
 
-	para "My Secrets!"
+	para "Мои Секреты!"
 
-	para "Skill: Mimicry!"
-	line "Hobby: Collecting"
-	cont "dolls!"
-	cont "Favorite #MON:"
-	cont "CLEFAIRY!"
+	para "Навык: Подражание"
+	line "Хобби: Сбор"
+	cont "кукол!"
+	cont "Любимый #МОН:"
+	cont "КЛЕФЭЙРИ!"
 	done
 
 _CopycatsHouse2FPCCantSeeText::
-	text "Huh? Can't see!"
+	text "А? Ничего"
+	line "не видно!"
 	done

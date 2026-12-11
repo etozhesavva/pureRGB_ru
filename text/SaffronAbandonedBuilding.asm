@@ -1,103 +1,102 @@
 _SaffronCityBusinessSpaceForLease::
-	text "BUSINESS SPACE"
-	line "FOR LEASE"
+	text "СДАЕТСЯ"
+	line "ПОМЕЩЕНИЕ"
 	done
 
 _SaffronAbandonedBuildingRocket1::
-	text "Password?"
+	text "Пароль?"
 	prompt
 
 _SaffronAbandonedBuildingRocket1Seriously::
-	text "Seriously?"
-	para "Why would it be"
-	line "so easy?!"
+	text "Серьезно?"
+	para "С чего бы ему"
+	line "быть таким"
+	cont "простым?!"
 	prompt
 
 _SaffronAbandonedBuildingRocket1Brocket::
-	text "What does that"
-	line "even mean?!"
+	text "Что это вообще"
+	line "значит?!"
 	prompt
 
 _SaffronAbandonedBuildingRocket1Sprocket::
-	text "Correct!"
-	para "Get in here!"
+	text "Верно!"
+	para "Заходи!"
 	done
 
 _SaffronAbandonedBuildingRocket1Dennis::
-	text "Don't use my"
-	line "real name you"
-	cont "fool!"
-	para "Come back with"
-	line "the password!"
+	text "Не называй мое"
+	line "имя, глупец!"
+	para "Приходи, когда"
+	line "узнаешь пароль!"
 	prompt
 
 _SaffronAbandonedBuildingRocket1GetOut::
-	text "Get out!"
+	text "Проваливай!"
 	done
 
 _SaffronAbandonedBuildingRocket1Guess::
-	text "Guess we're"
-	line "recruiting"
-	cont "pipsqueaks now!"
+	text "Видно, теперь мы"
+	line "набираем в отряд"
+	cont "даже малявок!"
 	done
 
 _SaffronAbandonedBuildingRocket2::
-	text "This abandoned"
-	line "building was our"
-	cont "ticket to taking"
-	cont "SILPH CO!"
-	para "SAFFRON POLICE"
-	line "never expected a"
-	cont "thing!"
-	para "Hah!"
+	text "Это заброшенное"
+	line "здание помогло"
+	cont "нам захватить"
+	cont "СИЛЬФ КО!"
+	para "ПОЛИЦИЯ ШАФРАНА"
+	line "ничего не"
+	cont "заподозрила!"
+	para "Ха!"
 	done
 
 _SaffronAbandonedBuildingRocket3::
-	text "The boss's idea"
-	line "to DIG a tunnel"
-	cont "was a stroke of"
-	cont "genius!"
-	para "We've got a secret"
-	line "passage right"
-	cont "into the heart of"
-	cont "SAFFRON CITY!"
+	text "Идея босса"
+	line "ПРОРЫТЬ тоннель"
+	cont "была гениальна!"
+	para "У нас есть ход"
+	line "прямо в сердце"
+	cont "ШАФРАН СИТИ!"
 	done
 
 _SaffronAbandonedBuildingStairs::
-	text "The stairs have"
-	line "collapsed."
-	para "No one's getting"
-	line "up there."
+	text "Лестница"
+	line "обрушилась."
+	para "Туда никому"
+	line "не забраться."
 	done
 
 _SaffronAbandonedBuildingSteamPipe::
-	text "Gas is billowing"
-	line "out of this pipe."
-	para "It says HELIUM"
-	line "on the side."
+	text "Из этой трубы"
+	line "валит газ."
+	para "Сбоку написано"
+	line "ГЕЛИЙ."
 	prompt
 
 _SaffronAbandonedBuildingKoffing::
-	text "It's not ready for"
-	line "so much gas yet."
+	text "Он еще не готов"
+	line "к такому объему"
+	cont "газа."
 	done
 
 _SaffronAbandonedBuildingAlready::
-	text "It's already full"
-	line "of HELIUM."
+	text "Он уже полон"
+	line "ГЕЛИЯ."
 	done
 
 _SaffronAbandonedBuildingWeezing::
 	text_ram_namebuffer
-	text " inhaled"
-	line "the gas coming"
-	cont "from the pipe."
+	text " вдохнул"
+	line "газ, идущий"
+	cont "из этой трубы."
 	done
 
 _SaffronAbandonedBuildingWeezing2::
 	text_ram_namebuffer
 	text ""
-	line "was filled with"
-	cont "super-light"
-	cont "HELIUM!"
+	line "наполнился"
+	cont "сверхлегким"
+	cont "ГЕЛИЕМ!"
 	done

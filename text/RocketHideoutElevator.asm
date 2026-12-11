@@ -1,10 +1,11 @@
 _RocketHideoutElevatorAppearsToNeedKeyText::
-	text "It appears to"
-	line "need a key.@"
+	text "Похоже, нужен"
+	line "ключ.@"
 	text_end
 
 _UnlockedElevatorText::
-	text "<PLAYER> unlocked"
-	line "the elevator with"
-	cont "the LIFT KEY!"
-	prompt	
+	text "<PLAYER> отпирает"
+	line "этот лифт,"
+	cont "используя"
+	cont "КЛЮЧ ЛИФТА!"
+	prompt

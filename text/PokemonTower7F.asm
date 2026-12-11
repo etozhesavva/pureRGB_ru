@@ -1,98 +1,102 @@
 _PokemonTower7FMrFujiRescueText::
-	text "MR.FUJI: Heh? You"
-	line "came to save me?"
+	text "М-Р ФУДЗИ: А? Ты"
+	line "пришел спасти"
+	cont "меня?"
 
-	para "Thank you. But, I"
-	line "came here of my"
-	cont "own free will."
+	para "Спасибо. Но я"
+	line "пришел сюда по"
+	cont "своей воле."
 
-	para "I came to calm"
-	line "the soul of"
-	cont "CUBONE's mother.@"
+	para "Я хотел упокоить"
+	line "душу матери"
+	cont "КЬЮБОНА.@"
 	text_end
 
 _PokemonTower7FMrFujiCaughtText::
-	text "<PARA>Its spirit is"
-	line "still restless."
+	text "<PARA>Её дух всё еще"
+	line "неспокоен."
 
-	para "Its soul will"
-	line "roam this world"
-	cont "forever until you"
-	cont "help it to exact"
-	cont "vengeance."
+	para "Её душа будет"
+	line "бродить вечно,"
+	cont "пока ты не"
+	cont "поможешь ей"
+	cont "отомстить."
 
-	para "A grim task, to"
-	line "be sure."
+	para "Мрачная задача,"
+	line "безусловно."
 
-	para "Come.@"
+	para "Пойдем.@"
 	text_end
 
 _PokemonTower7FMrFujiAfterlifeText::
-	text "<PARA>I think MAROWAK's"
-	line "spirit has gone"
-	cont "to the afterlife." 
+	text "<PARA>Думаю, что дух"
+	line "МАРОВАКА отошел"
+	cont "в мир иной." 
 
-	para "I must thank you"
-	line "for your kind"
-	cont "concern!@"
+	para "Благодарю тебя"
+	line "за твою"
+	cont "заботу!@"
 	text_end
 
 _PokemonTower7FMrFujiFollowMeText::
-	text "<PARA>Follow me to my"
-	line "home, #MON"
-	cont "HOUSE at the foot"
-	cont "of this tower."
+	text "<PARA>Иди за мной в"
+	line "ДОМ #МОНОВ"
+	cont "у подножия"
+	cont "этой башни."
 	done
 
 _PokemonTower7FRocket1BattleText::
-	text "What do you want?"
-	line "Why are you here?"
+	text "Что тебе нужно?"
+	line "Почему ты здесь?"
 	done
 
 _PokemonTower7FRocket1EndBattleText::
-	text "I give up!"
+	text "Я сдаюсь!"
 	prompt
 
 _PokemonTower7FRocket1AfterBattleText::
-	text "I'm not going to"
-	line "forget this!"
+	text "Я тебе этого"
+	line "не забуду!"
 	done
 
 _PokemonTower7FRocket2BattleText::
-	text "This old guy came"
-	line "and complained"
-	cont "about us harming"
-	cont "useless #MON!"
+	text "Этот старик"
+	line "пришел ворчать,"
+	cont "что мы обижаем"
+	cont "никчемных"
+	cont "#МОНов."
 
-	para "We're talking it"
-	line "over as adults!"
+	para "Мы решаем вопрос"
+	line "по-взрослому!"
 	done
 
 _PokemonTower7FRocket2EndBattleText::
-	text "Please!"
-	line "No more!"
+	text "Хватит!"
+	line "Не надо больше!"
 	prompt
 
 _PokemonTower7FRocket2AfterBattleText::
-	text "#MON are only"
-	line "good for making"
-	cont "money!"
+	text "#МОНы годятся"
+	line "лишь для того,"
+	cont "чтобы делать"
+	cont "деньги!"
 
-	para "Stay out of our"
-	line "business!"
+	para "Не лезь не в"
+	line "свое дело!"
 	done
 
 _PokemonTower7FRocket3BattleText::
-	text "You're not saving"
-	line "anyone, kid!"
+	text "Ты никого не"
+	line "спасешь, малец!"
 	done
 
 _PokemonTower7FRocket3EndBattleText::
-	text "Don't"
-	line "fight us <ROCKET>s!"
+	text "Не бейся"
+	line "с нами,"
+	cont "<ROCKET>АМИ!"
 	prompt
 
 _PokemonTower7FRocket3AfterBattleText::
-	text "You're not getting"
-	line "away with this!"
+	text "Тебе это так"
+	line "с рук не сойдет!"
 	done

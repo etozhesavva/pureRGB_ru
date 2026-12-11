@@ -1,74 +1,74 @@
 _FossilGuyNeverMet::
-	text "Who are you?"
+	text "Ты кто?"
 	done
 
 _FossilGuyGreeting::
-	text "You found me!"
-	line "This is great!"
+	text "Ты нашел меня!"
+	line "Это здорово!"
 
-	para "I'm the guy from"
-	line "MT.MOON!"
+	para "Я тот парень"
+	line "с ЛУННОЙ ГОРЫ!"
 
-	para "We found those"
-	line "two fossils."
+	para "Мы нашли те"
+	line "две окаменелости"
 
-	para "This is my house!"
+	para "Это мой дом!"
 
-	para "Make yourself at"
-	line "home!"
+	para "Чувствуй себя"
+	line "как дома!"
 	prompt
 
 _FossilGuyWhereFossilText::
-	text "Where's that fossil"
-	line "you picked up?"
+	text "Где та кость,"
+	line "что ты подобрал?"
 
-	para "Do you still"
-	line "have it?"
+	para "Она всё еще"
+	line "у тебя?"
 
-	para "Show it to me!"
+	para "Покажи её мне!"
 	done
 
 _FossilGuyHaveFossil::
-	text "Oh, you've still"
-	line "got your fossil?"
+	text "О, кость всё"
+	line "еще при тебе?"
 
-	para "I can go to"
-	line "CINNABAR ISLAND"
-	cont "and revive it for"
-	cont "you if you like."
+	para "Я могу сгонять"
+	line "на ОСТРОВ"
+	cont "КИНОВАРЬ и"
+	cont "оживить её."
 
-	para "My teleporter can"
-	line "send me straight"
-	cont "there!"
+	para "Мой телепорт"
+	line "мигом доставит"
+	cont "меня туда!"
 
-	para "Sound good?"
+	para "Идет?"
 	done
 
 _GenericSuitYourselfText::
 _FossilGuyDenied::
-	text "Suit yourself!"
+	text "Как знаешь!"
 	done
 
 _FossilGuyGaveFossil::
-	text "Excellent!"
+	text "Отлично!"
 
-	para "Another test"
-	line "subject!"
+	para "Еще один"
+	line "подопытный!"
 
-	para "I'll bring it"
-	line "into the lab!"
+	para "Я отнесу это"
+	line "в лабораторию!"
 
-	para "Come back in a"
-	line "bit to see how"
-	cont "it went!"
+	para "Зайди чуть"
+	line "позже, узнать,"
+	cont "как всё прошло!"
 	done
 
 _FossilGuyCameBackFossil::
-	text "About that fossil"
-	line "you gave me."
+	text "Насчет той"
+	line "окаменелости."
 
-	para "Not to burst your"
-	line "bubble, but<...>"
+	para "Не хочу рушить"
+	line "надежды, но<...>"
 
 	para "<...>"
 
@@ -76,203 +76,210 @@ _FossilGuyCameBackFossil::
 
 	para "<...>.."
 
-	para "We revived it"
-	line "perfectly into"
-	cont "a rare #MON!!!"
+	para "Мы оживили её"
+	line "в редкого"
+	cont "#МОНа!!!"
 
-	para "Here you go!"
+	para "Держи его!"
 	prompt
 
 _FossilGuyGreetingEnd::
-	text "I'm researching"
-	line "how to revive"
-	cont "#MON from"
-	cont "pieces of AMBER."
+	text "Я изучаю,"
+	line "как оживлять"
+	cont "#МОНа из"
+	cont "кусков ЯНТАРЯ."
 	done
 
 _FossilGuyHaveOldAmber::
-	text "Is that AMBER?!"
-	line "Wow, look at it!"
+	text "Это ЯНТАРЬ?!"
+	line "Вау, погляди!"
 
-	para "Looks like it"
-	line "contains well-"
-	cont "preserved DNA!!"
+	para "Похоже, в нем"
+	line "отлично"
+	cont "сохранилась ДНК!"
 
-	para "That's perfect"
-	line "for my research!"
+	para "Это идеально"
+	line "для моих"
+	cont "исследований!"
 
-	para "Let me take it"
-	line "to CINNABAR LAB."
+	para "Дай мне отнести"
+	line "его ученым"
+	cont "на КИНОВАРЬ."
 
-	para "I'll see if we"
-	line "can revive a"
-	cont "#MON from the"
-	cont "DNA inside!"
+	para "Я гляну, сможем"
+	line "ли мы оживить"
+	cont "#МОНа из ДНК"
+	cont "внутри!"
 	done
 
+
 _FossilGuyGiveOldAmber::
-	text "Now we're"
-	line "cooking!"
+	text "Вот теперь"
+	line "дело пошло!"
 
-	para "I'm off to"
-	line "CINNABAR ISLAND"
-	cont "through my"
-	cont "teleporter."
+	para "Я отправляюсь"
+	line "на КИНОВАРЬ"
+	cont "через телепорт."
 
-	para "Come back in a"
-	line "bit, I work fast"
-	cont "when I'm excited!"
+	para "Зайди попозже,"
+	line "на кураже я"
+	cont "работаю быстро!"
 	done
 
 _FossilGuyGiveAerodactyl::
-	text "This is my best"
-	line "work yet!"
+	text "Это моя лучшая"
+	line "работа!"
 
-	para "Feast your eyes"
-	line "on it!"
+	para "Услада для"
+	line "твоих глаз!"
 
-	para "Ta-dah!"
+	para "Та-дам!"
 	prompt
 
 _FossilGuyComeBackLater::
-	text "Come back later."
+	text "Зайди попозже."
 	done
 
 _FossilGuyEndingText::
-	text "Research isn't"
-	line "about recognition"
-	cont "or awards."
+	text "Наука - это"
+	line "не ради наград"
+	cont "или признания."
 
-	para "It's about"
-	line "helping the world"
-	cont "learn new things!"
+	para "Она ради того,"
+	line "чтобы мир узнал"
+	cont "что-то новое!"
 
-	para "Always look for"
-	line "answers, even if"
-	cont "no one's ever"
-	cont "found one before!"
+	para "Всегда ищи"
+	line "ответы, даже"
+	cont "если их никто"
+	cont "не находил до"
+	cont "тебя!"
 
-	para "Remember that!"
+	para "Помни об этом!"
 	done
 
 _FossilGuyGoToCinnabarText::
-	text "Huh? You've got"
-	line "another fossil?"
+	text "А? У тебя есть"
+	line "еще кость?"
 
-	para "Sorry, my"
-	line "teleporter's on"
-	cont "the fritz."
+	para "Прости, но мой"
+	line "телепорт сейчас"
+	cont "барахлит."
 
-	para "I can't go to"
-	line "CINNABAR LAB"
-	cont "until i fix it."
+	para "Я не смогу"
+	line "попасть в ЛАБУ"
+	cont "пока не починю."
 
-	para "You'll have to"
-	line "go there"
-	cont "yourself!"
+	para "Тебе придется"
+	line "отправиться"
+	cont "туда самому!"
 	done
 
 _FossilGuysTeleporterText::
-	text "WARNING!"
+	text "ВНИМАНИЕ!"
 	
-	para "Experimental"
-	line "teleporter!"
+	para "Экспериментальный"
+	line "телепорт!"
 
-	para "Enter at your"
-	line "own risk!"
+	para "Входить на свой"
+	line "страх и риск!"
 	done
 
 _FossilGuysPosterText::
-	text "A detailed"
-	line "oil painting of"
-	cont "a prehistoric"
-	cont "#MON!"
+	text "Детализированная"
+	line "картина маслом"
+	cont "с древним"
+	cont "#МОНом!"
 
-	para "Looks fierce!"
+	para "Выглядит свирепо"
 	done
 
 _FossilGuysPaperText::
-	text "On behalf of the"
-	line "FUCHSIA CITY ZOO,"
-	cont "we would like to"
-	cont "thank you for"
-	cont "your generous"
-	cont "donation."
+	text "От лица ЗООПАРКА"
+	line "ФУКСИИ мы бы"
+	cont "хотели сказать"
+	cont "спасибо за ваше"
+	cont "щедрое"
+	cont "пожертвование."
 	prompt
 
 _FossilGuysPaperTextOmanyte::
-	text "Your research"
-	line "into reviving"
-	cont "an OMANYTE will"
-	cont "not go unnoticed."
+	text "Ваш вклад в"
+	line "дело оживления"
+	cont "ОМАНИТА не"
+	cont "останется"
+	cont "незамеченным."
 	done
 
 _FossilGuysPaperTextKabuto::
-	text "Your research"
-	line "into reviving"
-	cont "a KABUTO will"
-	cont "not go unnoticed."
+	text "Ваш вклад в"
+	line "дело оживления"
+	cont "КАБУТО не"
+	cont "останется"
+	cont "незамеченным."
 	done
 
 _FossilGuysRock::
-	text "A colorful"
-	line "crystal geode!"
+	text "Разноцветная"
+	line "жеода!"
 
-	para "There's an"
-	line "engraving:"
+	para "Тут есть"
+	line "гравировка:"
 
-	para "PALEONTOLOGY CLUB"
+	para "КЛУБ"
+	line "ПАЛЕОНТОЛОГИИ"
 
-	para "MOST VALUABLE"
-	line "DISCOVERY AWARD"
+	para "НАГРАДА ЗА"
+	line "САМУЮ ЦЕННУЮ"
+	cont "НАХОДКУ"
 	done
 
 _FossilGuysComputer1::
-	text "A very nice"
-	line "computer!"
+	text "Очень недурной"
+	line "компьютер!"
 
-	para "What's this?"
+	para "Что это тут?"
 
-	para "His desktop"
-	line "background<...>"
+	para "Обои рабочего"
+	line "стола<...>"
 
-	para "It's a picture"
-	line "of SABRINA in a"
-	cont "swimsuit!"
+	para "Это же фото"
+	line "САБРИНЫ в"
+	cont "купальнике!"
 	prompt
 
 _FossilGuysComputer2::
-	text "Ignore that!@"
+	text "Игнорируй это!@"
 	text_end
 
 _FossilGuysDesk::
-	text "Blueprints for a"
-	line "device labelled"
-	cont "CINNABAR LAB"
-	cont "FOSSIL CLONER"
+	text "Чертежи прибора"
+	line "с подписью:"
+	cont "КЛОНАТОР КОСТЕЙ"
+	cont "ДЛЯ ЛАБЫ."
 
-	para "To the right"
-	line "there is another"
-	cont "set of prints:"
+	para "Справа лежит"
+	line "еще один ворох"
+	cont "чертежей:"
 
-	para "LONG DISTANCE"
-	line "TELEPORTER"
+	para "МЕЖДУГОРОДНИЙ"
+	line "ТЕЛЕПОРТ"
 	done
 
 _FossilGuysCat1::
-	text "BASTET: Meow!@"
+	text "БАСТЕТ: Мяу!@"
 	text_end
 
 _FossilGuysCat2::
-	text "That's my MEOWTH."
-	para "Her name is"
-	line "BASTET."
+	text "Это мой МЯУТ."
+	para "Её зовут"
+	line "БАСТЕТ."
 	done
 
 _FossilGuysCat3::
-	text "She's really good"
-	line "at finding old"
-	cont "coins!"
-	para "She's like a"
-	line "metal detector!"
+	text "Она мастер в"
+	line "поиске старых"
+	cont "монеток!"
+	para "Работает как"
+	line "металлоискатель"
 	done

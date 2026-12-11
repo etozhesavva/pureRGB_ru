@@ -1,19 +1,19 @@
 _ViridianForestNorthGateSuperNerdText::
-	text "Many #MON live"
-	line "only in forests"
-	cont "and caves."
+	text "Многие #МОНы"
+	line "живут только в"
+	cont "лесу и пещерах."
 
-	para "You need to look"
-	line "everywhere to get"
-	cont "different kinds!"
+	para "Придется поискать"
+	line "в разных местах"
+	cont "их гнёзда!"
 	done
 
 _ViridianForestNorthGateGrampsText::
-	text "Have you noticed"
-	line "the bushes on the"
-	cont "roadside?"
+	text "Уже заметил кусты"
+	line "на обочине? Их"
+	cont "можно"
 
-	para "They can be cut"
-	line "down by a special"
-	cont "#MON move."
+	para "срубить"
+	line "специальным"
+	cont "навыком #МОНа."
 	done

@@ -1,114 +1,115 @@
 _SSAnneB1FRoomsMachokeText::
-	text "MACHOKE: Gwoh!"
-	line "Goggoh!@"
+	text "МАЧОУК: Гвох!"
+	line "Гоггох!@"
 	text_end
 
 _SSAnneB1FRoomsSailor1BattleText::
-	text "You know what they"
-	line "say about sailors"
-	cont "and fighting!"
+	text "Знаешь, что гово-"
+	line "рят о моряках"
+	cont "и драках?"
 	done
 
 _SSAnneB1FRoomsSailor1EndBattleText::
-	text "Right!"
-	line "Good fight, mate!"
+	text "Верно!"
+	line "Славный бой, друг"
 	prompt
 
 _SSAnneB1FRoomsSailor1AfterBattleText::
-	text "Haha! Want to be"
-	line "a sailor, mate?"
+	text "Ха-ха! Хочешь"
+	line "стать моряком?"
 	done
 
 _SSAnneB1FRoomsSailor2BattleText::
-	text "My sailor's pride"
-	line "is at stake!"
+	text "На кону моя"
+	line "морская честь!"
 	done
 
 _SSAnneB1FRoomsSailor2EndBattleText::
-	text "Your"
-	line "spirit sank me!"
+	text "Твой дух"
+	line "потопил меня!"
 	prompt
 
 _SSAnneB1FRoomsSailor2AfterBattleText::
-	text "Did you see the"
-	line "FISHING GURU in"
-	cont "VERMILION CITY?"
+	text "Ты видел ГУРУ"
+	line "РЫБАЛКИ в"
+	cont "ВЕРМИЛИОН СИТИ?"
 	done
 
 _SSAnneB1FRoomsSailor3BattleText::
-	text "Us sailors have"
-	line "#MON too!"
+	text "У нас, моряков,"
+	line "тоже"
+	cont "есть #МОНы!"
 	done
 
 _SSAnneB1FRoomsSailor3EndBattleText::
-	text "OK,"
-	line "you're not bad."
+	text "Ладно,"
+	line "ты неплох."
 	prompt
 
 _SSAnneB1FRoomsSailor3AfterBattleText::
-	text "We caught all our"
-	line "#MON while"
-	cont "out at sea!"
+	text "Мы поймали всех"
+	line "своих #МОНов"
+	cont "в открытом море!"
 	done
 
 _SSAnneB1FRoomsSailor4BattleText::
-	text "I like feisty"
-	line "kids like you!@"
+	text "Мне нравятся"
+	line "дерзкие юнцы!@"
 	text_end
 
 _SSAnneB1FRoomsSailor4EndBattleText::
-	text "Argh!"
-	line "Lost it!"
+	text "Аргх!"
+	line "Проиграл!"
 	prompt
 
 _SSAnneB1FRoomsSailor4AfterBattleText::
-	text "Sea #MON live"
-	line "in deep water."
-	cont "You'll need a ROD!"
+	text "Морские #МОНы"
+	line "живут на глубине"
+	cont "Нужна УДОЧКА!"
 	done
 
 _SSAnneB1FRoomsSailor5BattleText::
-	text "Matey, you're"
-	line "walking the plank"
-	cont "if you lose!"
+	text "Приятель, пойдешь"
+	line "по доске, если"
+	cont "проиграешь!"
 	done
 
 _SSAnneB1FRoomsSailor5EndBattleText::
-	text "Argh!"
-	line "Beaten by a kid!"
+	text "Аргх!"
+	line "Побит ребенком!"
 	prompt
 
 _SSAnneB1FRoomsSailor5AfterBattleText::
-	text "Jellyfish some-"
-	line "times drift into"
-	cont "the ship."
+	text "Медузы иногда"
+	line "заплывают прямо"
+	cont "внутрь судна."
 	done
 
 _SSAnneB1FRoomsFisherBattleText::
-	text "Hello stranger!"
-	line "Stop and chat!"
+	text "Привет, путник!"
+	line "Стой, поболтай!"
 
-	para "I love #MON"
-	line "from the sea!"
+	para "Я обожаю морских"
+	line "#МОНов!"
 	done
 
 _SSAnneB1FRoomsFisherEndBattleText::
-	text "Darn!"
-	line "I let that one"
-	cont "get away!"
+	text "Черт! Я"
+	line "упустил этот"
+	cont "экземпляр!"
 	prompt
 
 _SSAnneB1FRoomsFisherAfterBattleText::
-	text "I was going to"
-	line "make you my"
-	cont "assistant too!"
+	text "А я ведь хотел"
+	line "сделать тебя"
+	cont "своим помощником"
 	done
 
 _SSAnneB1FRoomsSuperNerdText::
-	text "My buddy, MACHOKE,"
-	line "is super strong!"
+	text "Мой друг МАЧОУК"
+	line "очень силен!"
 
-	para "He has enough"
-	line "STRENGTH to move"
-	cont "big rocks!"
+	para "Его СИЛЫ хватит,"
+	line "чтобы двигать"
+	cont "огромные валуны!"
 	done

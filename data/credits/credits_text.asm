@@ -69,137 +69,137 @@ CreditsTextPointers:
 
 CredVersion:
 IF DEF(_RED)
-	db -8, "RED VERSION STAFF@"
+	db -8, "КРАСНАЯ ВЕРСИЯ@"
 ENDC
 IF DEF(_BLUE)
-	db -8, "BLUE VERSION STAFF@"
+	db -8, "СИНЯЯ ВЕРСИЯ@"
 ENDC
 IF DEF(_GREEN)
-	db -8, "GREEN VERSION STAFF@" ; PureRGBnote: GREENBUILD:
+	db -8, "ЗЕЛЁНАЯ ВЕРСИЯ@" ; PureRGBnote: GREENBUILD:
 ENDC
 CredTajiri:
-	db -6, "SATOSHI TAJIRI@"
+	db -6, "САТОШИ ТАДЖИРИ@"
 CredTaOota:
-	db -6, "TAKENORI OOTA@"
+	db -6, "ТАКЕНОРИ ООТА@"
 CredMorimoto:
-	db -7, "SHIGEKI MORIMOTO@"
+	db -7, "ШИГЕКИ МОРИМОТО@"
 CredWatanabe:
-	db -7, "TETSUYA WATANABE@"
+	db -7, "ТЕТСУЯ ВАТАНАБЭ@"
 CredMasuda:
-	db -6, "JUNICHI MASUDA@"
+	db -6, "ДЖУНИЧИ МАТСУДА@"
 CredNisino:
-	db -5, "KOHJI NISINO@"
+	db -5, "КОДЖИ НИШИНО@"
 CredSugimori:
-	db -5, "KEN SUGIMORI@"
+	db -5, "КЕН СУГИМОРИ@"
 CredNishida:
-	db -6, "ATSUKO NISHIDA@"
+	db -6, "АЦУКО НИШИДО@"
 CredMiyamoto:
-	db -7, "SHIGERU MIYAMOTO@"
+	db -7, "ШИГЕРУ МИЯМОТО@"
 CredKawaguchi:
-	db -8, "TAKASHI KAWAGUCHI@"
+	db -8, "ТАКАШИ КАВАГУЧИ@"
 CredIshihara:
-	db -8, "TSUNEKAZU ISHIHARA@"
+	db -8, "ЦУНЕКАЗУ ИШИБАРА@"
 CredYamauchi:
-	db -7, "HIROSHI YAMAUCHI@"
+	db -7, "ХИРОШИ ЯМАУЧИ@"
 CredZinnai:
-	db -7, "HIROYUKI ZINNAI@"
+	db -7, "ХИРОЮКИ ЗИННАЙ@"
 CredHishida:
-	db -7, "TATSUYA HISHIDA@"
+	db -7, "ТАТЦУЯ ХИШИДА@"
 CredSakai:
-	db -6, "YASUHIRO SAKAI@"
+	db -6, "ЯСУХИРО САКАЙ@"
 CredYamaguchi:
-	db -7, "WATARU YAMAGUCHI@"
+	db -7, "ВАТАРУ ЯМАГУЧИ@"
 CredYamamoto:
-	db -8, "KAZUYUKI YAMAMOTO@"
+	db -8, "КАЗУЮКИ ЯМАМОТО@"
 CredTaniguchi:
-	db -8, "RYOHSUKE TANIGUCHI@"
+	db -8, "РЁСКЕ ТАНИГУЧИ@"
 CredNonomura:
-	db -8, "FUMIHIRO NONOMURA@"
+	db -8, "ФУМИХИРО НОНОМУРА@"
 CredFuziwara:
-	db -7, "MOTOFUMI FUZIWARA@"
+	db -7, "МОТОФУМИ ФУДЗИВАРА@"
 CredMatsusima:
-	db -7, "KENJI MATSUSIMA@"
+	db -7, "КЕНДЖИ МАТСУСИМА@"
 CredTomisawa:
-	db -7, "AKIHITO TOMISAWA@"
+	db -7, "АКИХИТО ТОМИСАВА@"
 CredKawamoto:
-	db -7, "HIROSHI KAWAMOTO@"
+	db -7, "ХИРОШИ КАВАМОТО@"
 CredKakei:
-	db -6, "AKIYOSHI KAKEI@"
+	db -6, "АКИЁШИ КАКЕИ@"
 CredTsuchiya:
-	db -7, "KAZUKI TSUCHIYA@"
+	db -7, "КАЗУКИ ЦУЧИЯ@"
 CredTaNakamura:
-	db -6, "TAKEO NAKAMURA@"
+	db -6, "ТАКЕО НАКАМУРА@"
 CredYuda:
-	db -6, "MASAMITSU YUDA@"
+	db -6, "МАСАМИЦУ ЮДА@"
 CredMon:
-	db -3, "#MON@"
+	db -3, "#МОН@"
 CredDirector:
-	db -3, "DIRECTOR@"
+	db -3, "РУКОВОДИТЕЛЬ@"
 CredProgrammers:
-	db -5, "PROGRAMMERS@"
+	db -5, "ПРОГРАММИСТЫ@"
 CredCharDesign:
-	db -7, "CHARACTER DESIGN@"
+	db -7, "ДИЗАЙН ПЕРСОНАЖЕЙ@"
 CredMusic:
-	db -2, "MUSIC@"
+	db -2, "МУЗЫКА@"
 CredSoundEffects:
-	db -6, "SOUND EFFECTS@"
+	db -6, "МУЗ. ЭФФЕКТЫ@"
 CredGameDesign:
-	db -5, "GAME DESIGN@"
+	db -5, "ИГРОВОЙ ДИЗАЙН@"
 CredMonsterDesign:
-	db -6, "MONSTER DESIGN@"
+	db -6, "ДИЗАЙН МОНСТРОВ@"
 CredGameScene:
-	db -6, "GAME SCENARIO@"
+	db -6, "СЦЕНАРИЙ@"
 CredParam:
-	db -8, "PARAMETRIC DESIGN@"
+	db -8, "ДИЗАЙН МЕТРИК@"
 CredMap:
-	db -4, "MAP DESIGN@"
+	db -4, "ДИЗАЙН КАРТ@"
 CredTest:
-	db -7, "PRODUCT TESTING@"
+	db -7, "ТЕСТИРОВКА@"
 CredSpecial:
-	db -6, "SPECIAL THANKS@"
+	db -6, "ОСОБАЯ БЛАГОДАРНОСТЬ@"
 CredProducers:
-	db -4, "PRODUCERS@"
+	db -4, "ПРОДЮСЕРЫ@"
 CredProducer:
-	db -4, "PRODUCER@"
+	db -4, "ПРОДЮСЕР@"
 CredExecutive:
-	db -8, "EXECUTIVE PRODUCER@"
+	db -8, "ГЕНЕРАЛЬНЫЙ ПРОДЮСЕР@"
 CredTamada:
-	db -6, "SOUSUKE TAMADA@"
+	db -6, "СОСКЕ ТАМАДА@"
 CredSaOota:
-	db -5, "SATOSHI OOTA@"
+	db -5, "САТОШИ ООТА@"
 CredYoshikawa:
-	db -6, "RENA YOSHIKAWA@"
+	db -6, "РЕНА ЁШИКАВА@"
 CredToOota:
-	db -6, "TOMOMICHI OOTA@"
+	db -6, "ТОМОМИЧИ ООТА@"
 CredUSStaff:
-	db -7, "US VERSION STAFF@"
+	db -7, "ВЕРСИЯ США@"
 CredUSCoord:
-	db -7, "US COORDINATION@"
+	db -7, "СОТРУДНИКИ США@"
 CredTilden:
-	db -5, "GAIL TILDEN@"
+	db -5, "ГЕЙЛ ТИЛЬДЕН@"
 CredKawakami:
-	db -6, "NAOKO KAWAKAMI@"
+	db -6, "НАОКО КАВАКАМИ@"
 CredHiNakamura:
-	db -6, "HIRO NAKAMURA@"
+	db -6, "ХИРО НАКАМУРА@"
 CredGiese:
-	db -6, "WILLIAM GIESE@"
+	db -6, "ВИЛЛЬЯМ ДЖИС@"
 CredOsborne:
-	db -5, "SARA OSBORNE@"
+	db -5, "САРА ОСБОРН@"
 CredTrans:
-	db -7, "TEXT TRANSLATION@"
+	db -7, "ПЕРЕВОД@"
 CredOgasawara:
-	db -6, "NOB OGASAWARA@"
+	db -6, "НОБ ОГАСАВАРА@"
 CredIwata:
-	db -5, "SATORU IWATA@"
+	db -5, "САТОРУ ИВАТА@"
 CredIzushi:
-	db -7, "TAKEHIRO IZUSHI@"
+	db -7, "ТАКЕХИРО ИДЗУШИ@"
 CredHarada:
-	db -7, "TAKAHIRO HARADA@"
+	db -7, "ТАКАХИРО ХАРАДА@"
 CredMurakawa:
-	db -7, "TERUKI MURAKAWA@"
+	db -7, "ТЕРУКИ МУРАКАВА@"
 CredFukui:
-	db -5, "KOHTA FUKUI@"
+	db -5, "КОТА ФУКУИ@"
 CredClub:
-	db -9, "NCL SUPER MARIO CLUB@"
+	db -9, "НКЛ КЛУБ СУПЕР МАРИО@"
 CredPAAD:
-	db -5, "PAAD TESTING@"
+	db -5, "ПААД ТЕСТИРОВКА@"

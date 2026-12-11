@@ -1,203 +1,204 @@
 _FuchsiaGymKogaPostBattleAdviceText::
-	text "When afflicted by"
-	line "TOXIC, #MON"
-	cont "suffer more and"
-	cont "more as battle"
-	cont "progresses!"
+	text "При ТОКСИНЕ"
+	line "#МОН страдает"
+	cont "всё сильнее и"
+	cont "сильнее по ходу"
+	cont "самой битвы!"
 
-	para "It will surely"
-	line "terrorize foes!"
+	para "Это точно"
+	line "напугает врагов!"
 	done
 
 _FuchsiaGymKogaSoulBadgeInfoText::
-	text "Now that you have"
-	line "the SOULBADGE,"
-	cont "the DEFENSE of"
-	cont "your #MON"
-	cont "increases!"
+	text "Теперь, когда у"
+	line "тебя есть ЗНАЧОК"
+	cont "ДУШИ, ЗАЩИТА"
+	cont "твоих #МОНов"
+	cont "возрастает!"
 
-	para "It also lets you"
-	line "SURF outside of"
-	cont "battle!"
+	para "Он также дает"
+	line "СЁРФИТЬ вне боя!"
 
-	para "Ah! Take this"
-	line "too!"
+	para "А! Возьми еще"
+	line "и вот это!"
 	done
 
 _FuchsiaGymKogaTM06ExplanationText::
 	text_start
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "TOXIC!"
+	text " содержит"
+	line "прием ТОКСИН!"
 
-	para "It is a secret"
-	line "technique over"
-	cont "400 years old!"
+	para "Это секретная"
+	line "техника, которой"
+	cont "более 400 лет!"
 	done
 
 _FuchsiaGymKogaTM06NoRoomText::
-	text "Make space for"
-	line "this, child!"
+	text "Освободи место"
+	line "для этого, дитя!"
 	done
 
 _FuchsiaGymJuggler1BattleText::
-	text "Strength isn't"
-	line "the key for"
-	cont "#MON!"
+	text "Сила - это вовсе"
+	line "не главное для"
+	cont "#МОНа!"
 
-	para "It's strategy!"
+	para "Важна стратегия!"
 
-	para "I'll show you how"
-	line "strategy can beat"
-	cont "brute strength!"
+	para "Я покажу тебе,"
+	line "как стратегия"
+	cont "побеждает"
+	cont "грубую силу!"
 	done
 
+
 _FuchsiaGymJuggler1EndBattleText::
-	text "What?"
-	line "Extraordinary!"
+	text "Что?"
+	line "Невероятно!"
 	prompt
 
 _FuchsiaGymJuggler1AfterBattleText::
-	text "So, you mix brawn"
-	line "with brains?"
-	cont "Good strategy!"
+	text "Так ты сочетаешь"
+	line "силу и ум?"
+	cont "Хороший план!"
 	done
 
 _FuchsiaGymJuggler2BattleText::
-	text "I wanted to become"
-	line "a ninja, so I"
-	cont "joined this GYM!"
+	text "Я хотел стать"
+	line "ниндзя, поэтому"
+	cont "и пришел в зал!"
 	done
 
 _FuchsiaGymJuggler2EndBattleText::
-	text "I'm done"
-	line "for!"
+	text "Мне крышка!"
 	prompt
 
 _FuchsiaGymJuggler2AfterBattleText::
-	text "I will keep on"
-	line "training under"
-	cont "KOGA, my ninja"
-	cont "master!"
+	text "Я продолжу свои"
+	line "тренировки у"
+	cont "КОГИ, мастера"
+	cont "ниндзя!"
 	done
 
 _FuchsiaGymJuggler3BattleText::
-	text "Let's see you"
-	line "beat my special"
-	cont "techniques!"
+	text "Посмотрим, как"
+	line "ты одолеешь мои"
+	cont "особые приемы!"
 	done
 
 _FuchsiaGymJuggler3EndBattleText::
-	text "You"
-	line "had me fooled!"
+	text "Ты"
+	line "обвел меня!"
 	prompt
 
 _FuchsiaGymJuggler3AfterBattleText::
-	text "I like poison and"
-	line "sleep techniques,"
-	cont "as they linger"
-	cont "after battle!"
+	text "Мне нравятся"
+	line "яд и усыпление,"
+	cont "их эффект длится"
+	cont "и после битвы!"
 	done
 
 _FuchsiaGymTamer1BattleText::
-	text "Stop right there!"
+	text "Стой где стоишь!"
 
-	para "Our invisible"
-	line "walls have you"
-	cont "frustrated?"
+	para "Наши невидимые"
+	line "стены выводят"
+	cont "тебя из себя?"
 	done
 
 _FuchsiaGymTamer1EndBattleText::
-	text "Whoa!"
-	line "He's got it!"
+	text "Ого!"
+	line "Он справился!"
 	prompt
 
 _FuchsiaGymTamer1AfterBattleText::
-	text "You impressed me!"
-	line "Here's a hint!"
+	text "Ты впечатлил"
+	line "меня! Вот совет!"
 
-	para "Look very closely"
-	line "for gaps in the"
-	cont "invisible walls!"
+	para "Смотри вниматель"
+	line "на просветы в"
+	cont "невидимых стенах"
 	done
 
 _FuchsiaGymTamer1AfterBattleGymDefeatedText::
-	text "I've never seen a"
-	line "ninja master lose"
-	cont "until today!"
-	para "You're insane!"
+	text "Я никогда не"
+	line "видел, чтобы"
+	cont "мастер-ниндзя"
+	cont "проигрывал!"
+	para "Ты невероятен!"
 	done
 
 _FuchsiaGymTamer2BattleText::
-	text "I also study the"
-	line "way of the ninja"
-	cont "with master KOGA!"
+	text "Я тоже изучаю"
+	line "путь ниндзя под"
+	cont "началом КОГИ!"
 
-	para "Ninja have a long"
-	line "history of using"
-	cont "animals!"
+	para "Ниндзя издревле"
+	line "использовали"
+	cont "животных!"
 	done
 
 _FuchsiaGymTamer2EndBattleText::
-	text "Awoo!"
+	text "Ау-у-у!"
 	prompt
 
 _FuchsiaGymTamer2AfterBattleText::
-	text "I still have much"
-	line "to learn!"
+	text "Мне многому"
+	line "предстоит"
+	cont "научиться!"
 	done
 
 _FuchsiaGymJuggler4BattleText::
-	text "Master KOGA comes"
-	line "from a long line"
-	cont "of ninjas!"
+	text "Мастер КОГА из"
+	line "древнего рода"
+	cont "ниндзя"
 
-	para "What did you"
-	line "descend from?"
+	para "А от кого"
+	line "происходишь ты?"
 	done
 
 _FuchsiaGymJuggler4EndBattleText::
-	text "Dropped"
-	line "my balls!"
+	text "Растерял"
+	line "свои шары!"
 	prompt
 
 _FuchsiaGymJuggler4AfterBattleText::
-	text "Where there is"
-	line "light, there is"
-	cont "shadow!"
+	text "Где есть свет,"
+	line "там есть и тень!"
 
-	para "Light and shadow!"
-	line "Which do you"
-	cont "choose?"
+	para "Свет и тень!"
+	line "Что выберешь"
+	cont "ты?"
 	done
 
 _FuchsiaGymGymGuideChampInMakingText::
-	text "FUCHSIA GYM is"
-	line "riddled with"
-	cont "invisible walls!"
+	text "ЗАЛ ФУКСИИ полон"
+	line "невидимых стен!"
 
-	para "KOGA might appear"
-	line "close, but he's"
-	cont "blocked off!"
+	para "КОГА может быть"
+	line "близко, но путь"
+	cont "к нему закрыт!"
 
-	para "You have to find"
-	line "gaps in the walls"
-	cont "to reach him!"
+	para "Тебе нужно"
+	line "найти проходы в"
+	cont "стенах, чтобы"
+	cont "добраться!"
 	done
 
 _FuchsiaGymGymGuideBeatKogaText::
-	text "It's amazing how"
-	line "ninja can terrify"
-	cont "even now!@"
+	text "Поразительно,"
+	line "как ниндзя могут"
+	cont "пугать и сейчас!@"
 	text_end
 
 _FuchsiaGymGuideApexChipPoisonText::
-	text "For poison"
-	line "#MON, an"
-	cont "APEX CHIP will"
-	cont "conjure up images"
-	cont "of a dark,"
-	cont "totally overgrown"
-	cont "mangrove swamp."
+	text "Для ядовитых"
+	line "#МОНов АПЕКС-"
+	cont "ЧИП воссоздаст"
+	cont "образ мрачного,"
+	cont "заросшего"
+	cont "мангрового"
+	cont "болота."
 	prompt

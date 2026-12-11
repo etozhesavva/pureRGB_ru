@@ -1,62 +1,61 @@
 _PalletTownOakHeyWaitDontGoOutText::
-	text "OAK: Hey! Wait!"
-	line "Don't go out!@"
+	text "ОУК: Хэй! Подожди!"
+	line "Не выходи!@@"
 	text_end
 
 _PalletTownOakItsUnsafeText::
-	text "OAK: It's unsafe!"
-	line "Wild #MON live"
-	cont "in tall grass!"
+	text "ОУК: Тут опасно!"
+	line "#МОНы живут"
+	cont "в высокой траве!"
 
-	para "You need your own"
-	line "#MON for your"
-	cont "protection."
-	cont "I know!"
+	para "Тебе нужен свой"
+	line "собственный #-"
+	cont "МОН для защиты."
+	cont "О, точно!"
 
-	para "Here, come with"
-	line "me!"
+	para "Пойдём со мной!"
 	done
 
 _PalletTownGirlText::
-	text "I'm raising"
-	line "#MON too!"
+	text "Я тоже тренирую"
+	line "#МОНов!"
 
-	para "When they get"
-	line "strong, they can"
-	cont "protect me!"
+	para "Когда они станут"
+	line "сильными, смогут"
+	cont "защищать меня!"
 	done
 
 _PalletTownFisherText::
-	text "Technology is"
-	line "incredible!"
+	text "Технологии - это"
+	line "невероятно!"
 
-	para "You can now store"
-	line "and recall items"
-	cont "and #MON as"
-	cont "data via <PC>!"
+	para "Теперь можно вно-"
+	line "сить и забирать"
+	cont "вещи и #МОНов"
+	cont "как данные в <PC>!"
 	
-	para "You can even"
-	line "store items any"
-	cont "time by pressing"
-	cont "START on the"
-	cont "items menu!"
+	para "Ты даже можешь"
+	line "вносить веши в"
+	cont "любое время нажав"
+	cont "СТАРТ находясь"
+	cont "в меню Вещей!"
 	done
 
 _PalletTownOaksLabSignText::
-	text "OAK #MON"
-	line "RESEARCH LAB"
+	text "ЛАБАРАТОРИЯ"
+	line "ПРОФЕССОРА ОУКА"
 	done
 
 _PalletTownSignText::
-	text "PALLET TOWN"
-	para "Shades of your"
-	line "journey await!"
+	text "ПАЛИТРА ТАУН"
+	para "Тебя ждёт новое"
+	line "путешествие!"
 	done
 
 _PalletTownPlayersHouseSignText::
-	text "<PLAYER>'s house"
+	text "Дом <PLAYER>"
 	done
 
 _PalletTownRivalsHouseSignText::
-	text "<RIVAL>'s house"
+	text "Дом <RIVAL>"
 	done

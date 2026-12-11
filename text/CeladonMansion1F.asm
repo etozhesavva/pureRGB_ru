@@ -1,60 +1,61 @@
 _CeladonMansion1FMeowthText::
-	text "MEOWTH: Meow!@"
+	text "МЯУТ: Мяу!@"
 	text_end
 
 _CeladonMansion1FGrannyText::
-	text "My dear #MON"
-	line "keep me company."
+	text "Мои милые #МОН"
+	line "составляют мне"
+	cont "компанию."
 
-	para "MEOWTH even brings"
-	line "money home!"
+	para "МЯУТ даже приносит"
+	line "домой деньги!"
 	done
 
 _CeladonMansion1FClefairyText::
-	text "CLEFAIRY: Pi"
-	line "pippippi!@"
+	text "КЛЕФЕЙРИ: Пи-"
+	line "пиппиппи!@"
 	text_end
 
 _CeladonMansion1FNidoranFText::
-	text "NIDORAN: Kya"
-	line "kyaoo!@"
+	text "НИДОРАН: Кья-"
+	line "кьяу!@"
 	text_end
 
 _CeladonMansion1FManagersSuiteSignText::
-	text "CELADON MANSION"
-	line "Manager's Suite"
+	text "ОСОБНЯК СЕЛАДОНА"
+	line "Люкс управляющего"
 	done
 
 _CeladonMansion1FBookCaseLeftText::
-	text "THE SUNNY SIDE:"
-	line "EXEGGCUTE's STORY"
-	para "A children's fable"
-	line "about EXEGGCUTE.@"
+	text "СВЕТЛАЯ СТОРОНА:"
+	line "ИСТОРИЯ ЭКЗЕГУТА"
+	para "Детская сказка"
+	line "про ЭКЗЕГУТА.@"
 	text_end
 
 _CeladonMansion1FBookCaseLeft2Text::
-	text "<PARA>All 6 of them"
-	line "finally team up!"
-	para "They calm a raging"
-	line "TAUROS with each"
-	cont "of their own"
-	cont "unique skills."
+	text "<PARA>Все шестеро"
+	line "наконец-то в"
+	cont "одной команде!"
+	para "Они усмирили"
+	line "дикого ТАУРОСА"
+	cont "своими талантами."
 	done
 
 _CeladonMansion1FBookCaseRightText::
-	text "THREE HEADS ARE"
-	line "BETTER THAN TWO"
-	para "A legend about"
-	line "DODRIO.@"
+	text "ТРИ ГОЛОВЫ"
+	line "ЛУЧШЕ, ЧЕМ ДВЕ"
+	para "Легенда о"
+	line "ДОДРИО.@"
 	text_end
 
 _CeladonMansion1FBookCaseRight2Text::
-	text "<PARA>Two of DODRIO's"
-	line "heads just ignore"
-	cont "the third, who"
-	cont "jokes around."
-	para "It turns out this"
-	line "goofy head's idea"
-	cont "was needed to"
-	cont "save the flock."
+	text "<PARA>Две головы"
+	line "ДОДРИО игнорят"
+	cont "третью, которая"
+	cont "вечно шутит."
+	para "Но именно её"
+	line "глупая затея"
+	cont "спасла всё"
+	cont "стадо."
 	done

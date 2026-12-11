@@ -41,14 +41,14 @@ FrontSpriteOptions4Data:
 	dw SevenOptionMenuGenericYCoordXVariableOffsetList
 
 FrontSpriteOptions4Text:
-	db   "SPRITES→FRONT 4"
-	next " ONIX:       RB RG"
-	next " VOLTORB:    RB RG"
-	next " EXEGGCUTE:  RB Y "
-	next " EXEGGUTOR:  Y  RB"
-	next " KOFFING:    RG RB"
-	next " STARMIE:    RB RG"
-	next " SCYTHER:    RB RG@"
+	db   "СПРАЙТЫ→ЛИЦО 4"
+	next " ОНИКС:      КС КЗ"
+	next " ВОЛТОРБ:    КС КЗ"
+	next " ЭКЗЕГГУТ:   КС Ж "
+	next " ЭКЗЕГГУТОР: Ж  КС"
+	next " КОФФИНГ:    КЗ КС"
+	next " СТАРМИ:     КС КЗ"
+	next " САЙЗЕР:     КС КЗ@"
 
 DrawFrontSpriteOptions4Menu:
 	hlcoord 0, 0

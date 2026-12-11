@@ -1,174 +1,183 @@
 _Route15CooltrainerF1BattleText::
-	text "Let me try out the"
-	line "#MON I just"
-	cont "got in a trade!"
+	text "Опробую ка я"
+	line "#МОНа,"
+	cont "которого"
+	cont "обменяла!"
 	done
 
 _Route15CooltrainerF1EndBattleText::
-	text "Not"
-	line "good enough!"
+	text "Не так уж"
+	line "он хорош!"
 	prompt
 
 _Route15CooltrainerF1AfterBattleText::
-	text "It's nice to keep"
-	line "the nickname of"
-	cont "any #MON you"
-	cont "get in a trade."
+	text "Приятно оставить"
+	line "прозвище"
+	cont "обменянного,"
+	cont "#МОНа."
 
-	para "The NAME RATER"
-	line "can always help"
-	cont "you come up with"
-	cont "a new name!"
+	para "ОЦЕНЩИК ИМЕН"
+	line "всегда поможет"
+	cont "придумать"
+	cont "новое имя!"
 	done
 
 _Route15CooltrainerF2BattleText::
-	text "You look gentle,"
-	line "so I think I can"
-	cont "beat you!"
+	text "Ты кажешься"
+	line "мягким, так что"
+	cont "победа за мной."
 	done
 
 _Route15CooltrainerF2EndBattleText::
-	text "No,"
-	line "wrong!"
+	text "Нет,"
+	line "ошибка!"
 	prompt
 
 _Route15CooltrainerF2AfterBattleText::
-	text "I'm afraid of"
-	line "BIKERs, they look"
-	cont "so ugly and mean!"
+	text "Я боюсь байкеров"
+	line "они выглядят"
+	cont "такими грубыми!"
 	done
 
 _Route15CooltrainerM1BattleText::
-	text "When I whistle, I"
-	line "can summon bird"
-	cont "#MON!"
+	text "Моя птица-"
+	line "#МОН прилетит"
+	cont "на мой свист!"
 	done
 
 _Route15CooltrainerM1EndBattleText::
-	text "Ow!"
-	line "That's tragic!"
+	text "Ой!"
+	line "Трагично!"
 	prompt
 
 _Route15CooltrainerM1AfterBattleText::
-	text "Maybe I'm not cut"
-	line "out for battles."
+	text "Возможно, я не"
+	line "создан для битв."
 	done
 
 _Route15CooltrainerM2BattleText::
-	text "Hmm? My birds are"
-	line "shivering! You're"
-	cont "good, aren't you?"
+	text "Хм? Мои птицы"
+	line "дрожат! А ты"
+	cont "силен, верно?"
 	done
 
 _Route15CooltrainerM2EndBattleText::
-	text "Just"
-	line "as I thought!"
+	text "Как я"
+	line "и думал!"
 	prompt
 
 _Route15CooltrainerM2AfterBattleText::
-	text "Did you know moves"
-	line "like EARTHQUAKE"
-	cont "don't have any"
-	cont "effect on birds?"
+	text "Ты знал, что"
+	line "приемы вроде"
+	cont "ЗЕМЛЕТРЯС"
+	cont "не действуют"
+	cont "на птиц?"
 	done
 
 _Route15Beauty1BattleText::
-	text "Oh, you're a"
-	line "little cutie!"
+	text "Ой, какие у"
+	line "тебя милашки!"
 	done
 
 _Route15Beauty1EndBattleText::
-	text "You looked"
-	line "so cute too!"
+	text "Ты тоже казался"
+	line "милашкой!"
 	prompt
 
 _Route15Beauty1AfterBattleText::
-	text "I forgive you!"
-	line "I can take it!"
+	text "Я прощаю тебя!"
+	line "Я справлюсь!"
 	done
 
 _Route15Beauty2BattleText::
-	text "I raise #MON"
-	line "because I live"
-	cont "alone!"
+	text "Я вырастила,"
+	line "#МОНов,"
+	cont "потому что"
+	cont "живу одна!"
 	done
 
 _Route15Beauty2EndBattleText::
-	text "I didn't"
-	line "ask for this!"
+	text "Я не"
+	line "просила об этом!"
 	prompt
 
 _Route15Beauty2AfterBattleText::
-	text "I just like going"
-	line "home to be with"
-	cont "my #MON!"
+	text "Я просто люблю"
+	line "быть дома с моими"
+	cont "#МОНами!"
 	done
 
 _Route15Biker1BattleText::
-	text "Hey kid! C'mon!"
-	line "I just got these!"
+	text "Эй, малец! Иди"
+	line "сюда! Я только"
+	cont "поймал их!"
 	done
 
 _Route15Biker1EndBattleText::
-	text "Why"
-	line "not?"
+	text "Но"
+	line "почему?"
 	prompt
 
 _Route15Biker1AfterBattleText::
-	text "You only live"
-	line "once, so I live"
-	cont "as an outlaw!"
-	cont "<TEAM><ROCKET> RULES!"
+	text "Живем лишь раз,"
+	line "так что я буду"
+	cont "вне закона!"
+	cont "<TEAM><ROCKET>А"
+	cont "СИЛА!"
 	done
 
 _Route15Biker2BattleText::
-	text "Fork over all your"
-	line "cash when you"
-	cont "lose to me, kid!"
+	text "Гони все свои"
+	line "деньги, когда"
+	cont "проиграешь мне!"
 	done
 
 _Route15Biker2EndBattleText::
-	text "That"
-	line "can't be true!"
+	text "Этого"
+	line "не может быть!"
 	prompt
 
 _Route15Biker2AfterBattleText::
-	text "I was just joking"
-	line "about the money!"
+	text "Я просто пошутил"
+	line "насчет денег!"
 	done
 
 _Route15CooltrainerF3BattleText::
-	text "What's cool?"
-	line "Trading #MON!"
+	text "Что круто?"
+	line "Обмениваться"
+	cont "#МОНами!"
 	done
 
 _Route15CooltrainerF3EndBattleText::
-	text "I"
-	line "said trade!"
+	text "Я"
+	line "сказала обмен!"
 	prompt
 
 _Route15CooltrainerF3AfterBattleText::
-	text "I trade #MON"
-	line "with my friends!"
+	text "Я обмениваюсь"
+	line "#МОНами"
+	cont "с друзьями!"
 	done
 
 _Route15CooltrainerF4BattleText::
-	text "Want to play with"
-	line "my #MON?"
+	text "Хочешь поиграть"
+	line "с моим"
+	cont "#МОНом?"
 	done
 
 _Route15CooltrainerF4EndBattleText::
-	text "I was"
-	line "too impatient!"
+	text "Я слишком"
+	line "нетерпелива!"
 	prompt
 
 _Route15CooltrainerF4AfterBattleText::
-	text "I'll go train with"
-	line "weaker people.@"
+	text "Пойду трениро-"
+	line "ваться на тех,"
+	cont "кто послабее.@"
 	text_end
 
 _Route15SignText::
-	text "ROUTE 15"
-	line "West to FUCHSIA"
-	cont "CITY"
+	text "ПУТЬ 15"
+	line "Запад к ФУКСИЯ"
+	cont "СИТИ"
 	done

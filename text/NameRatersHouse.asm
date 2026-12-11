@@ -1,50 +1,51 @@
 _NameRatersHouseNameRaterWantMeToRateText::
-	text "Hello, hello!"
-	line "I am the official"
-	cont "NAME RATER!"
+	text "Привет, привет!"
+	line "Я официальный"
+	cont "ОЦЕНЩИК ИМЕН!"
 
-	para "Want me to rate"
-	line "the nicknames of"
-	cont "your #MON?"
+	para "Хочешь, я оценю"
+	line "прозвища твоих"
+	cont "#МОНов?"
 	done
 
 _NameRatersHouseNameRaterWhichPokemonText::
-	text "Which #MON"
-	line "should I look at?"
+	text "На какого"
+	line "#МОНа"
+	cont "мне взглянуть?"
 	prompt
 
 _NameRatersHouseNameRaterGiveItANiceNameText::
 	text_ram_namebuffer
-	text ", is it?"
-	line "That is a decent"
-	cont "nickname!"
+	text ", значит?"
+	line "Это вполне"
+	cont "годное имя!"
 
-	para "But, would you"
-	line "like me to give"
-	cont "it a nicer name?"
+	para "Но не хочешь ли"
+	line "ты дать ему имя"
+	cont "получше?"
 
-	para "How about it?"
+	para "Ну как, идет?"
 	done
 
 _NameRatersHouseNameRaterWhatShouldWeNameItText::
-	text "Fine! What should"
-	line "we name it?"
+	text "Отлично! Как мы"
+	line "его назовем?"
 	prompt
 
 _NameRatersHouseNameRaterPokemonHasBeenRenamedText::
-	text "OK! This #MON"
-	line "has been renamed"
-	cont "@"
+	text "Готово! Теперь"
+	line "этого #МОНа"
+	cont "зовут @"
 	text_ram wBuffer
 	text "!"
 
-	para "That's a better"
-	line "name than before!"
+	para "Это имя куда"
+	line "лучше прежнего!"
 	done
 
 _NameRatersHouseNameRaterComeAnyTimeYouLikeText::
-	text "Fine! Come any"
-	line "time you like!"
+	text "Ладно! Заходи в"
+	line "любое время!"
 	done
 
 ;_NameRatersHouseNameRaterATrulyImpeccableNameText::

@@ -1,124 +1,123 @@
 _SafariZoneCenterRestHouseSignText::
-	text "REST HOUSE"
+	text "ДОМ ОТДЫХА"
 	done
 
 _SafariZoneCenterTrainerTipsSignText::
 	text "<TIPS>"
 
-	para "Press the START"
-	line "Button to check"
-	cont "remaining time!"
+	para "Жми СТАРТ, чтобы"
+	line "проверить оста-"
+	cont "ток времени!"
 	done
 
 _SafariZoneCenterRangerText::
-	text "RANGER number 1!"
-	line "At your service!"
+	text "РЕЙНДЖЕР № 1!"
+	line "К вашим услугам!"
 	done
 
 _SafariZoneCenterRangerEndBattleText::
-	text "Wow!"
-	line "Good battle!"
+	text "Ого!"
+	line "Отличный бой!"
 	prompt
 
 _SafariZoneCenterRangerAfterBattleText::
-	text "I'm actually the"
-	line "lifeguard here!"
-	para "This tiny island"
-	line "is my happy place"
-	cont "of relaxation."
+	text "На деле я здесь"
+	line "спасатель!"
+	para "Этот островок"
+	line "мое любимое мес-"
+	cont "то для отдыха."
 	done
 
 _SafariZoneCenterEngineerText::
-	text "I'm on break!"
-	para "I'll eat a tasty"
-	line "sandwich while"
-	cont "battling you!"
+	text "У меня перерыв!"
+	para "Съем вкусный"
+	line "сэндвич прямо"
+	cont "во время боя!"
 	done
 
 _SafariZoneCenterEngineerEndBattleText::
-	text "Mmm<...>"
-	line "Pastrami!"
+	text "Ммм<...>"
+	line "Пастрами!"
 	prompt
 
 _SafariZoneCenterEngineerAfterBattleText::
-	text "I'm installing AC"
-	line "on this REST"
-	cont "HOUSE."
-	para "I love my job!"
-	para "I also love my"
-	line "wife's pastrami"
-	cont "sandwiches."
-	para "I make her tasty"
-	line "grilled cheese"
-	cont "for her lunch!"
-	para "She's the nurse"
-	line "at the #MON"
-	cont "CENTER."
+	text "Я ставлю кондей"
+	line "на этот ДОМ"
+	cont "ОТДЫХА."
+	para "Обожаю свою"
+	line "работу!"
+	para "И сэндвичи с"
+	line "пастрами от"
+	cont "моей жены."
+	para "А я готовлю ей"
+	line "на обед вкусные"
+	cont "горячие тосты!"
+	para "Она медсестра в"
+	line "#МОН ЦЕНТРЕ."
 	done
 
 _SafariZoneCenterRockerText::
-	text "Careful! don't"
-	line "spook the wild"
-	cont "#MON!"
-	para "I want to feed"
-	line "them by hand!"
+	text "Тише! Не спугни"
+	line "диких #МОНов!"
+	para "Я хочу покор-"
+	line "мить их с руки!"
 	done
 
 _SafariZoneCenterRockerEndBattleText::
-	text "Relax!"
+	text "Расслабься!"
 	prompt
 
 _SafariZoneCenterRockerAfterBattleText::
-	text "What? Didn't"
-	line "expect a ROCKER"
-	cont "to be so gentle?"
-	done	
+	text "Что? Не ожидал,"
+	line "что РОКЕР может"
+	cont "быть таким"
+	cont "нежным?"
+	done
 
 _SafariZoneCenterJugglerText::
-	text "Why can't I hold"
-	line "all these TAUROS?"
+	text "Как удержать"
+	line "столько ТАУРОС?"
 	done
 
 _SafariZoneCenterJugglerEndBattleText::
-	text "Just"
-	line "call me"
-	cont "“The Matador”!"
+	text "Зови"
+	line "меня просто"
+	cont "“Матадор”!"
 	prompt
 
 _SafariZoneCenterJugglerAfterBattleText::
-	text "It's SAFARI ZONE"
-	line "tradition to"
-	cont "catch plenty of"
-	cont "TAUROS."
+	text "В ЗОНЕ САФАРИ"
+	line "есть традиция"
+	cont "ловить побольше"
+	cont "ТАУРОСОВ."
 	done
 
 _TaurosLearnsetText::
-	text "“The Matador” will"
-	line "now tell you a"
-	cont "famous folk tale"
-	cont "about @"
+	text "“Матадор” пове-"
+	line "дает тебе слав-"
+	cont "ную легенду о"
+	cont "@"
 	text_ram_namebuffer
 	text "<...>"
 	prompt
 
 _SafariZoneCenterManiacText::
-	text "Let me introduce"
-	line "you to Team"
-	cont "Brushfire!"
+	text "Познакомься с"
+	line "командой Лесной"
+	cont "Пожар!"
 	done
 
 _SafariZoneCenterManiacEndBattleText::
-	text "Still"
-	line "building my team!"
+	text "Я еще"
+	line "собираю отряд!"
 	prompt
 
 _SafariZoneCenterManiacAfterBattleText::
-	text "I'm putting"
-	line "together a party"
-	cont "of exotic fire"
-	cont "and grass-type"
-	cont "#MON."
+	text "Я собираю"
+	line "отряд из редких"
+	cont "огненных и тра-"
+	cont "вяных #МОНов."
 
-	para "I call them"
-	line "Team Brushfire!"
+	para "Я зову их"
+	line "Лесной Пожар!"
 	done

@@ -1,101 +1,101 @@
 _Route2SignText::
-	text "ROUTE 2"
-	line "VIRIDIAN CITY -"
-	cont "PEWTER CITY"
-	done
+	text "ПУТЬ 2"
+    line "ВИРИДИАН СИТИ -"
+    cont "ПЬЮТЕР СИТИ"
+    done
 
 _Route2DiglettsCaveSignText::
-	text "DIGLETT's CAVE"
-	done
+	text "ПЕЩЕРА ДИГЛЕТТа"
+    done
 
 _Route2BattleText1::
-	text "This field is a"
-	line "nice place!"
-	para "So much sunnier"
-	line "than VIRIDIAN"
-	cont "FOREST."
-	done
+	text "Этот путь -"
+    line "прекрасное место!"
+    para "Куда светлее,"
+    line "ЧЕМ в ЛЕСУ"
+    cont "ВИРИДИАН."
+    done
 
 _Route2EndBattleText1::
-	text "I"
-	line "don't mind losing!"
-	prompt
+	text "Я не против"
+    line "проиграть!"
+    prompt
 
 _Route2AfterBattleText1::
-	text "Imagine a thunder"
-	line "storm hitting"
-	cont "this field."
-	para "Wouldn't that be"
-	line "exciting!"
-	done
+	text "Представь,"
+    line "что над этим полем"
+    cont "грянула гроза."
+    para "Разве это не было"
+    line "бы волнующе!"
+    done
 
 _Route2AfterBattle1Learnset::
-	text "What do you"
-	line "think?"
-	para "Who'd be better at"
-	line "braving a storm?"
-	para "SCYTHER or PINSIR?"
+	text "Как думаешь?"
+    line "Кто бы лучше"
+    para "совладал с бурей?"
+    line "САЙЗЕР"
+    para "или ПИНСИР?"
 	prompt
 
 _Route2AfterBattle2Learnset::
-	text "Everybody loves"
+	text "Все любят"
 	line "@"
 	text_ram_namebuffer
 	text "!"
-	para "Come on! Let's"
-	line "hang out."
-	para "I'll tell you"
-	line "more about it."
+	para "Ну же! Давай"
+    line "зависнем вместе."
+    para "Я тебе все в под-"
+    line "робностях выложу."
 	prompt
 
 _Route2BattleText2::
-	text "Amazing how"
-	line "DIGLETT'S CAVE"
-	cont "leads all the way"
-	cont "to the outskirts"
-	cont "of VIRIDIAN CITY!"
-	done
+	text "Удивительно как"
+    line "ПЕЩЕРА ДИГЛЕТТа"
+    cont "ведет прямо"
+    cont "к окраине"
+    cont "ВИРИДИАН СИТИ!"
+    done
 
 _Route2EndBattleText2::
-	text "Not"
-	line "enough DIGLETTs!"
+	text "Негусто"
+	line "ДИГЛЕТТов!"
 	prompt
 
 _Route2AfterBattleText2::
-	text "Wouldn't it be"
-	line "intimidating if"
-	cont "I had an army of"
-	cont "DIGLETTs trailing"
-	cont "everywhere I go?"
-	done
+	text "Разве не было"
+    line "бы пугающе,"
+    cont "если бы за мной"
+    cont "повсюду армия"
+    cont "ДИГЛЕТТов ходила?"
+    done
 
 _TextNothing::
 	text ""
 	done
 	
 _Route2BattleText3::
-	text "Don't trod on"
-	line "the flowers!"
+	text "Не наступи"
+    line "на цветы!"
 	done
 
 _Route2EndBattleText3::
-	text "Be"
-	line "careful!"
-	prompt
+	text "Гляди"
+    line "в оба!"
+    prompt
 
 _Route2AfterBattleText3::
-	text "I come here for"
-	line "picnics."
-	para "It's a beautiful"
-	line "quiet spot to"
-	cont "relax."
-	done
+	text "Я прихожу сюда на"
+    line "пикники."
+    para "Тут красиво,"
+    line "тихо и можно"
+    cont "отдохнуть."
+    done
 
 _Route2AfterBattle3Learnset::
 	text "@"
 	text_ram_namebuffer
-	text " likes"
-	line "to doze among"
-	cont "the flowers."
+	text " любит"
+	line "отдохнуть"
+    cont "среди цветов."
 	para "@"
 	text_end

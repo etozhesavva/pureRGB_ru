@@ -1,28 +1,28 @@
 _Route23YouDontHaveTheBadgeYetText::
-	text "You can pass here"
-	line "only if you have"
-	cont "the @"
+	text "Можешь пройти"
+	line "только если"
+	cont "есть @"
 	text_ram_namebuffer
 	text "!"
 
-	para "You don't have the"
+	para "У тебя еще нет"
 	line "@"
 	text_ram_namebuffer
-	text " yet!"
+	text " !"
 
-	para "You have to have"
-	line "it to get to"
-	cont "#MON LEAGUE!@"
+	para "Только с ним ты"
+	line "пройдешь в"
+	cont "ЛИГУ #МОН!@"
 	text_end
 
 _Route23OhThatIsTheBadgeText::
-	text "You can pass here"
-	line "only if you have"
-	cont "the @"
+	text "Можешь пройти"
+	line "только если"
+	cont "есть @"
 	text_ram_namebuffer
 	text "!"
 
-	para "Oh! That is the"
+	para "О! Это же"
 	line "@"
 	text_ram_namebuffer
 	text "!"
@@ -31,11 +31,11 @@ _Route23OhThatIsTheBadgeText::
 _Route23GoRightAheadText::
 	text_start
 
-	para "OK then! Please,"
-	line "go right ahead!"
+	para "Хорошо!"
+	line "Проходите!"
 	done
 
 _Route23VictoryRoadGateSignText::
-	text "VICTORY ROAD GATE"
-	line "- #MON LEAGUE"
+	text "ДОРОГА ПОБЕДЫ"
+	line "- ЛИГА #МОН"
 	done

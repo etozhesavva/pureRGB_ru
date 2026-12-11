@@ -370,7 +370,7 @@ SRAMCopyList:
 	dw sOptions4
 
 DebugNewGamePlayerName:
-	db "NINTEN@"
+	db "НИНТЕН@"
 
 DebugNewGameRivalName:
-	db "SONY@"
+	db "СОНИ@"

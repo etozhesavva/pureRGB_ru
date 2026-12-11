@@ -1,108 +1,108 @@
 _Museum1FScientist1ComeAgainText::
-	text "Come again!"
+	text "Приходите ещё!"
 	done
 
 _Museum1FScientist1WouldYouLikeToComeInText::
-	text "It's ¥50 for a"
-	line "child's ticket."
+	text "Детский билет"
+	line "стоит ¥50."
 
-	para "Would you like to"
-	line "come in?"
+	para "Хотите"
+	line "пройти?"
 	done
 
 _Museum1FScientist1ThankYouText::
-	text "Right, ¥50!"
-	line "Thank you!"
+	text "Верно, ¥50!"
+	line "Спасибо!"
 	done
 
 _Museum1FScientist1DoYouKnowWhatAmberIsText::
-	text "You can't sneak"
-	line "in the back way!"
+	text "С чёрного хода"
+	line "ты не пройдёшь!"
 
-	para "Oh, whatever!"
-	line "Do you know what"
-	cont "AMBER is?"
+	para "А, ладно!"
+	line "Знаешь, что"
+	cont "такое ЯНТАРЬ?"
 	done
 
 _Museum1FScientist1TheresALabSomewhereText::
-	text "There's a lab"
-	line "somewhere trying"
-	cont "to resurrect"
-	cont "ancient #MON"
-	cont "from AMBER."
+	text "Где-то есть"
+	line "лаборатория,"
+	cont "что воскрешает"
+	cont "древних #МОНов"
+	cont "из ЯНТАРЯ."
 	done
 
 _Museum1FScientist1AmberIsFossilizedTreeSapText::
-	text "AMBER is fossil-"
-	line "ized tree sap."
+	text "ЯНТАРЬ - смола"
+	line "древних деревьев"
 	done
 
 _Museum1FScientist1GoToOtherSideText::
-	text "Please go to the"
-	line "other side!"
+	text "Пожалуйста,"
+	line "обойди сбоку!"
 	done
 
 _Museum1FScientist1TakePlentyOfTimeText::
-	text "Take plenty of"
-	line "time to look!"
+	text "Рассмотри всё,"
+	line "не торопись!"
 	done
 
 _Museum1FGamblerText::
-	text "That is one"
-	line "magnificent"
-	cont "fossil!"
+	text "Это просто"
+	line "потрясающий"
+	cont "ископаемый!"
 	done
 
 _Museum1FScientist2TakeThisToAPokemonLabText::
-	text "Ssh! I think that"
-	line "this chunk of"
-	cont "AMBER contains"
-	cont "#MON DNA!"
+	text "Ш-ш! Я думаю,"
+	line "в этом куске"
+	cont "ЯНТАРЯ есть"
+	cont "ДНК #МОНа!"
 
-	para "It would be great"
-	line "if #MON could"
-	cont "be resurrected"
-	cont "from it!"
+	para "Было бы здорово,"
+	line "если бы #МОНа"
+	cont "воскресили"
+	cont "из этого куска!"
 
-	para "But, my colleagues"
-	line "just ignore me!"
+	para "Но коллеги меня"
+	line "игнорируют!"
 
-	para "So I have a favor"
-	line "to ask!"
+	para "Так что у меня"
+	line "есть просьба!"
 
-	para "Take this to a"
-	line "#MON LAB and"
-	cont "get it examined!"
+	para "Отнеси это"
+	line "в #МОН ЛАБ"
+	cont "на проверку!"
 	prompt
 
 _Museum1FScientist2GetTheOldAmberCheckText::
-	text "Ssh! Get the OLD"
-	line "AMBER checked!"
+	text "Тсс! Проверь"
+	line "СТАРЫЙ ЯНТАРЬ!"
 	done
 
 _Museum1FScientist2GetTheOldAmberRevivedText::
-	text "WOW!"
-	para "You revived the"
-	line "AMBER into a live"
-	cont "AERODACTYL?!"
-	para "I'm gonna go brag"
-	line "to my colleagues"
-	cont "now!"
+	text "ВАУ!"
+	para "Ты оживили ЯНТАРЬ"
+	line "в живого"
+	cont "АЭРОДАКТИЛЯ?!"
+	para "Пойду-ка я"
+	line "похвастаюсь"
+	cont "коллегам!"
 	done
 
 _Museum1FScientist2YouDontHaveSpaceText::
-	text "You don't have"
-	line "space for this!"
+	text "У тебя для него"
+	line "нет места!"
 	done
 
 _Museum1FScientist3Text::
-	text "We are proud of 2"
-	line "fossils of very"
-	cont "rare, prehistoric"
-	cont "#MON!"
+	text "Мы гордимся двумя"
+	line "редкими, ископае-"
+	cont "мыми, дрвеними"
+	cont "#МОНами!"
 	done
 
 _Museum1FOldAmberText::
-	text "The AMBER is"
-	line "clear and gold!"
+	text "Этот ЯНТАРЬ"
+	line "чистый и золотой!"
 	done

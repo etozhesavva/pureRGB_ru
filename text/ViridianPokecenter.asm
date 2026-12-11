@@ -1,16 +1,18 @@
 _ViridianPokecenterGentlemanText::
-	text "You can use that"
-	line "<PC> in the corner."
+	text "Ты можешь исполь-"
+	line "зовать тот <PC>"
+	cont "в углу."
 
-	para "The receptionist"
-	line "told me. So kind!"
+	para "Это мне сказала"
+	line "администратор."
+	cont "Такая добрая!"
 	done
 
 _ViridianPokecenterCooltrainerMText::
-	text "There's a #MON"
-	line "CENTER in every"
-	cont "town ahead."
+	text "В каждом городе"
+	line "есть"
+	cont "#ЦЕНТР."
 
-	para "They don't charge"
-	line "any money either!"
+	para "И к тому же они"
+	line "не берут денег!"
 	done

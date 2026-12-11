@@ -1,155 +1,167 @@
 _Route20Swimmer1BattleText::
-	text "The water is"
-	line "shallow here."
+	text "Вода здесь"
+	line "совсем мелкая."
 	done
 
 _Route20Swimmer1EndBattleText::
-	text "Splash!"
+	text "Плюх!"
 	prompt
 
 _Route20Swimmer1AfterBattleText::
-	text "I wish I could"
-	line "ride my #MON."
+	text "Вот бы"
+	line "покататься"
+	cont "верхом на"
+	cont "#МОНе."
 	done
 
 _Route20Swimmer2BattleText::
-	text "SEAFOAM is a"
-	line "quiet getaway!"
+	text "О-ВА ПЕНЫ - тихое"
+	line "место для отдыха"
 	done
 
 _Route20Swimmer2EndBattleText::
-	text "Quit it!"
+	text "Прекрати!"
 	prompt
 
 _Route20Swimmer2AfterBattleText::
-	text "There's a huge"
-	line "cavern underneath"
-	cont "this island."
+	text "Под этим остро-"
+	line "вом скрывается"
+	cont "огромная пещера."
 	done
 
 _Route20Swimmer3BattleText::
-	text "I love floating"
-	line "with the fishes!"
+	text "Обожаю плавать"
+	line "вместе с рыбами!"
 	done
 
 _Route20Swimmer3EndBattleText::
-	text "Yowch!"
+	text "Ой-ой!"
 	prompt
 
 _Route20Swimmer3AfterBattleText::
-	text "Want to float"
-	line "with me?"
+	text "Поплаваешь"
+	line "со мной?"
 	done
 
 _Route20Swimmer4BattleText::
-	text "Are you on"
-	line "vacation too?"
+	text "Ты тоже здесь"
+	line "в отпуске?"
 	done
 
 _Route20Swimmer4EndBattleText::
-	text "No"
-	line "mercy at all!"
+	text "Никакой"
+	line "пощады!"
 	prompt
 
 _Route20Swimmer4AfterBattleText::
-	text "SEAFOAM used to"
-	line "be one island!"
+	text "Раньше ПЕНА"
+	line "был одним целым"
+	cont "островом!"
 	done
 
 _Route20Swimmer5BattleText::
-	text "Check out my buff"
-	line "physique!"
+	text "Зацени мое"
+	line "тело!"
 	done
 
 _Route20Swimmer5EndBattleText::
-	text "Wimpy!"
+	text "Слабовато!"
 	prompt
 
 _Route20Swimmer5AfterBattleText::
-	text "I should've been"
-	line "buffing up my"
-	cont "#MON, not me!"
+	text "Надо было качать"
+	line "#МОНов"
+	cont "а не"
+	cont "мышцы."
 	done
 
 _Route20Swimmer6BattleText::
-	text "Why are you"
-	line "riding a #MON?"
-	cont "Can't you swim?"
+	text "Зачем ты едешь"
+	line "на #МОНе? Сам"
+	cont "плавать не уме-"
+	cont "ешь?"
 	done
 
 _Route20Swimmer6EndBattleText::
-	text "Ouch!"
-	line "Torpedoed!"
+	text "Ай!"
+	line "Торпедирован!"
 	prompt
 
 _Route20Swimmer6AfterBattleText::
-	text "Riding a #MON"
-	line "sure looks fun!"
+	text "Езда на #МОНе"
+	line "выглядит весьма"
+	cont "весело!"
 	done
 
 _Route20CooltrainerMBattleText::
-	text "I rode my bird"
-	line "#MON here!"
+	text "Я прилетел сюда"
+	line "на птице"
+	cont "#МОНе!"
 	done
 
 _Route20CooltrainerMEndBattleText::
-	text "Oh"
-	line "no!"
+	text "О"
+	line "нет!"
 	prompt
 
 _Route20CooltrainerMAfterBattleText::
-	text "My birds can't"
-	line "FLY me back!"
+	text "На птицах"
+	line "не улететь!"
 	done
 
 _Route20Swimmer7BattleText::
-	text "My boy friend gave"
-	line "me big pearls!"
+	text "Парень пода-"
+	line "рил мне"
+	cont "жемчужины!"
 	done
 
 _Route20Swimmer7EndBattleText::
-	text "Don't"
-	line "touch my pearls!"
+	text "Не трогай"
+	line "мои жемчужины!"
 	prompt
 
 _Route20Swimmer7AfterBattleText::
-	text "Will my pearls"
-	line "grow bigger"
-	cont "in a CLOYSTER?"
+	text "Станут ли мои"
+	line "жемчужины больше"
+	cont "внутри КЛОЙСТЕРА?"
 	done
 
 _Route20Swimmer8BattleText::
-	text "I swam here from"
-	line "CINNABAR ISLAND!"
+	text "Я приплыл сюда"
+	line "с ОСТРОВА"
+	cont "КИНОВАРЬ!"
 	done
 
 _Route20Swimmer8EndBattleText::
-	text "I'm"
-	line "so disappointed!"
+	text "Я так"
+	line "разочарован!"
 	prompt
 
 _Route20Swimmer8AfterBattleText::
-	text "#MON have"
-	line "taken over an"
-	cont "abandoned mansion"
-	cont "on CINNABAR!"
+	text "#МОНы"
+	line "заняли"
+	cont "заброшенный"
+	cont "дом на"
+	cont "КИНОВАРИ!"
 	done
 
 _Route20Swimmer9BattleText::
-	text "CINNABAR, in the"
-	line "west, has a LAB"
-	cont "for #MON."
+	text "На западе"
+	line "КИНОВАРИ есть"
+	cont "ЛАБОРАТОРИЯ"
+	cont "#МОНов."
 	done
 
 _Route20Swimmer9EndBattleText::
-	text "Wait!"
+	text "Погоди!"
 	prompt
 
 _Route20Swimmer9AfterBattleText::
-	text "CINNABAR is a"
-	line "volcanic island!"
+	text "КИНОВАРЬ это"
+	line "вулканический"
+	cont "остров!"
 	done
 
 _Route20SeafoamIslandsSignText::
-	text "SEAFOAM ISLANDS"
+	text "ОСТРОВА ПЕНЫ"
 	done

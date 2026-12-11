@@ -1,64 +1,67 @@
 _SSAnne2FWaiterText::
-	text "This ship, she is"
-	line "a luxury liner"
-	cont "for trainers!"
+	text "Это судно -"
+	line "роскошный лайнер"
+	cont "для тренеров!"
 
-	para "At every port, we"
-	line "hold parties with"
-	cont "invited trainers!"
+	para "В каждом порту"
+	line "мы проводим"
+	cont "приемы для"
+	cont "званых тренеров!"
 	done
 
 _SSAnne2FRivalText::
-	text "<RIVAL>: Bonjour!"
+	text "<RIVAL>: Бонжур,"
 	line "<PLAYER>!"
 
-	para "Imagine seeing"
-	line "you here!"
+	para "Надо же было"
+	line "встретить тебя!"
 
-	para "<PLAYER>, were you"
-	line "really invited?"
+	para "<PLAYER>, тебя"
+	line "правда позвали?"
 
-	para "So how's your"
-	line "#DEX coming?"
+	para "Ну как продвига-"
+	line "ется твой"
+	cont "#ДЕКС?"
 
-	para "I already caught"
-	line "40 kinds, pal!"
+	para "Я поймал уже"
+	line "40 видов, друг!"
 
-	para "Different kinds"
-	line "are everywhere!"
+	para "Разные виды"
+	line "водятся повсюду!"
 
-	para "Crawl around in"
-	line "grassy areas!"
+	para "Поищи получше"
+	line "в высокой траве!"
 	done
 
 _SSAnne2FRivalDefeatedText::
-	text "Humph!"
+	text "Хмпф!"
 
-	para "At least you're"
-	line "raising your"
-	cont "#MON!"
+	para "По крайней мере,"
+	line "ты растишь своих"
+	cont "#МОНов!"
 	prompt
 
 _SSAnne2FRivalVictoryText::
 	text "<PLAYER>!"
-	line "What are you,"
-	cont "seasick?"
+	line "Ты что? Укачало"
+	cont "на волнах?"
 
-	para "You should shape"
-	line "up, pal!"
+	para "Тебе бы прийти"
+	line "в форму, друг!"
 	prompt
 
 _SSAnne2FRivalCutMasterText::
-	text "<RIVAL>: I heard"
-	line "there was a CUT"
-	cont "master on board."
+	text "<RIVAL>: Слышал,"
+	line "на борту есть"
+	cont "мастер ПОРЕЗА."
 
-	para "But, he was just a"
-	line "seasick, old man!"
+	para "Но он оказался"
+	line "лишь старым"
+	cont "морским волком!"
 
-	para "But, CUT itself is"
-	line "really useful!"
+	para "Но сам ПОРЕЗ"
+	line "очень полезен!"
 
-	para "You should go see"
-	line "him! Smell ya!"
+	para "Тебе стоит зайти"
+	line "к нему! Бывай!"
 	done

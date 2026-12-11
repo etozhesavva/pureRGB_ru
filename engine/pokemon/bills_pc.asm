@@ -84,12 +84,12 @@ DisplayPCMainMenu::
 	ldh [hAutoBGTransferEnabled], a
 	ret
 
-SomeonesPCText:   db "SOMEONE's PC@"
-BillsPCText:      db "BILL's PC@"
-PlayersPCText:    db "'s PC@"
-OaksPCText:       db "PROF.OAK's PC@"
-PKMNLeaguePCText: db "<PKMN>LEAGUE@"
-LogOffPCText:     db "LOG OFF@"
+SomeonesPCText:   db "ЧЕЙ-ТО ПК@"
+BillsPCText:      db "ПК БИЛЛа@"
+PlayersPCText:    db " ПК@"
+OaksPCText:       db "ПК ПРОФ.ОУКА@"
+PKMNLeaguePCText: db "ЛИГА<PKMN>@"
+LogOffPCText:     db "ВЫЙТИ@"
 
 BillsPC_::
 	ld hl, wStatusFlags5
@@ -418,11 +418,11 @@ DisplayMonListMenu:
 	ret
 
 BillsPCMenuText:
-	db   "WITHDRAW <PKMN>"
-	next "DEPOSIT <PKMN>"
-	next "RELEASE <PKMN>"
-	next "CHANGE BOX"
-	next "SEE YA!"
+	db   "ЗАБРАТЬ  <PKMN>"
+	next "ПОЛОЖИТЬ <PKMN>"
+	next "ВЫПУСК   <PKMN>"
+	next "ДРУГОЙ БОКС"
+	next "УВИДИМСЯ!"
 	db "@"
 	
 ; PureRGBnote: FIXED: pokemon are never considered to have HMs, allows them to be stored in daycare no matter what
@@ -521,11 +521,11 @@ DisplayDepositWithdrawMenu:
 	jr nz, .exit
 	jr .loop
 
-DepositPCText:  db "DEPOSIT@"
-WithdrawPCText: db "WITHDRAW@"
+DepositPCText:  db "ПОЛОЖИТЬ@"
+WithdrawPCText: db "ЗАБРАТЬ@"
 StatsCancelPCText:
-	db   "STATS"
-	next "CANCEL@"
+	db   "СТАТЫ"
+	next "ОТМЕНА@"
 
 SwitchOnText:
 	text_far _SwitchOnText

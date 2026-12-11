@@ -1,16 +1,16 @@
 ; PureRGBnote: CHANGED: more symbols were added to each case instead of duplicated symbols.
 LowerCaseAlphabet:
-	db "abcdefghi"
-	db "jklmnopqr"
-	db "stuvwxyz "
-	db "123456789"
-	db "0+%×→'s'dé<ED>"
-	db "UPPER CASE@"
+	db "абвгдеёжз"
+	db "ийклмнопр"
+	db "стуфхцчшщ"
+	db "ъыьэюя123"
+	db "34567890<ED>"
+	db "ПРОПИСНЫЕ БУКВЫ@"
 
 UpperCaseAlphabet:
-	db "ABCDEFGHI"
-	db "JKLMNOPQR"
-	db "STUVWXYZ "
-	db "/():;“”<PK><MN>"
+	db "АБВГДЕЁЖЗ"
+	db "ИЙКЛМНОПР"
+	db "СТУФХЦЧШ "
+	db "ЩЪЫЬЭЮЯ<PK><MN>"
 	db "-?!♂♀<DOT>',<ED>"
-	db "lower case@"
+	db "строчные буквы@"

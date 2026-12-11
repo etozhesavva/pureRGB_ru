@@ -1,175 +1,176 @@
 _Route6CooltrainerM1BattleText::
-	text "Who's there?"
-	line "Quit listening in"
-	cont "on us!"
+	text "Кто там?"
+	line "Хватит нас"
+	cont "подслушивать!"
 	done
 
 _Route6CooltrainerM1EndBattleText::
-	text "I"
-	line "just can't win!"
+	text "Я"
+	line "не могу победить!"
 	prompt
 
 _Route6CooltrainerAfterBattleText::
-	text "Whisper<...>"
-	line "whisper<...>"
+	text "Шёпот<...>"
+	line "шёпот<...>"
 	done
 
 _Route6CooltrainerF1BattleText::
-	text "Excuse me! This"
-	line "is a private"
-	cont "conversation!"
+	text "Прошу прощения!"
+	line "Это личный"
+	cont "разговор!"
 	done
 
 _Route6CooltrainerF1EndBattleText::
-	text "Ugh!"
-	line "I hate losing!"
+	text "Ух!"
+	line "Ненавижу"
+	cont "проигрывать!"
 	prompt
 
 _Route6Youngster1BattleText::
-	text "There aren't many"
-	line "bugs out here."
+	text "Здесь почти нет"
+	line "жуков."
 	done
 
 _Route6Youngster1EndBattleText::
-	text "No!"
-	line "You're kidding!"
+	text "Нет!"
+	line "Ты шутишь!"
 	prompt
 
 _Route6Youngster1AfterBattleText::
-	text "I like bugs, so"
-	line "I'm going back to"
-	cont "VIRIDIAN FOREST."
+	text "Я люблю жуков,"
+	line "так что вернусь"
+	cont "в ЛЕС ВИРИДИАН"
 	done
 
 _Route6VenonatLearnsetText::
 	text "@"
 	text_ram_namebuffer
-	text " started"
-	line "showing up there"
-	cont "recently!"
-	para "I've been reading"
-	line "books about them!"
+	text " стал"
+	line "появляться там"
+	cont "недавно!"
+	para "Я как раз читал"
+	line "про них!"
 	prompt
 
 _Route6CooltrainerM2BattleText::
-	text "Huh? You want"
-	line "to talk to me?"
+	text "А? Хочешь"
+	line "поговорить?"
 	done
 
 _Route6CooltrainerM2EndBattleText::
-	text "I"
-	line "didn't start it!"
+	text "Не я"
+	line "это начал!"
 	prompt
 
 _Route6CooltrainerM2AfterBattleText::
-	text "I should carry"
-	line "more #MON with"
-	cont "me for safety."
+	text "Мне стоит носить"
+	line "больше #МОНов"
+	cont "для безопасности."
 	done
 
 _Route6CooltrainerF2BattleText::
-	text "Me? Well, OK."
-	line "I'll play!"
+	text "Я? Ну ладно."
+	line "Я сыграю!"
 	done
 
 _Route6CooltrainerF2EndBattleText::
-	text "Just"
-	line "didn't work!"
+	text "Просто"
+	line "не вышло!"
 	prompt
 
 _Route6CooltrainerF2AfterBattleText::
-	text "I want to get"
-	line "stronger! What's"
-	cont "your secret?"
+	text "Я хочу стать"
+	line "сильнее! В чём"
+	cont "твой секрет?"
 	done
 
 _Route6Youngster2BattleText::
-	text "I've never seen"
-	line "you around!"
-	cont "Are you good?"
+	text "Я никогда тебя"
+	line "здесь не видел!"
+	cont "Ты хорош?"
 	done
 
 _Route6Youngster2EndBattleText::
-	text "You"
-	line "are too good!"
+	text "Ты"
+	line "слишком хорош!"
 	prompt
 
 _Route6Youngster2AfterBattleText::
-	text "Are my #MON"
-	line "weak? Or, am I"
-	cont "just bad?"
+	text "Мои #МОН"
+	line "слабы? Или я"
+	cont "просто плох?"
 	done
 
 _Route6ButterfreeLearnsetText::
-	text "I try so hard to"
-	line "train @"
+	text "Я так стараюсь"
+	line "тренировать @"
 	text_ram_namebuffer
 	text "!<PARA>@"
 	text_end
 
 _Route6BattleText7::
-	text "Huh! The guard"
-	line "won't let me"
-	cont "through!"
-	para "I'll battle you"
-	line "instead I guess!"
+	text "Охранник"
+	line "меня не пускает!"
+	para "Лучше"
+	line "сражусь с тобой!"
 	done
 
 _Route6EndBattleText7::
-	text "What"
-	line "should I do?"
+	text "Что"
+	line "мне делать?"
 	prompt
 
 _Route6AfterBattleText7::
-	text "Something's up"
-	line "in SAFFRON CITY"
-	cont "if they closed"
-	cont "the gates."
-	para "I wonder what?"
+	text "В ШАФРАНЕ что-то"
+	line "стряслось,"
+	cont "раз они закрыли"
+	cont "все ворота."
+	para "Интересно, что?"
 	done
 
 _Route6BattleText8::
-	text "Heheheheh<...>"
-	line "that escape was"
-	cont "perfect!"
-	para "I'm already at"
-	line "SAFFRON CITY's"
-	cont "outskirts!"
+	text "Хе-хе-хе-хе<...>"
+	line "этот побег был"
+	cont "идеален!"
+	para "Я уже почти на"
+	line "окраине города"
+	cont "ШАФРАН!"
 	done
 
 _Route6EndBattleText8::
-	text "Yikes!"
-	line "I'm out of here!"
+	text "Ой-ёй!"
+	line "Я сматываюсь!"
 	prompt
 
 _Route6AfterBattleText8::
-	text "No way I'll get"
-	line "turned in!"
-	para "Not after my big"
-	line "heist in SAFFRON"
-	cont "CITY!"
-	para "Everyone was too"
-	line "distracted to"
-	cont "notice me."
-	para "The place was in"
-	line "chaos!"
+	text "Меня ни за что"
+	line "не поймают!"
+	para "Не после моего"
+	line "ограбления"
+	cont "в ШАФРАНЕ!"
+	para "Все были слишком"
+	line "отвлечены, чтобы"
+	cont "заметить меня."
+	para "Там царил полный"
+	line "хаос!"
 	done
 
 _Route6UndergroundPathSignText::
-	text "UNDERGROUND PATH"
-	line "CERULEAN CITY -"
-	cont "VERMILION CITY"
+	text "ПОДЗЕМНЫЙ ПУТЬ"
+	line "ЛАЗУРЬ -"
+	cont "ВЕРМИЛИОН"
 	done
 
 _Route6TrainerTipsText::
 	text "<TIPS>"
-	para "In the PC, scroll"
-	line "to WITHDRAW, then"
-	cont "press SELECT."
-	para "You can view info"
-	line "of #MON in the"
-	cont "current box."
-	para "This can be done"
-	line "even with a full"
-	cont "party!"
+	para "В ПК прокрути до"
+	line "ЗАБРАТЬ, затем"
+	cont "нажми СЕЛЕКТ."
+	para "Ты увидешь инфор-"
+	line "мацию о"
+	cont "#МОНах"
+	cont "в этом БОКСе."
+	para "Это доступно,"
+	line "даже если вся"
+	cont "команда полна!"
 	done

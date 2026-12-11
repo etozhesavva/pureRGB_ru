@@ -1,32 +1,32 @@
 _BrunoBeforeBattleText::
-	text "I am BRUNO of"
-	line "the ELITE FOUR!"
+	text "Я БРУНО из"
+	line "ЭЛИТНОЙ ЧЕТВЁРКИ!"
 
-	para "Through rigorous"
-	line "training, people"
-	cont "and #MON can"
-	cont "become stronger!"
+	para "Лишь в суровых"
+	line "тренировках"
+	cont "люди и #МОНы"
+	cont "станут сильнее!"
 
-	para "I've weight"
-	line "trained with"
-	cont "my #MON!"
+	para "Я качался"
+	line "вместе со своими"
+	cont "#МОНами!"
 
 	para "<PLAYER>!"
 
-	para "We will grind you"
-	line "down with our"
-	cont "superior power!"
+	para "Мы сокрушим тебя"
+	line "нашей великой"
+	cont "мощью!"
 
-	para "Hoo hah!"
+	para "Ху-ха!"
 	done
 
 _BrunoEndBattleText::
-	text "Why?"
-	line "How could I lose?"
+	text "Почему?"
+	line "Как я проиграл?"
 	prompt
 
 _BrunoAfterBattleText::
-	text "My job is done!"
-	line "Go face your next"
-	cont "challenge!"
+	text "Моё дело сделано!"
+	line "Иди навстречу"
+	cont "новым вызовам!"
 	done

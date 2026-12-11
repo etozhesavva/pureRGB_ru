@@ -1,103 +1,103 @@
 SilphCo2FSilphWorkerFPleaseTakeThisText::
-	text "Eeek!"
-	line "No! Stop! Help!"
+	text "А-а-а!"
+	line "Нет! Стой! Спаси!"
 
-	para "Oh, you're not"
-	line "with <TEAM><ROCKET>."
-	cont "I thought<...>"
-	cont "I'm sorry. Here,"
-	cont "please take this!"
+	para "Ох, ты не из"
+	line "<TEAM><ROCKET>А."
+	cont "Я подумала<...>"
+	cont "Прости. Вот,"
+	cont "пожалуйста, бери!"
 	prompt
 
 _SilphCo2FSilphWorkerFTM50ExplanationText::
-	text "<TM>50 is"
-	line "SUBSTITUTE!"
+	text "<TM>50 - это"
+	line "ПОДМЕНА!"
 
-	para "A decoy will"
-	line "replace your"
-	cont "#MON."
-	para "It'll take damage"
-	line "instead!"
-	para "Kind of like an"
-	line "imposter<...>"
+	para "Приманка заменит"
+	line "твоего #МОНа."
+	para "Она примет весь"
+	line "урон на себя!"
+	para "Прямо как"
+	line "самозванец<...>"
 
-	para "Many of my SILPH"
-	line "team members were"
-	cont "imposters!"
+	para "Многие в моей"
+	line "команде СИЛЬФ"
+	cont "оказались ими!"
 	
-	para "They were just"
-	line "<ROCKET> spies!"
-	cont "Those snakes!"
+	para "Они были просто"
+	line "шпионами <ROCKET>!"
+	cont "Вот же змеи!"
 
-	para "Be careful."
+	para "Будь осторожен."
 	done
 
 _SilphCo2FSilphWorkerFTM50NoRoomText::
-	text "You don't have any"
-	line "room for this."
+	text "У тебя совсем"
+	line "нет места."
 	done
 
 _SilphCo2FScientist1BattleText::
-	text "Help! I'm a SILPH"
-	line "employee."
+	text "Помоги! Я"
+	line "сотрудник СИЛЬФ."
 	done
 
 _SilphCo2FScientist1EndBattleText::
-	text "How"
-	line "did you know I"
-	cont "was a <ROCKET>?"
+	text "Как"
+	line "ты узнал, что я"
+	cont "из <ROCKET>?"
 	prompt
 
 _SilphCo2FScientist1AfterBattleText::
-	text "I work for both"
-	line "SILPH and <TEAM>"
-	cont "<ROCKET>!"
+	text "Я работаю и на"
+	line "СИЛЬФ, и на"
+	cont "<TEAM><ROCKET>А!"
 	done
 
 _SilphCo2FScientist2BattleText::
-	text "It's off limits"
-	line "here! Go home!"
+	text "Сюда вход"
+	line "закрыт! Иди домой"
 	done
 
 _SilphCo2FScientist2EndBattleText::
-	text "You're"
-	line "good."
+	text "Ты"
+	line "хорош."
 	prompt
 
 _SilphCo2FScientist2AfterBattleText::
-	text "Can you solve the"
-	line "maze in here?"
+	text "Сможешь ли ты"
+	line "пройти местный"
+	cont "лабиринт?"
 	done
 
 _SilphCo2FRocket1BattleText::
-	text "No kids are"
-	line "allowed in here!"
+	text "Детям вход сюда"
+	line "воспрещен!"
 	done
 
 _SilphCo2FRocket1EndBattleText::
-	text "Tough!"
+	text "Силен!"
 	prompt
 
 _SilphCo2FRocket1AfterBattleText::
-	text "Diamond shaped"
-	line "tiles are"
-	cont "teleport blocks!"
+	text "Плитки в форме"
+	line "ромба - это"
+	cont "телепорты!"
 
-	para "They're hi-tech"
-	line "transporters!"
+	para "Это новейшие"
+	line "транспортёры!"
 	done
 
 _SilphCo2FRocket2BattleText::
-	text "Hey kid! What are"
-	line "you doing here?"
+	text "Эй, малец! Что"
+	line "ты здесь забыл?"
 	done
 
 _SilphCo2FRocket2EndBattleText::
-	text "I goofed!"
+	text "Я сплоховал!"
 	prompt
 
 _SilphCo2FRocket2AfterBattleText::
-	text "SILPH CO. will"
-	line "be merged with"
-	cont "<TEAM><ROCKET>!"
+	text "СИЛЬФ и КО скоро"
+	line "сольется с"
+	cont "<TEAM><ROCKET>А!"
 	done

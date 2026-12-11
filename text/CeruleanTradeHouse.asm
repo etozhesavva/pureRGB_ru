@@ -1,9 +1,10 @@
 _CeruleanTradeHouseGrannyText::
-	text "My husband likes"
-	line "trading #MON."
+	text "Мой муж обожает"
+	line "меняться"
+	cont "#МОНами."
 
-	para "If you are a"
-	line "collector, would"
-	cont "you please trade"
-	cont "with him?"
+	para "Если ты тоже"
+	line "коллекционер,"
+	cont "не мог бы ты с"
+	cont "ним поменяться?"
 	done

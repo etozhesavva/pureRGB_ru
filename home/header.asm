@@ -34,7 +34,7 @@ _DelayFrames::
 	jp DelayFrames
 
 ; PureRGBnote: MOVED: 5 extra bytes of space left here, may as well move something here that puts the space to some use	
-UserText::        db "user@"
+UserText::        db "Боец@"
 
 SECTION "rst20", ROM0[$0020]
 _CopyData::
@@ -96,12 +96,12 @@ BoulderText::
 SECTION "timer", ROM0[$0050]
 	jp Timer
 ; PureRGBnote: MOVED: 5 extra bytes of space left here, may as well move something here that puts the space to some use	
-PlacePOKeText::   db "POKé@"
+PlacePOKeText::   db "ПОКЕ@"
 
 SECTION "serial", ROM0[$0058]
 	jp Serial
 ; PureRGBnote: MOVED: 5 extra bytes of space left here, may as well move something here that puts the space to some use	
-PlaceMonText::    db "#","MON@" ; have to separate to avoid using the combined macro
+PlaceMonText::    db "#","МОН@" ; have to separate to avoid using the combined macro
 
 SECTION "joypad", ROM0[$0060]
 	reti

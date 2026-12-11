@@ -319,21 +319,21 @@ PrintCurrentWildDataType:
 	ret
 
 WildPokemonText:
-	db "Wild <PKMN>:@"
+	db "Дикий <PKMN>:@"
 WildDataGrassText:
-	db "Grass@"
+	db "Трава@"
 WildDataSurfingText:
-	db "Surfing@"
+	db "Сёрфинг@"
 WildDataSuperRodText:
-	db "SuperRod@"
+	db "СуперУдочка@"
 WildDataWalkingText:
-	db "Walking@"
+	db "Ходьба@"
 WildDataLavaText:
-	db "Lava@"
+	db "Лава@"
 WildDataFloorText:
-	db "Floor:@"
+	db "Этаж:@"
 WildDataAreaText:
-	db "Area:@"
+	db "Зона:@"
 
 PrintWildMonNamesAndLevels:
 	hlcoord 0, 6
@@ -546,10 +546,10 @@ PrintFloorText:
 	jp PlaceString
 
 SafariZoneAreasText:
-	db "EAST@@@"
-	db "CENTER@"
-	db "NORTH@@"
-	db "WEST@@@"
+	db "ВОСТОК@"
+	db "ЦЕНТР@@"
+	db "СЕВЕР@@"
+	db "ЗАПАД@@"
 
 GetWildDataFloorData:
 	ld a, [wCurTownMapWildDataMap]

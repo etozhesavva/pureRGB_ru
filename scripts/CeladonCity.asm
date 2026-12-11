@@ -141,7 +141,7 @@ CeladonCityLittleGirlText:
 	text_far _CeladonCityLittleGirlText3
 	text_end
 .littleGirlName
-	db "LITTLE GIRL@"
+	db "ДЕВОЧКА@"
 
 
 CeladonSuitYourself::
@@ -235,7 +235,7 @@ CeladonCityFisherText:
 	text_far _LetsDoThis
 	text_end
 .bigGuyName
-	db "BIG GUY@"
+	db "ЗДОРОВЯК@"
 
 PoliwrathAnimation::
 	ld a, POLIWRATH

@@ -1,155 +1,154 @@
 _CeladonMart3FClerkTM18PreReceiveText::
-	text "Oh, hi! I finally"
-	line "finished #MON!"
+	text "О, привет! Я"
+	line "наконец прошёл"
+	cont "#МОН!"
 
-	para "Not done yet?"
-	line "This might be"
-	cont "useful!"
+	para "Ещё не закончил?"
+	line "Это может быть"
+	cont "полезно!"
 	prompt
 
 _CeladonMart3FClerkTM18ExplanationText::
-	text "<TM>35 is AGILITY!"
-	para "Use speed to your"
-	line "advantage!"
-	para "If you go first,"
-	line "you can control"
-	cont "what happens in"
-	cont "battle easily!"
-	para "Trust me, I know"
-	line "how things work!"
-	para "That's why I'm"
-	line "the one behind"
-	cont "this counter!"
+	text "<TM>35 - ЛОВКОСТЬ!"
+	para "Используй свою"
+	line "скорость!"
+	para "Ходя первым,"
+	line "ты легко сможешь"
+	cont "контролировать"
+	cont "ход боя!"
+	para "Поверь мне, я"
+	line "знаю, о чём"
+	cont "говорю!"
+	para "Не зря же я"
+	line "стою за этой"
+	cont "стойкой!"
 	done
 
 _CeladonMart3FClerkTM18NoRoomText::
-	text "Your pack is full"
-	line "of items!"
+	text "Твой рюкзак"
+	line "забит вещами!"
 	done
 
 _CeladonMart3FGameBoyKid1Text::
-	text "Captured #MON"
-	line "are registered"
-	cont "with an ID No."
-	cont "and OT, the name"
-	cont "of the Original"
-	cont "Trainer that"
-	cont "caught it!"
-	done
+	text "Пойманный #МОН"
+	line "получает айди"
+	cont "и имя ИТ -"
+	cont "Изначального"
+	cont "Тренера!"
+	done 
 
 _CeladonMart3FGameBoyKid2Text::
-	text "All right!"
+	text "Отлично!"
 
-	para "My buddy's going"
-	line "to trade me his"
-	cont "KANGASKHAN for my"
-	cont "GRAVELER!"
+	para "Друг обменяет"
+	line "своего КАНГАСХАНА"
+	cont "на моего"
+	cont "ГРАВЕЛЕРА!"
 	done
 
 _CeladonMart3FGameBoyKid3Text::
-	text "Come on GRAVELER!"
+	text "Давай, ГРАВЕЛЕР!"
 
-	para "I love GRAVELER!"
-	line "I collect them!"
+	para "Обожаю ГРАВЕЛЕРА!"
+	line "Я их коллекцио-"
+	cont "нирую!"
 
-	para "Huh?"
+	para "А?"
 
-	para "GRAVELER turned"
-	line "into a different"
-	cont "#MON!"
+	para "ГРАВЕЛЕР стал"
+	line "совсем другим"
+	cont "#МОНОМ!"
 	done
 
 _CeladonMart3FLittleBoyText::
-	text "You can identify"
-	line "#MON you got"
-	cont "in trades by"
-	cont "their ID Numbers!"
+	text "Ты можешь узнать"
+	line "#МОНа из обмена"
+	cont "по их номеру айди!"
 	done
 
 _CeladonMart3FSNESText::
-	text "It's an SNES!"
+	text "Это же СНЕС!"
 	done
 
 _CeladonMart3FRPGText::
-	text "An RPG! There's"
-	line "no time for that!"
+	text "РПГ! Сейчас на"
+	line "это нет времени!"
 	done
 
 _CeladonMart3FSportsGameText::
-	text "A sports game!"
-	line "Dad'll like that!"
+	text "Спорт игра! Папе"
+	line "бы понравилось!"
 	done
 
 _CeladonMart3FPuzzleGameText::
-	text "A puzzle game!"
-	line "Looks addictive!"
+	text "Игра-Головоломка!"
+	line "Затягивает!"
 	done
 
 _CeladonMart3FFightingGameText::
-	text "A fighting game!"
-	line "Looks tough!"
+	text "Файтинг!"
+	line "Выглядит круто!"
 	done
 
 _CeladonMart3FPokemonPosterText::
-	text "Red, Blue, and"
-	line "Green!"
-	cont "All are #MON!"
+	text "Красный, Синий"
+	line "и Зелёный!"
+	cont "Это всё #МОН!"
 	done
 
 _CeladonMartTMKidFlavor::
-	text "My dad got kicked"
-	line "out of CELADON"
-	cont "GYM! How funny is"
-	cont "that!"
+	text "Моего отца"
+	line "выставили из"
+	cont "ЗАЛА СЕЛАДОНА!"
+	cont "Какая умора!"
 
-	para "They said men"
-	line "aren't allowed to"
-	cont "loiter inside!"
+	para "Там сказали,"
+	line "мужчинам нельзя"
+	cont "прохлаждаться"
+	cont "внутри!"
 
-	para "Now he's goofing"
-	line "off at the GAME"
-	cont "CORNER."
+	para "И теперь он"
+	line "балдеет в"
+	cont "ИГРОВОМ ЗАЛЕ."
 
-	para "For once the"
-	line "MART here has <TM>s"
-	cont "so I'm not selling"
-	cont "any of my own!"
+	para "Наконец в МАРТе"
+	line "есть <TM>, так"
+	cont "что я свои не"
+	cont "продаю!"
 
-	para "I think I'll use"
-	line "some of the cash"
-	cont "I made selling"
-	cont "<TM>s to buy a"
-	cont "GAME BOY COLOR."
+	para "Думаю потратить"
+	line "выручку от <TM>"
+	cont "на новенький"
+	cont "ГЕЙМ БОЙ КОЛОР."
 	
-	para "I heard that"
-	line "WARIO LAND 3 is"
-	cont "the best game!"
+	para "Говорят,"
+	line "ВАРИО ЛЭНД 3 -"
+	cont "лучшая игра!"
 	
-	para "Catch you later!"
+	para "Увидимся!"
 	done
 
 _CeladonMart3FPartyGameText::
-	text "A TV ad for a new"
-	line "party game!"
-	para "That'll be fun"
-	line "with friends!"
-	para "Bunch of kids are"
-	line "mashing buttons"
-	cont "and making crazy"
-	cont "faces."
+	text "Реклама новой"
+	line "пати-игры!"
+	para "Будет весело"
+	line "с друзьями!"
+	para "Дети яростно"
+	line "жмут на кнопки"
+	cont "с безумными"
+	cont "лицами."
 	done
 
 _CeladonMart3FPlatformerGameText::
-	text "A TV ad for a new"
-	line "platformer game!"
-	para "Wow! It's in"
-	line "stunning 3D!"
-	para "The players are"
-	line "making MARIO jump"
-	cont "all over."
-	para "Whoa!"
-	para "MARIO came out"
-	line "of their TV!"
-	para "Now he raided"
-	line "their fridge!"
+	text "Реклама нового"
+	line "платформера!"
+	para "Вау! В"
+	line "потрясном 3Д!"
+	para "Игроки гоняют"
+	line "МАРИО повсюду."
+	para "Ого!"
+	para "МАРИО вылез"
+	line "из их ТВ!"
+	para "И обчистил их"
+	line "холодильник!"
 	done

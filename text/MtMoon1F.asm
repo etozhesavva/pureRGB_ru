@@ -1,123 +1,130 @@
 _MtMoon1FHikerBattleText::
-	text "WHOA! You shocked"
-	line "me! Oh, you're"
-	cont "just a kid!"
+	text "ОГО! Напугал!"
+	line "А, да ты же"
+	cont "просто малец!"
 	done
 
 _MtMoon1FHikerEndBattleText::
-	text "Wow!"
-	line "Shocked again!"
+	text "Вау!"
+	line "Опять в шоке!"
 	prompt
 
 _MtMoon1FHikerAfterBattleText::
-	text "Kids like you"
-	line "shouldn't be"
-	cont "here!"
+	text "Детям вроде"
+	line "тебя не место"
+	cont "в этой пещере!"
 	done
 
 _MtMoon1FYoungster1BattleText::
-	text "Did you come to"
-	line "explore too?"
+	text "Тоже пришел"
+	line "поисследовать?"
 	done
 
 _MtMoon1FYoungster1EndBattleText::
-	text "Losing"
-	line "stinks!"
+	text "Проигрыш -"
+	line "отстой!"
 	prompt
 
 _MtMoon1FYoungster1AfterBattleText::
-	text "I came down here"
-	line "to show off to"
-	cont "girls."
+	text "Я спустился"
+	line "сюда, чтобы"
+	cont "покрасоваться"
+	cont "перед девчонками"
 	done
 
 _MtMoon1FCooltrainerF1BattleText::
-	text "Wow! It's way"
-	line "bigger in here"
-	cont "than I thought!"
+	text "Вау! Внутри"
+	line "гораздо больше"
+	cont "места, чем я"
+	cont "думала!"
 	done
 
 _MtMoon1FCooltrainerF1EndBattleText::
-	text "Oh!"
-	line "I lost it!"
+	text "Ой!"
+	line "Я проиграла!"
 	prompt
 
 _MtMoon1FCooltrainerF1AfterBattleText::
-	text "How do you get"
-	line "out of here?"
+	text "Как вообще"
+	line "выбраться"
+	cont "отсюда?"
 	done
 
 _MtMoon1FSuperNerdBattleText::
-	text "What! Don't sneak"
-	line "up on me!"
+	text "Чего! Не под-"
+	line "крадывайся так!"
 	done
 
 _MtMoon1FSuperNerdEndBattleText::
-	text "My"
-	line "#MON won't do!"
+	text "Мои"
+	line "#МОНы слабы!"
 	prompt
 
 _MtMoon1FSuperNerdAfterBattleText::
-	text "I have to find"
-	line "stronger #MON."
+	text "Надо найти"
+	line "#МОНа"
+	cont "посильнее."
 	done
 
 _MtMoon1FCooltrainerF2BattleText::
-	text "What? I'm waiting"
-	line "for my friends to"
-	cont "find me here."
+	text "А? Я жду здесь,"
+	line "пока друзья"
+	cont "найдут меня."
 	done
 
 _MtMoon1FCooltrainerF2EndBattleText::
-	text "I lost?"
+	text "Я продула?"
 	prompt
 
 _MtMoon1FCooltrainerF2AfterBattleText::
-	text "I heard there are"
-	line "some very rare"
-	cont "fossils here."
+	text "Слышала, тут"
+	line "есть очень"
+	cont "редкие"
+	cont "окаменелости."
 	done
 
 _MtMoon1FYoungster2BattleText::
-	text "Suspicious men"
-	line "are in the cave."
-	cont "What about you?"
+	text "В пещере полно"
+	line "подозрительных"
+	cont "типов. А ты кто?"
 	done
 
 _MtMoon1FYoungster2EndBattleText::
-	text "You"
-	line "got me!"
+	text "Ты"
+	line "победил!"
 	prompt
 
 _MtMoon1FYoungster2AfterBattleText::
-	text "I saw them! I'm"
-	line "sure they're from"
-	cont "<TEAM><ROCKET>!"
+	text "Я видел их!"
+	line "Уверен, они из"
+	cont "<TEAM><ROCKET>А!"
 	done
 
 _MtMoon1FYoungster3BattleText::
-	text "Go through this"
-	line "cave to get to"
-	cont "CERULEAN CITY!"
+	text "Пройди сквозь"
+	line "пещеру, чтобы"
+	cont "попасть в"
+	cont "ЛАЗУРЬ СИТИ!"
 	done
 
 _MtMoon1FYoungster3EndBattleText::
-	text "I"
-	line "lost."
+	text "Я"
+	line "продул."
 	prompt
 
 _MtMoon1FYoungster3AfterBattleText::
-	text "ZUBAT is tough!"
-	line "But, it can be"
-	cont "useful if you"
-	cont "catch one."
+	text "ЗУБАТ непрост!"
+	line "Но он может"
+	cont "пригодиться,"
+	cont "если поймаешь."
 	done
 
 _MtMoon1FBewareZubatSign::
-	text "Beware! ZUBAT is"
-	line "a blood sucker!"
-	para "The sign has lots"
-	line "of info about"
-	cont "ZUBAT's physiology"
-	cont "and ecology."
+	text "Берегись! ЗУБАТ"
+	line "пьет кровь!"
+	para "На табличке"
+	line "полно фактов об"
+	cont "экологии и"
+	cont "физиологии"
+	cont "ЗУБАТА."
 	done

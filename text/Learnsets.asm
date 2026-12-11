@@ -1,157 +1,168 @@
 _LearnsetCuteTalk::
-	text "I could talk"
-	line "about my cute"
-	cont "@"
+	text "Мой милый"
+	line "@"
 	text_ram_namebuffer
-	text " all"
-	cont "day!"
-	prompt
+	text " я могу больтать"
+	line "о нём хоть"
+	cont "целый день!"
+	done
 
 _LearnsetBeautyTalk::
-	text "Do you even"
-	line "recognize the"
-	cont "absolute serene"
-	cont "beauty of a @"
+	text "Ты хоть"
+	line "замечаешь"
+	cont "как прекрасен"
+	cont "этот @"
 	text_ram_cont wNameBuffer
 	text "?"
-	prompt
+	done
 
 _LearnsetLove::
-	text "Oh I just want"
-	line "to tell every-"
-	cont "one about @"
+	text "Ох, этот"
+	line "@"
 	text_ram_cont wNameBuffer
 	text "!"
-	para "I love it!"
+	para "О, я хочу"
+	line "рассказать всем-"
+	cont "всем о нем!"
+	line "Обожаю его!"
 	prompt
 
 _LearnsetRude::
-	text "Hey!"
-	para "It's rude to beat"
-	line "a girl and not"
-	cont "walk her back to"
-	cont "a #MON CENTER."
-	para "My poor @"
+	text "Эй!"
+	para "Грубо побить"
+	line "девушку и не"
+	cont "проводить её"
+	cont "в #ЦЕНТР."
+	para "Бедняжка @"
 	text_ram_line wNameBuffer
 	text "!"
 	prompt
 
 _LearnsetKnowAlotAbout::
-	text "I know a lot"
-	line "about @"
+	text "Этот"
+	line "@"
 	text_ram_namebuffer
 	text "."
-	para "I'll share some"
-	line "of my secrets!"
+	para "Я поделюсь"
+	line "своими"
+	cont "секретами!"
+	cont "Я много знаю"
+	cont "про него!"
 	prompt
 
+
 _LearnsetKnowEverythingAbout::
-	text "I know everything"
-	line "about @"
+	text "О да!"
+	line "этот @"
 	text_ram_namebuffer
 	text "!"
-	para "Time to hear"
-	line "from an expert!"
+	para "Послушай же"
+	line "эксперта!"
+	cont "Я знаю всё"
+	cont "про него!"
 	prompt
 
 _LearnsetKnowMoreThanYou::
-	text "I know more than"
-	line "you when it comes"
-	cont "to @"
+	text "Мой любимчик"
+	line "@"
 	text_ram_namebuffer
-	text "."
-	para "I'll prove it!"
+	text "!"
+	cont "Я знаю больше"
+	cont "тебя о нём!"
+	para "И я докажу это!"
 	prompt
 
 _LearnsetBoring::
-	text "You're boring."
-	para "You'd never train"
-	line "a cool #MON"
-	cont "like @"
-	text_ram_namebuffer
-	text "."
-	para "You just wouldn't"
-	line "get it!"
-	prompt
-
-_LearnsetAppreciator::
-	text "It's time for"
-	line "you to join<...>"
-	para "<...>"
-	para "<...>"
-	para "The @"
-	text_ram_namebuffer
-	text_start
-	line "APPRECIATOR CLUB!"
-	prompt
-
-_LearnsetMastering::
-	text "I've spent years"
-	line "mastering the art"
-	cont "of training this"
+	text "Ты зануда."
+	para "Тебе не развить"
+	line "такого крутого"
+	cont "#МОНа как"
 	cont "@"
 	text_ram_namebuffer
 	text "."
-	para "Listen well!"
+	para "Тебе просто"
+	line "не понять!"
+	prompt
+
+_LearnsetAppreciator::
+	text "Тебе пора"
+	line "вступить в<...>"
+	para "<...>"
+	para "<...>"
+	para "КЛУБ"
+	para "@"
+	text_ram_namebuffer
+	text_start
+	line "ЛЮБИТЕЛЕЙ!"
+	prompt
+
+_LearnsetMastering::
+	text "Я годы училась"
+	line "мастерству"
+	cont "тренировки"
+	cont "@"
+	text_ram_namebuffer
+	text "."
+	para "Слушай же!"
 	prompt
 
 _LearnsetCool::
-	text "The coolness level"
-	line "of @"
+	text "Крутизна"
+	line "@"
 	text_ram_namebuffer
-	text " is"
-	cont "off the charts!"
-	para "Listen up bro!"
+	text " просто"
+	cont "зашкаливает!"
+	para "Слушай сюда, бро!"
 	prompt
 
 _LearnsetTough::
-	text "You'll never find"
-	line "a #MON tougher"
-	cont "than @"
+	text "Тебе не найти"
+	line "#МОНа сильнее,"
+	cont "чем @"
 	text_ram_namebuffer
 	text "!"
-	para "You should train"
-	line "one!"
+	para "Тебе стоит"
+	line "попробовать!"
 	prompt
 
 _LearnsetMystery::
-	text "Are you also"
-	line "interested in the"
-	cont "mysterious nature"
-	cont "of @"
+	text "Тебя тоже"
+	line "манит тайна"
+	cont "природы"
+	cont "@"
 	text_ram_namebuffer
 	text "?"
 	prompt
 
 _WhileGoingBackToPkmnCenter::
-	text "The @"
+	text "@"
 	text_ram wTrainerName
 	text_start
-	line "taught you about"
+	line "рассказал тебе о"
 	cont "@"
 	text_ram_namebuffer
-	text " while"
-	cont "on a trip to the"
-	cont "#MON CENTER."
+	text " на"
+	cont "пути в"
+	cont "#ЦЕНТР."
 	prompt
 
 _StartedTalkingAboutDetails::
-	text "The @"
+	text "Тренер @"
 	text_ram wTrainerName
 	text_start
-	line "started talking"
-	cont "about @"
+	line "начал говорить"
+	cont "о @"
 	text_ram_namebuffer
 	text_start
-	cont "in great detail."
+	cont "в деталях."
 	prompt
 
 _ToldAThrillingStory::
-	text "The @"
+	text "@"
 	text_ram wTrainerName
 	text_start
-	line "told a riveting"
-	cont "story about @"
+	line "поведал"
+	cont "яркую историю о @"
 	text_ram_cont wNameBuffer
 	text "."
 	prompt
@@ -160,20 +171,20 @@ _ShowedCoolMoves::
 	text "The @"
 	text_ram wTrainerName
 	text_start
-	line "showed off a few"
-	cont "of @"
+	line "показал пару"
+	cont "лучших умений"
+	cont "@"
 	text_ram_namebuffer
-	text "'s"
-	cont "best abilities."
+	text "."
 	prompt
 
 _ReadAlotAboutPkmn::
-	text "You read a lot"
-	line "about @"
+	text "Ты много читаешь"
+	line "о @"
 	text_ram_namebuffer
 	text "."
-	para "Wow, this is"
-	line "so @"
+	para "Вау, это"
+	line "так @"
 	text_asm
 	call Random
 	and %111
@@ -183,7 +194,7 @@ _ReadAlotAboutPkmn::
 	push af
 .loopToNextEntry
 	ld a, [hli]
-	cp "<PROMPT>"
+	cp '<PROMPT>'
 	jr nz, .loopToNextEntry
 	pop af
 	dec a
@@ -192,81 +203,81 @@ _ReadAlotAboutPkmn::
 	call TextCommandProcessor
 	rst TextScriptEnd
 .astonishing
-	text "astonishing!"
+	text "изумительно!"
 	prompt
 .fascinating
-	text "fascinating!"
+	text "очаровательно!"
 	prompt
 .tantalizing
-	text "tantalizing!"
+	text "соблазнительно!"
 	prompt
 .engrossing
-	text "engrossing!"
+	text "захватывающе!"
 	prompt
 .enthralling
-	text "enthralling!"
+	text "увлекательно!"
 	prompt
 .interesting
-	text "interesting!"
+	text "интересно!"
 	prompt
 .intriguing
-	text "intriguing!"
+	text "интригующе!"
 	prompt
 .enlightening
-	text "enlightening!"
+	text "познавательно!"
 	prompt
 
 _KeepReadingText::
-	text "Keep reading?"
+	text "Читать дальше?"
 	done
 
 _CheckDexToSeeIt::
-	text "Check your #DEX"
-	line "to read it!"
+	text "Проверь #ДЕКС"
+	line "чтобы узнать!"
 	done
 
 _WhileGoingHeadingToShipInfirmary::
-	text "The @"
+	text "@"
 	text_ram wTrainerName
 	text_start
-	line "taught you about"
+	line "рассказал про"
 	cont "@"
 	text_ram_namebuffer
-	text " while"
-	cont "heading to the"
-	cont "ship infirmary."
+	text " по"
+	cont "пути в"
+	cont "лазарет судна."
 	prompt
 
 _LearnsetFondMemories::
-	text "The @"
+	text "@"
 	text_ram wTrainerName
 	text_start
-	line "recounted fond"
-	cont "memories made"
-	cont "with @"
+	line "вспомнил тёплые"
+	cont "моменты"
+	cont "с @"
 	text_ram_namebuffer
 	text "."
 	prompt
 
 
 _PlayedAroundWith::
-	text "<PLAYER> and the"
+	text "<PLAYER> и"
 	line "@"
 	text_ram wTrainerName
-	text " played"
-	cont "around with"
+	text " немного"
+	cont "поиграли с"
 	cont "@"
 	text_ram_namebuffer
-	text " a bit."
+	text "."
 	prompt
 
 _LearnsetDream::
-	text "The @"
+	text "@"
 	text_ram wTrainerName
 	text_start
-	line "described the"
-	cont "strange dream"
-	cont "they had about"
+	line "описал свой"
+	cont "странный сон,"
+	cont "где был"
 	cont "@"
 	text_ram_namebuffer
 	text "."
@@ -275,19 +286,19 @@ _LearnsetDream::
 _BlaineStory::
 	text "@"
 	text_ram wTrainerName
-	text " told"
-	line "his epic story"
-	cont "about being saved"
-	cont "by @"
+	text " поведал эпичес-"
+	line "кую историю о"
+	cont "том как его спас"
+	cont "@"
 	text_ram_namebuffer
 	text "."
 	prompt
 
 _LearnsetNaturalHabitatText::
-	text "<PLAYER> observed"
-	line "@"
+	text "<PLAYER> следил"
+	line "за @"
 	text_ram_namebuffer
-	text " in its"
-	cont "natural habitat."
+	text " в его"
+	cont "среде обитания."
 	prompt
 

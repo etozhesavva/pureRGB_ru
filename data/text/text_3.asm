@@ -1,76 +1,77 @@
 _FileDataDestroyedText::
-	text "The file data is"
-	line "destroyed!"
+	text "Файл сохранения"
+	line "уничтожен!"
 	prompt
 
 _WouldYouLikeToSaveText::
-	text "Would you like to"
-	line "SAVE the game?"
+	text "Хотите"
+	line "СОХРАНИТЬ игру?"
 	done
 
 _GameSavedText::
-	text "<PLAYER> saved"
-	line "the game!"
+	text "<PLAYER> сохранил"
+	line "игру!"
 	done
 
 _OlderFileWillBeErasedText::
-	text "The older file"
-	line "will be erased to"
-	cont "save. Okay?"
+	text "Старый файл"
+	line "будет стёрт для"
+	cont "сохранения. Окей?"
 	done
 
 _WhenYouChangeBoxText::
-	text "When you change a"
-	line "#MON BOX, data"
-	cont "will be saved."
+	text "При смене #МОН"
+	line "БОКСа, данные"
+	cont "сохраняются."
 
-	para "Is that okay?"
+	para "Продолжить?"
 	done
 
 _SkippedForever::
-	text "This question"
-	line "won't show again."
+	text "Этот вопрос бо-"
+	line "льше не появится."
 	prompt
 
 _ChooseABoxText::
-	text "Choose a"
-	line "<PKMN> BOX.@"
+	text "Выбери"
+	line "<PKMN> БОКС.@"
 	text_end
 
 _ChooseABoxDataWillSaveText::
-	text "Choose a <PKMN> BOX."
-	line "Game will save.@"
+	text "Выбери <PKMN> БОКС."
+	line "Игра сохранится.@"
 	text_end
 
 _EvolvedText::
 	text_ram_stringbuffer
-	text " evolved"
+	text " эв-ровал"
 	done
 
 _IntoText::
 	text_start
-	line "into @"
+	line "в @"
 	text_ram_namebuffer
 	text "!"
 	done
 
 _StoppedEvolvingText::
-	text "Huh? @"
+	text "Хм? @"
 	text_ram_stringbuffer
 	text_start
-	line "stopped evolving!"
+	line "прекратил"
+	cont "эволюционировать!"
 	prompt
 
 _IsEvolvingText::
-	text "What? @"
+	text "Что? @"
 	text_ram_stringbuffer
 	text_start
-	line "is evolving!"
+	line "эволюционирует!"
 	done
 
 _YoureAnExpertText::
-	text "You're an expert"
-	line "with @"
+	text "Вы эксперт"
+	line "в @"
 	text_ram_namebuffer
 	text "!@"
 	sound_get_item_2
@@ -80,8 +81,8 @@ _YoureAnExpertText::
 _LearnsetUnlockedText::
 	text "@"
 	text_ram_namebuffer
-	text "'s learn-"
-	line "set was recorded!"
+	text " выучка"
+	line "записана!"
 	done
 
 _FellAsleepText::
@@ -91,36 +92,36 @@ _FellAsleepText::
 
 _AlreadyAsleepText::
 	text "<TARGET>'s"
-	line "already asleep!"
+	line "уснул!"
 	prompt
 
 _PoisonedText::
 	text "<TARGET>"
-	line "was poisoned!"
+	line "отравлен!"
 	prompt
 
 _BadlyPoisonedText::
 	text "<TARGET>'s"
-	line "badly poisoned!"
+	line "сильно отравлен!"
 	prompt
 
 _BurnedText::
 	text "<TARGET>"
-	line "was burned!"
+	line "обжёгся!"
 	prompt
 
 _FrozenText::
 	text "<TARGET>"
-	line "was frozen solid!"
+	line "заморожен!"
 	prompt
 
 _FireDefrostedText::
-	text "Fire defrosted"
+	text "Огонь разморозил"
 	line "<TARGET>!"
 	prompt
 
 _MonsStatsRoseText::
-	text "<USER>'s"
+	text "<USER>"
 	line "@"
 	text_ram_stringbuffer
 	text "@"
@@ -128,32 +129,32 @@ _MonsStatsRoseText::
 
 _GreatlyFellText::
 _GreatlyRoseText::
-	text "<SCROLL>greatly@"
+	text "<SCROLL>сильно@"
 	text_end
 
 _RoseText::
-	text " rose!"
+	text " повышена!"
 	prompt
 
 _MonsStatsFellText::
-	text "<TARGET>'s"
+	text "<TARGET>"
 	line "@"
 	text_ram_stringbuffer
 	text "@"
 	text_end
 
 _FellText::
-	text " fell!"
+	text " упала!"
 	prompt
 
 _TeleportedAway::
 	text "<USER>"
-	line "teleported away!"
+	line "телепортировался!"
 	prompt
 
 _RanFromBattleText::
 	text "<USER>"
-	line "ran from battle!"
+	line "сбежал из боя!"
 	prompt
 
 _ChargeMoveEffectText::
@@ -182,168 +183,169 @@ _ChargeMoveEffectText::
 
 _FlewUpHighText::
 	text_start
-	line "flew up high!"
+	line "взлетел ввысь!"
 	prompt
 
 _DugAHoleText::
 	text_start
-	line "dug a hole!"
+	line "вырыл нору!"
 	prompt
 
 _BecameConfusedText::
 	text "<TARGET>"
-	line "became confused!"
+	line "в смятении!"
 	prompt
 
 _MimicLearnedMoveText::
 	text "<USER>"
-	line "learned @"
+	line "выучил @"
 	text_ram_cont wNameBuffer
 	text "!"
 	prompt
 
 _MoveWasDisabledText::
-	text "<TARGET>'s"
+	text "<TARGET>"
 	line "@"
 	text_ram_namebuffer
-	text " was"
-	cont "disabled!"
+	text " отключена!"
 	prompt
 
 _NothingHappenedText::
-	text "Nothing happened!"
+	text "Ничего не"
+	line "произошло!"
 	prompt
 
 _NoEffectText::
-	text "No effect!"
+	text "Без толку!"
 	prompt
 
 _ButItFailedText::
-	text "But, it failed!"
+	text "Но, не вышло!"
 	prompt
 
 _DidntAffectText::
-	text "It didn't affect"
+	text "Не действует на"
 	line "<TARGET>!"
 	prompt
 
 _IsUnaffectedText::
 	text "<TARGET>"
-	line "is unaffected!"
+	line "невредим!"
 	prompt
 
 _ParalyzedMayNotAttackText::
-	text "<TARGET>'s"
-	line "paralyzed! It may"
-	cont "not attack!"
+	text "<TARGET>"
+	line "парализован! Он"
+	cont "может пропустить"
+	cont "свою атаку!"
 	prompt
 
 _SubstituteText::
-	text "It created a"
-	line "SUBSTITUTE!"
+	text "ПОДМЕНА создана!"
 	prompt
 
 _HasSubstituteText::
-	text "<USER>"
-	line "has a SUBSTITUTE!"
+	text "У <USER>"
+	line "есть ПОДМЕНА!"
 	prompt
 
 _TooWeakSubstituteText::
-	text "Too weak to make"
-	line "a SUBSTITUTE!"
+	text "Слишком слаб"
+	line "для ПОДМЕНЫ!"
 	prompt
 
 _CoinsScatteredText::
-	text "Coins scattered"
-	line "everywhere!"
+	text "Монеты разбросаны"
+	line "повсюду!"
 	prompt
 
 _GettingPumpedText::
-	text "<USER>'s"
-	line "getting pumped!"
+	text "<USER>"
+	line "накачивается!"
 	prompt
 
 _WasSeededText::
 	text "<TARGET>"
-	line "was seeded!"
+	line "заражён семенами!"
 	prompt
 
 _EvadedAttackText::
 	text "<TARGET>"
-	line "evaded attack!"
+	line "уклонился!"
 	prompt
 
 _HitWithRecoilText::
-	text "<USER>'s"
-	line "hit with recoil!"
+	text "<USER>'"
+	line "поражён отдачей!"
 	prompt
 
 _ConversionChooseModeText::
-	text "Convert to which"
-	line "mode?"
+	text "Перейти в какой"
+	line "режим?"
 	prompt
 
 _StatusChangesEliminatedText::
-	text "All STATUS changes"
-	line "are eliminated!"
+	text "Все изменения в"
+	line "СТАТУСе удалены!"
 	prompt
 
 _ImmuneToPsychicText::
-	text "<USER> is"
-	line "now immune to"
-	cont "PSYCHIC-type!"
+	text "<USER> теперь"
+	line "иммунен к типу"
+	cont "ТЕЛЕПАТ!"
 	prompt
 
 _StartedSleepingEffect::
 	text "<USER>"
-	line "started sleeping!"
+	line "начал спать!"
 	done
 
 _FellAsleepBecameHealthyText::
 	text "<USER>"
-	line "fell asleep and"
-	cont "became healthy!"
+	line "засыпает и"
+	cont "лечится!"
 	done
 
 _RegainedHealthText::
 	text "<USER>"
-	line "regained health!"
+	line "восстанавливает"
+	cont "здоровье!"
 	prompt
 
 _TransformedText::
 	text "<USER>"
-	line "transformed into"
-	cont "@"
+	line "трансформировался"
+	cont "в @"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _LightScreenProtectedText::
-	text "<USER>'s"
-	line "protected against"
-	cont "special attacks!"
+	text "<USER>"
+	line "защищён от"
+	cont "особых атак!"
 	prompt
 
 _ReflectGainedArmorText::
 	text "<USER>"
-	line "gained armor!"
+	line "получает броню!"
 	prompt
 
 _ShroudedInMistText::
-	text "<USER>'s"
-	line "shrouded in mist!"
+	text "<USER>"
+	line "окутывает мгла!"
 	para "<USER>"
-	line "became ethereal!"
+	line "стал прозрачным!"
 	prompt
 
 _SuckedHealthText::
-	text "Sucked health from"
+	text "Высосал здоровье"
 	line "<TARGET>!"
 	prompt
 
 _DreamWasEatenText::
-	text "<TARGET>'s"
-	line "dream was eaten!"
+	text "<TARGET>"
+	line "сон был пожран!"
 	prompt
 
 _ColosseumOpponentText::
@@ -353,49 +355,49 @@ _TradeCenterOpponentText::
 
 _GuardedAgainstSuperEffectiveMovesText::
 	text "<USER>"
-	line "protected against"
-	para "super effective"
-	line "hits!"
+	line "защищен от"
+	para "супер эффективных"
+	line "атак!"
 	prompt
 
 _AcidArmorLiquifiedText::
 	text "<USER>"
-	line "liquified!"
+	line "размяк!"
 	para "@"
 	; fall through
 _AllDamageHalvedText::
-	text "All damage to it"
-	line "is halved!"
+	text "Весь урон ему"
+	line "располовинен!"
 	prompt
 
 _SiphonSnagHealedUserText::
 	text "<USER>"
-	line "siphoned energy,"
-	cont "curing itself!"
+	line "вытягивает силу,"
+	cont "и лечит себя!"
 	prompt
 
 _SiphonSnagHealedPartyText::
 	text "<USER>"
-	line "siphoned energy,"
-	para "curing team member"
+	line "вытягивает силу,"
+	para "леча союзника"
 	line "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _ScreechesEchoedText::
-	text "Screeches echoed"
-	line "everywhere!"
+	text "Скрежет разнёсся"
+	line "эхом!"
 	prompt
 
 _ScreechesPreventedSleepText::
-	text "Echoing screeches"
-	line "prevented sleep!"
+	text "Эхо скрежета не"
+	line "даёт уснуть!"
 	prompt
 
 _LetOutAScreechText::
-	text "But wait! At the"
-	line "last moment,"
-	para "<TARGET> let"
-	line "out a SCREECH!"
+	text "Постой! в по-"
+	line "следний миг,"
+	para "<TARGET> вы-"
+	line "дал СКРЕЖЕТ!"
 	prompt

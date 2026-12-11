@@ -1,20 +1,20 @@
 _Route16Gate2FLittleBoyText::
-	text "I'm going for a"
-	line "ride with my girl"
-	cont "friend!"
+	text "Я собираюсь"
+	line "прокатиться со"
+	cont "своей подругой!"
 	done
 
 _Route16Gate2FLittleGirlText::
-	text "We're going"
-	line "riding together!"
+	text "Мы поедем"
+	line "кататься вместе!"
 	done
 
 _Route16Gate2FLeftBinocularsText::
-	text "It's CELADON DEPT."
-	line "STORE!"
+	text "Это УНИВЕРМАГ"
+	line "СЕЛАДОНА!"
 	done
 
 _Route16Gate2FRightBinocularsText::
-	text "There's a long"
-	line "path over water!"
+	text "Там длинный"
+	line "путь над водой!"
 	done

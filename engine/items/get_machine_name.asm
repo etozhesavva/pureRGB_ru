@@ -39,6 +39,6 @@ GetMachineName::
 	ret
 
 TechnicalPrefix::
-	db "TM"
+	db "ТМ"
 HiddenPrefix::
-	db "HM"
+	db "ХМ"

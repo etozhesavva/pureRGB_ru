@@ -1,19 +1,19 @@
 _SafariZoneWestRestHouseScientistText::
-	text "Tossing ROCKs at"
-	line "#MON might"
-	cont "make them run,"
-	cont "but they'll be"
-	cont "easier to catch."
+	text "Бросок КАМНЯ в"
+	line "#МОНа может"
+	cont "спугнуть его,"
+	cont "но поймать станет"
+	cont "гораздо проще."
 	done
 
 _SafariZoneWestRestHouseCooltrainerMText::
-	text "Using BAIT will"
-	line "make #MON"
-	cont "easier to catch."
+	text "ПРИМАНКА сделает"
+	line "поимку #МОНа"
+	cont "заметно легче."
 	done
 
 _SafariZoneWestRestHouseSilphWorkerFText::
-	text "I hiked a lot, but"
-	line "I didn't see any"
-	cont "#MON I wanted."
+	text "Я много гуляла,"
+	line "но не встретила"
+	cont "нужных #МОНов"
 	done

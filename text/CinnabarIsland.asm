@@ -1,43 +1,42 @@
 _CinnabarIslandDoorIsLockedText::
-	text "The door is"
-	line "locked<...>"
+	text "Дверь заперта<...>"
 	done
 
 _CinnabarIslandGirlText::
-	text "CINNABAR GYM's"
-	line "BLAINE is an odd"
-	cont "man who has lived"
-	cont "here for decades."
+	text "БЛЕЙН из ЗАЛА"
+	line "КИНОВАРИ -"
+	cont "чудак, живущий"
+	cont "здесь десятилетия."
 	done
 
 _CinnabarIslandGamblerText::
-	text "Scientists conduct"
-	line "experiments in"
-	cont "the burned out"
-	cont "building."
+	text "Учёные проводят"
+	line "опыты в этом"
+	cont "сгоревшем здании."
 	done
 
 _CinnabarIslandSignText::
-	text "CINNABAR ISLAND"
-	para "The Fiery Town of"
-	line "Burning Desire"
+	text "ОСТРОВ КИНОВАРЬ"
+	para "Огненный город"
+	line "пылких желаний"
 	done
 
 _CinnabarIslandPokemonLabSignText::
-	text "#MON LAB"
+	text "ЛАБОРАТОРИЯ"
+	para "#МОНОВ"
 	done
 
 _CinnabarIslandGymSignText::
-	text "CINNABAR ISLAND"
-	line "#MON GYM"
-	cont "LEADER: BLAINE"
+	text "КИНОВАРЬ"
+	line "ЗАЛ #МОНОВ"
+	cont "ЛИДЕР: БЛЕЙН"
 
-	para "The Hot-Headed"
-	line "Quiz Master!"
+	para "Вспыльчивый"
+	line "мастер викторин!"
 	done
 
 _UnlockedCinnabarGymDoorText::
-	text "<PLAYER> unlocked"
-	line "the door with the"
-	cont "SECRET KEY!"
-	done	
+	text "<PLAYER> отпер"
+	line "дверь при помощи"
+	cont "ТАЙНОГО КЛЮЧА!"
+	done

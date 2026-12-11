@@ -1,145 +1,145 @@
 _SafariZoneWestRestHouseSignText::
-	text "REST HOUSE"
+	text "ДОМ ОТДЫХА"
 	done
 
 _SafariZoneWestFindWardensTeethSignText::
-	text "REQUEST NOTICE"
+	text "ОБЪЯВЛЕНИЕ"
 
-	para "Please find the"
-	line "SAFARI WARDEN's"
-	cont "lost GOLD TEETH."
-	cont "They're around"
-	cont "here somewhere."
+	para "Просьба найти"
+	line "ЗОЛОТЫЕ ЗУБЫ"
+	cont "СМОТРИТЕЛЯ."
+	cont "Они где-то здесь"
 
-	para "Reward offered!"
-	line "Contact: WARDEN"
+	para "Награда ждет!"
+	line "Связь: СМОТРИТЕЛЬ"
 	done
 
 _SafariZoneWestTrainerTipsText::
 	text "<TIPS>"
 
-	para "Zone Exploration"
-	line "Campaign!"
+	para "Акция: Разведка"
+	line "зоны!"
 
-	para "The Search for"
-	line "the SECRET HOUSE!"
+	para "Поиски ТАЙНОГО"
+	line "ДОМА!"
 	done
 
 _SafariZoneWestSignText::
-	text "AREA 3"
-	line "EAST: CENTER AREA"
+	text "ЗОНА 3"
+	line "ВОСТОК: ЦЕНТР"
 	done
 
 _SafariZoneWestRanger0Text::
-	text "That's right."
-	line "I'm a RANGER."
+	text "Всё верно."
+	line "Я РЕЙНДЖЕР."
 
-	para "RANGER number 4"
-	line "to be exact."
+	para "РЕЙНДЖЕР № 4,"
+	line "если точнее."
 
-	para "Another trainer,"
-	line "another battle."
+	para "Новый тренер"
+	line "новая битва."
 	done
 
 _SafariZoneWestRanger0EndBattleText::
-	text "Yawn-"
-	line "I just want to"
-	cont "slack off."
+	text "-зевок-"
+	line "Я просто хочу"
+	cont "побездельничать."
 	prompt
 
 _SafariZoneWestRanger0AfterBattleText::
-	text "I'll tell you a"
-	line "secret about the"
-	cont "prize."
+	text "Открою секрет"
+	line "насчет приза."
 
-	para "It's a POKéBALL"
-	line "that never fails"
-	cont "to catch #MON"
-	cont "if they're at"
-	cont "low health."
+	para "Это #БОЛЛ,"
+	line "который точно"
+	cont "поймает #МОНа"
+	cont "если у него"
+	cont "мало здоровья."
 
-	para "Solid reward."
+	para "Солидный приз."
 
-	para "Don't squander"
-	line "your win."
+	para "Не потрать его"
+	line "впустую."
 	done
 
 _SafariZoneWestRanger1Text::
-	text "RANGER Number 5!"
+	text "РЕЙНДЖЕР № 5!"
 
-	para "They call me the"
-	line "RANGER KING!"
+	para "Меня зовут"
+	line "КОРОЛЬ РЕЙНДЖЕРОВ"
 
-	para "This rocky"
-	line "outcrop is my"
-	cont "royal domain!"
+	para "Этот скалистый"
+	line "утес - мои"
+	cont "владения!"
 	done
 
 _SafariZoneWestRanger1EndBattleText::
-	text "Shall I"
-	line "knight you?"
+	text "Посвятить"
+	line "тебя в рыцари?"
 	prompt
 
 _SafariZoneWestRanger1AfterBattleText::
-	text "It's not easy"
-	line "wearing this"
-	cont "crown!"
+	text "Нелегко носить"
+	line "эту корону!"
 
-	para "But someone's"
-	line "gotta do it!"
+	para "Но кто-то ведь"
+	line "должен!"
 
-	para "Begone, peasant!"
+	para "Ступай, крестья-"
+	line "нин!"
 
-	para "Just kidding!"
-	line "You're alright."
+	para "Шучу! Ты вполне"
+	line "ничего."
 	done
 
 _SafariZoneWestBurglarText::
-	text "I've got a sack"
-	line "full of #MON!"
+	text "У меня мешок,"
+	line "полный"
+	cont "#МОНов!"
 	done
 
 _SafariZoneWestBurglarEndBattleText::
-	text "I've"
-	line "been sacked!"
+	text "Меня"
+	line "упаковали!"
 	prompt
 
 _SafariZoneWestBurglarAfterBattleText::
-	text "I'm an elementary"
-	line "school teacher."
+	text "Я учитель"
+	line "младших классов."
 
-	para "Raising #MON"
-	line "is part of the"
-	cont "curriculum!"
+	para "Воспитание"
+	line "#МОНов -"
+	cont "часть учебной"
+	cont "программы!"
 
-	para "I have to catch"
-	line "enough #MON"
-	cont "for my class!"
+	para "Мне нужно поймать"
+	line "#МОНов"
+	cont "для всего класса"
 
-	para "Even if I look"
-	line "goofy with this"
-	cont "big sack slung"
-	cont "over my back!"
+	para "Пусть я и выгля-"
+	line "жу глупо с этим"
+	cont "огромным мешком"
+	cont "за спиной!"
 	done
 
 _SafariZoneWestManiacText::
-	text "Target acquired."
-	line "Initiate POKéBALL"
-	cont "launch sequence."
+	text "Цель захвачена."
+	line "Начинаю запуск"
+	cont "#БОЛЛА."
 	done
 
 _SafariZoneWestManiacEndBattleText::
-	text "Fatal"
-	line "error, abort!"
-	cont "Abort!"
+	text "Сбой"
+	line "системы, отбой!"
+	cont "Отбой!"
 	prompt
 
 _SafariZoneWestManiacAfterBattleText::
-	text "Disaster recovery"
-	line "mode initiated."
+	text "Включен режим"
+	line "восстановления."
 
-	para "Collecting battle"
-	line "analytics."
+	para "Сбор данных"
+	line "о прошедшем бое."
 
 	para "."
 
@@ -147,78 +147,73 @@ _SafariZoneWestManiacAfterBattleText::
 
 	para "<...>"
 
-	para "Analytics"
-	line "complete."
+	para "Анализ"
+	line "завершен."
 
-	para "Failure cause:"
-	line "Skill issue."
+	para "Причина сбоя:"
+	line "Нехватка скила."
 	done
 
 _SafariZoneWestRockerText::
-	text "We're making this"
-	line "house into our"
-	cont "secret base!"
+	text "Мы делаем из"
+	line "этого дома нашу"
+	cont "тайную базу!"
 	done
 
 _SafariZoneWestRockerEndBattleText::
-	text "Care to"
-	line "join us?"
+	text "Не хочешь"
+	line "к нам?"
 	prompt
 
 _SafariZoneWestRockerAfterBattleText::
-	text "Everyone knows"
-	line "secret bases are"
-	cont "totally radical."
+	text "Все знают, что"
+	line "тайные базы"
+	cont "это потрясающе."
 
-	para "Every group of"
-	line "friends needs to"
-	cont "have one!"
+	para "Она должна быть"
+	line "у каждой компании"
+	cont "друзей!"
 	done
 
 _SafariZoneWestJugglerText::
-	text "We need some"
-	line "secret passages"
-	cont "out of our base!"
+	text "Нам нужны тайные"
+	line "ходы для выхода"
+	cont "из нашей базы!"
 	done
 
 _SafariZoneWestJugglerEndBattleText::
-	text "Into"
-	line "the bunker!"
+	text "Все"
+	line "в бункер!"
 	prompt
 
 _SafariZoneWestJugglerAfterBattleText::
-	text "A secret base"
-	line "just isn't a"
-	cont "secret base"
-	cont "without hidden"
-	cont "passageways."
+	text "Тайная база"
+	line "не будет тайной"
+	cont "без потайных"
+	cont "лазов."
 
-	para "You know I'm"
-	line "right!"
+	para "Ты знаешь, что я"
+	line "прав!"
 	done
 
 _SafariZoneWestPsychicText::
-	text "It's obvious I'm"
-	line "the brains of"
-	cont "this operation!"
+	text "Очевидно, что"
+	line "я - мозг этой"
+	cont "операции!"
 	done
 
 _SafariZoneWestPsychicEndBattleText::
-	text "Their"
-	line "incessant"
-	cont "chattering"
-	cont "distracted me!"
+	text "Их вечная"
+	line "болтовня"
+	cont "отвлекла меня!"
 	prompt
 
 _SafariZoneWestPsychicAfterBattleText::
-	text "They've got"
-	line "plenty of ideas"
-	cont "for our secret"
-	cont "base."
+	text "У них полно"
+	line "идей для нашей"
+	cont "тайной базы."
 
-	para "But I'm always"
-	line "the one who has"
-	cont "to figure out how"
-	cont "to make them"
-	cont "happen!"
+	para "Но воплощать их"
+	line "в жизнь всегда"
+	cont "приходится мне!"
 	done

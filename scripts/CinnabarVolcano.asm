@@ -2352,9 +2352,9 @@ CinnabarVolcanoProspectorText:
 	rst TextScriptEnd
 
 VolcanoHelpMenu:
-	db "Nah."
-	next "DRILL"
-	next "Blockages@"
+	db "Нет."
+	next "БУР"
+	next "Заторы@"
 
 BlaineWalksOut:
 	db NPC_MOVEMENT_DOWN

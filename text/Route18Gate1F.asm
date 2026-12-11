@@ -1,14 +1,14 @@
 _Route18Gate1FGuardYouNeedABicycleText::
-	text "You need a BICYCLE"
-	line "for CYCLING ROAD!"
+	text "Для ВЕЛОДОРОЖКИ"
+	line "нужен ВЕЛОСИПЕД!"
 	done
 
 _Route18Gate1FGuardCyclingRoadUphillText::
-	text "CYCLING ROAD is"
-	line "all uphill from"
-	cont "here."
+	text "Отсюда по"
+	line "ВЕЛОДОРОЖКЕ путь"
+	cont "идет в гору."
 	done
 
 _Route18Gate1FGuardExcuseMeText::
-	text "Excuse me!"
+	text "Простите!"
 	done

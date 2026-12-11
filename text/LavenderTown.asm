@@ -1,64 +1,68 @@
 _LavenderTownLittleGirlDoYouBelieveInGhostsText::
-	text "Do you believe in"
-	line "GHOSTs?"
+	text "Ты веришь в"
+	line "ПРИЗРАКОВ?"
 	done
 
 _LavenderTownLittleGirlSoThereAreBelieversText::
-	text "Really? So there"
-	line "are believers<...>"
+	text "Правда? Значит,"
+	line "кто-то верит<...>"
 	done
 
 _LavenderTownLittleGirlHaHaGuessNotText::
-	text "Hahaha, I guess"
-	line "not."
+	text "Ха-ха-ха, значит"
+	line "нет."
 
-	para "That white hand"
-	line "on your shoulder,"
-	cont "it's not real."
+	para "Та белая рука"
+	line "на твоем плече -"
+	cont "она не настоящая"
 	done
 
 _LavenderTownCooltrainerMText::
-	text "This town is known"
-	line "as the grave site"
-	cont "of #MON."
+	text "Этот город"
+	line "известен как"
+	cont "кладбище для"
+	cont "#МОНов."
 
-	para "Memorial services"
-	line "are held in"
-	cont "#MON TOWER."
+	para "Поминальные дни"
+	line "проходят в"
+	cont "БАШНЕ #МОНОВ."
 	done
 
 _LavenderTownSuperNerdText::
-	text "GHOSTs appeared"
-	line "in #MON TOWER."
+	text "В БАШНЕ"
+	line "#МОНОВ"
+	cont "появились"
+	cont "ПРИЗРАКИ."
 
-	para "I think they're"
-	line "the spirits of"
-	cont "#MON that the"
-	cont "<ROCKET>s killed."
+	para "Думаю, это духи"
+	line "#МОНов, которых"
+	cont "убили <ROCKET>Ы."
 	done
 
 _LavenderTownSignText::
-	text "LAVENDER TOWN"
-	para "The Noble"
-	line "Purple Town"
+	text "ЛАВАНДА ТАУН"
+	para "Благородный"
+	line "Пурпурный Город"
 	done
 
 _LavenderTownSilphScopeSignText::
-	text "New SILPH SCOPE!"
+	text "Новый СИЛЬФ СКОП!"
 
-	para "Make the Invisible"
-	line "Plain to See!"
+	para "Сделай невидимое"
+	line "ясно видимым!"
 
-	para "SILPH CO."
+	para "СИЛЬФ И КО."
 	done
 
 _LavenderTownPokemonHouseSignText::
-	text "LAVENDER VOLUNTEER"
-	line "#MON HOUSE"
+	text "ДОМ ВОЛОНТЕРОВ"
+	line "#МОН ЛАВАНДЫ"
 	done
 
 _LavenderTownPokemonTowerSignText::
-	text "May the Souls of"
-	line "#MON Rest Easy"
-	cont "#MON TOWER"
+	text "Пусть души"
+	line "#МОНов"
+	cont "покоятся"
+	cont "с миром"
+	cont "БАШНЯ #МОНОВ"
 	done

@@ -1,173 +1,176 @@
 _OaksLabRivalGrampsIsntAroundText::
-	text "<RIVAL>: Yo"
-	line "<PLAYER>! Gramps"
-	cont "isn't around!"
+	text "<RIVAL>: Йо,"
+	line "<PLAYER>! Деды"
+	cont "здесь нет!"
 	done
 
 _OaksLabRivalGoAheadAndChooseText::
-	text "<RIVAL>: Heh, I"
-	line "don't need to be"
-	cont "greedy like you!"
+	text "<RIVAL>: Хех, я"
+	line "не такой жадный"
+	cont "как ты!"
 
-	para "Go ahead and"
-	line "choose, <PLAYER>!"
+	para "Давай выбирай,"
+	line "<PLAYER>!"
 	done
 
 _OaksLabRivalMyPokemonLooksStrongerText::
-	text "<RIVAL>: My"
-	line "#MON looks a"
-	cont "lot stronger."
+	text "<RIVAL>: Мой"
+	line "#МОН выглядит"
+	cont "намного сильнее!"
 	done
 
 _OaksLabThoseArePokeBallsText::
-	text "Those are #"
-	line "BALLs. They"
-	cont "contain #MON!"
+	text "Это # БОЛЛЫ."
+	line "В них находятся"
+	cont "#МОНЫ!"
 	done
 
 _OaksLabYouWantCharmanderText::
-	text "So! You want the"
-	line "fire #MON,"
-	cont "CHARMANDER?"
+	text "Итак! Ты хочешь"
+	line "огненного"
+	cont "#МОНА"
+	cont "ЧАРМАНДЕРа?"
 	done
 
 _OaksLabYouWantSquirtleText::
-	text "So! You want the"
-	line "water #MON,"
-	cont "SQUIRTLE?"
+	text "Итак! Ты хочешь"
+	line "водного #МОНа"
+	cont "СКВИРТЛа?"
 	done
 
 _OaksLabYouWantBulbasaurText::
-	text "So! You want the"
-	line "plant #MON,"
-	cont "BULBASAUR?"
+	text "Итак! Ты хочешь"
+	line "травяного"
+	cont "#МОНА"
+	cont "БУЛЬБАЗАВРа?"
 	done
 
 _OaksLabMonEnergeticText::
-	text "This #MON is"
-	line "really energetic!"
+	text "Этот #МОН очень"
+	line "энергичный!"
 	prompt
 
 _OaksLabReceivedMonText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER> получил"
+	line "@"
 	text_ram_namebuffer
 	text "!@"
 	text_end
 
 _OaksLabLastMonText::
-	text "That's PROF.OAK's"
-	line "last #MON!"
+	text "Это последний"
+	line "#МОН ПРОФ.ОУКа!"
 	done
 
 _OaksLabOak1WhichPokemonDoYouWantText::
-	text "OAK: Now, <PLAYER>,"
-	line "which #MON do"
-	cont "you want?"
+	text "ОУК: Итак, <PLAYER>,"
+	line "какого #МОНа"
+	cont "ты хочешь?"
 	done
 
 _OaksLabOak1YourPokemonCanFightText::
-	text "OAK: If a wild"
-	line "#MON appears,"
-	cont "your #MON can"
-	cont "fight against it!"
+	text "ОУК: Если дикий"
+	line "#МОН появится,"
+	cont "твой #МОН"
+	cont "сразится с ним!"
 	done
 
 _OaksLabOak1RaiseYourYoungPokemonText::
-	text "OAK: <PLAYER>,"
-	line "raise your young"
-	cont "#MON by making"
-	cont "it fight!"
+	text "ОУК: <PLAYER>,"
+	line "воспитывай своего"
+	cont "#МОНа, застав-"
+	cont "ляя его биться!"
 	done
 
 _OaksLabOak1DeliverParcelText::
-	text "OAK: Oh, <PLAYER>!"
+	text "ОУК: Оу, <PLAYER>!"
 
-	para "How is my old"
-	line "#MON?"
+	para "Как там мой"
+	line "старина #МОН?"
 
-	para "Well, it seems to"
-	line "like you a lot."
+	para "Что ж, похоже, он"
+	line "тебя очень любит."
 
-	para "You must be"
-	line "talented as a"
-	cont "#MON trainer!"
+	para "Должно быть, ты"
+	line "талантливый"
+	cont "тренер #МОНов!"
 
-	para "What? You have"
-	line "something for me?"
+	para "Что? Ты что-то"
+	line "принёс?"
 
-	para "<PLAYER> delivered"
-	line "OAK's PARCEL.@"
+	para "<PLAYER> доставил"
+	line "ПОСЫЛКУ ОУКА.@"
 	text_end
 
 _OaksLabOak1ParcelThanksText::
 	text_start
-	para "Ah! This is the"
-	line "custom # BALL"
-	cont "I ordered!"
-	cont "Thank you!"
+	para "Ах! Это же мой"
+	line "заказной "
+	cont "#БОЛЛ!"
+	cont "Спасибо!"
 	done
 
 _OaksLabOak1PokemonAroundTheWorldText::
-	text "#MON around the"
-	line "world wait for"
-	cont "you, <PLAYER>!"
+	text "#МОНы всего"
+	line "мира ждут тебя,"
+	cont "<PLAYER>!"
 	done
 
 _OaksLabOak1ReceivedPokeballsText::
-	text "OAK: You can't get"
-	line "detailed data on"
-	cont "#MON by just"
-	cont "seeing them."
+	text "ОУК: Ты не можешь"
+	line "получить точные"
+	cont "данные, лишь смот"
+	cont "ря на #МОНа!"
 
-	para "You must catch"
-	line "them! Use these"
-	cont "to capture wild"
-	cont "#MON."
+	para "Ты должен поймать"
+	line "его! Используй"
+	cont "это для поимки"
+	cont "диких #МОНОВ."
 
-	para "<PLAYER> got 5"
-	line "# BALLs!@"
+	para "<PLAYER> получил 5"
+	line "# БОЛЛов!@"
 	text_end
 
 _OaksLabGivePokeballsExplanationText::
 	text_start
-	para "When a wild"
-	line "#MON appears,"
-	cont "it's fair game."
+	para "Когда дикий"
+	line "#МОН нападает"
+	cont "начинается игра."
 
-	para "Just throw a #"
-	line "BALL at it and"
-	cont "try to catch it!"
+	para "Кинь в него #"
+	line "БОЛЛ и попробуй"
+	cont "поймать его!"
 
-	para "This won't always"
-	line "work, though."
+	para "Однако это не"
+	line "всегда работает."
 
-	para "A healthy #MON"
-	line "could escape. You"
-	cont "have to be lucky!"
+	para "Здоровый #МОН"
+	line "может сбежать."
+	cont "Тебе должно"
+	cont "повезти!"
 	done
 
 _OaksLabOak1ComeSeeMeSometimesText::
-	text "OAK: Come see me"
-	line "sometimes."
+	text "ОУК: Заходи ко мне"
+	line "иногда."
 
-	para "I want to know how"
-	line "your #DEX is"
-	cont "coming along."
+	para "Я хочу знать, как"
+	line "идёт прогресс"
+	cont "твоего #ДЕКСа."
 	done
 
 _OaksLabOak1HowIsYourPokedexComingText::
-	text "OAK: Good to see"
-	line "you! How is your"
-	cont "#DEX coming?"
-	cont "Here, let me take"
-	cont "a look!"
+	text "ОУК: Рад тебя"
+	line "видеть! Как дела"
+	cont "с #ДЕКСом?"
+	cont "Позволь мне"
+	cont "взглянуть!"
 	prompt
 
 _OaksLabPokedexText::
-	text "It's encyclopedia-"
-	line "like, but the"
-	cont "pages are blank!"
+	text "Это похоже на"
+	line "энциклопедию,"
+	cont "только пустую!"
 	done
 
 _OaksLabOak2Text::
@@ -175,190 +178,195 @@ _OaksLabOak2Text::
 	done
 
 _OaksLabGirlText::
-	text "PROF.OAK is the"
-	line "authority on"
-	cont "#MON!"
+	text "ПРОФ.ОУК - авто-"
+	line "ритет в области"
+	cont "#МОНов!"
 
-	para "Many #MON"
-	line "trainers hold him"
-	cont "in high regard!"
+	para "Многие тренеры"
+	line "#МОНов высоко"
+	cont "ценят его!"
 	done
 
 _OaksLabRivalFedUpWithWaitingText::
-	text "<RIVAL>: Gramps!"
-	line "I'm fed up with"
-	cont "waiting!"
+	text "<RIVAL>: Деда!"
+	line "Мне надоело ждать!"
 	done
 
 _OaksLabOakChooseMonText::
-	text "OAK: <RIVAL>?"
-	line "Let me think<...>"
+	text "ОУК: <RIVAL>?"
+	line "Минутку<...>"
 
-	para "Oh, that's right,"
-	line "I told you to"
-	cont "come! Just wait!"
+	para "Ох, точно,"
+	line "Я говорил тебе"
+	cont "прийти! Погоди!"
 
-	para "Here, <PLAYER>!"
+	para "Вот, <PLAYER>!"
 
-	para "There are 3"
-	line "#MON here!"
+	para "Здесь 3 #МОНа!"
 
-	para "Haha!"
+	para "Ха-ха!"
 
-	para "They are inside"
-	line "the # BALLs."
+	para "Они внутри #"
+	line "БОЛЛов."
 
-	para "When I was young,"
-	line "I was a serious"
-	cont "#MON trainer!"
+	para "В своей молодости"
+	line "я был серьёзным"
+	cont "тренером"
+	cont "#МОНов!"
 
-	para "In my old age, I"
-	line "have only 3 left,"
-	cont "but you can have"
-	cont "one! Choose!"
+	para "На старости лет"
+	line "у меня осталось"
+	cont "лишь 3, но ты"
+	cont "можешь взять"
+	cont "одного! Выбирай!"
 	done
 
 _OaksLabRivalWhatAboutMeText::
-	text "<RIVAL>: Hey!"
-	line "Gramps! What"
-	cont "about me?"
+	text "<RIVAL>: Эй!"
+	line "Деда! А что"
+	cont "насчёт меня?"
 	done
 
 _OaksLabOakBePatientText::
-	text "OAK: Be patient!"
-	line "<RIVAL>, you can"
-	cont "have one too!"
+	text "ОУК: Потерпи!"
+	line "<RIVAL>, ты тоже"
+	cont "выберешь"
+	cont "#МОНа!"
 	done
 
 _OaksLabOakDontGoAwayYetText::
-	text "OAK: Hey! Don't go"
-	line "away yet!"
+	text "ОУК: Эй! Не уходи"
+	line "пока!"
 	done
 
 _OaksLabRivalIllTakeThisOneText::
-	text "<RIVAL>: I'll take"
-	line "this one, then!"
+	text "<RIVAL>: Тогда я"
+	line "возьму этого!"
 	done
 
 _OaksLabRivalReceivedMonText::
-	text "<RIVAL> received"
-	line "a @"
+	text "<RIVAL> получил"
+	line "@"
 	text_ram_namebuffer
 	text "!@"
 	text_end
 
 _OaksLabRivalIllTakeYouOnText::
-	text "<RIVAL>: Wait"
+	text "<RIVAL>: Подожди,"
 	line "<PLAYER>!"
-	cont "Let's check out"
-	cont "our #MON!"
+	cont "Давай проверим"
+	cont "наших #МОНов!"
 
-	para "Come on, I'll take"
-	line "you on!"
+	para "Ну же, я уделаю"
+	line "тебя!"
 	done
 
 _OaksLabRivalIPickedTheWrongPokemonText::
-	text "WHAT?"
-	line "Unbelievable!"
-	cont "I picked the"
-	cont "wrong #MON!"
+	text "ЧТО?"
+	line "Невероятно!"
+	cont "Я выбрал не того"
+	cont "#МОНа!"
 	prompt
 
 _OaksLabRivalAmIGreatOrWhatText::
-	text "Yeah! Am"
-	line "I great or what?"
+	text "<RIVAL>: Ха! Я"
+	line "что, настолько"
+	cont "крут?"
 	prompt
 
 _OaksLabRivalSmellYouLaterText::
-	text "<RIVAL>: Okay!"
-	line "I'll make my"
-	cont "#MON fight to"
-	cont "toughen it up!"
+	text "<RIVAL>: Окей!"
+	line "Я буду усиливать"
+	cont "своих #МОНов,"
+	cont "сражаясь ими!"
 
-	para "<PLAYER>! Gramps!"
-	line "Smell you later!"
+	para "<PLAYER>! Деда!"
+	line "Снюхаемся позже!"
 	done
 
 _OaksLabRivalGrampsText::
-	text "<RIVAL>: Gramps!"
+	text "<RIVAL>: Деда!"
 	done
 
 _OaksLabRivalWhatDidYouCallMeForText::
-	text "<RIVAL>: What did"
-	line "you call me for?"
+	text "<RIVAL>: Зачем ты"
+	line "меня позвал?"
 	done
 
 _OaksLabOakIHaveARequestText::
-	text "OAK: Oh right! I"
-	line "have a request"
-	cont "of you two."
+	text "ОУК: Ох, точно! У"
+	line "меня есть к вам"
+	cont "просьба."
 	done
 
 _OaksLabOakMyInventionPokedexText::
-	text "On the desk there"
-	line "is my invention,"
-	cont "#DEX!"
+	text "На столе лежит моё"
+	line "изобретение - "
+	cont "#ДЕКС!"
 
-	para "It automatically"
-	line "records data on"
-	cont "#MON you've"
-	cont "seen or caught!"
+	para "Он автоматически"
+	line "записывает данные"
+	cont "об увиденных"
+	cont "или пойманных"
+	cont "#МОНах!"
 
-	para "It's a hi-tech"
-	line "encyclopedia!"
+	para "Это энциклопедия"
+	line "нового поколения!"
 	done
 
 _OaksLabOakGotPokedexText::
-	text "OAK: <PLAYER> and"
-	line "<RIVAL>! Take"
-	cont "these with you!"
+	text "ОУК: <PLAYER> и"
+	line "<RIVAL>! Возьмите"
+	cont "их с собой!"
 
-	para "<PLAYER> got"
-	line "#DEX from OAK!@"
+	para "<PLAYER> получил"
+	line "#ДЕКС от ОУКа!@"
 	text_end
 
 _OaksLabOakThatWasMyDreamText::
-	text "To make a complete"
-	line "guide on all the"
-	cont "#MON in the"
-	cont "world<...>"
+	text "Сделать полный"
+	line "путеводитель по"
+	cont "всем #МОНАМ"
+	cont "мира<...>"
 
-	para "That was my dream!"
+	para "Это моя мечта!"
 
-	para "But, I'm too old!"
-	line "I can't do it!"
+	para "Но я слишком стар"
+	line "Я не смогу её"
+	cont "осуществить!"
 
-	para "So, I want you two"
-	line "to fulfill my"
-	cont "dream for me!"
+	para "Поэтому я хочу,"
+	line "чтобы это"
+	cont "были именно вы!"
 
-	para "Get moving, you"
-	line "two!"
+	para "Вперёд, вы двое!"
 
-	para "This is a great"
-	line "undertaking in"
-	cont "#MON history!"
+	para "Это великое дело"
+	line "в истории"
+	cont "#МОНОВ!"
 	done
 
 _OaksLabRivalLeaveItAllToMeText::
-	text "<RIVAL>: Alright"
-	line "Gramps! Leave it"
-	cont "all to me!"
+	text "<RIVAL>: Ладно,"
+	line "деда! Предоставь"
+	cont "это мне!"
 
-	para "<PLAYER>, I hate to"
-	line "say it, but I"
-	cont "don't need you!"
+	para "<PLAYER>, жаль"
+	line "это говорить, но"
+	cont "я справлюсь и"
+	cont "без тебя!"
 
-	para "I know! I'll"
-	line "borrow a TOWN MAP"
-	cont "from my sis!"
+	para "Знаю! Я возьму"
+	line "КАРТУ у"
+	cont "своей сестры!"
 
-	para "I'll tell her not"
-	line "to lend you one,"
-	cont "<PLAYER>! Hahaha!"
+	para "И скажу ей не"
+	line "отдавать её тебе,"
+	cont "<PLAYER>! Ха-ха!"
 	done
 
 _OaksLabScientistText::
-	text "I study #MON as"
-	line "PROF.OAK's AIDE."
+	text "Я ПОМОЩНИК ПРОФ."
+	line "ОУКа в изучении"
+	cont "#МОНов!"
 	done

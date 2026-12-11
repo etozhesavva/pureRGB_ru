@@ -1,12 +1,13 @@
 _RocketHideoutB2FRocketBattleText::
-	text "BOSS said you can"
-	line "see GHOSTs with"
-	cont "the SILPH SCOPE!"
+	text "БОСС сказал, что"
+	line "ПРИЗРАКОВ видно"
+	cont "через СИЛЬФ СКОП!"
 	done
 
 _RocketHideoutB2FRocketAfterBattleText::
-	text "The <TEAM><ROCKET>"
-	line "HQ has 4 basement"
-	cont "floors. Can you"
-	cont "reach the BOSS?"
+	text "В штабе"
+	line "<TEAM><ROCKET>А"
+	cont "целых 4 этажа."
+	cont "Сможешь дойти"
+	cont "до БОССА?"
 	done

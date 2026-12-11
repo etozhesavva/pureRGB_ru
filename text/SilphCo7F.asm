@@ -1,204 +1,205 @@
 _SilphCo7FSilphWorkerM1HaveThisPokemonText::
-	text "Oh! Hi! You're"
-	line "not a <ROCKET>! You"
-	cont "came to save us?"
-	cont "Why, thank you!"
+	text "О! Привет! Ты не"
+	line "из <ROCKET>! Пришел"
+	cont "спасти нас? Что"
+	cont "ж, спасибо!"
 
-	para "I want you to"
-	line "have this #MON"
-	cont "for saving us."
+	para "Возьми этого"
+	line "#МОНа в наг-"
+	cont "раду за спасение."
 	prompt
 
 _SilphCo7FSilphWorkerM1LaprasDescriptionText::
-	text "It's LAPRAS. It's"
-	line "very intelligent."
+	text "Это ЛАПРАС. Он"
+	line "очень умен."
 
-	para "We kept it in our"
-	line "lab, but it will"
-	cont "be much better"
-	cont "off with you!"
+	para "Мы держали его в"
+	line "лаборатории, но"
+	cont "с тобой ему бу-"
+	cont "дет куда лучше!"
 
-	para "I think you will"
-	line "be a good trainer"
-	cont "for LAPRAS!"
+	para "Думаю, ты ста-"
+	line "нешь хорошим"
+	cont "тренером ЛАПРАСА"
 
-	para "It's a good"
-	line "swimmer. It'll"
-	cont "give you a lift!"
+	para "Он отличный"
+	line "пловец. Он пере-"
+	cont "везет тебя!"
 	done
 
 _SilphCo7FSilphWorkerM1IsOurPresidentOkText::
-	text "<TEAM><ROCKET>'s"
-	line "BOSS went to the"
-	cont "boardroom! Is our"
-	cont "PRESIDENT OK?"
+	text "БОСС <ROCKET>"
+	line "пошел в зал сове-"
+	cont "щаний! Наш ПРЕ-"
+	cont "ЗИДЕНТ в порядке?"
 	done
 
 _SilphCo7FSilphWorkerM1SavedText::
-	text "Saved at last!"
-	line "Thank you!"
+	text "Наконец спасены!"
+	line "Спасибо тебе!"
 	done
 
 _SilphCo7FSilphWorkerM2AfterTheMasterBallText::
-	text "<TEAM><ROCKET> was"
-	line "after the MASTER"
-	cont "BALL which will"
-	cont "catch any #MON!"
+	text "<TEAM><ROCKET>А ис-"
+	line "кала МАСТЕР-БОЛЛ"
+	cont "который поймает"
+	cont "любого #МОНа!"
 	done
 
 _SilphCo7FSilphWorkerM2CancelledMasterBallText::
-	text "We canceled the"
-	line "MASTER BALL"
-	cont "project because"
-	cont "of <TEAM><ROCKET>."
+	text "Мы закрыли про-"
+	line "ект МАСТЕР-БОЛЛ"
+	cont "из-за"
+	cont "<TEAM><ROCKET>А."
 	done
 
 _SilphCo7FSilphWorkerM3ItWouldBeBadText::
-	text "It would be bad"
-	line "if <TEAM><ROCKET>"
-	cont "took over SILPH"
-	cont "or our #MON!"
+	text "Будет плохо, если"
+	line "<TEAM><ROCKET>А"
+	cont "захватит СИЛЬФ"
+	cont "или наших"
+	cont "#МОНов!"
 	done
 
 _SilphCo7FSilphWorkerM3YouChasedOffTeamRocketText::
-	text "Wow! You chased"
-	line "off <TEAM><ROCKET>"
-	cont "all by yourself?"
+	text "Ого! Ты прогнал"
+	line "<ROCKET>"
+	cont "совсем один?"
 	done
 
 _SilphCo7FSilphWorkerM4ItsReallyDangerousHereText::
-	text "You! It's really"
-	line "dangerous here!"
-	cont "You came to save"
-	cont "me? You can't!"
+	text "Эй! Здесь очень"
+	line "опасно! Пришел"
+	cont "спасти меня? Ты"
+	cont "не сможешь!"
 	done
 
 _SilphCo7FSilphWorkerM4SafeAtLastText::
-	text "Safe at last!"
-	line "Oh thank you!"
+	text "Я в безопасности"
+	line "О, спасибо тебе!"
 	done
 
 _SilphCo7FRocket1BattleText::
-	text "Oh ho! I smell a"
-	line "little rat!"
+	text "О-хо! Я чую"
+	line "маленькую крысу!"
 	done
 
 _SilphCo7FRocket1EndBattleText::
-	text "Lights"
-	line "out!"
+	text "Гасите"
+	line "свет!"
 	prompt
 
 _SilphCo7FRocket1AfterBattleText::
-	text "You won't find my"
-	line "BOSS by just"
-	cont "scurrying around!"
+	text "Тебе не найти"
+	line "БОССА, просто"
+	cont "бегая кругами!"
 	done
 
 _SilphCo7FScientistBattleText::
-	text "Heheh!"
+	text "Хе-хе!"
 
-	para "You mistook me for"
-	line "a SILPH worker?"
+	para "Принял меня за"
+	line "работника СИЛЬФ?"
 	done
 
 _SilphCo7FScientistEndBattleText::
-	text "I'm"
-	line "done!"
+	text "С меня"
+	line "хватит!"
 	prompt
 
 _SilphCo7FScientistAfterBattleText::
-	text "Despite your age,"
-	line "you are a skilled"
-	cont "trainer!"
+	text "Несмотря на юный"
+	line "возраст, ты"
+	cont "опытный тренер!"
 	done
 
 _SilphCo7FRocket2EndBattleText::
-	text "Aack!"
-	line "Brothers, I lost!"
+	text "Аргх!"
+	line "Братья, я пал!"
 	prompt
 
 _SilphCo7FRocket2AfterBattleText::
-	text "Doesn't matter."
-	line "My brothers will"
-	cont "repay the favor!"
+	text "Неважно. Мои"
+	line "братья отплатят"
+	cont "тебе сполна!"
 	done
 
 _SilphCo7FRocket3BattleText::
-	text "A child intruder?"
-	line "That must be you!"
+	text "Юный нарушитель?"
+	line "Это точно ты!"
 	done
 
 _SilphCo7FRocket3EndBattleText::
-	text "Fine!"
-	line "I lost!"
+	text "Ладно!"
+	line "Я проиграл!"
 	prompt
 
 _SilphCo7FRocket3AfterBattleText::
-	text "Go on home"
-	line "before my BOSS"
-	cont "gets ticked off!"
+	text "Ступай домой,"
+	line "пока мой БОСС"
+	cont "не разозлился!"
 	done
 
 _SilphCo7FRivalText::
-	text "<RIVAL>: What"
-	line "kept you <PLAYER>?"
+	text "<RIVAL>: Что"
+	line "задержало тебя,"
+	cont "<PLAYER>?"
 	done
 
 _SilphCo7FRivalWaitedHereText::
-	text "<RIVAL>: Hahaha!"
-	line "I thought you'd"
-	cont "turn up if I"
-	cont "waited here!"
+	text "<RIVAL>: Ха-ха!"
+	line "Я так и знал,"
+	cont "что ты придешь,"
+	cont "если подождать!"
 
-	para "I guess <TEAM>"
-	line "<ROCKET> slowed you"
-	cont "down! Not that I"
-	cont "care!"
+	para "Видно, <TEAM>"
+	line "<ROCKET>А задержала"
+	cont "тебя! Хотя мне"
+	cont "всё равно!"
 
-	para "I saw you in"
-	line "SAFFRON, so I"
-	cont "decided to see if"
-	cont "you got better!"
+	para "Я видел тебя в"
+	line "ШАФРАНЕ и решил"
+	cont "проверить, стал"
+	cont "ли ты сильнее!"
 	done
 
 _SilphCo7FRivalDefeatedText::
-	text "Oh ho!"
-	line "So, you are ready"
-	cont "for BOSS <ROCKET>!"
+	text "О-хо!"
+	line "Значит, ты готов"
+	cont "к БОССУ <ROCKET>!"
 	prompt
 
 _SilphCo7FRivalVictoryText::
-	text "How can"
-	line "I put this?"
+	text "Как бы"
+	line "сказать помягче?"
 
-	para "You're not good"
-	line "enough to play"
-	cont "with us big boys!"
+	para "Ты еще слаб,"
+	line "чтобы играть со"
+	cont "взрослыми!"
 	prompt
 
 _SilphCo7FRivalGoodLuckToYouText::
-	text "Well, <PLAYER>!"
+	text "Что ж, <PLAYER>!"
 
-	para "I'm moving on up"
-	line "and ahead!"
+	para "Я двигаюсь"
+	line "дальше и выше!"
 
-	para "By checking my"
-	line "#DEX, I'm"
-	cont "starting to see"
-	cont "what's strong and"
-	cont "how they evolve!"
+	para "Изучая #ДЕКС,"
+	line "я начинаю пони-"
+	cont "мать, кто силен"
+	cont "и как растет!"
 
-	para "I'm going to the"
-	line "#MON LEAGUE"
-	cont "to boot out the"
-	cont "ELITE FOUR!"
+	para "Я иду в ЛИГУ"
+	line "#МОН, чтобы"
+	cont "свергнуть"
+	cont "ЭЛИТНУЮ ЧЕТВЕРКУ"
 
-	para "I'll become the"
-	line "world's most"
-	cont "powerful trainer!"
+	para "Я стану самым"
+	line "сильным тренером"
+	cont "в мире!"
 
-	para "<PLAYER>, well"
-	line "good luck to you!"
-	cont "Don't sweat it!"
-	cont "Smell ya!"
+	para "<PLAYER>, что ж,"
+	line "удачи тебе!"
+	cont "Не переживай!"
+	cont "Бывай!"
 	done

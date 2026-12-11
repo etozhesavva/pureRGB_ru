@@ -1,128 +1,129 @@
 _LabColorChangerGreeting::
-	text "Hallo!"
-	para "Das machine ist"
-	line "very useful!"
-	para "Not only for"
-	line "reviving fossils,"
-	cont "yes?"
-	para "Can change colors"
-	line "of ein #MON!"
-	para "Wunderbar!"
-	para "Sprechen sie"
-	line "Deutsch?@"
+	text "Привет!"
+	para "Эта машина"
+	line "очень полезно!"
+	para "Не только"
+	line "оживлять"
+	cont "окаменелость!"
+	para "Она менять"
+	line "цвет #МОНа!"
+	para "Вундербар!"
+	para "Вы говорить"
+	line "по-немецки?@"
 	text_end
 
 _LabColorChangerGreetingYes::
-	text "Wir haben hier"
-	line "ein genie!"
+	text "Вир хабэн хир"
+	line "ай жини!"
 	prompt
 	
 _LabColorChangerGreetingNo::
-	text "Das ist okay!"
+	text "Дас ист окэй!"
 	prompt
 
 _LabColorChangerStart::
-	text "You want color"
-	line "switch for your"
-	cont "#MON, yes?@"
+	text "Хотите сменить"
+	line "цвет"
+	cont "#МОНа?@"
 	text_end
 
 _LabColorChangerNext::
-	text "1 change per 10"
-	line "#MON caught!"
-	para "Use wisely!"
+	text "1 смена за 10"
+	line "пойманых"
+	cont "#МОНов!"
+	para "Тратьте с умом!"
 	prompt
 
 _LabColorChangerPics::
-	text "Here ist before"
-	line "und after photos."
+	text "Вот фотокарточки"
+	line "до и после."
 	prompt
 
 _LabColorChangerPicsShown::
-	text "Ist good?"
-	line "Change color?"
+	text "Хорошо вышло?"
+	line "Меняем цвет?"
 	prompt
 
 _LabColorChangerGoodbye::
-	text "Auf wiedersehen!"
+	text "Ауф видерзеен!"
 	done
 
 _LabColorChangerStartColorChange::
-	text "Achtung!"
-	line "We start now!"
-	cont "You ist helping!"
+	text "Ахтунг!"
+	line "Мы начинаем!"
+	cont "Помогайте мне!"
 	prompt
 
 _LabColorChangerColorChangeDone::
-	text "Das ist gut!"
-	para "Color swap ist"
-	line "complete!@"
+	text "Дас ист гут!"
+	para "Смена цвета"
+	line "завершена!@"
 	text_end
 
 _LabColorChangerNoChangesLeft::
-	text "You don't have"
-	line "any color changes"
-	cont "left!"
-	para "1 change per 10"
-	line "#MON caught!"
+	text "У вас больше"
+	line "нет доступных"
+	cont "зарядов!"
+	para "1 смена за 10"
+	line "пойманых"
+	cont "#МОНов!"
 	prompt
 
 _LabColorChangerVasIsDas::
-	text "Vas is das?"
-	para "A note from meine"
-	line "colleague?!"
-	para "Wau!"
-	para "You ist ein"
-	line "protégé mit"
-	cont "PROF.OAK?!"
-	para "Meine gute!"
-	para "You get 10 extra"
-	line "color changes!@"
+	text "Вас ист дас?"
+	para "Записка от моего"
+	line "коллеги?!"
+	para "Вау!"
+	para "Вы ученик"
+	line "самого"
+	cont "ПРОФ. ОУКА?!"
+	para "О, майн гот!"
+	para "Вот вам еще 10"
+	line "смен цвета!@"
 	text_end
 
 _LabColorChangerResearchingColors::
-	text "I am researching"
-	line "how to change"
-	cont "#MON colors!"
+	text "Я изучаю,"
+	line "как менять"
+	cont "цвета #МОНов!"
 	done
 
 
 _CinnabarLabMetronomeRoomScientist3Text::
-	text "I'm an"
-	line "ornithologist!"
-	para "An expert on"
-	line "birds."
-	para "I have a <TEAM>"
-	line "trying to locate"
-	cont "the 3 legendary"
-	cont "bird #MON."
-	para "When will they"
-	line "tell me their"
-	cont "results?"
-	para "I'm getting"
-	line "impatient<...>"
+	text "Я орнитолог!"
+	line "Эксперт"
+	para "по птицам."
+	para "Моя <TEAM>"
+	line "ищет трех"
+	cont "легендарных"
+	cont "птиц-#МОНов."
+	para "Когда же они"
+	line "сообщат мне"
+	cont "результаты?"
+	para "Я уже теряю"
+	line "терпение<...>"
 	done
 
 _CinnabarLabMetronomeRoomScientist3Text2::
-	text "Thanks for showing"
-	line "me your legendary"
-	cont "bird #MON!!"
-	para "That act of"
-	line "generosity aided"
-	cont "my research a lot!"
+	text "Спасибо, что"
+	line "показали мне"
+	cont "птицу-#МОНа!!"
+	para "Ваша щедрость"
+	line "очень помогла"
+	cont "моей науке!"
 	done
 
 _CinnabarLabTradeRoomSuperNerdText::
-	text "Hey!"
-	line "It's you!"
-	para "We met in MT.MOON!"
-	para "I'm visiting"
-	line "CINNABAR LAB."
-	para "We're reviving"
-	line "rare, prehistoric"
-	cont "#MON from"
-	cont "fossils!"
-	para "Bring them to the"
-	line "guys at the end"
-	cont "of the hall!"
+	text "О!"
+	line "Это ты!"
+	para "Мы виделись"
+	line "на ЛУННОЙ ГОРЕ!"
+	line "Тут мы"
+	para "воскрешаем"
+	line "редких древних"
+	cont "#МОНов из"
+	cont "окаменелостей!"
+	para "Отнеси их"
+	line "ученым в самый"
+	cont "конец залы!"
 	done

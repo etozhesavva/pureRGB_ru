@@ -1,56 +1,56 @@
 _SilphCo4FSilphWorkerMImHidingText::
-	text "Sssh! Can't you"
-	line "see I'm hiding?"
+	text "Тсс! Не видишь,"
+	line "я прячусь?"
 	done
 
 _SilphCo4FSilphWorkerMTeamRocketIsGoneText::
-	text "Huh? <TEAM><ROCKET>"
-	line "is gone?"
+	text "А? <TEAM><ROCKET>"
+	line "уже ушла?"
 	done
 
 _SilphCo4FRocket1BattleText::
-	text "<TEAM><ROCKET> has"
-	line "taken command of"
-	cont "SILPH CO.!"
+	text "<TEAM><ROCKET>А"
+	line "захватила власть"
+	cont "в СИЛЬФ и КО!"
 	done
 
 _SilphCo4FRocket1EndBattleText::
-	text "Arrgh!"
+	text "Аргх!"
 	prompt
 
 _SilphCo4FRocket1AfterBattleText::
-	text "Fwahahaha!"
-	line "My BOSS has been"
-	cont "after this place!"
+	text "Фва-ха-ха! Мой"
+	line "БОСС давно метил"
+	cont "на это место!"
 	done
 
 _SilphCo4FScientistBattleText::
-	text "My #MON are my"
-	line "loyal soldiers!"
+	text "Мои #МОНы -"
+	line "верные солдаты!"
 	done
 
 _SilphCo4FScientistEndBattleText::
-	text "Darn!"
-	line "You weak #MON!"
+	text "Черт! Какие"
+	line "слабые #МОНы!"
 	prompt
 
 _SilphCo4FScientistAfterBattleText::
-	text "The doors are"
-	line "electronically"
-	cont "locked! A CARD"
-	cont "KEY opens them!"
+	text "Двери заперты"
+	line "электроникой!"
+	cont "Их откроет"
+	cont "КЛЮЧ-КАРТА!"
 	done
 
 _SilphCo4FRocket2BattleText::
-	text "Intruder spotted!"
+	text "Замечен чужак!"
 	done
 
 _SilphCo4FRocket2EndBattleText::
-	text "Who"
-	line "are you?"
+	text "Кто"
+	line "ты такой?"
 	prompt
 
 _SilphCo4FRocket2AfterBattleText::
-	text "I better tell the"
-	line "BOSS on 11F!"
+	text "Надо доложить"
+	line "БОССУ на 11Э!"
 	done

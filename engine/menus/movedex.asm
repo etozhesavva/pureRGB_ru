@@ -1017,19 +1017,19 @@ INCLUDE "data/moves/movedex_order.asm"
 INCLUDE "data/moves/movedex_entries.asm"
 
 MovedexText:
-	db "MOVEDEX@"
+	db "КОДЕКС@"
 
 MoveTypeText:
-	db "TYPE/@"
+	db "ТИП /@"
 
 MovePowerText:
-	db "POWER:@"
+	db "СИЛА:@"
 
 MoveAccuracyText:
-	db "ACCURACY:@"
+	db "ТОЧНОСТЬ:@"
 
 MovePPText:
-	db "PP:@"
+	db "ОД:@"
 
 MoveZeroPowerText:
 	db "---@"

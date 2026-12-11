@@ -1,201 +1,200 @@
 _Route13CooltrainerM1BattleText::
-	text "My flying #MON"
-	line "want to scrap!"
+	text "Мои летающие"
+	line "#МОНы рвутся"
+	cont "в драку!"
 	done
 
 _Route13CooltrainerM1EndBattleText::
-	text "My"
-	line "flying combo"
-	cont "lost?"
+	text "Моё летящее"
+	line "комбо"
+	cont "проиграло?"
 	prompt
 
 _Route13CooltrainerM1AfterBattleText::
-	text "My #MON look"
-	line "happy even though"
-	cont "they lost."
+	text "Мои #МОНы"
+	line "рады, хоть они"
+	cont "и проиграли."
 	done
 
 _Route13CooltrainerF1BattleText::
-	text "I'm told I'm good"
-	line "for a kid!"
+	text "Говорят, я хорош"
+	line "для ребенка!"
 	done
 
 _Route13CooltrainerF1EndBattleText::
-	text "Ohh!"
-	line "I lost!"
+	text "Ох!"
+	line "Проиграл!"
 	prompt
 
 _Route13CooltrainerF1AfterBattleText::
-	text "I want to become"
-	line "a good trainer."
-	cont "I'll train hard."
+	text "Я хочу стать"
+	line "лучшим тренером."
+	cont "Буду потеть!"
 	done
 
 _Route13CooltrainerF2BattleText::
-	text "Wow! Your BADGEs"
-	line "are too cool!"
+	text "Вау! Твои ЗНАЧКИ"
+	line "просто супер!"
 	done
 
 _Route13CooltrainerF2EndBattleText::
-	text "Not"
-	line "enough!"
+	text "Не"
+	line "хватило!"
 	prompt
 
 _Route13CooltrainerF2AfterBattleText::
-	text "You got those"
-	line "BADGEs from GYM"
-	cont "LEADERs. I know!"
+	text "Ты добыл их у"
+	line "ЛИДЕРОВ ЗАЛОВ!"
+	cont "Я знаю!"
 	done
 
 _Route13CooltrainerF3BattleText::
-	text "My cute #MON"
-	line "wish to make your"
-	cont "acquaintance."
+	text "Мои милые"
+	line "#МОНы хотят"
+	cont "познакоитьбся."
 	done
 
 _Route13CooltrainerF3EndBattleText::
-	text "Wow!"
-	line "You totally won!"
+	text "Вау!"
+	line "Ты победил!"
 	prompt
 
 _Route13CooltrainerF3AfterBattleText::
-	text "You have to make"
-	line "#MON fight to"
-	cont "toughen them up!"
+	text "#МОНы должны"
+	line "биться, чтобы"
+	cont "окрепнуть!"
 	done
 
 _Route13CooltrainerF4BattleText::
-	text "I found CARBOS in"
-	line "a cave once."
+	text "Я как-то нашел"
+	line "УГЛЕВОДЫ в пещере."
 	done
 
 _Route13CooltrainerF4EndBattleText::
-	text "Just"
-	line "messed up!"
+	text "Наложал!"
 	prompt
 
 _Route13CooltrainerF4AfterBattleText::
-	text "CARBOS boosted"
-	line "the SPEED of my"
-	cont "#MON."
+	text "УГЛЕВОДЫ"
+	line "ускорили моего"
+	cont "#МОНа."
 	done
 
 _Route13CooltrainerM2BattleText::
-	text "The wind's blowing"
-	line "my way!"
+	text "Ветер дует в"
+	line "мою сторону!"
 	done
 
 _Route13CooltrainerM2EndBattleText::
-	text "The"
-	line "wind turned!"
+	text "Ветер"
+	line "переменился!"
 	prompt
 
 _Route13CooltrainerM2AfterBattleText::
-	text "I'm beat. I guess"
-	line "I'll FLY home."
+	text "Побит. Пожалуй"
+	line "ПОЛЕЧУ домой."
 	done
 
 _Route13Beauty1BattleText::
-	text "Sure, I'll play"
-	line "with you!"
+	text "Конечно, давай"
+	line "сыграем!"
 	done
 
 _Route13Beauty1EndBattleText::
-	text "Oh!"
-	line "You little brute!"
+	text "Ой!"
+	line "Ну ты и грубиян!"
 	prompt
 
 _Route13Beauty1AfterBattleText::
-	text "I wonder which is"
-	line "stronger, male or"
-	cont "female #MON?"
+	text "Интересно, кто"
+	line "сильнее: мальчик"
+	cont "или девочка"
+	cont "#МОН?"
 	done
 
 _Route13Beauty2BattleText::
-	text "Do you want to"
-	line "#MON with me?"
+	text "Сыграешь в"
+	line "#МОН со мной?"
 	done
 
 _Route13Beauty2EndBattleText::
-	text "It's over"
-	line "already?"
+	text "И это"
+	line "уже всё?"
 	prompt
 
 _Route13Beauty2AfterBattleText::
-	text "I don't know"
-	line "anything about"
-	cont "#MON. I just"
-	cont "like cool ones!"
+	text "Я ничего не знаю"
+	line "о #МОНах. Но"
+	cont "мне нравятся"
+	cont "крутышы!"
 	done
 
 _Route13BikerBattleText::
-	text "What're you"
-	line "lookin' at?"
+	text "Ты на кого"
+	line "вылупился?"
 	done
 
 _Route13BikerEndBattleText::
-	text "Dang!"
-	line "Stripped gears!"
+	text "Черт!"
+	line "Сорвало резьбу!"
 	prompt
 
 _Route13BikerAfterBattleText::
-	text "Get lost!"
+	text "Потеряйся!"
 	done
 
 _Route13CooltrainerM3BattleText::
-	text "I always love"
-	line "bird #MON!"
+	text "Я обожаю птиц"
+	line "#МОНов!"
 	done
 
 _Route13CooltrainerM3EndBattleText::
-	text "Out"
-	line "of power!"
+	text "Обессилен."
 	prompt
 
 _Route13CooltrainerM3AfterBattleText::
-	text "I wish I could"
-	line "fly like a"
-	cont "FEAROW<...>"
+	text "Вот бы летать"
+	line "как ФИРОУ<...>"
 	done
 
 _FearowLearnset::
-	text "Ah, to be a bird"
-	line "in the sky!"
-	para "I'll just have to"
-	line "settle for riding"
-	cont "FEAROW instead!"
-	para "The views from"
-	line "up there are so"
-	cont "stupendous!"
-	para "Makes me proud to"
-	line "be a BIRD KEEPER!"
+	text "Ах, быть птицей"
+	line "в небесах!"
+	para "Hо мне придется"
+	line "довольствоваться"
+	cont "полетом на ФИРОУ!"
+	para "Виды оттуда"
+	line "просто"
+	cont "потрясающие!"
+	para "Горжусь тем,"
+	line "что я ОРHИТОЛОГ!"
 	prompt
 
 _Route13TrainerTips1Text::
 	text "<TIPS>"
 
-	para "Look to the left"
-	line "of that post!"
+	para "Посмотри слева"
+	line "от того столба!"
 	done
 
 _Route13TrainerTips2Text::
 	text "<TIPS>"
 
-	para "Use SELECT to"
-	line "switch items in"
-	cont "the ITEM window!"
+	para "Жми СЕЛЕКТ для"
+	line "перестановки"
+	cont "вещей в СУМКЕ!"
 
-	para "This also works"
-	line "in battle with"
-	cont "#MON attacks!"
+	para "Это работает и"
+	line "в бою для атак"
+	cont "твоих #МОНов!"
 
-	para "It even works"
-	line "with <PK><MN> order"
-	cont "swapping, try it!"
+	para "И даже меняет"
+	line "порядок  <PK><MN>,"
+	cont "попробуй!"
 	done
 
 _Route13SignText::
-	text "ROUTE 13"
-	line "North to SILENCE"
-	cont "BRIDGE"
+	text "ПУТЬ 13"
+	line "Север к МОСТУ"
+	cont "ТИШИHЫ"
 	done

@@ -1,12 +1,12 @@
 _SaffronPokecenterBeautyText::
-	text "#MON growth"
-	line "rates differ from"
-	cont "specie to specie."
+	text "Темпы роста"
+	line "различны у"
+	cont "разных #МОНов"
 	done
 
 _SaffronPokecenterGentlemanText::
-	text "SILPH CO. is very"
-	line "famous. That's"
-	cont "why it attracted"
-	cont "<TEAM><ROCKET>!"
+	text "СИЛЬФ и КО очень"
+	line "известна. Она и"
+	cont "привлекла"
+	cont "<ROCKET>!"
 	done

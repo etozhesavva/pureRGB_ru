@@ -1,34 +1,37 @@
 _DaycareGentlemanAllRightThenText::
-	text "All right then,"
+	text "Ну хорошо,"
 	line "@"
 	text_end
 
 _DaycareGentlemanComeAgainText::
-	text "come again."
+	text "приходи еще."
 	done
 
 _DaycareGentlemanNoRoomForMonText::
-	text "You have no room"
-	line "for this #MON!"
+	eGentlemanNoRoomForMonText::
+	text "У тебя нет"
+	line "места для"
+	cont "этого #МОНа!"
 	done
 
 _DaycareGentlemanOnlyHaveOneMonText::
-	text "You only have one"
-	line "#MON with you."
+	text "У тебя с собой"
+	line "всего один"
+	cont "#МОН."
 	done
 
 ;_DaycareGentlemanCantAcceptMonWithHMText::
 ;	text "I can't accept a"
-;	line "#MON that"
+;	line "#МОН that"
 ;	cont "knows an HM move."
 ;	done
 
 _DaycareGentlemanHeresYourMonText::
-	text "Thank you! Here's"
-	line "your #MON!"
+	text "Спасибо! Вот"
+	line "твой #МОН!"
 	prompt
 
 _DaycareGentlemanNotEnoughMoneyText::
-	text "Hey, you don't"
-	line "have enough ¥!"
+	text "Эй, у тебя"
+	line "не хватает ¥!"
 	done

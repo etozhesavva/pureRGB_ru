@@ -1,139 +1,148 @@
 _Route10SuperNerd1BattleText::
-	text "Wow, are you a"
-	line "#MANIAC too?"
-	cont "Want to see my"
-	cont "collection?"
+	text "Ого, ты тоже"
+	line "#МАНЬЯК?"
+	cont "Хочешь увидеть"
+	cont "мою коллекцию?"
 	done
 
 _Route10SuperNerd1EndBattleText::
-	text "Humph."
-	line "I'm not angry!"
+	text "Хмф."
+	line "Я не злюсь!"
 	prompt
 
 _Route10SuperNerd1AfterBattleText::
-	text "I have more rare"
-	line "#MON at home!"
+	text "Дома у меня"
+	line "ещё более"
+	cont "редкие #МОНы!"
 	done
 
 _ElectabuzzLearnsetText::
-	text "I caught this rare"
-	line "@"
+	text "Я поймал этого"
+	line "редкого @"
 	text_ram_namebuffer
-	text " at the"
-	cont "POWER PLANT."
-	para "I read a lot about"
-	line "it and decided"
-	cont "I had to get one!"
+	text_start
+	cont "на ЭЛЕКТРОСТАН-"
+	cont "ЦИИ."
+	para "Я много читал"
+	line "о нём и решил,"
+	cont "что обязан"
+	cont "его достать!"
 	para "@"
 	text_end
 
 _Route10Hiker1BattleText::
-	text "Ha-hahah-ah-ha!"
+	text "Ха-ха-ха!"
 	done
 
 _Route10Hiker1EndBattleText::
-	text "Ha-haha!"
-	line "Not laughing!"
-	cont "Ha-hay fever!"
-	cont "Haha-ha-choo!"
+	text "Ха-ха!"
+	line "Не смеюсь!"
+	cont "Ха-ап-чхи!"
+	cont "Кхе-апчхи!"
 	prompt
 
 _Route10Hiker1AfterBattleText::
-	text "Haha-ha-choo!"
-	line "Ha-choo!"
-	cont "Snort! Snivel!"
+	text "Апчхи-хи-хи!"
+	line "Апчхи!"
+	cont "Шмыг! Хлюп!"
 	done
 
 _Route10SuperNerd2BattleText::
-	text "Hi kid, want to"
-	line "see my #MON?"
+	text "Эй, малыш,"
+	line "взглянешь на"
+	cont "моих #МОНов?"
 	done
 
 _Route10SuperNerd2EndBattleText::
-	text "Oh no!"
-	line "My #MON!"
+	text "О нет!"
+	line "Мои #МОНы!"
 	prompt
 
 _Route10SuperNerd2AfterBattleText::
-	text "I don't like you"
-	line "for beating me!"
+	text "Ты мне не"
+	line "нравишься за то,"
+	cont "что побил меня!"
 	done
 
 _Route10CooltrainerF1BattleText::
-	text "I've been to a"
-	line "#MON GYM a few"
-	cont "times. But, I"
-	cont "lost each time."
+	text "Я бывала в"
+	line "ЗАЛАХ #МОН"
+	cont "пару раз. Но"
+	cont "всегда"
+	cont "проигрывала."
 	done
 
 _Route10CooltrainerF1EndBattleText::
-	text "Ohh!"
-	line "Blew it again!"
+	text "Ох!"
+	line "Опять провал!"
 	prompt
 
 _Route10CooltrainerF1AfterBattleText::
-	text "I noticed some"
-	line "#MANIACs"
-	cont "prowling around."
+	text "Я заметила,"
+	line "тут каких-то"
+	cont "#МАНЬЯКОВ."
 	done
 
 _Route10Hiker2BattleText::
-	text "Ah! This mountain"
-	line "air is delicious!"
+	text "Ах! Горный"
+	line "воздух просто"
+	cont "восхитителен!"
 	done
 
 _Route10Hiker2EndBattleText::
-	text "That"
-	line "cleared my head!"
+	text "Голова"
+	line "посвежела!"
 	prompt
 
 _Route10Hiker2AfterBattleText::
-	text "I feel bloated on"
-	line "mountain air!"
+	text "Меня аж пучит"
+	line "от этого"
+	cont "горного воздуха!"
 	done
 
 _Route10CooltrainerF2BattleText::
-	text "I'm feeling a bit"
-	line "faint from this"
-	cont "tough hike."
+	text "Я ослаб от"
+	line "этого тяжёлого"
+	cont "подъёма."
 	done
 
 _Route10CooltrainerF2EndBattleText::
-	text "I'm"
-	line "not up to it!"
+	text "Я"
+	line "не справляюсь!"
 	prompt
 
 _Route10CooltrainerF2AfterBattleText::
-	text "The #MON here"
-	line "are so chunky!"
-	cont "There should be a"
-	cont "pink one with a"
-	cont "floral pattern!"
+	text "#МОНы здесь"
+	line "такие коренастые!"
+	cont "Тут должен быть"
+	cont "розовый,"
+	cont "с цветочком."
 	done
 
 _Route10BattleText7::
-	text "I wonder what's"
-	line "down this river?"
+	text "Интересно, что"
+	line "там ниже по"
+	cont "реке?"
 	done
 
 _Route10EndBattleText7::
-	text "I got"
-	line "doused!"
+	text "Меня"
+	line "окатило!"
 	prompt
 
 _Route10AfterBattleText7::
-	text "What if there"
-	line "was a derelict"
-	cont "sunken ship down"
-	cont "this river?"
-	para "That'd be so"
-	line "cool! Right?"
+	text "Вдруг ниже по"
+	line "реке есть"
+	cont "затонувший"
+	cont "корабль?"
+	para "Это было бы"
+	line "круто правда?"
 	done
 
 _Route10RockTunnelSignText::
-	text "ROCK TUNNEL"
+	text "ТОННЕЛЬ КАМНЯ"
 	done
 
 _Route10PowerPlantSignText::
-	text "POWER PLANT"
+	text "ЭЛЕКТРОСТАНЦИЯ"
 	done

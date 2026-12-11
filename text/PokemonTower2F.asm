@@ -1,126 +1,126 @@
 _PokemonTower2FRivalWhatBringsYouHereText::
-	text "<RIVAL>: Hey,"
-	line "<PLAYER>! What"
-	cont "brings you here?"
-	cont "Your #MON"
-	cont "don't look dead!"
+	text "<RIVAL>: Эй,"
+	line "<PLAYER>! Какими"
+	cont "судьбами? Твои"
+	cont "#МОНы вроде"
+	cont "не померли!"
 
-	para "I can at least"
-	line "make them faint!"
-	cont "Let's go, pal!"
+	para "Но я могу их"
+	line "вырубить! Погна-"
+	cont "ли, дружище!"
 	done
 
 _PokemonTower2FRivalDefeatedText::
-	text "What?"
-	line "You stinker!"
+	text "Чего?"
+	line "Вот же вонючка!"
 
-	para "I took it easy on"
-	line "you too!"
+	para "Я ведь даже"
+	line "поддался!"
 	prompt
 
 _PokemonTower2FRivalVictoryText::
-	text "Well,"
-	line "look at all your"
-	cont "wimpy #MON!"
+	text "Ну,"
+	line "глянь на своих"
+	cont "хилых #МОНов!"
 
-	para "Toughen them up a"
-	line "bit more!"
+	para "Подкачай их"
+	line "хоть немного!"
 	prompt
 
 _PokemonTower2FRivalHowsYourDexText::
-	text "How's your #DEX"
-	line "coming, pal?"
-	cont "I just caught a"
-	cont "CUBONE!"
+	text "Как твой"
+	line "#ДЕКС, приятель?"
+	cont "Я вот только что"
+	cont "поймал КУБОНА!"
 
-	para "I can't find the"
-	line "grown-up MAROWAK"
-	cont "yet!"
+	para "Пока не могу"
+	line "найти взрослого"
+	cont "МАРОВАКА!"
 
-	para "I doubt there are"
-	line "any left! Well, I"
-	cont "better get going!"
-	cont "I've got a lot to"
-	cont "accomplish, pal!"
+	para "Сомневаюсь, что"
+	line "они еще остались"
+	cont "Ладно, мне пора!"
+	cont "У меня полно дел"
+	cont "впереди, друг!"
 
-	para "Smell ya later!"
+	para "Еще снюхаемся!"
 	done
 
 _PokemonTower2FChannelerText::
-	text "Even we could not"
-	line "identify the"
-	cont "wayward GHOSTs!"
+	text "Даже мы не смогли"
+	line "распознать этих"
+	cont "шальных ПРИЗРАКОВ"
 
-	para "A @"
+	para "Но @"
 	text_ram_namebuffer
 	text_start
-	line "might be able to"
-	cont "unmask them."
+	line "сможет сорвать"
+	cont "с них маски."
 	done
 
 _PokemonTower2FChannelerText2::
-	text "Thanks for"
-	line "getting rid of"
-	cont "<TEAM><ROCKET>"
-	cont "in our tower!"
+	text "Спасибо, что"
+	line "прогнал"
+	cont "<TEAM><ROCKET>А"
+	cont "из нашей башни!"
 	done
 
 _PokemonTower2FChannelerText3::
-	text "Thanks for all"
-	line "your help!"
+	text "Спасибо за всю"
+	line "твою помощь!"
 	done
 
 _PokemonTower2FChannelerTextBorrowSilphScope::
-	text "Before you go,"
-	line "maybe you could"
-	cont "lend me that"
+	text "Перед уходом,"
+	line "не одолжишь ли"
+	cont "мне на время"
 	cont "@"
 	text_ram_namebuffer
 	text "?"
-	para "It'd help us"
-	line "with the wayward"
-	cont "spirits!"
-	para "I'll give it"
-	line "back whenever"
-	cont "you visit here!"
-	para "How about it?"
+	para "Он поможет нам"
+	line "с мятежными"
+	cont "духами!"
+	para "Я верну его,"
+	line "как только ты"
+	cont "снова зайдешь!"
+	para "Ну, как тебе?"
 	done
 
 _PokemonTower2FChannelerTextBorrowSilphScopeYes::
-	text "Perfect!"
-	para "<PLAYER> handed"
-	line "the channeler the"
+	text "Чудесно!"
+	para "<PLAYER> передал"
+	line "медиуму"
 	cont "@"
 	text_ram_namebuffer
 	text "."
 	done
 
 _PokemonTower2FChannelerTextBack::
-	text "Do you want your"
+	text "Хочешь забрать"
 	line "@"
 	text_ram_namebuffer
-	text " back?"
+	text " назад?"
 	done
 
 _PlayerGotBackItem::
-	text "<PARA><PLAYER> got back"
-	line "the @"
+	text "<PARA><PLAYER> вернул"
+	line "@"
 	text_ram_namebuffer
 	text "!"
 	done
 
 _PokemonTower2FChannelerTextBorrowAgain::
-	text "By the way<...>"
-	para "May I borrow your"
+	text "Кстати<...>"
+	para "Могу я одолжить"
 	line "@"
 	text_ram_namebuffer
-	text " again?"
+	text " снова?"
 	done
 
 _GenericWaitText::
-	text "Wait!"
+	text "Постой!"
 	done
 
 _OhHelloAgainText::
-	text "Oh, hello again!"
+	text "О, снова привет!"
 	done

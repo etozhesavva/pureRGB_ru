@@ -1,116 +1,117 @@
 _FuchsiaTreeDeleterText1::
-	text "Huh? <...>Oh, Yes<...>"
-	para "I'm the"
+	text "А? <...>О, да<...>"
+	para "Я тот самый"
 	line "@"
 	text_ram wTrainerName
 	text "."
 
-	para "Did you expect"
-	line "someone else?"
+	para "Ожидал увидеть"
+	line "кого-то еще?"
 
-	para "I can delete"
-	line "the most annoying"
-	cont "trees for you!"
+	para "Я умею убирать"
+	line "самые дурацкие"
+	cont "деревья за вас!"
 
 	prompt
 
 _FuchsiaTreeDeleterText2::
-	text "Where should I"
-	line "delete a tree?@"
+	text "Где мне убрать"
+	line "дерево?@"
 	text_end
 
 _FuchsiaTreeDeleterRoute2::
-	text "I can carve a"
-	line "path from"
-	cont "VIRIDIAN CITY"
-	cont "to PEWTER CITY."
+	text "Я могу пробить"
+	line "прямой путь от"
+	cont "ВИРИДИАНА"
+	cont "до ПЬЮТЕРА."
 
-	para "You won't need"
-	line "to cut down any"
-	cont "trees to travel"
-	cont "between the two,"
-	cont "and can avoid"
-	cont "VIRIDIAN FOREST."
+	para "Вам больше не"
+	line "придется резать"
+	cont "кусты на пути,"
+	cont "и можно обойти"
+	cont "ЛЕС ВИРИДИАН."
 
-	para "It'll cost you"
-	line "¥8000. Fair?@"
+	para "Это обойдется"
+	line "в ¥8000. Идет?@"
 	text_end
 
 _FuchsiaTreeDeleterCerulean::
-	text "That tree at the"
-	line "south end of"
-	cont "CERULEAN CITY?"
+	text "То дерево на"
+	line "южной окраине"
+	cont "ЛАЗУРИ?"
 
-	para "Sure thing."
-	line "It'll run you"
-	cont "¥4000. Fair?@"
+	para "Без проблем."
+	line "С тебя ¥4000."
+	cont "Идет?@"
 	text_end
 
 _FuchsiaTreeDeleterRoute9::
-	text "The tree at the"
-	line "start of the"
-	cont "route leading to"
-	cont "ROCK TUNNEL?"
+	text "Дерево в начале"
+	line "пути, ведущего"
+	cont "к ТОННЕЛЮ"
+	cont "КАМНЯ?"
 
-	para "Easy!"
-	line "It'll cost you"
-	cont "¥4000. Fair?@"
+	para "Запросто!"
+	line "С тебя ¥4000."
+	cont "Идет?@"
 	text_end
 
 _FuchsiaTreeDeleterFuchsiaCity::
-	text "Clear out every"
-	line "cuttable tree in"
-	cont "FUCHSIA CITY?"
+	text "Срезать вообще"
+	line "все кусты в"
+	cont "ФУКСИЯ СИТИ?"
 
-	para "That's quite"
-	line "the job! But I"
-	cont "like a challenge."
+	para "Ну и задачка!"
+	line "Но я люблю"
+	cont "вызовы."
 
-	para "The fee is"
-	line "¥10000. Fair?"
+	para "Цена вопроса-"
+	line "¥10000. Идет?"
 	done
 
 _FuchsiaTreeDeleterAlreadyDeletedText::
-	text "Already been"
-	line "deleted!"
+	text "Уже убрано!"
 	prompt
 
 _FuchsiaTreeDeleterTreeDelete::
-	text "It shall be done!"
+	text "Будет сделано!"
 	prompt
 
 _FuchsiaTreeDeleterDoneText::
-	text "I'm here for all"
-	line "your tree needs!"
+	text "Я здесь для всех"
+	line "ваших древесных"
+	cont "задач!"
 	done
 
 _FuchsiaTreeDeleterFinalText::
-	text "You cleared out"
-	line "every tree worth"
-	cont "clearing out!"
+	text "Ты расчистил"
+	line "каждое дерево,"
+	cont "что стоило"
+	cont "убрать!"
 
-	para "Thanks for the"
-	line "business!@"
+	para "Спасибо за"
+	line "сотрудничество!@"
 	text_end
 
 _FuchsiaTreeDeleterFinalText2::
-	text "As you can see"
-	line "I have lots of"
-	cont "potted trees."
+	text "Как видишь,"
+	line "у меня полно"
+	cont "деревьев в"
+	cont "горшках."
 
-	para "It's where I keep"
-	line "the trees I take"
-	cont "out until someone"
-	cont "buys them!"
+	para "Я храню тут"
+	line "выкопанные"
+	cont "кусты, пока их"
+	cont "кто-то не купит!"
 
-	para "SNORLAX loves to"
-	line "knock them over"
-	cont "when it gets"
-	cont "hungry!"
+	para "СНОРЛАКС любит"
+	line "опрокидывать их"
+	cont "когда хочет"
+	cont "кушать!"
 	done
 
 _FuchsiaTreeDeleterSnorlax::
-	text "SNORLAX: Snooore-"
+	text "СНОРЛАКС: Сно-о-р"
 
 	para "<...>"
 
@@ -118,19 +119,19 @@ _FuchsiaTreeDeleterSnorlax::
 
 	para "<...>"
 
-	para "-laaaaaaaaax@"
+	para "-ла-а-а-акс@"
 	text_end
 
 _FuchsiaTreeDeleterSnorlax2::
-	text "What a couch"
-	line "potato!"
+	text "Ну и лентяй"
+	line "же он!"
 	done
 
 _FuchsiaTreeDeleterSnorlax3::
 	text "@"
 	text_ram wTrainerName
 	text ":"
-	line "That's my SNORLAX."
-	para "Its name is"
-	line "SNOOZER."
+	line "Это мой СНОРЛАКС"
+	para "Его кличка -"
+	line "СОНЯ."
 	prompt

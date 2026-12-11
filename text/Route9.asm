@@ -1,200 +1,207 @@
 _Route9CooltrainerF1BattleText::
-	text "You have #MON"
-	line "with you!"
-	cont "You're mine!"
+	text "У тебя с собой"
+	line "#МОН!"
+	cont "Ты попался!"
 	done
 
 _Route9CooltrainerF1EndBattleText::
-	text "You"
-	line "deceived me!"
+	text "Ты"
+	line "обманул меня!"
 	prompt
 
 _Route9CooltrainerF1AfterBattleText::
-	text "You need light to"
-	line "get through that"
-	cont "tunnel ahead."
-	para "It's too dark"
-	line "otherwise."
+	text "Тебе нужен свет,"
+	line "чтобы пройти"
+	cont "тоннель впереди."
+	para "Иначе там"
+	line "слишком темно."
 	done
 
 _LearnsetGloom::
-	text "My @"
+	text "Мой @"
 	text_ram_namebuffer
-	text " can use"
-	line "FLASH to get rid"
-	cont "of the darkness!"
+	text " может"
+	line "использовать"
+	cont "ВСПЫШКУ для"
+	cont "освещения!"
 	para "@"
 	text_end
 
 _Route9CooltrainerM1BattleText::
-	text "Who's that walking"
-	line "with those good"
-	cont "looking #MON?"
+	text "Кто это тут идет"
+	line "с такими милыми"
+	cont "#МОНами?"
 	done
 
 _Route9CooltrainerM1EndBattleText::
-	text "Out"
-	line "like a light!"
+	text "Погас"
+	line "как спичка!"
 	prompt
 
 _Route9CooltrainerM1AfterBattleText::
-	text "Keep walking!"
+	text "Шагай дальше!"
 	done
 
 _RhyhornLearnset::
-	text "Yeah!"
-	para "Saw you eyeing my"
-	line "rough-and-tumble"
+	text "Да!"
+	para "Вижу, ты заценил"
+	line "моего крепыша"
 	cont "@"
 	text_ram_namebuffer
 	text "!"
-	para "You know it's"
-	line "drop dead cool!"
+	para "Он чертовски"
+	line "крут, а?"
 	prompt
 
 _Route9CooltrainerM2BattleText::
-	text "I'm taking ROCK"
-	line "TUNNEL to go to"
-	cont "LAVENDER<...>"
+	text "Я иду через"
+	line "ТОННЕЛЬ КАМНЯ"
+	cont "в ЛАВАНДУ<...>"
 	done
 
 _Route9CooltrainerM2EndBattleText::
-	text "Can't"
-	line "measure up!"
+	text "Мне не"
+	line "сравняться!"
 	prompt
 
 _Route9CooltrainerM2AfterBattleText::
-	text "Are you off to"
-	line "ROCK TUNNEL too?"
+	text "Ты тоже идёшь в"
+	line "ТОННЕЛЬ КАМНЯ?"
 	done
 
 _Route9CooltrainerF2BattleText::
-	text "Don't you dare"
-	line "condescend me!"
+	text "Не смей смотреть"
+	line "на меня свысока!"
 	done
 
 _Route9CooltrainerF2EndBattleText::
-	text "No!"
-	line "You're too much!"
+	text "Нет!"
+	line "Ты слишком крут!"
 	prompt
 
 _Route9CooltrainerF2AfterBattleText::
-	text "You're obviously"
-	line "talented! Good"
-	cont "luck to you!"
+	text "Ты явно талант!"
+	line "Желаю тебе"
+	cont "удачи!"
 	done
 
 _Route9Hiker1BattleText::
-	text "Bwahaha!"
-	line "Great! I was"
-	cont "bored, eh!"
+	text "Ха-ха-ха!"
+	line "Супер! А то я"
+	cont "заскучал,!"
 	done
 
 _Route9Hiker1EndBattleText::
-	text "Keep it"
-	line "coming, eh!"
+	text "Давай ещё,"
+	line "давай, а!"
 
-	para "Oh wait. I'm out"
-	line "of #MON!"
+	para "Ой, погоди"
+	line "У меня нет"
+	cont "#МОНов!"
 	prompt
 
 _Route9Hiker1AfterBattleText::
-	text "You sure had guts"
-	line "standing up to me"
-	cont "there, eh?"
+	text "А у тебя есть"
+	line "смелость, бросить"
+	cont "мне вызов!"
 	done
 
 _LearnsetSandslash::
-	text "Love my @"
+	text "Обожаю моего"
+	line "@"
 	text_ram_namebuffer
 	text "."
-	para "He's a trooper, eh?"
-	para "My anchor, eh?"
-	para "I could go on!"
+	para "Он боец, да?"
+	para "Моя опора, да?"
+	para "И это не всё!"
 	prompt
 
 _Route9Hiker2BattleText::
-	text "Hahaha!"
-	line "Aren't you a"
-	cont "little toughie!"
+	text "Ха-ха-ха!"
+	line "Ну ты и"
+	cont "крепкий орешек!"
 	done
 
 _Route9Hiker2EndBattleText::
-	text "What's"
-	line "that?"
+	text "Что"
+	line "такое?"
 	prompt
 
 _Route9Hiker2AfterBattleText::
-	text "Hahaha! Kids"
-	line "should be tough!"
+	text "Ха-ха-ха! Дети"
+	line "должны быть"
+	cont "крепкими!"
 	done
 
-
 _GeodudeLearnset::
-	text "Resilient and"
-	line "hardy, like my"
+	text "Упорный и"
+	line "стойкий, как мой"
 	cont "@"
 	text_ram_namebuffer
 	text "!"
-	para "Talk about a"
-	line "classic HIKER"
-	cont "#MON choice!"
+	para "Классический"
+	line "выбор для"
+	cont "ПОХОДНИКА!"
 	prompt
 
 _Route9Youngster1BattleText::
-	text "I got up early"
-	line "every day to"
-	cont "raise my #MON"
-	cont "from cocoons!"
+	text "Я вставал рано"
+	line "каждый день,"
+	cont "чтобы растить"
+	cont "#МОНов"
+	cont "из коконов!"
 	done
 
 _Route9Youngster1EndBattleText::
-	text "WHAT?"
+	text "ЧТО?"
 
-	para "What a total"
-	line "waste of time!"
+	para "Какая пустая"
+	line "трата времени!"
 	prompt
 
 _Route9Youngster1AfterBattleText::
-	text "I have to collect"
-	line "more than bugs to"
-	cont "get stronger<...>"
+	text "Мне нужно ловить"
+	line "не только жуков,"
+	cont "чтобы стать"
+	cont "сильнее<...>"
 	done
 
 _Route9Hiker3BattleText::
-	text "Hahahaha!"
-	line "Come on, dude!"
+	text "Ха-ха!"
+	line "Давай, чувак!"
 	done
 
 _Route9Hiker3EndBattleText::
-	text "Hahahaha!"
-	line "You beat me fair!"
+	text "Ха-ха-ха!"
+	line "Ты побил меня"
+	cont "честно!"
 	prompt
 
 _Route9Hiker3AfterBattleText::
-	text "Hahahaha!"
-	line "Us hearty guys"
-	cont "always laugh!"
+	text "Ха-ха-ха!"
+	line "Мы, здоровяки,"
+	cont "всегда смеёмся!"
 	done
 
 _Route9Youngster2BattleText::
-	text "Go, my super bug"
-	line "#MON!"
+	text "Вперёд, мои"
+	line "супер-жуки"
+	cont "#МОНы!"
 	done
 
 _Route9Youngster2EndBattleText::
-	text "My"
-	line "bugs<...>"
+	text "Мои"
+	line "жуки<...>"
 	prompt
 
 _Route9Youngster2AfterBattleText::
-	text "If you don't like"
-	line "bug #MON, you"
-	cont "bug me!"
+	text "Если не любишь"
+	line "жуков-#МОНов"
+	cont "я отжучу тебя!"
 	done
 
 _Route9SignText::
-	text "ROUTE 9"
-	line "CERULEAN CITY-"
-	cont "ROCK TUNNEL"
+	text "ПУТЬ 9"
+	line "ЛАЗУРЬ -"
+	cont "ТОННЕЛЬ КАМНЯ"
 	done

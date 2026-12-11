@@ -1,155 +1,159 @@
 _Route19CooltrainerM1BattleText::
-	text "Have to warm up"
-	line "before my swim!"
+	text "Надо размяться"
+	line "перед заплывом!"
 	done
 
 _Route19CooltrainerM1EndBattleText::
-	text "All"
-	line "warmed up!"
+	text "Отлично"
+	line "размялся!"
 	prompt
 
 _Route19CooltrainerM1AfterBattleText::
-	text "Thanks, kid! I'm"
-	line "ready for a swim!"
+	text "Спасибо малец!"
+	line "Я готов плыть!"
 	done
 
 _Route19CooltrainerM2BattleText::
-	text "Wait! You'll have"
-	line "a heart attack!"
+	text "Стой! У тебя же"
+	line "сердце встанет!"
 	done
 
 _Route19CooltrainerM2EndBattleText::
-	text "Ooh!"
-	line "That's chilly!"
+	text "Ох!"
+	line "Ну и холодина!"
 	prompt
 
 _Route19CooltrainerM2AfterBattleText::
-	text "Watch out for"
-	line "TENTACOOL!"
-	para "My awesome PINSIR"
-	line "takes them out"
-	cont "while SURFing!"
+	text "Остерегайся"
+	line "ТЕНТАКУЛЕЙ!"
+	para "Мой ПИНСИР"
+	line "чистит путь"
+	cont "при СЁРФЕ!"
 	done
 
 _Route19Swimmer1BattleText::
-	text "I love swimming!"
-	line "What about you?"
+	text "Обожаю плавать!"
+	line "А ты?"
 	done
 
 _Route19Swimmer1EndBattleText::
-	text "Belly"
-	line "flop!"
+	text "Плюх"
+	line "животом!"
 	prompt
 
 _Route19Swimmer1AfterBattleText::
-	text "I can beat #MON"
-	line "at swimming!"
+	text "Я обгоню"
+	line "#МОНа"
+	cont "в плавании."
 	done
 
 _Route19Swimmer2BattleText::
-	text "What's beyond the"
-	line "horizon?"
+	text "Что же там за"
+	line "горизонтом?"
 	done
 
 _Route19Swimmer2EndBattleText::
-	text "Glub!"
+	text "Бульк!"
 	prompt
 
 _Route19Swimmer2AfterBattleText::
-	text "I see a couple of"
-	line "islands!"
+	text "Я вижу вдалеке"
+	line "пару островов!"
 	done
 
 _Route19Swimmer3BattleText::
-	text "I tried diving"
-	line "for #MON, but"
-	cont "it was a no go!"
+	text "Я нырял в поисках"
+	line "#МОНа но всё"
+	cont "напрасно!"
 	done
 
 _Route19Swimmer3EndBattleText::
-	text "Help!"
+	text "Помогите!"
 	prompt
 
 _Route19Swimmer3AfterBattleText::
-	text "You have to fish"
-	line "for sea #MON!"
+	text "Морских"
+	line "#МОНов нужно"
+	cont "выудить!"
 	done
 
 _Route19Swimmer4BattleText::
-	text "I look at the"
-	line "sea to forget!"
+	text "Я смотрю на"
+	line "море чтобы"
+	cont "забыться!"
 	done
 
 _Route19Swimmer4EndBattleText::
-	text "Ooh!"
-	line "Traumatic!"
+	text "Ох!"
+	line "Травматично!"
 	prompt
 
 _Route19Swimmer4AfterBattleText::
-	text "I'm looking at the"
-	line "sea to forget!"
+	text "Я смотрю на"
+	line "море чтобы"
+	cont "забыться!"
 	done
 
 _Route19Swimmer5BattleText::
-	text "Oh, I just love"
-	line "your ride! Can I"
-	cont "have it if I win?"
+	text "О, какой у тебя"
+	line "велик! Отдашь"
+	cont "если я выиграю?"
 	done
 
 _Route19Swimmer5AfterBattleText::
-	text "It's still a long"
-	line "way to go to"
-	cont "SEAFOAM ISLANDS."
+	text "До ОСТРОВОВ"
+	line "ПЕНЫ плыть"
+	cont "еще очень долго."
 	done
 
 _Route19Swimmer6BattleText::
-	text "Swimming's great!"
-	line "Sunburns aren't!"
+	text "Плавать здорово!"
+	line "А обгорать нет"
 	done
 
 _Route19Swimmer6EndBattleText::
-	text "Shocker!"
+	text "Шок!"
 	prompt
 
 _Route19Swimmer6AfterBattleText::
-	text "My boy friend"
-	line "wanted to swim to"
-	cont "SEAFOAM ISLANDS."
+	text "Мой парень хотел"
+	line "доплыть до"
+	cont "ОСТРОВОВ ПЕНЫ"
 	done
 
 _Route19Swimmer7BattleText::
-	text "These waters are"
-	line "treacherous!"
+	text "Эти воды очень"
+	line "коварны!"
 	done
 
 _Route19Swimmer7EndBattleText::
-	text "Ooh!"
-	line "Dangerous!"
+	text "Ох!"
+	line "Опасненько!"
 	prompt
 
 _Route19Swimmer7AfterBattleText::
-	text "I got a cramp!"
-	line "Glub, glub<...>"
+	text "Ногу свело!"
 	done
 
 _Route19Swimmer8BattleText::
-	text "I swam here, but"
-	line "I'm tired."
+	text "Я доплыл сюда,"
+	line "но очень устал."
 	done
 
 _Route19Swimmer8EndBattleText::
-	text "I'm"
-	line "exhausted<...>"
+	text "Я"
+	line "выдохся<...>"
 	prompt
 
 _Route19Swimmer8AfterBattleText::
-	text "LAPRAS is so big,"
-	line "it keeps you dry"
-	cont "on water."
+	text "ЛАПРАС такой"
+	line "большой, что на"
+	cont "нем остаешься"
+	cont "совсем сухим."
 	done
 
 _Route19SignText::
-	text "SEA ROUTE 19"
-	line "FUCHSIA CITY -"
-	cont "SEAFOAM ISLANDS"
+	text "МОРСКОЙ ПУТЬ 19"
+	line "ФУКСИЯ СИТИ -"
+	cont "ОСТРОВА ПЕНЫ"
 	done

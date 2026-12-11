@@ -1,62 +1,65 @@
 _DaycareGentlemanIntroText::
-	text "I run a DAYCARE."
-	line "Would you like me"
-	cont "to raise one of"
-	cont "your #MON?"
+	text "Я содержу ПРИЮТ."
+	line "Хочешь, чтобы я"
+	cont "вырастил одного"
+	cont "из твоих"
+	cont "#МОНов?"
 	done
 
 _DaycareGentlemanWhichMonText::
-	text "Which #MON"
-	line "should I raise?"
+	text "Какого #МОНа"
+	line "мне вырастить?"
 	prompt
 
 _DaycareGentlemanWillLookAfterMonText::
-	text "Fine, I'll look"
-	line "after @"
+	text "Хорошо, я"
+	line "пригляжу за"
+	cont "@"
 	text_ram_namebuffer
 	text_start
-	cont "for a while."
+	cont "некоторое время."
 	prompt
 
 _DaycareGentlemanComeSeeMeInAWhileText::
-	text "Come see me in"
-	line "a while."
+	text "Загляни ко мне"
+	line "позже."
 	done
-
+	
 _DaycareGentlemanMonHasGrownText::
-	text "Your @"
+	text "Твой @"
 	text_ram_namebuffer
 	text_start
-	line "has grown a lot!"
+	line "сильно вырос!"
 
-	para "By level, it's"
-	line "grown by @"
+	para "Он поднялся"
+	line "на @"
 	text_decimal wDayCareNumLevelsGrown, 1, 3
-	text "!"
+	text " ур.!"
 
-	para "Aren't I great?"
+	para "Разве я не"
+	line "молодец?"
 	prompt
 
 _DaycareGentlemanOweMoneyText::
-	text "You owe me ¥@"
+	text "С тебя ¥@"
 	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
 	text_start
-	line "for the return"
-	cont "of this #MON."
+	line "за возвращение"
+	cont "этого #МОНа."
 	done
 
 _DaycareGentlemanGotMonBackText::
-	text "<PLAYER> got"
+	text "<PLAYER> забрал"
 	line "@"
 	text_ram wDayCareMonName
-	text " back!"
+	text " обратно!"
 	done
 
 _DaycareGentlemanMonNeedsMoreTimeText::
-	text "Back already?"
-	line "Your @"
+	text "Уже вернулся?"
+	line "Твоему @"
 	text_ram_namebuffer
 	text_start
-	cont "needs some more"
-	cont "time with me."
+	cont "нужно еще время"
+	cont "побыть со мной."
 	prompt

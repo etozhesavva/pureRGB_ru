@@ -1,48 +1,50 @@
 _PewterNidoranHouseNidoranText::
-	text "NIDORAN: Bowbow!@"
+	text "НИДОРАН: Баубау!@"
 	text_end
 
 _PewterNidoranHouseLittleBoyText::
-	text "NIDORAN sit!"
+	text "НИДОРАН, сидеть!"
 	done
 
 _PewterNidoranHouseMiddleAgedManText::
-	text "Our #MON's an"
-	line "outsider, so it's"
-	cont "hard to handle."
+	text "Наш #МОН -"
+	line "аутсайдер, так"
+	cont "что с ним сложно."
 
-	para "An outsider is a"
-	line "#MON that you"
-	cont "get in a trade."
+	para "Аутсайдер - это"
+	line "#МОН, которого"
+	cont "ты получил в"
+	cont "обмене."
 
-	para "It grows fast, but"
-	line "it may ignore an"
-	cont "unskilled trainer"
-	cont "in battle!"
+	para "Он быстро растёт,"
+	line "но в битве может"
+	cont "игнорировать"
+	cont "неопытного"
+	cont "тренера!"
 
-	para "If only we had"
-	line "some BADGEs<...>"
+	para "Были бы у нас"
+	line "ЗНАЧКИ<...>"
 	done
 
 _PewterHouse1Text4Color::
-	text "Down south, near"
-	line "FUCHSIA CITY,"
-	para "I hear NIDORAN♂"
-	line "are blue, and"
-	cont "NIDORAN♀ are"
-	cont "purple!"
-	para "The opposite of"
-	line "up here."
-	para "Interesting how"
-	line "#MON colors"
-	cont "vary by region!"
+	text "На юге, около"
+	line "ФУКСИЯ СИТИ,"
+	para "Говорят НИДОРАН♂"
+	line "синие, а"
+	cont "НИДОРАН♀"
+	cont "сиреневые!"
+	para "В отличии от"
+	line "местных."
+	para "Интересно как"
+	line "цвеи #МОНов раз-"
+	cont "нятся в регионах!"
 	done
 
 _PewterHouse1Text4::
-	text "NIDORAN is such"
-	line "a nice shade of"
-	cont "purplish pink!"
-	para "What a stunning"
-	line "#MON!"
+	text "НИДОРАН такого"
+	line "милого лилового"
+	cont "оттенка!"
+	para "Какой же восхити-"
+	line "тельный #МОН!"
 	done
 	

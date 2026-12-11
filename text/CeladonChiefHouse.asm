@@ -1,64 +1,64 @@
 _CeladonChiefHouseChiefText::
-	text "Hehehe! The slots"
-	line "just reel in the"
-	cont "dough, big time!"
+	text "Хе-хе! Слоты"
+	line "приносят кучу"
+	cont "бабла, о да!"
 	done
 
 _CeladonChiefHouseRocketText::
-	text "CHIEF!"
+	text "ШЕФ!"
 
-	para "We just shipped"
-	line "2000 #MON as"
-	cont "slot prizes!"
+	para "Мы отгрузили"
+	line "2000 #МОНов"
+	cont "как призы!"
 	done
 
 _CeladonChiefHouseSailorText::
-	text "Don't touch the"
-	line "poster at the"
-	cont "GAME CORNER!"
+	text "Не трогай"
+	line "плакат в"
+	cont "ИГРОВОМ ЗАЛЕ!"
 
-	para "There's no secret"
-	line "switch behind it!"
+	para "Там нет никакой"
+	line "тайной кнопки!"
 	done
 
 _CeladonChiefHouseBookCaseLeftText::
-	text "LICKITUNG's"
-	line "SUSHI SHOP"
-	para "A comic book about"
-	line "a LICKITUNG that"
-	cont "makes sushi.@"
+	text "СУШИ-БАР"
+	line "ЛИКИТУНГА"
+	para "Комикс про"
+	line "ЛИКИТУНГА,"
+	cont "повара суши.@"
 	text_end
 
 _CeladonChiefHouseBookCaseLeft2Text::
-	text "<PARA>LICKITUNG sweats"
-	line "as a master chef"
-	cont "analyzes its"
-	cont "every move."
+	text "<PARA>ЛИКИТУНГ потеет"
+	line "пока шеф-повар"
+	cont "следит за его"
+	cont "каждым шагом."
 	done
 
 _CeladonChiefHouseBookCaseRightText::
-	text "MIMING FOR DUMMIES"
-	para "A starter's guide"
-	line "to miming."
-	para "Starring MR MIME!@"
+	text "ПАНТОМИМА"
+	line "ДЛЯ ЧАЙНИКОВ"
+	para "Пособие с"
+	line "МР.МИМОМ!@"
 	text_end
 
 _CeladonChiefHouseBookCaseRight2Text::
-	text "<PARA>MR MIME is miming"
-	line "pulling someone"
-	cont "toward it as if"
-	cont "it had thrown a"
-	cont "lasso onto them."
-	para "Hahaha!"
-	para "The person looks"
-	line "weirded out."
+	text "<PARA>МР.МИМ"
+	line "в своей пантомиме"
+	cont "тянет кого то"
+	cont "изображая лассо."
+	para "Ха-ха-ха!"
+	para "Этот человек"
+	line "в полном"
+	cont "замешательстве."
 	done
 
 _CeladonChiefHousePlaqueText::
-	text "A gold plaque"
-	line "that reads:"
-	para "WHAT THE CHIEF"
-	line "SAYS GOES!"
-	para "THE HOUSE ALWAYS"
-	line "WINS!"
+	text "Золотая доска"
+	line "гласит:"
+	para "СЛОВО ШЕФА -"
+	line "ЗАКОН!"
+	para "ЗАВЕДЕНИЕ"
+	line "ВСЕГДА В ПЛЮСЕ!"
 	done

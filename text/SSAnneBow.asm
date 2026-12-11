@@ -1,52 +1,54 @@
 _SSAnneBowSuperNerdText::
-	text "The party's over."
-	line "The ship will be"
-	cont "departing soon."
+	text "Прием окончен."
+	line "Судно скоро"
+	cont "отплывает."
 	done
 
 _SSAnneBowSailor1Text::
-	text "Scrubbing decks"
-	line "is hard work!"
+	text "Драить палубу -"
+	line "тяжелый труд!"
 	done
 
 _SSAnneBowCooltrainerMText::
-	text "Urf. I feel ill."
+	text "Уф. Мне дурно."
 
-	para "I stepped out to"
-	line "get some air."
+	para "Я вышел подышать"
+	line "свежим воздухом."
 	done
 
 _SSAnneBowSailor2BattleText::
-	text "Hey matey!"
+	text "Эй, приятель!"
 
-	para "Let's do a little"
-	line "jig!"
+	para "Станцуем немного"
+	line "джигу!"
 	done
 
 _SSAnneBowSailor2EndBattleText::
-	text "You're"
-	line "impressive!"
+	text "Ты"
+	line "впечатляешь!"
 	prompt
 
 _SSAnneBowSailor2AfterBattleText::
-	text "How many kinds of"
-	line "#MON do you"
-	cont "think there are?"
+	text "Как думаешь,"
+	line "сколько всего"
+	cont "видов #МОНов?"
 	done
 
 _SSAnneBowSailor3BattleText::
-	text "Ahoy there!"
-	line "Are you seasick?"
+	text "Эй, на борту!"
+	line "Не укачало?"
 	done
 
 _SSAnneBowSailor3EndBattleText::
-	text "I was"
-	line "just careless!"
+	text "Я просто"
+	line "потерял бдитель-"
+	cont "ность!"
 	prompt
 
 _SSAnneBowSailor3AfterBattleText::
-	text "My Pa said there"
-	line "are 100 kinds of"
-	cont "#MON. I think"
-	cont "there are more."
+	text "Отец сказал, что"
+	line "есть 100 видов"
+	cont "#МОНов!"
+	cont "Думаю,"
+	cont "их больше."
 	done

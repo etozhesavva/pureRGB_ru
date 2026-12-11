@@ -76,25 +76,25 @@ CheckSavedStartMenuIndex:
 	ret
 
 StartMenuPokedexText:
-	db "POKéDEX@"
+	db "<PKMN>ДЕКС@"
 
 StartMenuPokemonText:
-	db "POKéMON@"
+	db "ПОКЕМОН@"
 
 StartMenuItemText:
-	db "ITEM@"
+	db "ПРЕДМЕТ@"
 
 StartMenuSaveText:
-	db "SAVE@"
+	db "ЗАПИСЬ@"
 
 StartMenuResetText:
-	db "RESET@"
+	db "СБРОС@"
 
 StartMenuExitText:
-	db "EXIT@"
+	db "ВЫХОД@"
 
 StartMenuOptionText:
-	db "OPTION@"
+	db "ОПЦИИ@"
 
 PrintStartMenuItem:
 	push hl

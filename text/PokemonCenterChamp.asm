@@ -1,56 +1,58 @@
 _PokemonCenterChampText::
-	text "Oh my gosh!"
-	line "It's the CHAMP!"
-	para "It'd be an honor to"
-	line "heal your #MON."
+	text "О боже мой!"
+	line "Это же ЧЕМПИОН!"
+	para "Для меня честь"
+	line "лечить ваших"
+	cont "#МОНов."
 	done
 
 _PokemonCenterFastChampText::
-	text "CHAMP! Watch this"
-	line "speedy healing!"
+	text "ЧЕМПИОН! Глядите,"
+	line "как быстро вылечу!"
 	done
 
 _PokemonCenterFarewellChamp1Text::
-	text "Can I have your"
-	line "autograph?"
+	text "Можно взять у"
+	line "вас автограф?"
 	done
 
 _PokemonCenterFarewellChamp2Text::
-	text "My friends will"
-	line "be so jealous!"
+	text "Мои друзья так"
+	line "обзавидуются!"
 	done
 
 _PokemonCenterFarewellChamp3Text::
-	text "Is it true you"
-	line "beat <TEAM><ROCKET>?"
+	text "Правда, что вы"
+	line "разбили"
+	cont "<TEAM><ROCKET>А?"
 	done
 
 _PokemonCenterFarewellChamp4Text::
-	text "Y-You're taller"
-	line "in person!"
+	text "В-вы вживую"
+	line "куда выше!"
 	done
 
 _PokemonCenterFarewellChamp5Text::
-	text "My little sister"
-	line "crushes on you!"
+	text "Моя сестрёнка"
+	line "в вас влюблена!"
 	done
 
 _PokemonCenterFarewellChamp6Text::
-	text "Wow! I healed your"
-	line "famous @"
+	text "Вау! Я вылечил"
+	line "знаменитого"
+	cont "@"
 	text_ram_stringbuffer
 	text "!"
 	done
 
 _PokemonCenterFarewellChamp7Text::
-	text "Tell @"
+	text "Передайте @"
 	text_ram wRivalName
-	text "<LINE>I said he's cool!"
+	text "<LINE>что он крут!"
 	done
 
 _PokemonCenterFarewellChamp8Text::
-	text "Can I get a photo"
-	line "with @"
+	text "Можно мне фото"
+	line "с @"
 	text_ram_stringbuffer
 	text "?"
-	done

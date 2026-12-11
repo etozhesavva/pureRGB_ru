@@ -15,7 +15,7 @@ ArrowYcoordXVariableOffsetList:
 	db PAGE_CONTROLS_Y_COORD, MAX_OPTIONS_PER_PAGE
 
 OptionsNextBackText::
-	db "  NEXT  PREV  @"
+	db "  СЛЕД  ПРЕД  @"
 
 OptionsDoNothing:
 	ret
@@ -416,16 +416,16 @@ GetYCoordAndXVariable:
 	ret
 
 TextSpeedOptionText:
-	db   "TEXT SPEED"
-	next " INSTANT FAST SLOW@"
+	db   "СКОРОСТЬ ТЕКСТА"
+	next " СРАЗУ   БСТР МДЛН@"
 
 BattleAnimationOptionText:
-	db   "BATTLE ANIMATION"
-	next " ON       OFF@"
+	db   "БОЕВЫЕ АНИМАЦИИ"
+	next " ДА       НЕТ@"
 
 BattleStyleOptionText:
-	db   "BATTLE STYLE"
-	next " SHIFT    SET@"
+	db   "СТИЛЬ БОЯ"
+	next " СМЕНА    ФИКС@"
 
 ; sets the options variable according to the current placement of the menu cursors in the options menu
 SetOptionsFromCursorPositions:

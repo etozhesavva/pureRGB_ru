@@ -1,21 +1,21 @@
 _SSAnne1FWaiterText::
-	text "Bonjour!"
-	line "I am le waiter on"
-	cont "this ship!"
+	text "Бонжур!"
+	line "Я местный офици-"
+	cont "ант на судне!"
 
-	para "I will be happy"
-	line "to serve you any-"
-	cont "thing you please!"
+	para "Я буду рад подать"
+	line "вам всё, что вы"
+	cont "пожелаете!"
 
-	para "Ah! Le strong"
-	line "silent type!"
+	para "А! Суровый"
+	line "молчун!"
 	done
 
 _SSAnne1FSailorText::
-	text "The passengers"
-	line "are restless!"
+	text "Пассажиры"
+	line "заскучали!"
 
-	para "You might be"
-	line "challenged by the"
-	cont "more bored ones!"
+	para "Самые скучающие"
+	line "могут вызвать"
+	cont "тебя на бой!"
 	done

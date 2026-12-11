@@ -1,597 +1,605 @@
 _CinnabarVolcanoBombRocksText::
-	text "These rocks are"
-	line "blocking the lava"
-	cont "from flowing out."
-	para "Smash them with"
-	line "a #MON?"
+	text "Эти камни"
+	line "мешают лаве"
+	cont "течь наружу."
+	para "Разобьем их"
+	line "#МОНом?"
 	done
 
 _CinnabarVolcanoBombRocksTextDoneJump::
 	para "@"
 _CinnabarVolcanoBombRocksTextDone::
-	text "Lava's flowing out"
-	line "of the volcano."
+	text "Лава вытекает"
+	line "из вулкана."
 	done
 
 _CinnabarVolcanoProspectorGreetingNotMetText::
-	text "Hey kid!"
-	para "This place is"
-	line "dangerous!"
-	para "What are you doing"
-	line "here?"
-	para "Huh! You've got"
-	line "strong #MON!"
+	text "Эй, малец!"
+	para "Здесь очень"
+	line "опасно!"
+	para "Что ты тут"
+	line "делаешь?"
+	para "Ого! У тебя"
+	line "сильные #МОНы!"
 	prompt
 
 _CinnabarVolcanoProspectorGreetingMetText::
-	text "PROSPECTOR: Hey"
-	line "kid!"
-	para "Imagine meeting"
-	line "you again here!"
-	para "You came at a"
-	line "great time!"
-	para "You've got strong"
-	line "#MON!"
+	text "ИСКАТЕЛЬ: Эй,"
+	line "малец!"
+	para "Надо же снова"
+	line "встретить тебя!"
+	para "Ты как раз"
+	line "вовремя!"
+	para "У тебя сильные"
+	line "#МОНы!"
 	prompt
 
 _CinnabarVolcanoProspectorStrongMonsText::
-	text "It's too hot in"
-	line "CINNABAR VOLCANO"
-	cont "for the average"
-	cont "explorer."
-	para "Maybe you can help"
-	line "us out in here!"
-	para "But first you'll"
-	line "need to put on"
-	cont "one of these-"
+	text "В ВУЛКАНЕ"
+	line "КИНОВАРИ"
+	cont "слишком жарко"
+	cont "для обычных"
+	cont "исследователей."
+	para "Может, ты нам"
+	line "тут поможешь!"
+	para "Но сперва тебе"
+	line "надо надеть"
+	cont "кое-что"
 	prompt
 
 _CinnabarVolcanoProspectorLavaSuitText::
-	text "It's a LAVA SUIT!"
-	para "It'll protect you"
-	line "from the heat!"
-	para "It's like an oven"
-	line "in there!"
-	para "Here try this"
-	line "one on!"
+	text "Это ЛАВОВЫЙ"
+	line "КОСТЮМ!"
+	para "Он защитит"
+	line "от жары!"
+	para "Там внутри"
+	line "как в печи!"
+	para "Примерь"
+	line "вот этот!"
 	prompt
 
 _CinnabarVolcanoProspectorLetsGo::
-	text "Lookin' good!"
-	para "Alright,"
-	line "follow me!"
+	text "Отлично сидит!"
+	para "Ладно,"
+	line "иди за мной!"
 	done
 
 _CinnabarVolcanoProspectorHeresProblem::
-	text "Alright kid, here's"
-	line "the problem-"
+	text "Так, малец,"
+	line "вот в чем беда-"
 	prompt
 
 _CinnabarVolcanoProspectorLavaExplain::
-	text "There's too much"
-	line "lava here in the"
-	cont "main lava cone!"
-	para "It usually flows"
-	line "out underwater."
-	para "If we don't drain"
-	line "out all the lava,"
-	para "the volcano will"
-	line "erupt soon!"
-	para "The lava must be"
-	line "clogged up below."
-	para "You've got to clear"
-	line "those blockages!"
+	text "В главном сопле"
+	line "скопилось много"
+	cont "лавы!"
+	para "Обычно она"
+	line "уходит под воду."
+	para "Если мы не"
+	line "сольем её,"
+	para "скоро будет"
+	line "извержение!"
+	para "Похоже, внизу"
+	line "образовался"
+	cont "затор."
+	para "Ты должен"
+	line "расчистить его!"
 	prompt
 
 _CinnabarVolcanoProspectorBlowRocks::
-	text "Rocks that look"
-	line "like this one"
-	cont "create blockages!"
-	para "Find the blockages"
-	line "and blow them up,"
-	para "smash them, melt"
-	line "them down<...>"
-	para "Just do anything"
-	line "to destroy them!"
+	text "Камни вроде"
+	line "этого и создают"
+	cont "заторы!"
+	para "Ищи завалы"
+	line "и взрывай их,"
+	para "круши, плавь<...>"
+	para "Делай что угодно,"
+	line "чтобы их убрать!"
 	prompt
 
 _CinnabarVolcanoGiveDrill::
-	text "You'll need to"
-	line "dig down deeper"
-	cont "into the volcano!"
-	para "There isn't any"
-	line "way down yet, so"
-	cont "take a DRILL!"
+	text "Тебе придется"
+	line "прокопаться"
+	cont "глубже внутрь!"
+	para "Спуска пока нет,"
+	line "так что держи"
+	cont "БУР!"
 	prompt
 
 _CinnabarVolcanoGotDrill::
-	text "<PLAYER> got a"
-	line "POWER DRILL!"
+	text "<PLAYER> получил"
+	line "ЭЛЕКТРОБУР!"
 	done
 
 _CinnabarVolcanoDrill::
-	text "Press SELECT to"
-	line "use your DRILL."
-	para "You can drill a"
-	line "hole down where"
-	cont "you see cracks!"
-	para "But it'll take"
-	line "a lot of fuel to"
-	cont "dig down."
-	para "If you run out,"
-	line "just pop 3 RUBIES"
-	cont "into the DRILL!"
-	para "You should be"
-	line "able to find lots"
-	cont "of them here!"
+	text "Нажми СЕЛЕКТ,"
+	line "чтобы взять БУР."
+	para "Ты можешь"
+	line "бурить проход"
+	cont "там, где трещины"
+	para "Но на раскопки"
+	line "уйдет прорва"
+	cont "топлива."
+	para "Если кончится,"
+	line "брось 3 РУБИНА"
+	cont "прямо в БУР!"
+	para "Ты без труда"
+	line "найдешь их"
+	cont "на этом этаже!"
 	prompt
 
 _CinnabarVolcanoFriend::
-	text "This guy with his"
-	line "ARCANINE'll clear"
-	cont "the west side."
+	text "Этот парень"
+	line "со своим"
+	cont "АРКАНИНОМ"
+	cont "зачистит запад."
 	prompt
 
 _CinnabarVolcanoYouClearEast::
-	text "You clear the"
-	line "east side!"
-	para "Oh and one last"
-	line "thing."
-	para "It's too hot for"
-	line "most #MON!"
-	para "Stick to FIRE,ROCK"
-	line "and GROUND-types."
-	para "They're the only"
-	line "ones who can take"
-	cont "this heat!"
+	text "А ты очисти"
+	line "восток!"
+	para "И последнее."
+	para "Тут слишком"
+	line "жарко для"
+	cont "большинства"
+	cont "#МОНов!"
+	para "Бери ОГНЕННЫХ,"
+	line "КАМЕННЫХ"
+	cont "и ЗЕМЛЯНЫХ."
+	para "Только они"
+	line "выдержат"
+	cont "эту жару!"
 	prompt
 
 _ExplodeRocksExplosionText::
 	text_ram_namebuffer
-	text " used"
-	line "EXPLOSION to"
-	cont "blow up the rocks!"
+	text " применил"
+	line "ВЗРЫВ, чтобы"
+	cont "взорвать камни!"
 	done
 
 _ExplodeRocksSelfdestructText::
 	text_ram_namebuffer
-	text " used"
-	line "SELFDESTRUCT to"
-	cont "blow up the rocks!"
+	text " применил"
+	line "САМОПОДРЫВ,"
+	cont "чтобы взорвать"
+	cont "камни!"
 	done
 
 _ShatteredRocksSkullBashText::
 	text_ram_namebuffer
-	text " smashed"
-	line "the rocks with"
-	cont "SKULL BASH!"
+	text " разбил"
+	line "камни приемом"
+	cont "ЧЕРЕПОЛОМ!"
 	done
 
 _ShatteredRocksText::
 	text_ram_namebuffer
-	text " smashed"
-	line "the rocks with"
-	cont "a powerful blow!"
+	text " разбил"
+	line "камни мощным"
+	cont "ударом!"
 	done
 
 _MeltedRocksText::
 	text_ram_namebuffer
-	text " melted"
-	line "the rocks with"
-	cont "superheated fire!"
+	text " расплавил"
+	line "камни жарким"
+	cont "пламенем!"
 	done
 
 _RocksGoneText::
-	text "The lava flow was"
-	line "unclogged!"
+	text "Поток лавы"
+	line "был расчищен!"
 	done
 
 _WhereRubiesText::
-	text "Time to find"
-	line "some RUBIES for"
-	cont "the DRILL!"
-	para "They should be"
-	line "on this floor!"
+	text "Пора поискать"
+	line "РУБИНЫ для"
+	cont "БУРА!"
+	para "Они должны быть"
+	line "на этом этаже!"
 	done
 
 _FoundRubyText::
-	text "<PLAYER> found"
-	line "a RUBY!"
+	text "<PLAYER> нашел"
+	line "РУБИН!"
 	done
 
 _RubyTwoMoreToGoText::
-	text "Two@"
+	text "Два@"
 	text_jump _MoreToGoText
 	
 _MoreToGoText:
 	text_end
-	text " more to go!"
+	text " осталось!"
 	done
 
 _RubyOneMoreToGoText::
-	text "One@"
+	text "Один@"
 	text_jump _MoreToGoText
 
 _RubyGotAllOfThemText::
-	text "<PLAYER> inserted"
-	line "the 3 RUBIES into"
-	cont "the DRILL."
+	text "<PLAYER> вставил"
+	line "3 РУБИНА прямо"
+	cont "в БУР."
 	done
 
 _RubyGoodToGo::
-	text "The DRILL entered"
-	line "power mode!"
-	para "Time to dig down"
-	line "to the next floor!"
+	text "БУР перешел в"
+	line "турбо-режим!"
+	para "Пора бурить ход"
+	line "на новый этаж!"
 	done
 
 _ItsRhydon::
-	text "It's a RHYDON."
-	para "It looks bored."
+	text "Это РАЙДОН."
+	para "Ему скучно."
 	prompt
 
 _RhydonGetOnBack::
-	text "Jump on its back?"
+	text "Залезть на"
+	line "его спину?"
 	done
 
 _RhydonGotOnBack::
-	text "Here we go!"
+	text "Поехали!"
 	done
 
 _GotRocksalts::
-	text "<PLAYER> found"
-	line "ROCK SALTS!"
+	text "<PLAYER> нашел"
+	line "КАМЕННУЮ СОЛЬ!"
 	done
 
 _GotLimestone::
-	text "<PLAYER> found"
-	line "LIMESTONE!"
+	text "<PLAYER> нашел"
+	line "ИЗВЕСТНЯК!"
 	done
 
 _ItsGraveler::
-	text "It's a GRAVELER."
-	para "It's enjoying a"
-	line "massage from the"
-	cont "flowing lava."
-	para "It looks a bit"
-	line "hungry."
+	text "Это ГРАВЕЛЕР."
+	para "Он балдеет под"
+	line "массажем из"
+	cont "текущей лавы."
+	para "Он выглядит"
+	line "голодным."
 	done
 
 _GiveGravelerRockSalts::
-	text "Give it ROCK SALTS"
-	line "to eat?"
+	text "Дать ему съесть"
+	line "КАМЕННУЮ СОЛЬ?"
 	done
 
 _GravelerMunching::
-	text "The GRAVELER is"
-	line "munching on the"
-	cont "ROCK SALTS."
-	para "Looks satisfied!"
+	text "ГРАВЕЛЕР уплел"
+	line "всю КАМЕННУЮ"
+	cont "СОЛЬ."
+	para "Вроде доволен!"
 	done
 
 _ItsSickRhydon::
-	text "It's another"
-	line "RHYDON."
-	para "This one seems"
-	line "to have an upset"
-	cont "stomach."
+	text "Это еще один"
+	line "РАЙДОН."
+	para "Похоже, у него"
+	line "заболел живот."
 	done
 
 _GiveRhydonLimestone::
-	text "Give it some"
-	line "crushed LIMESTONE"
-	cont "to cure its"
-	cont "indigestion?"
+	text "Дать толченый"
+	line "ИЗВЕСТНЯК,"
+	cont "чтобы вылечить"
+	cont "несварение?"
 	done
 
 _RhydonGrinded::
-	text "<PLAYER> ground"
-	line "the LIMESTONE to"
-	cont "a fine powder"
-	cont "with the DRILL."
+	text "<PLAYER> стер"
+	line "ИЗВЕСТНЯК"
+	cont "в порошок"
+	cont "своим БУРОМ."
 	done
 
 _GotAntacidText::
-	text "The LIMESTONE"
-	line "became ANTACID!"
+	text "ИЗВЕСТНЯК стал"
+	line "АНТАЦИДОМ!"
 	done
 
 _GaveRhydonAntacid::
-	text "The sick RHYDON"
-	line "swallowed the"
-	cont "ANTACID."
+	text "Больной РАЙДОН"
+	line "проглотил"
+	cont "лекарство."
 	prompt
 
 _RhydonResting::
-	text "The sick RHYDON"
-	line "will feel better,"
-	cont "but needs rest!"
+	text "Больному РАЙДОНУ"
+	line "станет лучше,"
+	cont "но нужен отдых!"
 	done
 
 _MagmarBoss::
-	text "A big MAGMAR is"
-	line "blocking the way."
+	text "Крупный МАГМАР"
+	line "загородил путь."
 	done
 
 _MagmarFight::
-	text "It looks very"
-	line "aggressive."
-	para "Fight it?"
+	text "Он настроен"
+	line "агрессивно."
+	para "Вступить в бой?"
 	done
 
 _VolcanoBattleBurnText::
-	text "The volcano's"
-	line "too hot for @"
+	text "В вулкане жарко"
+	line "для  @"
 	text_ram_cont wBattleMonNick
 	text "!"
 	prompt
 
 
 _LetsDoThis::
-	text "Let's do this!"
+	text "Поехали!"
 	done
 
 _MagmarBattleInit::
-	text "A veil of magma"
-	line "covers @"
+	text "Пелена магмы"
+	line "окутала @"
 	text_ram wEnemyMonNick
 	text "!"
-	para "It powered up!"
+	para "Его Сила выросла!"
 	prompt
 
 _EnemyMonWasDefeatedText::
-	text "Enemy @"
+	text "Враг @"
 	text_ram wEnemyMonNick
 	text_start
-	line "was defeated!"
+	line "повержен!"
 	prompt
 
 _MagmarDefeat::
-	text "MAGMAR conceded"
-	line "defeat and moved"
-	cont "to let you pass."
+	text "МАГМАР признал"
+	line "поражение и"
+	cont "дал пройти."
 	done
 
 _UhohVolcano::
-	text "Uh oh. The lava"
-	line "is about to burst"
-	cont "through the whole"
-	cont "eastern wall!"
-	para "Gotta get behind"
-	line "cover quick!"
+	text "Ой-ой. Лава"
+	line "вот-вот пробьет"
+	cont "всю восточную"
+	cont "стену!"
+	para "Надо быстро"
+	line "найти укрытие!"
 	done
 
 _VolcanoBlockagesGone::
-	text "Wow! That should"
-	line "drain any excess"
-	cont "lava!"
-	para "<PLAYER> cleared"
-	line "all blockages!"
+	text "Вау! Это спасет"
+	line "от лишней лавы!"
+	para "<PLAYER> убрал"
+	line "все заторы!"
 	done
 
 _VolcanoGoBackMainFloor::
 	text_start
-	para "Let's see how"
-	line "they did back"
-	cont "up at the top."
+	para "Посмотрим, как"
+	line "там дела наверху"
+	cont "у остальных."
 	done
 
 _VolcanoBlaineJoinUs::
-	text "Nice of you"
-	line "to join us!"
+	text "Рад, что ты"
+	line "с нами!"
 	done
 
 _VolcanoProspectorDone::
-	text "Whoa!"
-	para "What did you do?"
-	para "The lava is"
-	line "draining out"
-	cont "like crazy!!"
-	para "Look!"
+	text "Ого!"
+	para "Что ты сделал?"
+	para "Лава уходит"
+	line "с бешеной"
+	cont "скоростью!!"
+	para "Гляди!"
 	prompt
 
 _VolcanoProspectorDone2::
-	text "Well, that should"
-	line "stop an eruption!"
-	para "Let's get out"
-	line "of here, kid!"
-	para "I'm sweating like"
-	line "an ODDISH at a"
-	cont "salad bar!"
+	text "Что ж, это"
+	line "спасет нас от"
+	cont "извержения!"
+	para "Пора уходить"
+	line "отсюда, малец!"
+	para "Я вспотел как"
+	line "ОДДИШ в миске"
+	cont "с салатом!"
 	done
 
 _VolcanoProspectorPhew::
-	text "Phew, we can"
-	line "finally get out"
-	cont "of these suits!"
+	text "Уф-ф, наконец-"
+	line "то мы снимем"
+	cont "эти костюмы!"
 	prompt
 
 _VolcanoProspectorRightBlaine::
-	text "Glad I got them!"
-	para "They came in"
-	line "handy!"
-	para "Even though you"
-	line "and BLAINE did"
-	cont "all the work!"
+	text "Рад, что добыл"
+	line "их для нас!"
+	para "Они пришлись"
+	line "кстати!"
+	para "Ты и БЛЕЙН"
+	line "вынесли всю"
+	cont "работу!"
 	prompt
 
 _VolcanoBlaineMessage1::
-	text "BLAINE: Well that"
-	line "should keep the"
-	cont "eruption at bay."
-	para "That heat is"
-	line "something else!"
-	para "Thought I might"
-	line "catch a glimpse"
-	cont "of a fiery bird"
-	cont "#MON I saw"
-	cont "many years ago."
-	para "Oh well!"
-	para "Maybe I'll see"
-	line "it again someday!"
+	text "БЛЕЙН: Ну вот,"
+	line "это удержит"
+	cont "извержение."
+	para "Жара тут просто"
+	line "нереальная!"
+	para "Думал, смогу"
+	line "вновь увидеть"
+	cont "огненную птицу-"
+	cont "#МОНа, как"
+	cont "много лет назад."
+	para "Ну да ладно!"
+	para "Может, встречу"
+	line "её как-нибудь"
+	cont "в другой раз!"
 	prompt
 
 _VolcanoBlaineMessageNotDone::
-	text "<PLAYER> was your"
-	line "name, correct?"
-	para "Great work!"
-	para "I hope you come"
-	line "to challenge me"
-	cont "at CINNABAR GYM!"
-	para "That is, if you"
-	line "can get in!"
-	para "Hah! Until next"
-	line "time!"
+	text "Тебя ведь зовут"
+	line "<PLAYER>, верно?"
+	para "Отличная работа!"
+	para "Жду твоего"
+	line "вызова у себя"
+	cont "в ЗАЛЕ КИНОВАРИ"
+	para "Если, конечно,"
+	line "сможешь войти!"
+	para "Хах! До встречи!"
 	done
 
 _VolcanoBlaineMessageGymDone::
-	text "We meet again,"
+	text "Снова привет,"
 	line "<PLAYER>!"
-	para "This young buck"
-	line "was one of the"
-	cont "two trainers who"
-	cont "trounced me at"
-	cont "the GYM recently!"
-	para "Keep at it, boy!"
-	para "Hah! Until next"
-	line "time!"
+	para "Этот молодой"
+	line "боец один из"
+	cont "двух тренеров,"
+	cont "разбивших меня"
+	cont "в ЗАЛЕ недавно!"
+	para "Так держать,"
+	line "мальчуган!"
+	para "Хах! До встречи!"
 	done
 
 _VolcanoProspectorAfterMessage::
-	text "I'll be here for"
-	line "a while, doing"
-	cont "what I do best-"
-	para "prospecting!"
-	para "You saw all those"
-	line "RUBIES!"
-	para "You can use that"
-	line "LAVA SUIT as much"
-	cont "as you like, kid!"
+	text "Я побуду тут,"
+	line "займусь своим"
+	cont "любимым делом."
+	para "Ты ведь видел"
+	line "все эти РУБИНЫ!"
+	para "Пользуйся этим"
+	line "ЛАВОВЫМ КОСТЮМОМ"
+	cont "сколько влезет!"
 	done
 
 _VolcanoAvoidWestSide::
-	text "Someone's taking"
-	line "care of the west"
-	cont "side already."
-	para "Gotta clear the"
-	line "blockages on the"
-	cont "other side!"
+	text "Кто-то уже"
+	line "разбирается"
+	cont "с западной"
+	cont "стороной."
+	para "Надо расчистить"
+	line "заторы на"
+	cont "другом конце!"
 	done
 
 _VolcanoGetToIt::
-	text "I'll keep an eye"
-	line "on the amount of"
-	cont "lava up here."
-	para "I'd join you, but I"
-	line "don't have #MON"
-	cont "to bring with me!"
+	text "Я послежу за"
+	line "уровнем лавы"
+	cont "здесь, наверху."
+	para "Пошел бы с тобой"
+	line "да нет #МОНа"
+	cont "под рукой!"
 	prompt
 
 _VolcanoNeedSomeInfo::
-	text "Hmm<...>do you need"
-	line "more info?"
+	text "Хм<...> Нужны еще"
+	line "подсказки?"
 	done
 
 _VolcanoGetToIt2::
-	text "Get to it, kid!"
+	text "За дело, малец!"
 	done
 
 _FailedDrillFloorText::
-	text "The DRILL doesn't"
-	line "have enough fuel!"
-	para "Find 3 RUBIES"
-	line "to fuel it up!"
+	text "У БУРА не"
+	line "хватает топлива!"
+	para "Найди 3 РУБИНА,"
+	line "чтобы заправить"
+	cont "его!"
 	done
 
 _CinnabarVolcanoFloor2WarpTilesText::
-	text "Whoa! What are"
-	line "those?"
-	para "Looks like the"
-	line "lava flow opened"
-	cont "up the ground"
-	cont "over there!"
+	text "Ого! Это еще"
+	line "что такое?"
+	para "Похоже, поток"
+	line "лавы вскрыл"
+	cont "землю вон там!"
 	done
 
 _CinnabarVolcanoWestMagmar1Text::
-	text "Many MAGMAR are"
-	line "relaxing in the"
-	cont "lava flow."
+	text "Стая МАГМАРов"
+	line "отдыхает прямо"
+	cont "в потоке лавы."
 	done
 
 _CinnabarVolcanoWestMagmar1QuestionText::
-	text "It looks like"
-	line "there's room for"
-	cont "one more!"
+	text "Кажется, там"
+	line "есть местечко"
+	cont "еще для одного!"
 	prompt
 
 _CinnabarVolcanoWestMagmar2Text::
-	text "MAGMAR: Fwoo?"
+	text "МАГМАР: Фву-у?"
 	done
 
 _CinnabarVolcanoWestMagmar3Text::
-	text "MAGMAR: Fshaa!"
+	text "МАГМАР: Фша-а!"
 	done
 
 _CinnabarVolcanoWestLavaFlowText::
-	text "This is where"
-	line "BLAINE cleared a"
-	cont "lava blockage.@"
+	text "Здесь БЛЕЙН"
+	line "расчистил один"
+	cont "из завалов.@"
 	text_jump _CinnabarVolcanoBombRocksTextDoneJump
 
 _CinnabarVolcanoWestMagmarTransformText1::
 	text "@"
 	text_ram_namebuffer
-	text " looks"
-	line "excited for a"
-	cont "lava bath!"
+	text " рад"
+	line "предстоящему"
+	cont "принятию"
+	cont "лавовой ванны!"
 	done
 
 _CinnabarVolcanoWestMagmarTransformText2::
 	text "@"
 	text_ram_namebuffer
-	text " did a"
-	line "cannonball into"
-	cont "the lava pool!"
+	text " прыгнул"
+	line "бомбочкой прямо"
+	cont "в бассейн лавы!"
 	done
 
 _CinnabarVolcanoWestMagmarTransformText3::
-	text "Volcanic power"
-	line "radiated through"
+	text "Вулканическая"
+	line "сила наполнила"
 	cont "@"
 	text_ram_namebuffer
 	text "!"
 	done
 
 _MagmarEventAlready::
-	text "It's already"
-	line "filled with the"
-	cont "burning heat"
-	cont "of the volcano."
+	text "Он уже наполнен"
+	line "обжигающим"
+	cont "жаром самого"
+	cont "вулкана."
 	done
 
 _CinnabarVolcanoWestMagmarTransformText4::
-	text "<PARA>It became so"
-	line "scorchingly hot,"
-	cont "all water near it"
-	cont "will vaporize!"
+	text "<PARA>Жар стал столь"
+	line "испепеляющим,"
+	cont "что вся вода"
+	cont "рядом испарится!"
 	para "@"
 	text_ram_namebuffer
-	text " became"
-	line "immune to WATER"
-	cont "and FIRE-type"
-	cont "moves!"
-	para "The tectonic power"
-	line "of the volcano"
-	cont "flows through it!"
-	para "GROUND-type moves"
-	line "will get bonus"
-	cont "damage!"
+	text " получил"
+	line "иммунитет к"
+	cont "ВОДНЫМ и к"
+	cont "ОГНЕННЫМ атакам"
+	para "Тектоническая"
+	line "мощь вулкана"
+	cont "течет по венам!"
+	para "ЗЕМЛЯНЫЕ атаки"
+	line "нанесут"
+	cont "бонусный урон!"
 	done
 
 _Route21CinnabarVolcanoSignText::
-	text "CINNABAR VOLCANO"
-	para "DANGER!"
-	para "DO NOT ENTER"
-	line "WITHOUT HEAT-"
-	cont "RESISTANT KIT!"
+	text "ВУЛКАН КИНОВАРИ"
+	para "ОПАСНОСТЬ!"
+	para "НЕ ВХОДИТЬ БЕЗ"
+	line "ТЕРМОЗАЩИТНОГО"
+	cont "КОСТЮМА!"
 	done

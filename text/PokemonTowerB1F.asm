@@ -1,75 +1,76 @@
 _DarkChannelerGreeting::
-	text "I'm the DARK"
-	line "CHANNELER."
+	text "Я - ТЕМНЫЙ"
+	line "МЕДИУМ."
 	prompt
 
 _DarkChannelerGreeting2::
-	text "I guard the entry"
-	line "to the tower"
-	cont "catacombs."
-	para "You don't ever"
-	line "want to go down"
-	cont "there, trust me."
-	para "Very spooky!"
-	para "Only CHANNELERS"
-	line "can go down."
+	text "Я охраняю вход"
+	line "в катакомбы"
+	cont "этой башни."
+	para "Тебе не стоит"
+	line "спускаться туда,"
+	cont "поверь мне."
+	para "Жуткое место!"
+	para "Лишь МЕДИУМЫ"
+	line "могут спускаться"
 	prompt
 
 _DarkChannelerBackToMyself::
-	text "Anyway, back to"
-	line "myself."
+	text "Впрочем, вернем-"
+	line "ся ко мне."
 	prompt
 
 _DarkChannelerGreeting3::
-	text "I love curses,"
-	line "jinxes, spells,"
-	cont "and especially"
-	cont "hexes!"
-	para "In fact, I have a"
-	line "perfect curse to"
-	cont "put on a GENGAR!"
-	para "You'd better not"
-	line "show me one, or"
-	cont "who knows what'll"
-	cont "happen!"
+	text "Я обожаю сглазы,"
+	line "порчи, заклятия"
+	cont "и особенно"
+	cont "проклятия!"
+	para "У меня как раз"
+	line "есть отличное"
+	cont "для ГЕHГАРА!"
+	para "Лучше не показы-"
+	line "вай его мне, а"
+	cont "то мало ли что"
+	cont "произойдет!"
 	done
 
 _DarkChannelerGengar::
-	text "Oh now you've"
-	line "done it!"
-	para "You brought a"
-	line "GENGAR with you!!"
-	para "I feel a mighty"
-	line "curse welling up!"
-	para "Watch out!"
+	text "Ну вот, ты"
+	line "доигрался!"
+	para "Ты принес с"
+	line "собой ГЕHГАРА!!"
+	para "Я чувствую, как"
+	line "растет мощное"
+	cont "проклятие!"
+	para "Берегись!"
 	prompt
 
 _DarkChannelerGengarFalseAlarm::
-	text "Phew. I managed"
-	line "to hold that one"
-	cont "back."
-	para "Nevermind."
+	text "Уф. Я сумела"
+	line "сдержать это"
+	cont "заклятие."
+	para "Забудь."
 	done
 
 _DarkChannelerGengarCurseTime::
-	text "CURSE FALL UPON"
-	line "THEE, GENGAR!" ; use pokemon's nickname?
+	text "ДА ПАДЕТ ПОРЧА"
+	line "НА ТЕБЯ, ГЕHГАР!" ; use pokemon's nickname?
 	done
 
 _DarkChannelerCurseComplete::
-	text "Kekekekeke!"
-	para "Your GENGAR is"
-	line "totally cursed!!"
-	para "Now it looks like"
-	line "a HAUNTER again!"
+	text "Ке-ке-ке-ке-ке!"
+	para "Твой ГЕHГАР"
+	line "проклят!!"
+	para "Теперь он снова"
+	line "похож на ХАHТЕРА"
 	para "<...>"
 	para "<...>"
-	para "But other than"
-	line "that, it's still"
-	cont "a GENGAR."
-	para "Even its stats!"
-	para "How's that for"
-	line "a curse?"
-	para "Are you quaking"
-	line "in your boots?"
+	para "Но во всём"
+	line "остальном это"
+	cont "всё еще ГЕHГАР."
+	para "Даже его статы!"
+	para "Ну как тебе"
+	line "мое проклятие?"
+	para "Уже дрожишь от"
+	line "ужаса?"
 	done

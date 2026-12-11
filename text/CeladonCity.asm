@@ -1,24 +1,25 @@
 _CeladonCityLittleGirlText::
-	text "I got my KOFFING"
-	line "in CINNABAR!"
+	text "Я поймала"
+	line "КОФФИНГА на"
+	cont "КИНОВАРИ!"
 
-	para "It's nice, but it"
-	line "breathes poison"
-	cont "when it's angry!"
+	para "Он милый, но"
+	line "дышит ядом,"
+	cont "когда злится!"
 	done
 
 _CeladonCityLittleGirlText2::
-	text "Want to see?"
+	text "Хочешь глянуть?"
 	done
 
 _CeladonCityLittleGirlText3::
-	text "Haha, it is pretty"
-	line "cool after all!"
+	text "Ха-ха, а он всё"
+	line "же крутой!"
 	done
 
 _KoffingLearnsetText::
-	text "Watch this!"
-	para "Go, KOFFING!@"
+	text "Смотри!"
+	para "Вперёд, КОФФИНГ!@"
 	text_asm
 	ld a, [wPlayerDirection]
 	cp PLAYER_DIR_RIGHT
@@ -40,60 +41,63 @@ _KoffingLearnsetText::
 	rst TextScriptEnd
 
 _CeladonCityGramps1Text::
-	text "Heheh! This GYM"
-	line "is great! It's"
-	cont "full of women!"
+	text "Хе-хе! Этот ЗАЛ"
+	line "просто супер!"
+	cont "Тут одни дамы!"
 	done
 
 _CeladonCityGirlText::
-	text "The GAME CORNER"
-	line "is bad for our"
-	cont "city's image!"
+	text "ИГРОВОЙ ЗАЛ"
+	line "портит имидж"
+	cont "нашего города!"
 	done
 
 _CeladonCityGramps2Text::
-	text "Moan! I blew it"
-	line "all at the slots!"
+	text "Ох! Я всё"
+	line "спустил на"
+	cont "автоматах!"
 
-	para "I knew I should"
-	line "have cashed in my"
-	cont "coins for prizes!"
+	para "Надо было"
+	line "обменять монеты"
+	cont "на призы!"
 	done
 
 _CeladonCityGramps3Text::
-	text "Hello, there!"
+	text "Приветствую!"
 
-	para "I've seen you,"
-	line "but I never had a"
-	cont "chance to talk!"
+	para "Я видел тебя,"
+	line "но не было шанса"
+	cont "поболтать!"
 
-	para "Shall I reward you"
-	line "for dropping by?"
+	para "Наградить ли"
+	line "тебя за визит?"
 
-	para "Hmm<...>"
-	line "I know!"
+	para "Хмм<...>"
+	line "Придумал!"
 
-	para "I'm a retired"
-	line "teacher."
+	para "Я учитель на"
+	line "пенсии."
 
-	para "I know a lot about"
-	line "less popular"
-	cont "#MON moves!"
+	para "Я много знаю о"
+	line "редких приёмах"
+	cont "#МОНов!"
 
-	para "So I'll teach"
-	line "your #MON!"
+	para "Я обучу твоих"
+	line "#МОНов!"
 	prompt
 
 _CeladonCityGramps3Text2::
-	text "Hello again!"
-	para "Do your #MON"
-	line "want to learn?"
+	text "Снова привет!"
+	para "Твои #МОНы"
+	line "хотят учиться?"
 	prompt
 
 _CeladonPoolGrampsAfterTeachText::
-	text "A new move is"
-	line "always exciting!"
-	para "Use it well!"
+	text "Новый приём -"
+	line "это всегда"
+	cont "здорово!"
+	para "Используй его"
+	line "с умом!"
 	done
 
 _GenericPlayerReceivedText::
@@ -115,7 +119,7 @@ _CinnabarLabMetronomeRoomScientist1ReceivedTM35Text::
 _ViridianCityFisherReceivedTM42Text::
 _ViridianGymGiovanniReceivedTM27Text::
 _Route12Gate2FBrunetteGirlReceivedTM39Text::
-	text "<PLAYER> received"
+	text "<PLAYER> получил"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
@@ -130,124 +134,126 @@ _Route12Gate2FBrunetteGirlReceivedTM39Text::
 ;	line "SPECIAL and SPEED"
 ;	cont "all by one stage!"
 ;
-;	para "Your #MON will"
+;	para "Your #МОН will"
 ;	line "be unstoppable!"
 ;	done
 
 ;_CeladonCityGramps3TM41NoRoomText::
 _GenericPackIsFullOfItemsText::
-	text "Oh, your pack is"
-	line "full of items!"
+	text "Ой, твой рюкзак"
+	line "забит вещами!"
 	done
 
 _CeladonCityFisherText::
-	text "This is my trusted"
-	line "pal, POLIWRATH!"
+	text "Это мой верный"
+	line "друг, ПОЛИВРАТ!"
 
-	para "It evolved from"
-	line "POLIWHIRL when I"
-	cont "used WATER STONE!"
+	para "Он стал таким"
+	line "из ПОЛИВИРЛА"
+	cont "через КАМЕНЬ ВОДЫ"
 	done
 
 _CeladonCityFisher2Text::
-	text "Want to see some"
-	line "of its moves?"
+	text "Хочешь увидеть"
+	line "его приёмы?"
 	done
 
 _PoliwrathLearnsetText::
-	text "Ready, @"
+	text "Готов, @"
 	text_ram_namebuffer
 	text "?"
 	prompt
 
 _CeladonCityPoliwrathText::
-	text "POLIWRATH: Ribi"
-	line "ribit!@"
+	text "ПОЛИВРАТ: Ква-"
+	line "квак!@"
 	text_end
 
 _CeladonCityRocket1Text::
-	text "What are you"
-	line "staring at?"
+	text "На что"
+	line "уставился?"
 	done
 
 _CeladonCityRocket2Text::
-	text "Keep out of <TEAM>"
-	line "<ROCKET>'s way!"
+	text "Не стой у"
+	line "<TEAM><ROCKET>"
+	cont "на пути!"
 	done
 
 _CeladonCityTrainerTips1Text::
 	text "<TIPS>"
 
-	para "X ACCURACY boosts"
-	line "the accuracy of"
-	cont "techniques!"
+	para "ИКС-ТОЧНОСТЬ"
+	line "повышает меткость"
+	cont "ваших атак!"
 
-	para "DIRE HIT jacks up"
-	line "the likelihood of"
-	cont "critical hits!"
+	para "ТОЧНЫЙ УДАР"
+	line "увеличит шанс"
+	cont "крит. удара!"
 	; fall through
 _GetYourItemsAtDeptStore::
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	para "Бери всё в"
+	line "УНИВЕРМАГЕ"
+	cont "СЕЛАДОНА!"
 	done
 
 _CeladonCitySignText::
-	text "CELADON CITY"
-	para "The City of"
-	line "Rainbow Dreams"
+	text "СЕЛАДОН"
+	para "Город радужных"
+	line "мечтаний"
 	done
 
 _CeladonCityGymSignText::
-	text "CELADON CITY"
-	line "#MON GYM"
-	cont "LEADER: ERIKA"
+	text "СЕЛАДОН"
+	line "ЗАЛ #МОНов"
+	cont "ЛИДЕР: ЭРИКА"
 
-	para "The Nature Loving"
-	line "Princess!"
+	para "Принцесса,"
+	line "любящая природу!"
 	done
 
 _CeladonCityMansionSignText::
-	text "CELADON MANSION"
+	text "ОСОБНЯК СЕЛАДОНА"
 	done
 
 _CeladonCityDeptStoreSignText::
-	text "Find what you"
-	line "need at CELADON"
-	cont "DEPT. STORE!"
+	text "Всё нужное - в"
+	line "УНИВЕРМАГЕ"
+	cont "СЕЛАДОНА!"
 	done
 
 _CeladonCityTrainerTips2Text::
 	text "<TIPS>"
 
-	para "GUARD SPEC."
-	line "protects #MON"
-	cont "against status"
-	cont "moves like LEER"
-	cont "or SAND-ATTACK!@"
+	para "СПЕЦ ЗАЩИТА"
+	line "бережёт #МОНа"
+	cont "от таких навыков"
+	cont "как ПРИЩУР или"
+	cont "ПЫЛЕМЁТ!@"
 
 	text_jump _GetYourItemsAtDeptStore
 
 _CeladonCityPrizeExchangeSignText::
-	text "Coins exchanged"
-	line "for prizes!"
-	cont "PRIZE EXCHANGE"
+	text "Обмен монет"
+	line "на призы!"
+	cont "ПУНКТ ВЫДАЧИ"
 	done
 
 _CeladonCityGameCornerSignText::
-	text "<ROCKET> GAME CORNER"
-	line "The playground"
-	cont "for grown-ups!"
+	text "ИГРОВОЙ ЗАЛ"
+	line "<ROCKET>"
+	cont "Площадка для"
+	cont "взрослых!"
 	done
 
 _CeladonCityText19::
 	text "<TIPS>"
-	para "Open the START"
-	line "menu and scroll"
-	cont "down to the SAVE"
-	cont "option."
-	para "Then press SELECT"
-	line "to change <PC>"
-	cont "boxes whenever"
-	cont "you like!"
+	para "Открой меню"
+	line "СТАРТ и выбери"
+	cont "пункт ЗАПИСЬ."
+	para "Затем нажми"
+	line "СЕЛЕКТ, чтобы"
+	cont "сменить БОКС"
+	cont "<PC> в любой"
+	cont "момент!"
 	done

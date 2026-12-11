@@ -1,20 +1,22 @@
 _FuchsiaPokecenterRockerText::
-	text "You can't win"
-	line "with just one"
-	cont "strong #MON."
+	text "Нельзя победить"
+	line "лишь одним"
+	cont "сильным"
+	cont "#МОНом."
 
-	para "It's tough, but"
-	line "you have to raise"
-	cont "them evenly."
+	para "Это трудно, но"
+	line "надо развивать"
+	cont "всех поровну."
 	done
 
 _FuchsiaPokecenterCooltrainerFText::
-	text "There's a narrow"
-	line "trail west of"
-	cont "VIRIDIAN CITY."
+	text "Есть узкая"
+	line "тропа к западу"
+	cont "от ВИРИДИАНА."
 
-	para "It goes to #MON"
-	line "LEAGUE HQ."
-	cont "The HQ governs"
-	cont "all trainers."
+	para "Она ведет к ШТАБУ"
+	line "ЛИГИ #МОН."
+	cont "Они управляют"
+	cont "всеми"
+	cont "тренерами."
 	done

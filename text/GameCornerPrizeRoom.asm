@@ -1,121 +1,128 @@
 _GameCornerPrizeRoomBaldingGuyText::
-	text "I sure do fancy"
-	line "that PORYGON!"
+	text "Я так сильно"
+	line "хочу ПОРИГОНА!"
 
-	para "But, it's hard to"
-	line "win at slots!"
+	para "Но на автоматах"
+	line "сложно выиграть!"
 	done
 
 _GameCornerPrizeRoomGamblerText::
-	text "I had a major"
-	line "haul today!"
+	text "У меня сегодня"
+	line "крупный улов!"
 	done
 
 _GameCornerPrizeRoomPrizeMasterText::
-	text "They call me"
-	line "the @"
+	text "Меня все зовут"
+	line "@"
 	text_ram wTrainerName
 	text "!"
-	para "I've purchased one"
-	line "of every prize!"
-	para "That's why they"
-	line "gave me this"
-	cont "commemorative"
-	cont "paper crown!"
-	para "Jealous?"
+	para "Я выкупил здесь"
+	line "абсолютно каждый"
+	cont "из призов!"
+	para "Поэтому мне и"
+	line "вручили эту"
+	cont "памятную"
+	cont "бумажную корону!"
+	para "Завидуешь?"
 	prompt
 
 _GameCornerPrizeRoomPrizeMasterAgainText::
-	text "I'm the @"
+	text "Я @"
 	text_ram wTrainerName
 	text "!"
 	prompt
 
 _GameCornerPrizeRoomInfoText::
-	text "Show me one of the"
-	line "prize #MON!"
-	para "I'll fill you in"
-	line "about it!"
-	para "So, got any prize"
-	line "#MON to show?"
+	text "Покажи мне"
+	line "одного из призо-"
+	cont "вых #МОНов!"
+	para "Я поведаю тебе"
+	line "всё о нём!"
+	para "Есть призовой"
+	line "#МОН с собой?"
 	done
 
 _GameCornerPrizeRoomLetsSeeText::
-	text "Woohoo!"
-	line "Which one?"
+	text "Ух ты!"
+	line "Какой именно?"
 	prompt
 
 _JynxPrizeKingText::
 	text "@"
 	text_ram_namebuffer
-	text " is a"
-	line "powerful and fast"
-	cont "#MON that"
-	cont "is great with"
-	cont "SPECIAL attacks!"
+	text " это"
+	line "сильный и быстрый"
+	cont "#МОН, хорош в"
+	cont "ОСОБЫХ атаках!"
 	done
 
 _ElectabuzzPrizeKingText::
 	text "@"
 	text_ram_namebuffer
-	text " can"
-	line "dish out both"
-	cont "strong PHYSICAL"
-	cont "or SPECIAL moves!"
-	para "It can heal up"
-	line "with DRAIN PUNCH!"
+	text " может"
+	line "раздавать как"
+	cont "мощные АТАКИ, так"
+	cont "ОСОБЫЕ приемы!"
+	para "А еще он лечится"
+	line "приемом"
+	cont "УДАР ОТТОК!"
 	done
 
 _TangelaPrizeKingText::
 	text "@"
 	text_ram_namebuffer
-	text " has"
-	line "crazy DEFENSE!"
-	para "It learns SPORE"
-	line "and DREAM EATER!"
-	para "On top of that,"
-	line "DEFENSE CURL!"
-	para "What else could"
-	line "you want?!"
+	text " имеет"
+	line "бешеную ЗАЩИТУ!"
+	para "Он учит СПОРЫ"
+	line "и КРАЖА СНА"
+	para "А сверх того"
+	line "ЗАЩИТУ!"
+	para "Чего еще"
+	line "можно желать?!"
 	done
 
 _DratiniPrizeKingText::
 	text "@"
 	text_ram_namebuffer
-	text " is a rare"
-	line "DRAGON #MON."
-	para "It may seem weak,"
-	para "But if you evolve"
-	line "it, it'll become"
-	cont "unstoppable!"
+	text " редкий"
+	line "ДРАКОН-#МОН."
+	para "Он кажется"
+	line "слабым,"
+	para "Но если развить"
+	line "его, то он станет"
+	cont "неудержим!"
 	done
 
 _DittoPrizeKingText::
 	text "@"
 	text_ram_namebuffer
-	text " can do only"
-	line "one thing:"
-	para "Transform into a"
-	line "copy of your foe!"
+	text " умеет"
+	line "лишь одно:"
+	para "Превращаться в"
+	line "точную копию"
+	cont "твоего врага!"
 	done
 
 _PorygonPrizeKingText::
 	text "@"
 	text_ram_namebuffer
-	text " huh."
-	para "So you managed to"
-	line "get one as well."
-	para "That makes only"
-	line "two people ever!"
+	text ", хм."
+	para "Значит, ты"
+	line "тоже добыл"
+	cont "одного."
+	para "Таких людей"
+	line "всего двое в"
+	cont "мире!"
 	para "@"
 	text_ram_namebuffer
-	text " gets some"
-	line "crazy good moves!"
-	para "TRI ATTACK"
-	line "and CONVERSION"
-	cont "are insane!"
+	text " учит"
+	line "безумно крутые"
+	cont "приемы!"
+	para "ТРИО-АТАКА"
+	line "и КОНВЕРСИЯ"
+	cont "это нечто!"
 	done
 
 _PrizeKingGotAnotherText::
-	text "Got another?"
+	text "Есть другой?"
 	done

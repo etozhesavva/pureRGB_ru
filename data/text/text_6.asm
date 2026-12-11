@@ -1,102 +1,102 @@
 _ItemUseBallText00::
-	text "It dodged the"
-	line "thrown BALL!"
+	text "Он увернулся от"
+	line "брошенного БОЛЛа!"
 
-	para "This #MON"
-	line "can't be caught!"
+	para "Этого #МОНа не"
+	line "поймать!"
 	prompt
 
 _ItemUseBallText01::
-	text "You missed the"
-	line "#MON!"
+	text "Ты не попал по"
+	line "#МОНу!"
 	prompt
 
 _ItemUseBallText02::
-	text "Darn! The #MON"
-	line "broke free!"
+	text "Вот-же! #МОН"
+	line "вырвался!"
 	prompt
 
 _ItemUseBallText03::
-	text "Aww! It appeared"
-	line "to be caught!"
+	text "Оу! А ведь почти"
+	line "поймался!"
 	prompt
 
 _ItemUseBallText04::
-	text "Shoot! It was so"
-	line "close too!"
+	text "Уф! Было ведь"
+	line "так близко!"
 	prompt
 
 _ItemUseBallText05::
-	text "All right!"
+	text "Отлично!"
 	line "@"
 	text_ram wEnemyMonNick
-	text " was"
-	cont "caught!@"
+	text " был"
+	cont "пойман!@"
 	text_end
 
 _ItemUseBallText07::
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "BILL's <PC>!"
+	text " был"
+	line "отправлен в"
+	cont "<PC> БИЛЛа!"
 	prompt
 
 _ItemUseBallText08::
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "someone's <PC>!"
+	text " был"
+	line "отправлен в"
+	cont "Чей-то <PC>!"
 	prompt
 
 _NoBoxSlotsLeftText::
-	text "BOX @"
+	text "БОКС @"
 	text_ram wBoxNumString
-	text" is now"
-	line "full."
-	para "Time to change"
-	line "boxes!@"
+	text" сейчас"
+	line "полон."
+	para "Пора сменить"
+	line "БОКСы!@"
 	text_end
 
 _BoxSlotsLeftText::
 	text_ram w2CharStringBuffer
-	text " slots left in"
-	line "BOX @"
+	text " мест осталось в"
+	line "БОКСе @"
 	text_ram wBoxNumString
 	text ".@"
 	text_end
 
 _ItemUseBallText06::
-	text "New #DEX data"
-	line "will be added for"
+	text "#ДЕКС обновил"
+	line "данные о"
 	cont "@"
 	text_ram wEnemyMonNick
 	text "!@"
 	text_end
 
 _SurfingGotOnText::
-	text "<PLAYER> got on"
+	text "<PLAYER> сел на"
 	line "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _AlreadySurfingText::
-	text "You're already"
-	line "surfing."
+	text "Вы уже"
+	line "ите."
 	prompt
 
 _LavaSurfingText::
-	text "Surfing on lava?!"
-	line "Not happening."
+	text "СЁРФить по лаве?!"
+	line "Ну уж нет."
 	prompt
 
 _ApexChipPutOnPokeballText::
-	text "You installed the"
-	line "APEX CHIP on"
+	text "Вы вставили"
+	line "АПЕКС ЧИП на"
 	para "@"
 	text_ram_namebuffer
-	text "'s"
-	line "Poké Ball.@"
+	text " #"
+	line "БОЛЛ@"
 	text_asm
 	ld a, SFX_SWITCH
 	rst _PlaySound
@@ -112,229 +112,225 @@ _ApexChipPutOnPokeballText::
 
 _ApexChipDVsMaxedText::
 	text_ram_namebuffer
-	text "'s"
-	line "potential is"
-	cont "maximized!"
-	para "DVs are at max!"
+	text " на"
+	line "максимуме"
+	cont "потенциала!"
+	para "ДВ на МАКС!"
 	prompt
 
 _ApexChipAlreadyUsedText::
-	text "There's already"
-	line "an APEX CHIP"
-	para "installed on"
+	text "АПЕКС ЧИП"
+	line "уже стоит"
+	para "на"
 	line "@"
 	text_ram_namebuffer
-	text "'s"
-	cont "Poké Ball."
+	text " # БОЛЛе"
 	prompt
 
 _BoosterChipInstalledText::
-	text "You plugged the"
-	line "BOOSTER CHIP into"
-	cont "your POKéBALL"
-	cont "belt."
+	text "Вы ставите БУСТЕР"
+	line "ЧИП на свой пояс"
+	cont "с #БОЛЛами."
 
-	para "All #MON will"
-	line "gain boosted EXP!@"
+	para "#МОНы будут полу-"
+	line "чать экстра ОПЫТ!@"
 	text_end
 
 _VitaminStatRoseText::
 	text_ram_namebuffer
-	text "'s"
+	text ""
 	line "@"
 	text_ram_stringbuffer
-	text " rose."
+	text " вырос."
 	prompt
 
 _VitaminNoEffectText::
-	text "Vitamins can't"
-	line "raise this stat"
-	cont "further."
+	text "Витамины больше"
+	line "не увеличат этот"
+	cont "СТАТ."
 	prompt
 
 _ItemUseNoEffectText::
 _RareCandyNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "Это не окажет"
+	line "никакого эффекта."
 	prompt
 
 _ThrewBaitText::
-	text "<PLAYER> threw"
-	line "some BAIT."
+	text "<PLAYER> кинул"
+	line "НАЖИВКУ."
 	done
 
 _ThrewRockText::
-	text "<PLAYER> threw a"
-	line "ROCK."
+	text "<PLAYER> кинул"
+	line "КАМЕНЬ."
 	done
 
 _PlayedFluteNoEffectText::
-	text "Played the #"
-	line "FLUTE."
+	text "Сыграл на #"
+	line "ФЛЕЙТЕ."
 
-	para "Now, that's a"
-	line "catchy tune!"
+	para "А мелодия то"
+	line "цепляющая!"
 	prompt
 
 _FluteWokeUpText::
-	text "All sleeping"
-	line "#MON woke up."
+	text "Все спяшие #-"
+	line "МОНы проснулись."
 	prompt
-
+	
 _PlayedFluteHadEffectText::
-	text "<PLAYER> played the"
-	line "# FLUTE.@"
+	text "<PLAYER> сыграл на"
+	line "# ФЛЕЙТЕ.@"
 	text_end
 
 _CoinCaseNumCoinsText::
-	text "Coins"
+	text "Монеты"
 	line "@"
 	text_bcd wPlayerCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
 	text " "
 	prompt
 
 _ItemfinderFoundItemText::
-	text "Yes! ITEMFINDER"
-	line "indicates there's"
-	cont "an item nearby."
+	text "Да! ВЕЩЕИСКАТЕЛЬ"
+	line "указывает, что"
+	cont "рядом есть вещь."
 	prompt
 
 _ItemfinderFoundNothingText::
-	text "Nope! ITEMFINDER"
-	line "isn't responding."
+	text "Неа! ВЕЩЕИСКАТЕЛЬ"
+	line "не отвечает."
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "Raise PP of which"
-	line "technique?"
+	text "ОД какой техники"
+	line "повысить?"
 	done
 
 _RestorePPWhichTechniqueText::
-	text "Restore PP of"
-	line "which technique?"
+	text "ОД какой техники"
+	line "восстановить?"
 	done
 
 _PPMaxedOutText::
 	text_ram_stringbuffer
-	text "'s PP"
-	line "has already been"
-	cont "maxed out."
+	text " ОД"
+	line "уже на"
+	cont "максимуме."
 	prompt
 
 _PPIncreasedText::
 	text_ram_stringbuffer
-	text "'s max"
-	line "PP increased."
+	text " ОД"
+	line "повышены."
 	prompt
 
 _PPRestoredText::
-	text "PP was restored."
+	text "ОД восстановлены."
 	prompt
 
 _BootedUpTMText::
-	text "Booted up a <TM>!"
+	text "Загружена <TM>!"
 	prompt
 
 _BootedUpHMText::
-	text "Booted up an HM!"
+	text "Загружена HM!"
 	prompt
 
 _TeachMachineMoveText::
-	text "It contained"
+	text "Он содержит"
 	line "@"
 	text_ram_stringbuffer
 	text "!"
 
-	para "Teach @"
+	para "Обучить @"
 	text_ram_stringbuffer
 	text_start
-	line "to a #MON?"
+	line "#МОНа?"
 	done
 
 _MonCannotLearnMachineMoveText::
 	text_ram_namebuffer
-	text " is not"
-	line "compatible with"
+	text " не"
+	line "совместим с"
 	cont "@"
 	text_ram_stringbuffer
 	text "."
 
-	para "It can't learn"
+	para "Не может выучить"
 	line "@"
 	text_ram_stringbuffer
 	text "."
 	prompt
 
 _ItemUseNotTimeText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
+	text "ОУК: <PLAYER>!"
+	line "Сейчас не время"
+	cont "для этого!"
 	prompt
 
 _ItemUseValuableText::
-	text "Looks valuable!"
-	para "Selling it would"
-	line "be a good idea."
+	text "Выглядит ценно!"
+	para "Продать это будет"
+	line "хорошей идеей."
 	prompt
 
 _TopSecretKeyText::
-	text "This key looks"
-	line "similar to the"
-	cont "SECRET KEY."
-	para "It's a lot more"
-	line "worn though."
-	para "Is it from the"
-	line "same facility?"
+	text "Выглядит точно"
+	line "как ТАЙНЫЙ КЛЮЧ."
+	cont "Но более потрё-"
+	para "панный. Он от"
+	line "того же здания?"
 	prompt
 
 _ItemUseFossilText::
-	text "This fossil is"
-	line "fun to admire!"
-	para "Maybe putting it"
-	line "in the <PC> until"
-	cont "finding a use"
-	cont "for it is best."
+	text "Окаменелости ве-"
+	line "село изучать!"
+	para "Может лучше"
+	line "положить её в <PC>"
+	cont "пока не найду ей"
+	cont "применение?"
 	prompt
 
 _ItemUseInBattleText::
-	text "This can only"
-	line "be used during"
-	cont "a #MON battle."
+	text "Можно исполь-"
+	line "зовать только в"
+	cont "битве #МОНов."
 	prompt
 
 _ItemUseNotYoursToUseText::
-	text "This isn't yours"
-	line "to use!"
+	text "Это не твоё, чтобы"
+	line "использовать!"
 	prompt
 
 _ThrowBallAtTrainerMonText1::
-	text "The trainer"
-	line "blocked the BALL!"
+	text "Тренер заблокиро-"
+	line "вал БОЛЛ!"
 	prompt
 
 _ThrowBallAtTrainerMonText2::
-	text "Don't be a thief!"
+	text "Не будь вором!"
 	prompt
 
 _NoCyclingAllowedHereText::
-	text "No cycling"
-	next "allowed here."
+	text "Здесь нельзя"
+	next "кататься."
 	prompt
 
 _NoSurfingHereText::
-	text "No SURFing on"
+	text "СЁРФинг на"
 	line "@"
 	text_ram_namebuffer
-	text " here!"
+	text " запрещён!"
 	prompt
 
 _BoxFullCannotThrowBallText::
-	text "The #MON BOX"
-	line "is full! Can't"
-	cont "use that item!"
+	text "БОКС с #МОНами"
+	line "полон! Нельзя"
+	cont "это использовать!"
 	prompt
 
 _ItemUseCameraInBattleText::
-	text "No time to frame a"
-	line "photo in battle!"
+	text "Битва, не время"
+	line "для фото!"
 	prompt

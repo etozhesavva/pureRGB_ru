@@ -1,36 +1,36 @@
 _CeruleanTrashedHouseFishingGuruTheyStoleATMText::
-	text "Those miserable"
-	line "<ROCKET>s!"
+	text "Эта проклятая"
+	line "<ROCKET>!"
 
-	para "Look what they"
-	line "did here!"
+	para "Посмотри, что"
+	line "они натворили!"
 
-	para "They stole a <TM>"
-	line "for teaching"
-	cont "#MON how to"
-	cont "DIG holes!"
+	para "Они украли <TM>,"
+	line "который учит"
+	cont "#МОНов делать"
+	cont "ПОДКОП!"
 
-	para "That cost me a"
-	line "bundle, it did!"
+	para "Он стоил мне"
+	line "целое состояние!"
 	done
 
 _CeruleanTrashedHouseFishingGuruWhatsLostIsLostText::
-	text "I figure what's"
-	line "lost is lost!"
+	text "Что ушло, то"
+	line "прошло!"
 
-	para "I decided to teach"
-	line "DIGLETT how to"
-	cont "DIG without a <TM>!"
+	para "Я решил обучить"
+	line "ДИГЛЕТТА делать"
+	cont "ПОДКОП без <TM>!"
 	done
 
 _CeruleanTrashedHouseGirlText::
-	text "<TEAM><ROCKET> must"
-	line "be trying to DIG"
-	cont "their way into no"
-	cont "good!"
+	text "Похоже,"
+	line "<TEAM><ROCKET>"
+	cont "роет себе путь"
+	cont "к злодеяниям!"
 	done
 
 _CeruleanTrashedHouseWallHoleText::
-	text "<TEAM><ROCKET> left"
-	line "a way out!"
+	text "<TEAM><ROCKET>"
+	line "оставила выход!"
 	done

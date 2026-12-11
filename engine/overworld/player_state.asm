@@ -275,13 +275,13 @@ SafariSteps:
 	db "/700@" 
 
 SafariBallText:
-	db "BALL×× @"
+	db "БОЛЛ×× @"
 
 RangersLeftText:
-	db "RANGERs@"
+	db "РЕЙНДЖЕРЫ@"
 
 RangersLeftText2:
-	db "Left: @"
+	db "Ост.: @"
 
 GetTileAndCoordsInFrontOfPlayer:
 	call GetPredefRegisters

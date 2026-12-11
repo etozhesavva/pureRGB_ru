@@ -108,7 +108,7 @@ MrFujisHouseNidorinoText:
 	text_end
 
 RescuerName::
-	db "RESCUERs@"
+	db "СПАСАТЕЛИ@"
 
 MrFujisHouseMrFujiText:
 	text_asm

@@ -1,46 +1,46 @@
 _Route1Youngster1MartSampleText::
-	text "Hi! I work at a"
-	line "#MON MART."
+	text "Привет! Я работаю"
+	line "в #МАРТе."
 
-	para "It's a convenient"
-	line "shop, so please"
-	cont "visit us in"
-	cont "VIRIDIAN CITY."
+	para "Это минимаркет"
+	line "для тренеров."
+	cont "Заходите к нам в"
+	cont "ВИРИДИАН СИТИ."
 
-	para "I know, I'll give"
-	line "you a sample!"
-	cont "Here you go!"
+	para "О, и я дам тебе"
+	line "подарок!"
+	cont "Держи!"
 	prompt
 
 _SilphCo2FSilphWorkerFReceivedTM50Text::
 _Route1Youngster1GotPotionText::
-	text "<PLAYER> got"
+	text "<PLAYER> получил"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
 
 _Route1Youngster1AlsoGotPokeballsText::
-	text "We also carry"
-	line "# BALLs for"
-	cont "catching #MON!"
+	text "У нас еще есть"
+	line "# БОЛЛы для"
+	cont "ловли #МОНов!"
 	done
 
 _Route1Youngster2Text::
-	text "See those ledges"
-	line "along the road?"
+	text "Видишь склоны"
+	line "вдоль дороги?"
 
-	para "It's a bit scary,"
-	line "but you can jump"
-	cont "from them."
+	para "Будет немного,"
+	line "старшно но с них"
+	cont "можно спрыгнуть."
 
-	para "You can get back"
-	line "to PALLET TOWN"
-	cont "quicker that way."
+	para "Так ты вернёшься"
+	line "в ПАЛИТРУ"
+	cont "быстрее!"
 	done
 
 _Route1SignText::
-	text "ROUTE 1"
-	line "PALLET TOWN -"
-	cont "VIRIDIAN CITY"
+	text "ПУТЬ 1"
+	line "ПАЛИТРА ТАУН -"
+	cont "ВИРИДИАН СИТИ"
 	done

@@ -83,7 +83,7 @@ ChooseCustomBallMenu::
 LockedText:
 	db "- - - -@"
 BallText:
-	db " BALL@"
+	db " БОЛЛ@"
 
 CustomBallHandleInputInit::
 	ld a, NUM_CUSTOM_BALLS - 1
@@ -106,17 +106,17 @@ CustomBallHandleInputInitMaxItems:
 	ret
 
 BallCustomizationMenuText:
-	db "Tile@"
-	db "Color@"
-	db "Throw@"
-	db "Sound@"
-	db "Poof@"
-	db "Special@"
-	db "Rename@"
+	db "Текстура@"
+	db "Цвет@"
+	db "Бросок@"
+	db "Звук@"
+	db "Эффект@"
+	db "Особое@"
+	db "Имя@"
 
 BallCustomizationPressText:
-	db "Press SELECT@"
-	db "to visualize!@"
+	db "Нажми СЕЛЕКТ@"
+	db "чтобы увидеть!@"
 
 
 GetBallNameSRAM:
@@ -523,22 +523,22 @@ PlaceChildMenuStrings:
 	ret
 
 BallTileCustomizationMenuText::
-	db "Sphere@"
-	db "Sparkle@"
-	db "Rock@"
-	db "Droplet@"
-	db "Leaf@"
-	db "Fire@"
-	db "Crystal@"
-	db "Shine@"
-	db "Sword@"
-	db "Skull@"
-	db "Bolt@"
-	db "Tri@"
-	db "Heart@"
-	db "Eye@"
-	db "Ghost@"
-	db "Cone@"
+	db "Сфера@"
+	db "Искра@"
+	db "Камень@"
+	db "Капля@"
+	db "Лист@"
+	db "Огонь@"
+	db "Кристалл@"
+	db "Блеск@"
+	db "Меч@"
+	db "Череп@"
+	db "Молния@"
+	db "Трио@"
+	db "Сердце@"
+	db "Глаз@"
+	db "Призрак@"
+	db "Конус@"
 
 BallTileCustomizationMenu:
 	ld a, [wCurrentMenuItem]
@@ -667,23 +667,23 @@ CustomBallLoadBottomNybble:
 
 
 BallColorCustomizationMenuText::
-	db "Red@"
-	db "Yellow@"
-	db "Pale@"
-	db "Green@"
-	db "Cyan@"
-	db "Blue@"
-	db "Indigo@"
-	db "Purple@"
-	db "Pink@"
+	db "Красный@"
+	db "Жёлтый@"
+	db "Бледный@"
+	db "Зелёный@"
+	db "Циан@"
+	db "Синий@"
+	db "Индиго@"
+	db "Пурпур@"
+	db "Розовый@"
 GrayText:
-	db "Gray@"
-	db "Black@"
-	db "White@"
-	db "Pepper@"
-	db "Lime@"
-	db "Crimson@"
-	db "Prismatic@"
+	db "Серый@"
+	db "Чёрный@"
+	db "Белый@"
+	db "Перец@"
+	db "Лайм@"
+	db "Малиновый@"
+	db "Радужный@"
 
 InitChildMenu:
 	ld [wCurrentMenuItem], a ; put cursor at currently selected option
@@ -751,22 +751,22 @@ ChangeCustomBallColor:
 	jp LoadBallAnimPaletteWithInvertCheck
 
 BallThrowAnimCustomizationMenuText::
-	db "None@"
-	db "Appear@"
-	db "Flash@"
-	db "Shake@"
-	db "Vibrate@"
-	db "Throw@"
-	db "Drop@"
-	db "Bounce@"
-	db "Roll@"
-	db "ZigZag@"
-	db "Fakeout@"
-	db "Emotion@"
-	db "The Merge@"
-	db "Slice@"
-	db "Angelic@"
-	db "Random@"
+	db "Нет@"
+	db "Появление@"
+	db "Вспышка@"
+	db "Тряска@"
+	db "Вибрация@"
+	db "Бросок@"
+	db "Падение@"
+	db "Прыжок@"
+	db "Качение@"
+	db "Зигзаг@"
+	db "Обманка@"
+	db "Эмоция@"
+	db "Слияние@"
+	db "Разрез@"
+	db "Ангельский@"
+	db "Случайно@"
 
 BallThrowAnimCustomizationMenu:
 	ld a, [wCurrentMenuItem]
@@ -812,23 +812,23 @@ BallThrowAnimCustomizationMenu:
 	jp IsCustomBallMenuItemUnlocked
 
 BallPoofAnimCustomizationMenuText::
-	db "OG Poof@"
-	db "Spread@"
-	db "Circle@"
-	db "Spin Out@"
-	db "Spiral@"
-	db "Gravity@"
-	db "Weave@"
-	db "Scan@"
-	db "Windmill@"
-	db "Strike@"
-	db "Speckle@"
-	db "Confetti@"
-	db "Helix@"
-	db "Tornado@"
+	db "Классика@"
+	db "Разброс@"
+	db "Круг@"
+	db "Раскрутка@"
+	db "Спираль@"
+	db "Гравитация@"
+	db "Узор@"
+	db "Сканер@"
+	db "Мельница@"
+	db "Удар@"
+	db "Крапинка@"
+	db "Конфетти@"
+	db "Хеликс@"
+	db "Торнадо@"
 ExplodeText:
-	db "Explode@"
-	db "Random@"
+	db "Взрыв@"
+	db "Случайно@"
 
 BallPoofAnimCustomizationMenu:
 	ld a, [wCurrentMenuItem]
@@ -877,22 +877,22 @@ BallPoofAnimCustomizationMenu:
 
 
 BallSFXCustomizationMenuText::
-	db "OG Poof@"
-	db "Wind@"
-	db "Shwing@"
-	db "Whoosh@"
-	db "Smash@"
-	db "Cute@"
-	db "Squirt@"
-	db "Power Up@"
-	db "Psy@"
-	db "Evil@"
-	db "Icy@"
-	db "Machine@"
-	db "Flood@"
-	db "Explode@"
-	db "Thunder@"
-	db "Sparkle@"
+	db "Классика@"
+	db "Ветер@"
+	db "Дзынь@"
+	db "Вжик@"
+	db "Удар@"
+	db "Мило@"
+	db "Брызги@"
+	db "Усиление@"
+	db "Пси@"
+	db "Зло@"
+	db "Лёд@"
+	db "Машина@"
+	db "Поток@"
+	db "Взрыв@"
+	db "Гром@"
+	db "Блеск@"
 
 BallSFXCustomizationMenu:
 	ld a, [wCurrentMenuItem]
@@ -951,9 +951,9 @@ BallSFXCustomizationMenu:
 	jp IsCustomBallMenuItemUnlocked
 
 BallSpecialCustomizationMenuText::
-	db "Invert Color@"
-	db "Dark Screen@"
-	db "Light Screen@"
+	db "Инверсия цвета@"
+	db "Тёмный экран@"
+	db "Светлый экран@"
 
 BallSpecialCustomizationMenu:
 	ld a, [wCurrentMenuItem]
@@ -1126,14 +1126,14 @@ LoadBallAnimPaletteWithInvertCheck:
 	jp LoadBallAnimPalette
 
 VisualizationTitle:
-	db "BALL  VISUALIZER@"
+	db "ВИЗУАЛИЗАЦИЯ@"
 
 VisualizationMenu:
-	db "A - Replay@"
-	db "B - Back@"
+	db "А - Повтор@"
+	db "В - Назад@"
 
 CustomBallText:
-	db "CUSTOM #BALL@"
+	db "СВОЙ  #БОЛЛ@"
 
 CustomPokeballRename::
 	hlcoord 4, 1
@@ -1368,9 +1368,9 @@ CeruleanBallDesignerPhotoHintMenu::
 	text_end
 
 CeruleanBallDesignerPhotoText:
-	db "Photo @"
+	db "Фото @"
 CeruleanBallDesignerHintText:
-	db "HINTS@"
+	db "СОВЕТЫ@"
 
 ; Each ref is expected to be 5 bytes long with a single text far and then text end and in the correct order
 ; Do not separate the below entries or change order

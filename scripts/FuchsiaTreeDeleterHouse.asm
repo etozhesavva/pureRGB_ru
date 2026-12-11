@@ -99,7 +99,7 @@ TreeDeleterText:
 	predef_jump LearnsetTrainerScriptMain
 
 TreeDeleterName:
-	db "TREE DELETER@"
+	db "ЛЕСОРУБ@"
 
 FuchsiaTreeDeleterDoneText:
 	text_far _FuchsiaTreeDeleterDoneText

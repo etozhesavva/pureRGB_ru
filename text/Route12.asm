@@ -1,45 +1,47 @@
 _Route12SnorlaxText::
-	text "A sleeping #MON"
-	line "blocks the way!"
+	text "Спящий #МОН"
+	line "преграждает"
+	cont "путь!"
 	done
 
 _Route12SnorlaxWokeUpText::
-	text "SNORLAX woke up!"
+	text "СНОРЛАКС встал"
 
-	para "It attacked in a"
-	line "grumpy rage!"
+	para "И напал в"
+	line "свирепой ярости!"
 	done
 
 _Route12SnorlaxCalmedDownText::
-	text "SNORLAX calmed"
-	line "down! With a big"
-	cont "yawn, it returned"
-	cont "to the mountains!"
+	text "СНОРЛАКС утих!"
+	line "Сладко зевнув,"
+	cont "он вернулся"
+	cont "обратно в горы!"
 	done
 
 _Route12Fisher1BattleText::
-	text "Yeah! I got a"
-	line "bite, here!"
+	text "Да! У меня"
+	line "клюёт!"
 	done
 
 _Route12Fisher1EndBattleText::
-	text "Tch!"
-	line "Just a small fry!"
+	text "Тьфу!"
+	line "Одна мелкотня!"
 	prompt
 
 _Route12Fisher1AfterBattleText::
-	text "Hang on! My line's"
-	line "snagged!"
+	text "Погоди! Леска"
+	line "зацепилась!"
 	done
 
 _LearnsetGoldeen::
-	text "I usually have"
+	text "Обычно мой"
 	line "@"
 	text_ram_namebuffer
-	text " use"
-	cont "SUPERSONIC to"
-	cont "unsnag it."
-	para "Gotta love"
+	text " с"
+	cont "УЛЬТРАЗВУКОМ"
+	cont "помогает отцепить"
+	cont "крючок."
+	para "Обожаю"
 	line "@"
 	text_ram_namebuffer
 	text "!"
@@ -47,233 +49,244 @@ _LearnsetGoldeen::
 	text_end
 
 _Route12Fisher2BattleText::
-	text "Be patient!"
-	line "Fishing is a"
-	cont "waiting game!"
+	text "Потерпи!"
+	line "Рыбалка - это"
+	cont "игра на ожидание!"
 	done
 
 _Route12Fisher2EndBattleText::
-	text "That"
-	line "one got away!"
+	text "Эх!"
+	line "Сорвалась!"
 	prompt
 
 _Route12Fisher2AfterBattleText::
-	text "With a better ROD,"
-	line "I could catch"
-	cont "better #MON!"
+	text "С удочкой"
+	line "получше, улов"
+	cont "был бы круче!"
 	done
 
 _LearnsetTentacool::
-	text "Not just a bunch"
-	line "of @"
+	text "И это вовсе не"
+	line "просто @"
 	text_ram_namebuffer
 	text "!"
 	para "<...>"
-	para "Well actually,"
-	line "I think TENTACOOL"
-	cont "is kind of rad."
-	para "Do you agree?"
+	para "Хотя вообще-то"
+	line "я считаю, что"
+	cont "ТЕНТАКУЛ крут."
+	para "Ты согласен?"
 	para "@"
 	text_end
 
 _Route12CooltrainerMBattleText::
-	text "Have you found a"
-	line "MOON STONE?"
+	text "Ты уже находил"
+	line "ЛУННЫЙ КАМЕНЬ?"
 	done
 
 _Route12CooltrainerMEndBattleText::
-	text "Oww!"
+	text "Ой!"
 	prompt
 
 _Route12CooltrainerMAfterBattleText::
-	text "I could have made"
-	line "my #MON evolve"
-	cont "with MOON STONE!"
+	text "Я бы мог помочь"
+	line "своему #МОНу"
+	cont "развиться с"
+	cont "ЛУННЫМ КАМНЕМ!"
 	done
 
 _Route12SuperNerdBattleText::
-	text "Electricity is my"
-	line "specialty!"
+	text "Электричество -"
+	line "моя специальность"
 	done
 
 _Route12SuperNerdEndBattleText::
-	text "Unplugged!"
+	text "Отключен!"
 	prompt
 
 _Route12SuperNerdAfterBattleText::
-	text "Water conducts"
-	line "electricity, so"
-	cont "you should zap"
-	cont "sea #MON!"
+	text "Вода проводит"
+	line "ток, так что"
+	cont "бей молнией по"
+	cont "морским"
+	cont "#МОНам!"
 	done
 
 _Route12Fisher3BattleText::
-	text "The FISHING FOOL"
-	line "vs. #MON KID!"
+	text "Безумный РЫБАК"
+	line "против"
+	cont "ЮНЦА #МОН!"
 	done
 
 _Route12Fisher3EndBattleText::
-	text "Too"
-	line "much!"
+	text "Перебор!"
 	prompt
 
 _Route12Fisher3AfterBattleText::
-	text "You beat me at"
-	line "#MON, but I'm"
-	cont "good at fishing!"
+	text "Ты одолел меня"
+	line "в #МОН, но я"
+	cont "хорош в рыбалке!"
 	done
 
 _SeadraLearnset::
-	text "It's not every day"
-	line "you meet someone"
-	cont "who can catch a"
+	text "Не каждый день"
+	line "встретишь того,"
+	cont "кто поймал"
 	cont "@"
 	text_ram_namebuffer
 	text "!"
-	para "They live pretty"
-	line "deep underwater!"
-	para "So elusive!"
-	para "So!" 
-	line "#MON KID,"
+	para "Они ведь живут"
+	line "очень глубоко"
+	cont "под водой!"
+	para "Итак!" 
+	line "ЮНЕЦ #МОН,"
 	para "@"
 	text_end
 
 _Route12Fisher4BattleText::
-	text "I'd rather be"
-	line "working!"
+	text "Лучше бы мне"
+	line "поработать!"
 	done
 
 _Route12Fisher4EndBattleText::
-	text "It's"
-	line "not easy<...>"
+	text "Это"
+	line "непросто<...>"
 	prompt
 
 _Route12Fisher4AfterBattleText::
-	text "It's all right."
-	line "Losing doesn't"
-	cont "bug me any more."
+	text "Всё нормально."
+	line "Проигрыши меня"
+	cont "больше не"
+	cont "тревожат."
 	done
 
 _Route12Fisher5BattleText::
-	text "You never know"
-	line "what you could"
-	cont "catch!"
+	text "Никогда не"
+	line "знаешь, что"
+	cont "поймаешь!"
 	done
 
 _Route12Fisher5EndBattleText::
-	text "Lost"
-	line "it!"
+	text "Упустил!"
 	prompt
 
 _Route12Fisher5AfterBattleText::
-	text "I catch MAGIKARP"
-	line "all the time, but"
-	cont "they're so weak!"
+	text "Я постоянно"
+	line "ловлю МАДЖИКАРПОВ"
+	cont "но они такие"
+	cont "слабые!"
 	done
 
 _Route12BattleText8::
-	text "The FISHERs here"
-	line "told me legends"
-	cont "of sea monsters!"
+	text "Здешние РЫБАКИ"
+	line "рассказали мне"
+	cont "легенды о"
+	cont "морских чудищах!"
 	done
 
 _Route12EndBattleText8::
-	text "Keep"
-	line "your eyes on the"
-	cont "water!"
+	text "Следи"
+	line "за водой!"
 	prompt
 
 _Route12AfterBattleText8::
-	text "Taming a sea"
-	line "monster would be"
-	cont "amazing to see!"
-	para "Can FISHERs do"
-	line "such a thing?"
+	text "Приручить"
+	line "морское чудище"
+	cont "было бы"
+	cont "потрясающе!"
+	para "Разве РЫБАКИ"
+	line "способны на"
+	cont "такое?"
 	done
 
 _ShellderLearnset::
-	text "I heard SHELLDER"
-	line "evolves into a"
-	cont "#MON with"
-	cont "monstrously good"
-	cont "stats!"
-	para "That's why I"
-	line "got one!"
+	text "Я слышал, что"
+	line "ШЕЛЛДЕР растет"
+	cont "в #МОНа с"
+	cont "чудовищно"
+	cont "крутыми статами!"
+	para "Вот и"
+	line "взял себе!"
 	para "@"
 	text_end
 
-
 _Route12BattleText9::
-	text "Some #MON"
-	line "can breathe"
-	cont "underwater!"
+	text "Кое-какие"
+	line "#МОНы могут"
+	cont "дышать под водой!"
 	done
 
 _Route12EndBattleText9::
-	text "Don't"
-	line "fall in!"
+	text "Смотри,"
+	line "не упади!"
 	prompt
 
 _Route12AfterBattleText9::
-	text "Breathing"
-	line "underwater<...>"
-	para "I'd love to be"
-	line "able to do that!"
-	para "I'll stick to"
-	line "scuba diving for"
-	cont "now though!"
+	text "Дышать под"
+	line "водой<...>"
+	para "Я бы хотел"
+	line "так уметь!"
+	para "Но пока"
+	line "придется"
+	cont "заниматься"
+	cont "дайвингом!"
 	done
 
 _Route12SignText::
-	text "ROUTE 12"
-	line "North to LAVENDER"
+	text "ПУТЬ 12"
+	line "Север к ЛАВАНДЕ"
 	done
 
 _Route12SportFishingSignText::
-	text "SPORT FISHING AREA"
+	text "ЗОНА СПОРТИВНОЙ"
+	line "РЫБАЛКИ"
 	done
 
 _SnorlaxWentBackToSleepText::
-	text "Looking bored,"
-	line "SNORLAX went back"
-	cont "to sleep."
+	text "Со скучающим"
+	line "видом СНОРЛАКС"
+	cont "снова заснул."
 	done
 
 _Route12MetronomeGamblerText::
-	text "I'll show you the"
-	line "power of my luck!"
+	text "Я покажу тебе"
+	line "всю силу моей"
+	cont "удачи!"
 	done
 
 _Route12MetronomeGamblerEndBattleText::
-	text "My luck"
-	line "lost to skill!"
-	para "Hey pal!"
-	para "How about I teach"
-	line "METRONOME to your"
-	cont "#MON?"
-	para "It's fun!"
+	text "Моя удача"
+	line "уступила"
+	cont "мастерству!"
+	para "Приятель!"
+	para "Может, обучить"
+	line "МЕТРОНОМУ твоего"
+	cont "#МОНа?"
+	para "Это весело!"
 	prompt
 
 _Route12MetronomeGamblerMetronomeTeachText::
-	text "A roll of the dice"
-	line "is all it takes"
-	cont "to change a life!"
-	para "So how about it?"
-	para "Shall I teach a"
-	line "#MON METRONOME?"
+	text "Один бросок"
+	line "кубика может"
+	cont "изменить жизнь!"
+	para "Что скажешь?"
+	para "Мне обучить"
+	line "#МОНа"
+	cont "МЕТРОНОМУ?"
 	done
 
 _Route12MetronomeGamblerMetronomeTeach2Text::
-	text "Go and spread the"
-	line "METRONOME chaos!"
-	para "And come back if"
-	line "you want me to"
-	cont "teach it again!"
+	text "Иди и сеи хаос"
+	line "МЕТРОНОМА!"
+	para "И возвращайся,"
+	line "если захочешь"
+	cont "обучиться ему"
+	cont "снова!"
 	done
 
 _Route12MetronomeGamblerNoDitto::
-	text "DITTO?!"
-	para "No need!"
-	para "It's already a"
-	line "randomness master!"
+	text "ДИТТО?!"
+	para "Не нужно!"
+	para "Он и так уже"
+	line "мастер"
+	cont "случайностей!"
 	done

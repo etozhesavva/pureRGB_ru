@@ -1,35 +1,36 @@
 _FuchsiaCityYoungster1Text::
-	text "Did you try the"
-	line "SAFARI GAME? Some"
-	cont "#MON can only"
-	cont "be caught there."
+	text "Ты пробовал"
+	line "САФАРИ-ИГРУ?"
+	cont "Кое-каких"
+	cont "#МОНов можно"
+	cont "поймать лишь там"
 	done
 
 _FuchsiaCityYoungster1TextColor::
-	text "Many have unique"
-	line "colors too!"
+	text "У многих также"
+	line "уникальный цвет!"
 	done
 
 _FuchsiaCityGamblerText::
-	text "SAFARI ZONE has a"
-	line "zoo in front of"
-	cont "the entrance."
+	text "В САФАРИ"
+	line "перед входом"
+	cont "есть зоопарк."
 
-	para "Out back is the"
-	line "SAFARI GAME for"
-	cont "catching #MON."
+	para "А позади него -"
+	line "САФАРИ-ИГРА для"
+	cont "ловли #МОНов"
 	done
 
 _FuchsiaCityErikText::
-	text "ERIK: Where's"
-	line "SARA? I said I'd"
-	cont "meet her here."
+	text "ЭРИК: Где САРА?"
+	line "Я обещал"
+	cont "встретить её тут"
 	done
 
 _FuchsiaCityYoungster2Text::
-	text "That item ball in"
-	line "there is really a"
-	cont "#MON."
+	text "Тот шар с вещью"
+	line "внутри - на самом"
+	cont "деле #МОН."
 	done
 
 _FuchsiaCityPokemonText::
@@ -37,86 +38,86 @@ _FuchsiaCityPokemonText::
 	done
 
 _FuchsiaCitySignText::
-	text "FUCHSIA CITY"
-	para "Behold! It's"
-	line "Passion Pink!"
+	text "ГОРОД ФУКСИЯ"
+	para "Взгляни! Это"
+	line "Страстный Розовый"
 	done
 
 _FuchsiaCitySafariGameSignText::
-	text "SAFARI GAME"
-	line "#MON-U-CATCH!"
+	text "САФАРИ-ИГРА"
+	line "ПОЙМАЙ-#МОНа!"
 	done
 
 _FuchsiaCityWardensHomeSignText::
-	text "SAFARI ZONE"
-	line "WARDEN's HOME"
+	text "САФАРИ"
+	line "ДОМ СМОТРИТЕЛЯ"
 	done
 
 _FuchsiaCitySafariZoneSignText::
-	text "#MON PARADISE"
-	line "SAFARI ZONE"
+	text "РАЙ ДЛЯ #МОНа"
+	line "САФАРИ"
 	done
 
 _FuchsiaCityGymSignText::
-	text "FUCHSIA CITY"
-	line "#MON GYM"
-	cont "LEADER: KOGA"
+	text "ГОРОД ФУКСИЯ"
+	line "ЗАЛ #МОНов"
+	cont "ЛИДЕР: КОГА"
 
-	para "The Poisonous"
-	line "Ninja Master"
+	para "Ядовитый"
+	line "мастер-ниндзя"
 	done
 
 _FuchsiaCityChanseySignText::
-	text "Name: CHANSEY"
+	text "Имя: ЧЕНСИ"
 
-	para "Catching one is"
-	line "all up to chance."
+	para "Поймать её -"
+	line "чистая удача."
 	prompt
 
 _FuchsiaCityVoltorbSignText::
-	text "Name: VOLTORB"
+	text "Имя: ВОЛЬТОРБ"
 
-	para "The very image of"
-	line "a # BALL."
+	para "Вылитый"
+	line "#-БОЛЛ."
 	prompt
 
 _FuchsiaCityKangaskhanSignText::
-	text "Name: KANGASKHAN"
+	text "Имя: КАНГАСХАН"
 
-	para "A maternal #MON"
-	line "that raises its"
-	cont "young in a pouch"
-	cont "on its belly."
+	para "Материнский"
+	line "#МОН, растят"
+	cont "детеныша в сумке"
+	cont "на животе."
 	prompt
 
 _FuchsiaCitySlowpokeSignText::
-	text "Name: SLOWPOKE"
+	text "Имя: СЛОУПОК"
 
-	para "Friendly and very"
-	line "slow moving."
+	para "Дружелюбный и"
+	line "очень медленный."
 	prompt
 
 _FuchsiaCityLaprasSignText::
-	text "Name: LAPRAS"
+	text "Имя: ЛАПРАС"
 
-	para "A.K.A. the king"
-	line "of the seas."
+	para "Также известен"
+	line "как король морей"
 	prompt
 
 _FuchsiaCityFossilSignOmanyteText::
-	text "Name: OMANYTE"
+	text "Имя: ОМАНИТ"
 
-	para "A #MON that"
-	line "was resurrected"
-	cont "from a fossil."
+	para "Этот #МОН был"
+	line "воскрешен из"
+	cont "окаменелостей."
 	prompt
 
 _FuchsiaCityFossilSignKabutoText::
-	text "Name: KABUTO"
+	text "Имя: КАБУТО"
 
-	para "A #MON that"
-	line "was resurrected"
-	cont "from a fossil."
+	para "Этот #МОН был"
+	line "воскрешен из"
+	cont "окаменелостей."
 	prompt
 
 _FuchsiaCityFossilSignUndeterminedText::
@@ -124,31 +125,31 @@ _FuchsiaCityFossilSignUndeterminedText::
 	done
 
 _FuchsiaCityFossilFanText::
-	text "This fossil"
-	line "#MON is really"
-	cont "shy."
+	text "Этот ископаемый"
+	line "#МОН очень"
+	cont "стеснительный."
 
-	para "It stays in its"
-	line "shell all day."
+	para "Он весь день"
+	line "сидит в панцире."
 	done
 
 _FuchsiaCityFossilFanText2::
-	text "But if you wait"
-	line "quietly, it"
-	cont "occasionally"
-	cont "peeks out!"
+	text "Но если ждать"
+	line "тихо, он"
+	cont "иногда"
+	cont "выглядывает!"
 	done
 
 _FuchsiaCityFossilFanText3::
-	text "There it is!"
+	text "Вот он!"
 	done
 
 _FuchsiaCitySoMuchInfo::
-	text "So much info"
-	line "about @"
+	text "Так много данных"
+	line "о @"
 	text_ram_namebuffer
 	text "!"
-	para "Its ecology,"
-	line "physiology,"
-	cont "anatomy<...>"
+	para "Его экология,"
+	line "физиология,"
+	cont "анатомия<...>"
 	done

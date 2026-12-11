@@ -13,7 +13,7 @@ PikabluInit::
 	ret
 
 PikabluName:
-	db "PIKABLU@"
+	db "ПИКАБЛЮ@"
 
 CopyName:
 	ld a, [de]

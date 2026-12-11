@@ -1,114 +1,117 @@
 _PowerPlantVoltorbBattleText::
-	text "Bzzzt!"
+	text "Бзззт!"
 	done
 
 _PowerPlantZapdosBattleText::
-	text "Gyaoo!@"
+	text "Гяо-о-о!@"
 	text_end
 
 _PowerPlantOpenGateText::
-	text "Tripped a breaker!"
-	para "Electricity was"
-	line "cut off somewhere."
+	text "Выбило автомат!"
+	para "Электричество"
+	line "где-то вырубило"
 	done
 
 _PowerPlantElectricityText::
-	text "Electrical arcs"
-	line "are blocking the"
-	cont "way forward."
-	para "Is there any way"
-	line "to shut off the"
-	cont "power?"
+	text "Электрические"
+	line "дуги преграждают"
+	cont "путь вперед."
+	para "Есть ли способ"
+	line "как-то отключить"
+	cont "питание?"
 	done
 
 _ZapdosFlewAway::
-	text "The huge #MON"
-	line "caused a power"
-	cont "outage!"
-	para "It flew through"
-	line "a hole up to the"
-	cont "roof!"
-	para "Gotta follow it!"
+	text "Огромный #МОН"
+	line "вызвал сбой"
+	cont "в сети!"
+	para "Он улетел через"
+	line "дыру прямо на"
+	cont "крышу!"
+	para "Надо за ним!"
 	done
 
 _PowerPlantRoofDarkCloudsText::
-	text "Huh? Dark clouds"
-	line "are rolling in."
-	para "A thunderstorm"
-	line "is coming!"
+	text "А? Сгущаются"
+	line "темные тучи."
+	para "Надвигается"
+	line "гроза!"
 	done
 
 _PowersOutCantUse::
-	text "It's not working"
-	line "because of the"
-	cont "power outage."
+	text "Не работает"
+	line "из-за отключения"
+	cont "питания."
 	done
 
 _PowerCameBackText::
-	text "Looks like the"
-	line "power's back!"
+	text "Похоже, свет"
+	line "снова дали!"
 	done
 
 _MagnetText::
-	text "This magnet seems"
-	line "to have powerful"
-	cont "electromagnetic"
-	cont "waves running"
-	cont "through it."
+	text "Кажется, сквозь"
+	line "этот магнит"
+	cont "проходят мощные"
+	cont "магнитные волны."
 	prompt
 
 _MagnetMagnemiteText::
-	text "It won't be able"
-	line "to deal with such"
-	cont "high magnetism"
-	cont "yet."
+	text "Он пока еще не"
+	line "справится с"
+	cont "таким сильным"
+	cont "магнетизмом."
 	done
 
 _MagnetFloatingMagnetonText::
-	text "It's already been"
-	line "supercharged."
+	text "Он уже был"
+	line "перезаряжен."
 	done
 
 _PowerPlantComputer1::
-	text "MAGNETIC RAIL"
-	line "FULLY CHARGED"
+	text "МАГНИТНЫЙ РЕЛЬС"
+	line "ПОЛНОСТЬЮ ЗАРЯЖЕН"
 	done
 
 _PowerPlantComputer2::
-	text "SUPERCONDUCTOR"
-	line "COOLANT DEPLETED"
+	text "ХЛАДАГЕНТ"
+	line "СВЕРХПРОВОДНИКА"
+	cont "ИСТОЩЕН"
 	done
 
 _PowerPlantComputer3::
-	text "POLARITY REVERSAL"
-	line "CONTROL UNIT"
+	text "БЛОК УПРАВЛЕНИЯ"
+	line "СМЕHЫ ПОЛЯРHОСТИ"
 	done
 
 _PowerPlantComputer4::
-	text "RESONANCE MATCHER"
+	text "РЕЗОHАHСHЫЙ"
+	line "УРАВHИТЕЛЬ"
 	done
 
 _MagnetMagnetonText1::
 	text_ram_namebuffer
-	text " went"
-	line "close to the"
-	cont "magnet."
+	text " подошел"
+	line "близко к"
+	cont "магниту."
 	done
 
 _MagnetMagnetonText2::
+	text "Антигравитация"
+	line "у @"
 	text_ram_namebuffer
-	text "'s"
-	line "antigravity power"
-	cont "was supercharged!"
-	done
+	text_start
+	cont "была мощно"
+	cont "заряжена!"
+	prompt
 
 _MagnetMagnetonText3::
 	text_start
-	para "It can float"
-	line "higher now."
+	para "Теперь он парит"
+	line "куда выше."
 	para "@"
 	text_ram_namebuffer
-	text " became"
-	line "immune to GROUND"
-	cont "type attacks!"
+	text " получил"
+	line "иммунитет к"
+	cont "ЗЕМЛЯHЫМ атакам"
 	done

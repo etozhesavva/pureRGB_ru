@@ -1,21 +1,23 @@
 _CinnabarPokecenterCooltrainerFText::
-	text "You can cancel"
-	line "evolution."
+	text "Эволюцию можно"
+	line "отменить."
 
-	para "When a #MON is"
-	line "evolving, you can"
-	cont "stop it and leave"
-	cont "it the way it is."
+	para "Когда #МОН"
+	line "эволюционирует,"
+	cont "останови это и"
+	cont "оставь"
+	cont "его прежним."
 	done
 
 _CinnabarPokecenterGentlemanText::
-	text "Do you have any"
-	line "friends?"
+	text "У тебя есть"
+	line "друзья?"
 
-	para "#MON you get"
-	line "in trades grow"
-	cont "very quickly."
+	para "#МОНы которых"
+	line "дали обменом,"
+	cont "растут очень"
+	cont "быстро."
 
-	para "I think it's"
-	line "worth a try!"
+	para "Думаю, это"
+	line "стоит свеч!"
 	done

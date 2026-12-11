@@ -1,251 +1,249 @@
 _SaffronGymSabrinaText::
-	text "I had a vision of"
-	line "your arrival!"
+	text "Мне было видение"
+	line "о твоем приходе!"
 
-	para "I have had psychic"
-	line "powers since I"
-	cont "was a child."
+	para "Я владею пси-"
+	line "силой с самого"
+	cont "детства."
 
-	para "I first learned"
-	line "to bend spoons"
-	cont "with my mind."
+	para "Сперва я научи-"
+	line "лась гнуть ложки"
+	cont "силой мысли."
 
-	para "I dislike fight-"
-	line "ing, but if you"
-	cont "wish, I will show"
-	cont "you my powers!"
+	para "Я не люблю бои,"
+	line "но, если хочешь,"
+	cont "я покажу тебе"
+	cont "свою силу!"
 	done
 
 _SaffronGymSabrinaReceivedMarshBadgeText::
-	text "I'm"
-	line "shocked!"
-	cont "But, a loss is a"
-	cont "loss."
+	text "Я в"
+	line "шоке!"
+	cont "Но проигрыш есть"
+	cont "проигрыш."
 
-	para "I admit I didn't"
-	line "work hard enough"
-	cont "to win!"
+	para "Признаю, я мало"
+	line "старалась ради"
+	cont "победы!"
 
-	para "You earned the"
-	line "MARSHBADGE!@"
+	para "Ты заслужил"
+	line "ЗНАЧОК-БОЛОТО!@"
 	text_end
 
 _SaffronGymSabrinaPostBattleAdviceText::
-	text "Everyone has"
-	line "psychic power!"
-	cont "People just don't"
-	cont "realize it!"
+	text "Пси-силы есть у"
+	line "каждого! Люди"
+	cont "просто не знают"
+	cont "об этом!"
 	done
 
 _SaffronGymSabrinaMarshBadgeInfoText::
-	text "The MARSHBADGE"
-	line "makes #MON up"
-	cont "to L70 obey you!"
+	text "ЗНАЧОК-БОЛОТО"
+	line "подчинит тебе"
+	cont "#МОНов до"
+	cont "70 уровня!"
 
-	para "Stronger #MON"
-	line "will become wild,"
-	cont "ignoring your"
-	cont "orders in battle!"
+	para "Более сильные"
+	line "#МОНы одичают"
+	cont "и не станут"
+	cont "слушаться в бою!"
 
-	para "Just don't raise"
-	line "your #MON too"
-	cont "much!"
+	para "Не тренируй своих"
+	line "#МОНов"
+	cont "слишком сильно!"
 
-	para "Wait, please take"
-	line "this <TM> with you!"
+	para "Постой, возьми"
+	line "эту <TM> с собой!"
 	done
 
 _TM46ExplanationText::
 	text_start
 	para "@"
 	text_ram_stringbuffer
-	text " is MEDITATE!"
-	para "Meditating helps"
-	line "focus, raising"
-	cont "many stats."
-	para "In a city with"
-	line "a FIGHTING DOJO"
-	cont "and PSYCHIC GYM,"
-	para "meditation is our"
-	line "common ground!"
+	text " - МЕДИТАЦИЯ"
+	para "Медитация дает"
+	line "фокус, повышая"
+	cont "многие статы."
+	para "В городе, где"
+	line "есть БОЕВОЕ ДОДЗЁ"
+	cont "и ПСИ-ЗАЛ,"
+	para "медитация - наша"
+	line "общая основа!"
 	done
 
 _SaffronGymSabrinaTM46NoRoomText::
-	text "Your pack is full"
-	line "of other items!"
+	text "Твой рюкзак"
+	line "полон вещей!"
 	done
 
 _SaffronGymGuideChampInMakingText::
-	text "SABRINA's #MON"
-	line "use psychic power"
-	cont "instead of force!"
+	text "#МОНы САБРИНЫ"
+	line "бьют пси-силой,"
+	cont "а не мышцами!"
 
-	para "Fighting #MON"
-	line "are weak against"
-	cont "psychic #MON!"
+	para "Боевые #МОНы"
+	line "слабы против"
+	cont "пси-#МОНов!"
 
-	para "They get creamed"
-	line "before they can"
-	cont "even aim a punch!"
+	para "Их сметут еще до"
+	line "того, как они"
+	cont "нанесут удар!"
 	done
 
 _SaffronGymGuideBeatSabrinaText::
-	text "Psychic power,"
-	line "huh?"
+	text "Пси-сила, да?"
 
-	para "If I had that,"
-	line "I'd make a bundle"
-	cont "at the slots!@"
+	para "Будь она у меня,"
+	line "я бы сорвал куш"
+	cont "на автоматах!@"
 	text_end
 
 _SaffronGymGuideApexChipPsychicText::
-	text "For psychic"
-	line "#MON, an"
-	cont "APEX CHIP will"
-	cont "replicate a calm"
-	cont "silent area of"
-	cont "meditation, like"
-	cont "a temple or a"
-	cont "beach at sunset."
-	prompt 
+	text "Для #МОНа"
+	line "телепата,"
+	cont "АПЕКС-ЧИП создаст"
+	cont "тихое место для"
+	cont "медитации, как"
+	cont "храм или пляж"
+	cont "на закате."
+	prompt  
 
 _SaffronGymChanneler1BattleText::
-	text "SABRINA is younger"
-	line "than I, but I"
-	cont "respect her!"
+	text "САБРИНА младше"
+	line "меня, но я"
+	cont "уважаю ее!"
 	done
 
 _SaffronGymChanneler1EndBattleText::
-	text "Not"
-	line "good enough!"
+	text "Недостаточно"
+	line "хорошо!"
 	prompt
 
 _SaffronGymChanneler1AfterBattleText::
-	text "In a battle of"
-	line "equals, the one"
-	cont "with the stronger"
-	cont "will wins!"
+	text "В битве равных"
+	line "побеждает тот,"
+	cont "чья воля сильнее"
 
-	para "If you wish"
-	line "to beat SABRINA,"
-	cont "focus on winning!"
+	para "Если хочешь"
+	line "одолеть САБРИНУ,"
+	cont "настройся на бой"
 	done
 
 _SaffronGymYoungster1BattleText::
-	text "Does our unseen"
-	line "power scare you?"
+	text "Наша незримая"
+	line "сила пугает тебя?"
 	done
 
 _SaffronGymYoungster1EndBattleText::
-	text "I never"
-	line "foresaw this!"
+	text "Я этого не"
+	line "предвидел!"
 	prompt
 
 _SaffronGymYoungster1AfterBattleText::
-	text "Psychic #MON"
-	line "fear only bugs@"
+	text "#МОНы-"
+	line "телепаты,"
+	cont "боятся лишь жуков@"
 	text_end
 
 _SaffronGymYoungster1AfterBattleText3::
-	text "<SCROLL>and ghosts!"
+	text "<SCROLL>и призраков!"
 	done
 
 _SaffronGymChanneler2BattleText::
-	text "#MON take on"
-	line "the appearance of"
-	cont "their trainers."
+	text "#МОНы"
+	line "перенимают"
+	cont "облик своих"
+	cont "тренеров."
 
-	para "Your #MON must"
-	line "be tough, then!"
+	para "Значит, твои"
+	line "#МОНы суровы!"
 	done
 
 _SaffronGymChanneler2EndBattleText::
-	text "I knew"
-	line "it!"
+	text "Я так и"
+	line "знала!"
 	prompt
 
 _SaffronGymChanneler2AfterBattleText::
-	text "I must teach"
-	line "better techniques"
-	cont "to my #MON!"
+	text "Надо обучить"
+	line "моих #МОНов"
+	cont "техникам получше"
 	done
 
 _SaffronGymYoungster2BattleText::
-	text "You know that"
-	line "power alone isn't"
-	cont "enough!"
+	text "Ты знаешь, что"
+	line "одной лишь силы"
+	cont "недостаточно!"
 	done
 
 _SaffronGymYoungster2EndBattleText::
-	text "I don't"
-	line "believe this!"
+	text "Я не"
+	line "верю в это!"
 	prompt
 
 _SaffronGymYoungster2AfterBattleText::
-	text "SABRINA just wiped"
-	line "out the KARATE"
-	cont "MASTER next door!"
+	text "САБРИНА одолела"
+	line "МАСТЕРА КАРАТЭ"
+	cont "по соседству!"
 	done
 
 _SaffronGymChanneler3BattleText::
-	text "You and I, our"
-	line "#MON shall"
-	cont "fight!"
+	text "Ты и я - наши"
+	line "#МОНы"
+	cont "сразятся!"
 	done
 
 _SaffronGymChanneler3EndBattleText::
-	text "I lost"
-	line "after all!"
+	text "Я всё же"
+	line "проиграла!"
 	prompt
 
 _SaffronGymChanneler3AfterBattleText::
-	text "I knew that this"
-	line "was going to take"
-	cont "place."
+	text "Я знала, что"
+	line "именно так и"
+	cont "произойдет."
 	done
 
 _SaffronGymYoungster3BattleText::
-	text "SABRINA is young,"
-	line "but she's also"
-	cont "our LEADER!"
+	text "САБРИНА юна, но"
+	line "она наш ЛИДЕР!"
 
-	para "You won't reach"
-	line "her easily!"
+	para "Тебе нелегко"
+	line "добраться до нее"
 	done
 
 _SaffronGymYoungster3EndBattleText::
-	text "I lost"
-	line "my concentration!"
+	text "Я потерял"
+	line "концентрацию!"
 	prompt
 
 _SaffronGymYoungster3AfterBattleText::
-	text "There used to be"
-	line "2 #MON GYMs in"
-	cont "SAFFRON."
+	text "Раньше в ШАФРАНЕ"
+	line "было 2 ЗАЛА"
+	cont "#МОНов."
 
-	para "The FIGHTING DOJO"
-	line "next door lost"
-	cont "its GYM status"
-	cont "when we went and"
-	cont "creamed them!"
+	para "БОЕВОЕ ДОДЗЁ"
+	line "рядом потеряло"
+	cont "статус ЗАЛА,"
+	cont "когда мы их"
+	cont "разгромили!"
 	done
 
 _SaffronGymYoungster4BattleText::
-	text "SAFFRON #MON"
-	line "GYM is famous for"
-	cont "its psychics!"
+	text "ЗАЛ #МОН"
+	line "ШАФРАНА славится"
+	cont "экстрасенсами!"
 
-	para "You want to see"
-	line "SABRINA!"
-	cont "I can tell!"
+	para "Ты хочешь к"
+	line "САБРИНЕ! Я вижу!"
 	done
 
 _SaffronGymYoungster4EndBattleText::
-	text "Arrrgh!"
+	text "А-а-аргх!"
 	prompt
 
 _SaffronGymYoungster4AfterBattleText::
-	text "That's right! I"
-	line "used telepathy to"
-	cont "read your mind!"
+	text "Верно! Я прочел"
+	line "твои мысли с"
+	cont "помощью телепатии"
 	done

@@ -1,222 +1,210 @@
 _SafariZoneNorthRestHouseSignText::
-	text "REST HOUSE"
+	text "ДОМ ОТДЫХА"
 	done
 
 _SafariZoneNorthTrainerTips1Text::
 	text "<TIPS>"
 
-	para "The SECRET HOUSE"
-	line "is still ahead!"
+	para "ТАЙНЫЙ ДОМ всё"
+	line "еще впереди!"
 	done
 
 _SafariZoneNorthSignText::
-	text "AREA 2"
+	text "ЗОНА 2"
 	done
 
 _SafariZoneNorthTrainerTips2Text::
 	text "<TIPS>"
 
-	para "GHOST type moves"
-	line "are dynamic!"
-	para "They can do either"
-	line "physical or"
-	cont "special damage!"
-	para "If a #MON's"
-	line "base SPECIAL is"
-	cont "higher than its"
-	cont "base ATTACK,"
-	para "GHOST attacks"
-	line "will do special"
-	cont "damage!"
-	para "Otherwise, they"
-	line "do physical"
-	cont "damage."
+	para "Приемы ПРИЗРАКОВ"
+	line "динамичны!"
+	para "Они бьют физ."
+	line "или спец. уроном."
+	para "Если стат ОСОБЫЙ"
+	line "выше АТАКИ"
+	cont "то атака таким"
+	para "приемом"
+	line "нанесет спец."
+	cont "урон!"
+	para "Иначе - физиче-"
+	line "ский урон."
 	done
 
 _SafariZoneNorthTrainerTips3Text::
 	text "<TIPS>"
 
-	para "Win a free HM for"
-	line "finding the"
-	cont "SECRET HOUSE!"
+	para "Выиграй ХМ за"
+	line "поиск ТАЙНОГО"
+	cont "ДОМА!"
 	done
 
 _SafariZoneNorthRangerText::
-	text "Here I am!"
-	line "RANGER number 3!"
-	cont "Let's dance!"
+	text "А вот и я!"
+	line "РЕЙНДЖЕР № 3!"
+	cont "Станцуем!"
 	done
 
 _SafariZoneNorthRangerEndBattleText::
-	text "Wow,"
-	line "powerful #MON!"
+	text "Ого,"
+	line "мощные #МОНы!"
 	prompt
 
 _SafariZoneNorthRangerAfterBattleText::
-	text "I'm in charge of"
-	line "monitoring the"
-	cont "population of"
-	cont "CHANSEY we have"
-	cont "here."
+	text "Я слежу за"
+	line "популяцией ЧЕНСИ"
+	cont "в этом парке."
 
-	para "Sadly they were"
-	line "dwindling in"
-	cont "number for years."
+	para "Увы, долгие годы"
+	line "их число падало."
 
-	para "But we've made"
-	line "great progress!"
+	para "Но мы добились"
+	line "успехов!"
 
-	para "They're bouncing"
-	line "back!"
+	para "Их становится"
+	line "больше!"
 	done
 
 _SafariZoneNorthJugglerText::
-	text "I'm a POKé BALL"
-	line "collector!"
+	text "Я коллекционер"
+	line "#БОЛЛОВ!"
 	done
 
 _SafariZoneNorthJugglerEndBattleText::
-	text "Yeah,"
-	line "battling wasn't"
-	cont "ever my forté."
+	text "Да,"
+	line "битвы не"
+	cont "мой конёк."
 	prompt
 
 _SafariZoneNorthJugglerAfterBattleText::
-	text "The prize for"
-	line "completing the"
-	cont "RANGER HUNT game"
-	cont "is supposed to be"
-	cont "a special type of"
-	cont "# BALL."
+	text "Приз за победу в"
+	line "ОХОТЕ НА"
+	cont "РЕЙНДЖЕРОВ"
+	cont "- особый вид"
+	cont "#-БОЛЛА."
 
-	para "Not available"
-	line "anywhere else!"
+	para "Такой больше"
+	line "нигде не найти!"
 
-	para "A real rarity!"
+	para "Настоящая"
+	line "редкость!"
 
-	para "That sounds right"
-	line "up my alley."
+	para "Как раз то, что"
+	line "мне нужно."
 	done
 
 _SafariZoneNorthCooltrainerMText::
-	text "This empty field"
-	line "is perfect for"
-	cont "training!"
+	text "Это пустое поле"
+	line "идеально для"
+	cont "тренировок!"
 	done
 
 _SafariZoneNorthCooltrainerMEndBattleText::
-	text "Ah!"
-	para "The great"
-	line "outdoors!"
+	text "Ах!"
+	para "Свежий"
+	line "воздух!"
 	prompt
 
 _SafariZoneNorthCooltrainerMAfterBattleText::
-	text "The feel of wind"
-	line "in your hair!"
+	text "Ветер в волосах!"
+	para "Запах земли"
+	line "после дождя!"
 
-	para "The earthy smell"
-	line "in the air after"
-	cont "rain!"
+	para "Лучи солнца"
+	line "сквозь листву!"
 
-	para "The beams of"
-	line "sunlight shining"
-	cont "through foliage!"
-
-	para "With my #MON"
-	line "at my side, this"
-	cont "is the essence of"
-	cont "adventure!"
+	para "С #МОНами"
+	line "рядом!"
+	cont "В этом вся суть"
+	cont "приключений!"
 	done
 
 _SafariZoneNorthSuperNerdText::
-	text "Huh?!"
-	para "My ITEMFINDER is"
-	line "going ballistic!"
+	text "А?!"
+	para "Мой ВЕЩЕИСКАТЕЛЬ"
+	line "сходит с ума!"
 	done
 
 _SafariZoneNorthSuperNerdEndBattleText::
-	text "Must"
-	line "find items!"
-	para "Must find items!"
+	text "Надо"
+	line "искать вещи!"
+	para "Надо искать вещи!"
 	prompt
 
 _SafariZoneNorthSuperNerdAfterBattleText::
-	text "You wouldn't"
-	line "believe the pure"
-	cont "treasure I found"
-	cont "with this thing!"
+	text "Не поверишь, что"
+	line "я откопал этой"
+	cont "штукой!"
 
-	para "NUGGETs, PROTEIN,"
-	line "even once a pair"
-	cont "of undies!"
+	para "САМОРОДКИ, БЕЛОК"
+	line "и даже однажды"
+	cont "пару трусов!"
 
-	para "Hyuck hyuck"
-	line "hyuck hyuck!"
+	para "Хы-хы-хы"
+	line "хы-хы-хы!"
 
-	para "(What a weirdo!)"
+	para "(Ну и чудак!)"
 	done
 
 _SafariZoneNorthEngineerText::
-	text "See this REST"
-	line "HOUSE?"
-	para "I designed it!"
+	text "Видишь этот ДОМ"
+	line "ОТДЫХА?"
+	para "Я его спроекти-"
+	line "ровал!"
 	done
 
 _SafariZoneNorthEngineerEndBattleText::
-	text "Oh"
-	line "well!"
+	text "Ну"
+	line "что ж!"
 	prompt
 
 _SafariZoneNorthEngineerAfterBattleText::
-	text "I designed and"
-	line "built all the"
-	cont "REST HOUSEs in"
-	cont "the SAFARI ZONE."
+	text "Я спроектировал"
+	line "и построил все"
+	cont "ДОМА ОТДЫХА в"
+	cont "ЗОНЕ САФАРИ."
 
-	para "They are supposed"
-	line "to make people"
-	cont "feel welcome to"
-	cont "the outdoors."
+	para "Они призваны"
+	line "дарить уют на"
+	cont "природе."
 
-	para "They provide just"
-	line "the basics for a"
-	cont "remote cottage"
-	cont "style feel!"
+	para "Только базовые"
+	line "удобства в духе"
+	cont "лесной хижины!"
 
-	para "If I ever see"
-	line "a <PC> or healing"
-	cont "machine in one"
-	cont "of them, I'm"
-	cont "quitting!"
+	para "Если увижу в них"
+	line "<PC> или лечебную"
+	cont "машину, я сразу"
+	cont "уволюсь!"
 	done
 
 _SafariZoneNorthManiacText::
-	text "#MANIAC code!"
-	line "Tenet one!"
+	text "Кодекс"
+	line "#МАНЬЯКА"
+	cont "Заповедь первая!"
 
-	para "Always battle"
-	line "someone who looks"
-	cont "cool!"
+	para "Всегда сражайся"
+	line "с тем, кто круто"
+	cont "выглядит!"
 	done
 
 _SafariZoneNorthManiacEndBattleText::
-	text "Tenet"
-	line "two! Always lose"
-	cont "with style!"
+	text "Заповедь"
+	line "вторая! Проигры-"
+	cont "вай красиво!"
 	prompt
 
 _SafariZoneNorthManiacAfterBattleText::
-	text "#MANIAC code!"
-	line "Tenet three!"
+	text "Кодекс "
+	line "#МАНЬЯКА"
+	cont "Заповедь третья!"
 
-	para "If you lose to a"
-	line "trainer, they're"
-	cont "now considered"
-	cont "your pal!"
+	para "Если проиграл"
+	line "тренеру, теперь"
+	cont "он твой друг!"
 
-	para "--You and the"
-	line "#MANIAC did"
-	cont "the secret cool-"
-	cont "dudes-only"
-	cont "handshake!"
+	para "--Вы с"
+	line "#МАНЬЯКОМ"
+	cont "обменялись тай-"
+	cont "ным рукопожатием"
+	cont "крутых парней!"
 	done

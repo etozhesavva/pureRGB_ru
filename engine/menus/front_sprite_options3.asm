@@ -41,14 +41,14 @@ FrontSpriteOptions3Data:
 	dw SevenOptionMenuGenericYCoordXVariableOffsetList
 
 FrontSpriteOptions3Text:
-	db   "SPRITES→FRONT 3"
-	next " KADABRA:    RB RG"
-	next " MACHOP:     RB RG"
-	next " TENTACRUEL: RB RG"
-	next " GRAVELER:   RB RG"
-	next " FARFETCHD:  RG RB"
-	next " CLOYSTER:   RB RG"
-	next " GENGAR:     RB Y@"
+	db   "СПРАЙТЫ→ЛИЦО 3"
+	next " КАДАБРА:    КС КЗ"
+	next " МАЧОП:      КС КЗ"
+	next " ТЕНТАКРУЭЛ: КС КЗ"
+	next " ГРАВЕЛЕР:   КС КЗ"
+	next " ФАРФЕЧД:    КЗ КС"
+	next " КЛОЙСТЕР:   КС КЗ"
+	next " ГЕНГАР:     КС Ж@"
 
 DrawFrontSpriteOptions3Menu:
 	hlcoord 0, 0

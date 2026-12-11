@@ -46,10 +46,10 @@ SpriteOptionsSetCursorPositionActions:
 	dw FrontSpriteCursorFunc
 
 SpritesOptionText:
-	db   "SPRITES"
-	next " BACK:   OG SW97"
-	next " ICONS:  OG OG+"
-	next " FRONT:  @"
+	db   "СПРАЙТЫ"
+	next " СПИНА:  СТ СВ97"
+	next " ЗНАЧК:  СТ СТ+"
+	next " ЛИЦО:    @"
 
 DrawSpriteOptionsMenu:
 	hlcoord 0, 0

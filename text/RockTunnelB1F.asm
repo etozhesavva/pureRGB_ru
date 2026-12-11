@@ -1,109 +1,113 @@
 _RockTunnelB1FCooltrainerF1BattleText::
-	text "Hikers leave twigs"
-	line "as trail markers."
+	text "В походе"
+	line "оставляй ветки"
+	cont "как ориентир."
 	done
 
 _RockTunnelB1FCooltrainerF1EndBattleText::
-	text "Ohhh!"
-	line "I did my best!"
+	text "Оххх!"
+	line "Я старалась!"
 	prompt
 
 _RockTunnelB1FCooltrainerF1AfterBattleText::
-	text "I want to go"
-	line "home!"
+	text "Я хочу"
+	line "домой!"
 	done
 
 _RockTunnelB1FHiker1BattleText::
-	text "Hahaha! Can you"
-	line "beat my power?"
+	text "Ха-ха-ха! Тебе"
+	line "не побить мою"
+	cont "силу!"
 	done
 
 _RockTunnelB1FHiker1EndBattleText::
-	text "Oops!"
-	line "Out-muscled!"
+	text "Упс!"
+	line "Пересилил!"
 	prompt
 
 _RockTunnelB1FHiker1AfterBattleText::
-	text "I go for power"
-	line "because I hate"
-	cont "thinking!"
+	text "Я верю в силу,"
+	line "потому что не"
+	cont "люблю думать!"
 	done
 
 _RockTunnelB1FSuperNerd1BattleText::
-	text "You have a"
-	line "#DEX?"
-	cont "I want one too!"
+	text "У тебя есть"
+	line "#ДЕКС?"
+	cont "Я тоже хочу!"
 	done
 
 _RockTunnelB1FSuperNerd1EndBattleText::
-	text "Shoot!"
-	line "I'm so jealous!"
+	text "Чёрт!"
+	line "Завидую!"
 	prompt
 
 _RockTunnelB1FSuperNerd1AfterBattleText::
-	text "When you finish"
-	line "your #DEX, can"
-	cont "I have it?"
+	text "Когда закончишь"
+	line "свой #ДЕКС,"
+	cont "отдашь его мне?"
 	done
 
 _RockTunnelB1FSuperNerd2BattleText::
-	text "Do you know about"
-	line "costume players?"
+	text "Ты знаешь про"
+	line "косплееров?"
 	done
 
 _RockTunnelB1FSuperNerd2EndBattleText::
-	text "Well,"
-	line "that's that."
+	text "Ну,"
+	line "вот и всё."
 	prompt
 
 _RockTunnelB1FSuperNerd2AfterBattleText::
-	text "Costume players"
-	line "dress up as"
-	cont "#MON for fun."
+	text "Косплееры"
+	line "одеваются как"
+	cont "#МОНы ради"
+	cont "забавы."
 	done
 
 _RockTunnelB1FHiker2BattleText::
-	text "My #MON"
-	line "techniques will"
-	cont "leave you crying!"
+	text "Техника моих"
+	line "#МОНов"
+	cont "заставит тебя"
+	cont "рыдать!"
 	done
 
 _RockTunnelB1FHiker2EndBattleText::
-	text "I give!"
-	line "You're a better"
-	cont "technician!"
+	text "Сдаюсь!"
+	line "Твоя тактика"
+	cont "оказалась лучше!"
 	prompt
 
 _RockTunnelB1FHiker2AfterBattleText::
-	text "In mountains,"
-	line "you'll often find"
-	cont "rock-type #MON."
+	text "В горах часто"
+	line "водятся каменные"
+	cont "#МОНы."
 	done
 
 _RockTunnelB1FCooltrainerF2BattleText::
-	text "I don't often"
-	line "come here, but I"
-	cont "will fight you."
+	text "Я редко бываю"
+	line "здесь, но я"
+	cont "сражусь с тобой."
 	done
 
 _Route19Swimmer5EndBattleText::
 _RockTunnelB1FCooltrainerF2EndBattleText::
-	text "Oh!"
-	line "I lost!"
+	text "Ох!"
+	line "Проиграла!"
 	prompt
 
 _RockTunnelB1FCooltrainerF2AfterBattleText::
-	text "I like tiny"
-	line "#MON, big ones"
-	cont "are too scary!"
+	text "Мне по душе"
+	line "крошки #МОНы"
+	cont "Крупные пугают!"
 	done
 
 _RockTunnelB1FHiker3BattleText::
-	text "Hit me with your"
-	line "best shot!"
+	text "Покажи мне,"
+	line "на что способен!"
 	done
 
 _RockTunnelB1FHiker3EndBattleText::
-	text "Fired"
-	line "away!"
+	text "Разбил"
+	line "в пух и прах!"
 	prompt

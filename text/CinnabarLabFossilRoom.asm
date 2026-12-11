@@ -1,87 +1,88 @@
 _CinnabarLabFossilRoomScientist1Text::
-	text "Hiya!"
+	text "Приветули!"
 
-	para "I am important"
-	line "doctor!"
+	para "Я есть важный"
+	line "профессор!"
 
-	para "I study here rare"
-	line "#MON fossils!"
+	para "Я изучать тут"
+	line "окаменелых"
+	cont "#МОНов!"
 
-	para "You! Have you a"
-	line "fossil for me?"
+	para "Ты! У тебя есть"
+	line "такая для меня?"
 	prompt
 
 _CinnabarLabFossilRoomScientist1NoFossilsText::
-	text "No! Is too bad!"
+	text "Нет? Как жаль!"
 	done
 
 _CinnabarLabFossilRoomScientist1GoForAWalkText::
-	text "I take a little"
-	line "time!"
+	text "Мне нужно"
+	line "чуть времени!"
 
-	para "You go for walk a"
-	line "little while!"
+	para "Пойди погуляй"
+	line "немного пока!"
 	done
 
 _CinnabarLabFossilRoomScientist1FossilIsBackToLifeText::
-	text "Where were you?"
+	text "Где ты ходить?"
 
-	para "Your fossil is"
-	line "back to life!"
+	para "Твой ископаемый"
+	line "ожил обратно!"
 
-	para "It was @"
+	para "Это @"
 	text_ram_stringbuffer
 	text_start
-	line "like I think!"
+	line "как я и думал!"
 	prompt
 
 _CinnabarLabFossilRoomScientist1SeesFossilText::
-	text "Oh! That is"
+	text "О! Это же"
 	line "@"
 	text_ram_namebuffer
 	text "!"
 
-	para "It is fossil of"
+	para "Это"
 	line "@"
 	text_ram_stringbuffer
-	text ", a"
-	cont "#MON that is"
-	cont "already extinct!"
+	text ","
+	cont "#МОН который"
+	cont "уже вымер!"
 
-	para "My Resurrection"
-	line "Machine will make"
-	cont "that #MON live"
-	cont "again!"
+	para "Моя машина"
+	line "позволит вос-"
+	cont "кресить этого"
+	cont "#МОНа снова!"
 	done
 
 _CinnabarLabFossilRoomScientist1TakesFossilText::
-	text "So! You hurry and"
-	line "give me that!"
+	text "Так! Поторопись"
+	line "и дай его!"
 
-	para "<PLAYER> handed"
-	line "over @"
+	para "<PLAYER> отдал"
+	line "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _CinnabarLabFossilRoomScientist1GoForAWalkText2::
-	text "I take a little"
-	line "time!"
+	text "Мне нужно"
+	line "чуть времени!"
 
-	para "You go for walk a"
-	line "little while!"
+	para "Пойди погуляй"
+	line "немного пока!"
 	done
 
 _CinnabarLabFossilRoomScientist1ComeAgainText::
-	text "Aiyah! You come"
-	line "again!"
+	text "Ай-яй! Приходи"
+	line "еще разок!"
 	done
 
 _CinnabarLabFossilRoomDeskPapersText::
-	text "NEXT RESEARCH"
-	line "TARGET:"
-	para "Perform a deep"
-	line "study on how"
-	cont "PONYTA survives"
-	cont "with flaming mane."
+	text "ЦЕЛЬ СЛЕДУЮЩЕГО"
+	line "ИССЛЕДОВАНИЯ:"
+	para "Изучить, как"
+	line "ПОНИТА выживает"
+	cont "с огненной"
+	cont "гривой."
 	done

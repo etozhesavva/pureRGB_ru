@@ -1,67 +1,69 @@
 _ViridianGymGiovanniPreBattleText::
-	text "Fwahahaha! This is"
-	line "my hideout!"
+	text "Ха-ха! Это моё"
+	line "тайное логово!"
 
-	para "I planned to"
-	line "resurrect <TEAM>"
-	cont "<ROCKET> here!"
+	para "Я планировал"
+	line "возродить здесь"
+	cont "<TEAM> <ROCKET>!"
 
-	para "But, you have"
-	line "caught me again!"
-	cont "So be it! This"
-	cont "time, I'm not"
-	cont "holding back!"
+	para "Но ты снова"
+	line "находишь меня!"
+	cont "Что ж! В этот"
+	cont "раз я не буду"
+	cont "сдерживаться!"
 
-	para "Once more, you"
-	line "shall face"
-	cont "GIOVANNI, the"
-	cont "greatest trainer!"
+	para "Узри же мощь"
+	line "ДЖОВАННИ,"
+	cont "лучшего тренера"
+	cont "в мире!"
 	done
 
 _ViridianGymGiovanniReceivedEarthBadgeText::
-	text "Ha!"
-	line "That was a truly"
-	cont "intense fight!"
-	cont "You have won!"
-	cont "As proof, here is"
-	cont "the EARTHBADGE!@"
+	text "Ха!"
+	line "Это была очень"
+	cont "жаркая битва!"
+	cont "Ты победил!"
+
+	para "В доказательство"
+	line "возьми ЗНАЧОК"
+	cont "ЗЕМЛИ!@"
 	text_end
 
 _ViridianGymGiovanniPostBattleAdviceText::
-	text "Having lost, I"
-	line "cannot face my"
-	cont "underlings!"
-	cont "<TEAM><ROCKET> is"
-	cont "finished forever!"
+	text "Я проиграл и"
+	line "не могу видеть"
+	cont "своих слуг!"
+	cont "<TEAM><ROCKET>"
+	cont "распалась!"
 
-	para "I will dedicate my"
-	line "life to the study"
-	cont "of #MON!"
+	para "Я посвящу жизнь"
+	line "изучению"
+	cont "#МОНов!"
 
-	para "Let us meet again"
-	line "some day!"
-	cont "Farewell!@"
+	para "Мы ещё когда-"
+	line "нибудь увидимся"
+	cont "Прощай!@"
 	text_end
 
 _ViridianGymGiovanniEarthBadgeInfoText::
-	text "The EARTHBADGE"
-	line "makes #MON of"
-	cont "any level obey!"
+	text "ЗНАЧОК ЗЕМЛИ"
+	line "заставит любых"
+	cont "#МОНов слушаться!"
 
-	para "It is evidence of"
-	line "your mastery as a"
-	cont "#MON trainer!"
+	para "Это символ"
+	line "твоего мастер-"
+	cont "ства тренера!"
 
-	para "With it, you can"
-	line "enter the #MON"
-	cont "LEAGUE!"
+	para "С ним ты можешь"
+	line "войти в ЛИГУ"
+	cont "#МОНов!"
 
-	para "It is my gift for"
-	line "your #MON"
-	cont "LEAGUE challenge!"
+	para "Это мой дар для"
+	line "твоего вызова"
+	cont "ЛИГЕ #МОНов!"
 
-	para "Take this <TM>"
-	line "as well!"
+	para "Возьми и этот"
+	line "<TM> в придачу!"
 	done
 
 _ViridianGymGiovanniTM27ExplanationText::
@@ -69,187 +71,191 @@ _ViridianGymGiovanniTM27ExplanationText::
 
 	para "@"
 	text_ram_stringbuffer
-	text ": EARTHQUAKE!"
-	line "A reliable and"
-	cont "immensely strong"
-	cont "GROUND-type move!"
+	text ": ЗЕМЛЕТРЯС!"
+	line "Мощный и"
+	cont "надёжный"
+	cont "ЗЕМЛЯНОЙ приём!"
 
-	para "I made it when I"
-	line "ran the GYM here,"
-	cont "too long ago<...>"
+	para "Я создал его,"
+	line "когда был тут"
+	cont "ГЛАВОЙ ЗАЛА<...>"
 	done
 
 _ViridianGymGiovanniTM27NoRoomText::
-	text "You do not have"
-	line "space for this!"
+	text "У тебя нет"
+	line "места!"
 	done
 
 _ViridianGymCooltrainerM1BattleText::
-	text "Heh! You must be"
-	line "running out of"
-	cont "steam by now!"
+	text "Хех! Похоже,"
+	line "ты уже совсем"
+	cont "выдохся!"
 	done
 
 _ViridianGymCooltrainerM1EndBattleText::
-	text "I"
-	line "ran out of gas!"
-	prompt
+	text "Я<...>"
+	line "совсем"
+	cont "выдохся!"
+	done
 
 _ViridianGymCooltrainerM1AfterBattleText::
-	text "You need power to"
-	line "keep up with our"
-	cont "GYM LEADER!"
+	text "Нужно постараться"
+	line "чтобы не отстать"
+	cont "от ГЛАВЫ ЗАЛА!"
 	done
 
 _ViridianGymHiker1BattleText::
-	text "Rrrroar! I'm"
-	line "working myself"
-	cont "into a rage!"
+	text "Ррр-а-а! Я"
+	line "прихожу в"
+	cont "ярость!"
 	done
 
 _ViridianGymHiker1EndBattleText::
-	text "Wargh!"
+	text "Уа-а-агрх!"
 	prompt
 
 _ViridianGymHiker1AfterBattleText::
-	text "I'm still not"
-	line "worthy!"
+	text "Я всё ещё"
+	line "недостоин!"
 	done
 
 _ViridianGymRocker1BattleText::
-	text "#MON and I, we"
-	line "make wonderful"
-	cont "music together!"
+	text "#МОН и я, мы"
+	line "вместе сыграем"
+	cont "чудную музыку!"
 	done
 
 _ViridianGymRocker1EndBattleText::
-	text "You are in"
-	line "perfect harmony!"
+	text "Вы в полной"
+	line "гармонии!"
 	prompt
 
 _ViridianGymRocker1AfterBattleText::
-	text "Do you know the"
-	line "identity of our"
-	cont "GYM LEADER?"
+	text "Знаешь ли ты,"
+	line "кто именно наш"
+	cont "ГЛАВА ЗАЛА?"
 	done
 
 _ViridianGymHiker2BattleText::
-	text "Karate is the"
-	line "ultimate form of"
-	cont "martial arts!"
+	text "Каратэ - это"
+	line "высшая форма"
+	cont "боевых искусств!"
 	done
 
 _ViridianGymHiker2EndBattleText::
-	text "Atcho!"
+	text "Ки-я!"
 	prompt
 
 _ViridianGymHiker2AfterBattleText::
-	text "If my #MON"
-	line "were as good at"
-	cont "Karate as I<...>"
+	text "Если б #МОНы"
+	line "знали каратэ"
+	cont "так же, как я<...>"
 	done
 
 _ViridianGymCooltrainerM2BattleText::
-	text "The truly talented"
-	line "win with style!"
+	text "Талантливые"
+	line "побеждают"
+	cont "красиво!"
 	done
 
 _ViridianGymCooltrainerM2EndBattleText::
-	text "I"
-	line "lost my grip!"
+	text "Я<...>"
+	line "не удержал"
+	cont "контроль!"
 	prompt
 
+
 _ViridianGymCooltrainerM2AfterBattleText::
-	text "The LEADER will"
-	line "scold me!"
+	text "ГЛАВА будет"
+	line "ругать меня!"
 	done
 
 _ViridianGymHiker3BattleText::
-	text "I'm the KARATE"
-	line "KING! Your fate"
-	cont "rests with me!"
+	text "Я - КОРОЛЬ КАРАТЭ"
+	line "Твоя судьба"
+	cont "в моих руках!"
 	done
 
 _ViridianGymHiker3EndBattleText::
-	text "Ayah!"
+	text "Ай-я!"
 	prompt
 
 _ViridianGymHiker3AfterBattleText::
-	text "#MON LEAGUE?"
+	text "#МОН LEAGUE?"
 	line "You? Don't get"
 	cont "cocky!"
 	done
 
 _ViridianGymRocker2BattleText::
-	text "Your #MON will"
-	line "cower at the"
-	cont "crack of my whip!"
+	text "ЛИГА #МОНов?"
+	line "Ты? Не будь"
+	cont "самоуверен!"
 	done
 
 _ViridianGymRocker2EndBattleText::
-	text "Yowch!"
-	line "Whiplash!"
-	prompt
+	text "Ай-яй!"
+	line "Шею свело!"
+	done
 
 _ViridianGymRocker2AfterBattleText::
-	text "Wait! I was just"
-	line "careless!"
+	text "Стой! Я просто"
+	line "был неосторожен!"
 	done
 
 _ViridianGymCooltrainerM3BattleText::
-	text "VIRIDIAN GYM was"
-	line "closed for a long"
-	cont "time, but now our"
-	cont "LEADER is back!"
+	text "ЗАЛ ВИРИДИАН"
+	line "был долго заперт"
+	cont "но наш ГЛАВА"
+	cont "вернулся!"
 	done
 
 _ViridianGymCooltrainerM3EndBattleText::
-	text "I"
-	line "was beaten?"
-	prompt
+	text "Меня<...>"
+	line "победили?"
+	done
 
 _ViridianGymCooltrainerM3AfterBattleText::
-	text "You can go onto"
-	line "#MON LEAGUE"
-	cont "only by defeating"
-	cont "our GYM LEADER!"
+	text "В ЛИГУ #МОНов"
+	line "попасть можно,"
+	cont "лишь победив"
+	cont "нашего ГЛАВУ!"
 	done
 
 _ViridianGymGuidePreBattleText::
-	text "Even I don't know"
-	line "VIRIDIAN LEADER's"
-	cont "identity!"
+	text "Даже я не знаю,"
+	line "кто ГЛАВА"
+	cont "ВИРИДИАНА!"
 
-	para "This will be the"
-	line "toughest of all"
-	cont "the GYM LEADERs!"
+	para "Он будет самым"
+	line "сильным из всех"
+	cont "ГЛАВ ЗАЛОВ!"
 
-	para "I heard that the"
-	line "trainers here"
-	cont "like ground-type"
-	cont "#MON!"
+	para "Я слышал, что"
+	line "здесь любят"
+	cont "ЗЕМЛЯНЫХ"
+	cont "#МОНов!"
 	done
 
 _ViridianGymGuidePostBattleText::
-	text "Blow me away!"
-	line "GIOVANNI was the"
-	cont "GYM LEADER here?@"
+	text "Вот это да!"
+	line "ДЖОВАННИ был"
+	cont "ГЛАВОЙ ЗАЛА?@"
 	text_end
 
 _ViridianGymGuideApexChipGroundText::
-	text "For ground"
-	line "#MON, an"
-	cont "APEX CHIP will"
-	cont "simulate a sandy"
-	cont "dry badland"
-	cont "environment with"
-	cont "rolling hills"
-	cont "and burrowable"
-	cont "earth below."
-	prompt 
+	text "Для ЗЕМЛЯНЫХ"
+	line "#МОНов, ЧИП"
+	cont "АПЕКС создаст"
+	cont "сухие пустоши,"
+	cont "холмистый край"
+	cont "и почву,"
+	cont "в которой"
+	cont "можно рыть."
+	done
+
 
 _ViridianGymGuideSeeAtPokemonLeagueText::
-	text "See you at the"
-	line "#MON LEAGUE!"
+	text "Увидимся в"
+	line "ЛИГЕ #МОНов!"
 	done
 

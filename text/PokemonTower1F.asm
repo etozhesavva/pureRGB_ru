@@ -1,69 +1,71 @@
 _PokemonTower1FReceptionistText::
-	text "#MON TOWER was"
-	line "erected in the"
-	cont "memory of #MON"
-	cont "that had died."
+	text "БАШНЯ #МОНОВ"
+	line "возведена в"
+	cont "память о тех"
+	cont "#МОНах,"
+	cont "что ушли."
 	done
 
 _PokemonTower1FMiddleAgedWomanText::
-	text "Did you come to"
-	line "pay respects?"
-	cont "Bless you!"
+	text "Ты пришел почтить"
+	line "память павших?"
+	cont "Будь благос-"
+	cont "лавлён!"
 	done
 
 _PokemonTower1FBaldingGuyText::
-	text "I came to pray"
-	line "for my CLEFAIRY."
+	text "Я пришел молить"
+	line "за мою КЛЕФЕЙРИ."
 
-	para "Sniff! I can't"
-	line "stop crying<...>"
+	para "Хнык! Я не могу"
+	line "унять слезы<...>"
 	done
 
 _PokemonTower1FGirlText::
-	text "My GROWLITHE<...>"
-	line "Why did you die?"
+	text "Мой ГРОУЛИТ<...>"
+	line "Зачем ты умер?"
 	done
 
 _PokemonTower1FGirl2Text::
-	text "Sniff<...>"
-	para "What's that?"
-	para "You want to hear"
-	line "about my darling"
+	text "Хнык<...>"
+	para "Что такое?"
+	para "Хочешь послушать"
+	line "про моего милого"
 	cont "@"
 	text_ram_namebuffer
 	text "?"
 	prompt
 
 _PokemonTower1FChannelerText::
-	text "I am a CHANNELER!"
-	line "There are spirits"
-	cont "up to mischief!"
+	text "Я - МЕДИУМ!"
+	line "Наверху бушуют"
+	cont "злые духи!"
 	done
 
 _PokemonTower1FRocketText::
-	text "Scram! No one's"
-	line "going downstairs!"
+	text "Проваливай! Вниз"
+	line "никто не пройдет"
 	prompt
 
 _PokemonTower1FRocketText2::
-	text "Here's a better"
-	line "idea:"
-	para "Why don't you"
-	line "head west to"
-	cont "CELADON CITY's"
-	cont "GAME CORNER?"
-	para "Spend lots of"
-	line "money while you're"
-	cont "there!"
-	para "Hyuck hyuck"
-	line "hyuck hyuck!"
+	text "Есть идея"
+	line "получше:"
+	para "Почему бы тебе"
+	line "не сходить на"
+	cont "запад, в ИГРОВОЙ"
+	cont "ЗАЛ СЕЛАДОНА?"
+	para "Потрать там"
+	line "побольше денег,"
+	cont "пока гуляешь!"
+	para "Хы-хы-хы-хы"
+	line "хы-хы-хы!"
 	done
 
 _PokemonTower1FRocketText3::
-	text "We've got an"
-	line "operation going!"
-	para "Until the boys"
-	line "come back from"
-	cont "the upper floors"
-	cont "I ain't moving!"
+	text "У нас тут идет"
+	line "спецоперация!"
+	para "Пока парни не"
+	line "вернутся с"
+	cont "верхних этажей,"
+	cont "я ни с места!"
 	done

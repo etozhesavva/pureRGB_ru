@@ -1,47 +1,47 @@
 IF DEF(_RED)
 DefaultNamesPlayer:
-	db   "NEW NAME"
-	next "RED"
-	next "ASH"
-	next "JACK"
+	db   "СВОЁ"
+	next "РЭД"
+	next "ЭШ"
+	next "ДЖЭК"
 	db   "@"
 
 DefaultNamesRival:
-	db   "NEW NAME"
-	next "BLUE"
-	next "GARY"
-	next "JOHN"
+	db   "СВОЁ"
+	next "БЛЮ"
+	next "ГЭРИ"
+	next "ДЖОН"
 	db   "@"
 ENDC
 
 IF DEF(_BLUE)
 DefaultNamesPlayer:
-	db   "NEW NAME"
-	next "BLUE"
-	next "GARY"
-	next "JOHN"
+	db   "СВОЁ"
+	next "БЛЮ"
+	next "ГЭРИ"
+	next "ДЖОН"
 	db   "@"
 
 DefaultNamesRival:
-	db   "NEW NAME"
-	next "RED"
-	next "ASH"
-	next "JACK"
+	db   "СВОЁ"
+	next "РЭД"
+	next "ЭШ"
+	next "ДЖЭК"
 	db   "@"
 ENDC
 
 IF DEF(_GREEN) ; PureRGBnote: GREENBUILD: default names specific to pokemon green
 DefaultNamesPlayer:
-	db   "NEW NAME"
-	next "GREEN"
-	next "ASH"
-	next "MIKE"
+	db   "СВОЁ"
+	next "ГРИН"
+	next "ЭШ"
+	next "МАЙК"
 	db   "@"
 
 DefaultNamesRival:
-	db   "NEW NAME"
-	next "BLUE"
-	next "GARY"
-	next "GABE"
+	db   "СВОЁ"
+	next "БЛЮ"
+	next "ГЭРИ"
+	next "ГЕЙБ"
 	db   "@"
 ENDC

@@ -1,7 +1,8 @@
 _SSAnne3FSailorText::
-	text "Our CAPTAIN is a"
-	line "sword master!"
+	text "Наш КАПИТАН -"
+	line "мастер меча!"
 
-	para "He even teaches"
-	line "CUT to #MON!"
+	para "Он даже учит"
+	line "#МОНов"
+	cont "ПОРЕЗу!"
 	done

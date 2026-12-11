@@ -1,38 +1,38 @@
 _SafariZoneSecretHouseFishingGuruYouHaveWonText::
-	text "Ah! Finally!"
+	text "Ах! Наконец-то!"
 
-	para "You're the first"
-	line "person to reach"
-	cont "the SECRET HOUSE!"
+	para "Ты первый, кто"
+	line "добрался до"
+	cont "ТАЙНОГО ДОМА!"
 
-	para "I was getting"
-	line "worried that no"
-	cont "one would win our"
-	cont "campaign prize."
+	para "Я уже волновался,"
+	line "что никто не"
+	cont "выиграет наш"
+	cont "главный приз."
 
-	para "Congratulations!"
-	line "You have won!"
+	para "Поздравляю!"
+	line "Ты победил!"
 	prompt
 
 _SafariZoneSecretHouseFishingGuruHM03ExplanationText::
-	text "HM03 is SURF!"
+	text "ХМ03 - это СЁРФ!"
 
-	para "#MON will be"
-	line "able to ferry you"
-	cont "across water!"
+	para "#МОН сможет"
+	line "перевозить тебя"
+	cont "через воду!"
 
-	para "And, this HM isn't"
-	line "disposable! You"
-	cont "can use it over"
-	cont "and over!"
+	para "И эта ХМ не"
+	line "одноразовая! Её"
+	cont "можно применять"
+	cont "снова и снова!"
 
-	para "You're super lucky"
-	line "for winning this"
-	cont "fabulous prize!"
+	para "Тебе крупно"
+	line "повезло выиграть"
+	cont "этот дивный приз!"
 	done
 
 _SafariZoneSecretHouseFishingGuruHM03NoRoomText::
-	text "You don't have"
-	line "room for this"
-	cont "fabulous prize!"
+	text "У тебя нет места"
+	line "для этого"
+	cont "дивного приза!"
 	done

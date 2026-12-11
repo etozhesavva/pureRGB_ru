@@ -1,633 +1,647 @@
 _ErikSaraInSafariZoneText::
-	text "Oh! She's already"
-	line "in the SAFARI"
-	cont "ZONE?"
-	para "Guess I'll head"
-	line "over there!"
-	para "Thanks!"
+	text "О! Она уже"
+	line "в САФАРИ?"
+	para "Тогда я тоже"
+	line "направлюсь"
+	cont "туда!"
+	para "Спасибо!"
 	done
 
 _SaraErikOutsideText::
-	text "Oh! He's waiting"
-	line "outside the"
-	cont "SAFARI ZONE?"
-	para "When you're done,"
-	line "could you ask him"
-	cont "to come in here?"
-	para "I already paid for"
-	line "entry, so we can"
-	cont "meet up here."
-	para "Thanks!"
+	text "О! Он ждет"
+	line "снаружи"
+	cont "САФАРИ?"
+	para "Как закончишь,"
+	line "попроси его"
+	cont "зайти внутрь?"
+	para "Я уже внесла"
+	line "плату, так что"
+	cont "встретимся тут."
+	para "Спасибо!"
 	done
 
 _WereMarineBiologists:
-	para "We're marine"
-	line "biologists!"
+	para "Мы морские"
+	line "биологи!"
 	done
 
 _SaraReunitedText::
-	text "SARA: Thanks for"
-	line "finding my"
-	cont "boyfriend!@"
+	text "САРА: Спасибо,"
+	line "что нашел моего"
+	cont "парня!@"
 	text_call _WereMarineBiologists
-	para "We live out on"
-	line "ROUTE 19!"
-	para "You're welcome"
-	line "to visit anytime!"
+	para "Мы живем на"
+	line "ПУТИ 19!"
+	para "Заходи в гости"
+	line "в любое время!"
 	prompt
 
 _SaraOkayRicky::
-	text "Come on, RICKY!"
-	line "Time to start our"
-	cont "research!"
+	text "Идем, РИКИ!"
+	line "Пора начинать"
+	cont "исследования!"
 	done
 
 _ErikReunitedText::
-	text "ERIK: Thanks for"
-	line "helping me find"
-	cont "my girlfriend!@"
+	text "ЭРИК: Спасибо,"
+	line "что помог мне"
+	cont "найти девушку!@"
 	text_call _WereMarineBiologists
-	para "Did you know there"
-	line "are rare DRATINI"
-	cont "in the waters of"
-	cont "the SAFARI ZONE?"
-	para "FISHERs sometimes"
-	line "catch them."
+	para "Ты знал, что"
+	line "в водах САФАРИ"
+	cont "есть ДРАТИНИ?"
+	para "Рыбаки иногда"
+	line "ловят их."
 	done
 
 _ShouldntLookNoOneHome::
-	text "No one's home, so"
-	line "it's not right to"
-	cont "poke about."
+	text "Дома никого нет"
+	line "так что негоже"
+	cont "тут рыскать."
 	done
 
 _PeriscopeInitialText::
-	text "Looks like some"
-	line "sort of periscope"
-	cont "piped through"
-	cont "the glass floor."
-	para "Does it look"
-	line "underwater?"
-	para "Seems to be turned"
-	line "off currently."
+	text "Похоже на"
+	line "перископ, про-"
+	cont "ходящий сквозь"
+	cont "стеклянный пол."
+	para "Он показывает"
+	line "дно океана?"
+	para "Сейчас он,"
+	line "не работает."
 	done
 
 _ErikSarasHouseNoteNotHomeText::
-	text "NOTE: We're off"
-	line "studying DRATINI"
-	cont "sightings in the"
-	cont "SAFARI ZONE!"
-	para "-SARA and ERIK"
+	text "ЗАПИСКА: Ушли"
+	line "изучать слухи"
+	cont "о ДРАТИНИ в"
+	cont "САФАРИ!"
+	para "- САРА и ЭРИК"
 	done
 
 _ErikSarasHouseNoteHomeText::
-	text "RESULTS: DRATINI"
-	line "seems to enter"
-	cont "the fresh water"
-	cont "in the SAFARI"
-	cont "ZONE by swimming"
-	cont "upstream from"
-	cont "the northern"
-	cont "VERMILION SEAWAY."
-	para "Perhaps this is"
-	line "where juveniles"
-	cont "go for safety?"
+	text "ИТОГИ: ДРАТИНИ"
+	line "заплывают в"
+	cont "пресную воду"
+	cont "САФАРИ,"
+	para "двигаясь вверх"
+	line "по течению от"
+	cont "ВЕРМИЛИОНА."
+	para "Возможно, здесь"
+	line "молодняк ищет"
+	cont "безопасность?"
 	done
 
 _ErikSarasHousePhoneText::
-	text "A bright blue"
-	line "rotary phone!"
-	para "MARINE SIGHTING"
-	line "HOTLINE is"
-	cont "written on it."
+	text "Ярко-синий"
+	line "дисковый"
+	cont "телефон!"
+	para "На нем написано:"
+	line "МОНИТОРИНГ"
+	cont "МОРСКОЙ ФАУНЫ."
 	done
 
 _ErikSarasHouseDragonairEmailText::
-	text "<PARA>Dear SARA"
-	line "and ERIK,"
-	para "I heard from MISTY"
-	line "that she's seen"
-	cont "DRAGONAIR while"
-	cont "training at the"
-	cont "SEAFOAM ISLANDS."
-	para "Maybe you should"
-	line "take a look?"
-	para "-LORELEI"
+	text "<PARA>Дорогие САРА"
+	line "и ЭРИК,"
+	para "МИСТИ говорит,"
+	line "что видела"
+	cont "ДРАГОНЭЙРА во"
+	cont "время трениро-"
+	cont "вок на ОСТРОВАХ"
+	cont "ПЕНЫ."
+	para "Вам стоит"
+	line "проверить это."
+	para "- ЛОРЕЛЕЙ"
 	done
 
 _ErikSarasHouseLeftBookText::
-	text "SECRETS OF THE SEA@"
+	text "ТАЙНЫ МОРЯ@"
 	text_end
 _ErikSarasHouseLeftBookText2::
-	text "<PARA>Coral reefs have"
-	line "incredibly high"
-	cont "biodiversity."
-	para "It's theorized"
-	line "that thousands of"
-	cont "new species of"
-	cont "#MON are still"
-	cont "undiscovered in"
-	cont "these habitats."
+	text "<PARA>Коралловые рифы"
+	line "богаты разным"
+	cont "биоразнообрази-"
+	cont "ем."
+	para "Есть теория,"
+	line "что тысячи"
+	cont "новых видов"
+	cont "#МОНов все"
+	cont "еще не открыты в"
+	cont "этих глубинах."
 	done
 
 _ErikSarasHouseCenterBookText::
-	text "ABYSSAL SEA LIFE@"
+	text "В МОРСКОЙ БЕЗДНЕ@"
 	text_end
 _ErikSarasHouseCenterBookText2::
-	text "<PARA>DEEP SEA VOLCANIC"
-	line "VENTS"
-	para "A miraculous"
-	line "habitat for life"
-	cont "in the depths of"
-	cont "the ocean."
-	para "Small colonies of"
-	line "#MON bask in"
-	cont "the volcanic heat."
+	text "<PARA>ГЛУБОКОВОДНЫЕ"
+	line "ГЕЙЗЕРЫ"
+	para "Чудесная среда"
+	line "для жизни в"
+	cont "самых темных"
+	cont "пучинах."
+	para "Малые колонии"
+	line "#МОНов греются"
+	cont "в их тепле."
 	done
 
 _ErikSarasHouseRightBookText::
-	text "ANCIENT OCEANS@"
+	text "ДРЕВНИЕ ОКЕАНЫ@"
 	text_end
 _ErikSarasHouseRightBookText2::
-	text "<PARA>Millions of years"
-	line "in the past,"
-	para "primitive sea"
-	line "organisms named"
-	cont "OMANYTE / KABUTO"
-	cont "reigned over the"
-	cont "primordial froth."
-	para "Both fed on micro-"
-	line "organisms and"
-	cont "vegetation on"
-	cont "the sea floor."
+	text "<PARA>Миллионы лет"
+	line "тому назад"
+	para "примитивные"
+	line "организмы типа"
+	cont "ОМАНИТ / КАБУТО"
+	cont "правили водами."
+	para "Оба питались"
+	line "планктоном"
+	cont "и водорослями"
+	cont "на самом дне."
 	done
 
 _ErikSarasHouseNorthGarbageText::
-	text "<PARA>INSTALLING YOUR"
-	line "SEAGLASS FLOORING"
-	para "Quick start guide!"
+	text "<PARA>УСТАНОВКА ПОЛА"
+	line "ИЗ СТЕКЛА"
+	para "Краткое"
+	line "руководство!"
 	done
 
 _ErikSarasHouseSouthGarbageText::
-	text "A magazine is"
-	line "in the garbage."
-	para "The front page"
-	line "is outrageous!"
-	para "HAS ERIKA"
-	line "FOUND LOVE?!"
-	cont "SCANDALOUS!"
+	text "В мусорке лежит"
+	line "какой-то журнал"
+	para "Первая полоса"
+	line "интригует!"
+	para "ЭРИКА НАШЛА"
+	line "СВОЮ ЛЮБОВЬ?!"
+	cont "СКАHДАЛ!"
 	para "<...>"
-	para "TOP 5 OUTFITS"
-	line "INSPIRED BY WATER"
-	cont "#MON!"
+	para "ТОП-5 ОДЕЖД"
+	line "В СТИЛЕ ВОДНЫХ"
+	cont "#МОНов!"
 	para "<...>"
-	para "HOW TO MAKE YOUR"
-	line "HAIR GORGEOUS!"
-	cont "WE ASKED SABRINA!"
+	para "КАК СДЕЛАТЬ"
+	line "ВОЛОСЫ ШИКАРНЫМИ"
+	cont "УЗНАЕМ У САБРИНЫ"
 	para "<...>"
-	para "WOW! LT.SURGE"
-	line "CAUGHT TRAINING"
-	cont "AT THE BEACH!"
-	para "STEAMY!"
+	para "ВАУ! ЛЕЙТ. СУРЖ"
+	line "ЗАМЕЧЕН НА"
+	cont "ПЛЯЖЕ!"
+	para "ГОРЯЧО!"
 	done
 
 _ErikSarasHouseBookText::
-	text "MIGRATORY PATTERNS"
-	line "OF MARINE #MON"
-	para "They're reading"
-	line "this!"
+	text "ПУТИ МИГРАЦИИ"
+	line "МОРСКИХ #МОНов"
+	para "Они читают"
+	line "именно это!"
 	done
 
 _ErikSarasHousePeriscopeExplanation::
-	text "ERIK: Those are"
-	line "sea periscopes."
-	para "They're attached"
-	line "to long video"
-	cont "cables that run"
-	cont "underwater."
-	para "I turned them on"
-	line "earlier!"
-	para "Have a look!"
-	para "Maybe you'll see"
-	line "something cool!"
+	text "ЭРИК: Это наши"
+	line "морские"
+	cont "перископы."
+	para "Они подключены"
+	line "к длинным видео-"
+	cont "кабелям на дне."
+	para "Я включил их"
+	line "недавно!"
+	para "Загляни внутрь!"
+	para "Может, увидишь"
+	line "что-то крутое!"
 	done
 
 _PeriscopeLookedThroughThe::
-	db "Looked into the"
+	db "Взгляд через"
 	done
 
 _ErikSarasHouseLeftPeriscopeIntro::
 	text "@"
 	text_call _PeriscopeLookedThroughThe
-	line "CORAL REEF CAMERA."
+	line "КАМЕРУ РИФА."
 	para "<...>"
 	prompt
 
 _ErikSarasHouseRightPeriscopeIntro::
 	text "@"
 	text_call _PeriscopeLookedThroughThe
-	line "DEEP SEA CAMERA."
+	line "ГЛУБОКОВОД. КАМ."
 	para "<...>"
 	prompt
 
 _DeepSeaCameraMagikarp::
-	text "A MAGIKARP with a"
-	line "SHELLDER clamped"
-	cont "onto it is slowly"
-	cont "sinking down."
-	para "It doesn't seem"
-	line "to mind."
+	text "МАДЖИКАРП,"
+	line "с зажатым на нем"
+	cont "ШЕЛЛДЕРОМ,"
+	cont "медленно тонет."
+	para "Кажется, ему"
+	line "всё равно."
 	done
 
 _DeepSeaCameraTentacruel::
-	text "A TENTACRUEL is"
-	line "floating in front"
-	cont "of the viewfinder"
-	cont "menacingly."
-	para "It's emitting a"
-	line "sinister red glow."
+	text "ТЕНТАКРУЭЛ"
+	line "угрожающе"
+	cont "плавает прямо"
+	cont "перед объективом"
+	para "Он испускает"
+	line "зловещее красное"
+	cont "свечение."
 	done
 
 _DeepSeaCameraGyarados::
-	text "Whoa! A GYARADOS"
-	line "is chomping on a"
-	cont "CLOYSTER's shell!"
-	para "Such ferocity!"
+	text "Ого! ГИРАДОС"
+	line "грызет панцирь"
+	cont "КЛОЙСТЕРА!"
+	para "Какая суровость!"
 	done
 
 _DeepSeaCameraBubbles::
-	text "Nothing but"
-	line "big bubbles!"
+	text "Ничего, кроме"
+	line "больших"
+	cont "пузырей!"
 	done
 
 _CoralReefCameraStaryu::
-	text "A STARYU is hiding"
-	line "stealthily in the"
-	cont "sand near coral"
-	cont "that looks a bit"
-	cont "like a brain."
+	text "СТАРЪЮ скрытно"
+	line "прячется в песке"
+	cont "около коралла,"
+	cont "похожего на"
+	cont "мозг."
 	done
 
 _CoralReefCameraHorsea::
-	text "Many HORSEA are"
-	line "weaving in and"
-	cont "out of a distant"
-	cont "kelp forest!"
+	text "Множество ХОРСИ"
+	line "снуют туда-сюда"
+	cont "в далеких"
+	cont "водорослях!"
 	done
 
 _CoralReefCameraKrabby::
-	text "A KRABBY's picking"
-	line "bits of algae off"
-	cont "of a round rock."
-	para "It's nibbling on"
-	line "the algae happily."
+	text "КРАББИ счищает"
+	line "кусочки моха"
+	cont "с круглого"
+	cont "камня."
+	para "Он с радостью"
+	line "жует этот мох."
 	done
 
 _CoralReefCameraGoldeen::
-	text "A few GOLDEEN are"
-	line "swirling around"
-	cont "gracefully."
-	para "Whoa! They quickly"
-	line "scattered!"
-	para "A VAPOREON popped"
-	line "up out of nowhere!"
+	text "Несколько ГОЛДИН"
+	line "грациозно"
+	cont "кружат рядом."
+	para "Ого! Они мигом"
+	line "разбежались!"
+	para "Из ниоткуда"
+	line "вынырнул"
+	cont "ВАПОРЕОН!"
 	done
 
 _SaraHouseIntroText::
-	text "SARA: Look who it"
-	line "is! Come on in!"
-	para "This is our little"
-	line "slice of paradise!"
+	text "САРА: Глядите,"
+	line "кто пришел!"
+	cont "Проходи!"
+	para "Это наш малый"
+	line "уголок рая!"
 	done
 
 _ErikHouseIntroText::
-	text "ERIK: Welcome to"
-	line "our humble abode!"
-	para "Stay awhile if"
-	line "you like!"
+	text "ЭРИК: Добро"
+	line "пожаловать в"
+	cont "нашу обитель!"
+	para "Можешь побыть"
+	line "тут подольше!"
 	done
 
 _SaraInterestedQuestion::
-	text "SARA: Interested"
-	line "in our research?"
+	text "САРА: Интересны"
+	line "наши"
+	cont "исследования?"
 	done
 
 _ErikInterestedQuestion::
-	text "ERIK: Wanna hear"
-	line "what we're up to?"
+	text "ЭРИК: Хочешь"
+	line "знать, что мы"
+	cont "задумали?"
 	done
 
 _SaraHouseFirstStepText::
-	text "SARA: We're looking"
-	line "into sightings of"
-	cont "DRAGONAIR at the"
-	cont "nearby SEAFOAM"
-	cont "ISLANDS."
-	para "Have you ever"
-	line "been there?"
+	text "САРА: Мы изучаем"
+	line "появления"
+	cont "ДРАГОНЭЙРОВ на"
+	cont "близких островах"
+	cont "ПЕНЫ."
+	para "Ты бывал там"
+	line "когда-нибудь?"
 	done
 
 _SaraSeafoamExplanationText::
-	text "SARA: The SEAFOAM"
-	line "ISLANDS are found"
-	cont "west of here, on"
-	cont "ROUTE 20."
-	para "They're a system"
-	line "of caves."
-	para "Deeper down, the"
-	line "tide flows into"
-	cont "the caves."
-	para "It's a fascinating"
-	line "marine habitat!"
+	text "САРА: Острова"
+	line "ПЕНЫ лежат к"
+	cont "западу отсюда,"
+	cont "на ПУТИ 20."
+	para "Это целая"
+	line "система пещер."
+	para "В самой глубине"
+	line "прилив затекает"
+	cont "прямо в гроты."
+	para "Это чудесная"
+	line "морская среда!"
 	prompt
 
 _ErikDragonairResearch::
-	text "ERIK: Recently the"
-	line "lower levels of"
-	cont "SEAFOAM ISLANDS"
-	cont "have been cooled"
-	cont "by some unknown"
-	cont "phenomenon."
-	para "They're very near"
-	line "freezing cold!"
-	para "But the most"
-	line "intriguing aspect"
-	cont "we just found<...>"
-	para "For some reason"
-	line "many DRAGONAIR"
-	cont "are now gathering"
-	cont "down there."
-	para "SARA: Many are at"
-	line "unusually high"
-	cont "levels!"
-	para "At levels they"
-	line "usually would've"
-	cont "evolved!"
-	para "We're trying to"
-	line "figure out why"
-	cont "they aren't"
-	cont "evolving!"
+	text "ЭРИК: Недавно"
+	line "нижние ярусы"
+	cont "островов СИФОУМ"
+	cont "охладились от"
+	cont "некой аномалии."
+	para "Там всё почти"
+	line "замерзло!"
+	para "Но самый интри-"
+	line "гующий факт мы"
+	cont "узнали только"
+	cont "сейчас<...>"
+	para "Зачем-то много"
+	line "ДРАГОНЭЙРОВ"
+	cont "стали собираться"
+	cont "именно там."
+	para "САРА: И многие"
+	line "из них имеют"
+	cont "высокий уровень!"
+	para "Такой, на каком"
+	line "они уже должны"
+	cont "эволюционировать"
+	para "Мы пытаемся"
+	line "понять, почему"
+	cont "это не"
+	cont "происходит!"
 	prompt
 
 _ErikWantsDragonairText::
-	text "ERIK: Maybe if we"
-	line "had a high level"
-	cont "DRAGONAIR to take"
-	cont "to the ISLANDS<...>"
-	para "SARA: Sometimes I"
-	line "regret our pledge"
-	cont "not to catch any"
-	cont "wild #MON<...>"
+	text "ЭРИК: Вот если б"
+	line "у нас был"
+	cont "высокоуровневый"
+	cont "ДРАГОНЭЙР для"
+	cont "этих островов<...>"
+	para "САРА: Порой я"
+	line "жалею о нашей"
+	cont "клятве не ловить"
+	cont "диких"
+	cont "#МОНов<...>"
 	prompt
 
 _ShowedDragonairLowLevelText::
-	text "ERIK: A DRAGONAIR!"
-	line "<...>But it's a bit"
-	cont "too low level."
-	para "Try to get it to"
-	line "at least level 45."
+	text "ЭРИК: ДРАГОНЭЙР!"
+	line "<...>Но уровень"
+	cont "маловат."
+	para "Подними его хотя"
+	line "бы до 45-го."
 	done
 
 _ShowedDragonairText::
-	text "SARA: Perfect!"
-	para "We can bring your"
-	line "DRAGONAIR to the"
-	cont "SEAFOAM ISLANDS!!"
-	para "But a bit of a"
-	line "warning<...>"
-	para "It might not"
-	line "evolve anymore"
-	cont "if it goes there."
-	para "Are you ready to"
-	line "go with us?"
+	text "САРА: Идеально!"
+	para "Мы можем взять"
+	line "твоего"
+	cont "ДРАГОНЭЙРА на"
+	cont "острова ПЕНЫ!!"
+	para "Но учти одно"
+	line "предупреждение<...>"
+	para "Он может больше"
+	line "не развиться,"
+	cont "если побудет"
+	cont "там."
+	para "Ты готов пойти"
+	line "вместе с нами?"
 	done
 
 _ShowedDragonairLetsDoThis::
-	text "Alright!"
-	para "RICKY!"
-	para "Get the SCUBA"
-	line "gear!"
-	para "Let's do this!"
+	text "Отлично!"
+	para "РИКИ!"
+	para "Тащи снаряжение"
+	line "для дайвинга!"
+	para "Сделаем это!"
 	done
 
 _SeafoamIslandsB4FDragonairEventStartText::
-	text "SARA: Okay! Here's"
-	line "the plan!"
-	para "We'll dive down"
-	line "with @"
+	text "САРА: Так! Вот"
+	line "каков план!"
+	para "Мы погрузимся"
+	line "вместе с @"
 	text_ram_namebuffer
 	text_start
-	cont "into the water"
-	cont "and see what"
-	cont "happens!"
-	para "Ready RICKY?"
-	para "Ready <PLAYER>?"
-	para "ERIK: Time to wear"
-	line "your scuba diving"
-	cont "suit, <PLAYER>!"
+	cont "в воду и"
+	cont "посмотрим, что"
+	cont "произойдет!"
+	para "Готов, РИКИ?"
+	para "Готов, <PLAYER>?"
+	para "ЭРИК: Пора"
+	line "надеть твой"
+	cont "гидрокостюм,"
+	cont "<PLAYER>!"
 	prompt
 
 _SeafoamIslandsB4FDragonairEventStartText2::
-	text "Let's dive down!"
+	text "Погружаемся!"
 	prompt
 
 _DragonairEventDragonairText1::
-	text "DRAGONAIR: Fwee?"
+	text "ДРАГОНЭЙР: Фви?"
 	done
 
 _DragonairEventDragonairText2::
-	text "DRAGONAIR: Draogh!"
+	text "ДРАГОНЭЙР: Драо!"
 	done
 
 _DragonairEventErikText::
-	text "ERIK: Wow! Look"
-	line "at all these"
-	cont "DRAGONAIR!"
-	para "They seem to be"
-	line "drawn to the big"
-	cont "ice crystals."
+	text "ЭРИК: Вау! Погля-"
+	line "ди на всех этих"
+	cont "ДРАГОНЭЙРОВ!"
+	para "Похоже, их манят"
+	line "большие ледяные"
+	cont "кристаллы."
 	done
 
 _DragonairEventSaraText::
-	text "SARA: Fascinating!"
-	para "Are the DRAGONAIR"
-	line "trying to build"
-	cont "resistance to the"
-	cont "icy temperatures?"
+	text "САРА: Порази-"
+	para "тельно! Неужто"
+	line "они хотят развить"
+	cont "в себе стойкость"
+	cont "к холоду?"
 	done
 
 _DragonairEventCloysterText::
-	text "Looks like this"
-	line "CLOYSTER is very"
-	cont "territorial."
+	text "Похоже, этот"
+	line "КЛОЙСТЕР рьяно"
+	cont "охраняет земли."
 	done
 
 _DragonairEventCloysterText2::
-	text "It won't let you"
-	line "pass without a"
-	cont "fight."
-	para "Fight it with"
-	line "your DRAGONAIR?"
+	text "Он не даст нам"
+	line "пройти без боя."
+	para "Сразишься с ним"
+	line "своим"
+	cont "ДРАГОНЭЙРОМ?"
 	done
 
 _DragonairEventLowLevelText::
-	text "It's too low level."
+	text "Уровень мал."
 	done
 
 _DragonairEventNoPartyMenuText::
-	text "No! This is"
-	line "@"
+	text "Нет! Это битва"
+	line "только для"
+	cont "@"
 	text_ram wBattleMonNick
-	text "'s fight!"
+	text "!"
 	prompt
 
 _DragonairEventCloysterBeatenText::
-	text "The CLOYSTER"
-	line "acknowledges your"
-	cont "DRAGONAIR's power."
-	para "It lets you pass."
+	text "КЛОЙСТЕР признал"
+	line "силу твоего"
+	cont "ДРАГОНЕЙРА."
+	para "Он дает пройти."
 	done
 
 _DragonairEventTransformText::
 	text "@"
 	text_ram_namebuffer
-	text " went"
-	line "near the ice"
-	cont "crystals."
+	text " подошел"
+	line "ближе к ледяным"
+	cont "кристаллам."
 	prompt
 
 _DragonairEventTransformText2::
 	text "@"
 	text_ram_namebuffer
-	text " was"
-	line "filled with the"
-	cont "freezing power of"
-	cont "winter!@"
+	text " вобрал"
+	line "в себя морозную"
+	cont "силу зимы!@"
 	sound_get_item_2
-	text "<PARA>It gained the ICE"
-	line "Type!"
-	para "Its base stats"
-	line "increased!"
+	text "<PARA>Он получил"
+	line "ЛЕДЯНОЙ тип!"
+	para "Его базовые"
+	line "характеристики"
+	cont "выросли!"
 	prompt
 
 _DragonairEventTransformText3::
-	text "SARA: WOW! What"
-	line "a discovery!"
-	para "ERIK: I can't wait"
-	line "to record all"
-	cont "this data!"
-	para "SARA: Let's go home"
-	line "and get some food!"
+	text "САРА: ВАУ! Какое"
+	line "открытие!"
+	para "ЭРИК: Мне не"
+	line "терпится внести"
+	cont "все эти данные!"
+	para "САРА: Пойдем"
+	line "домой я проголо-"
+	cont "далась!"
 	done
 
 _DragonairEventAlready::
-	text "It's already been"
-	line "powered up."
+	text "Он уже был"
+	line "усилен."
 	done
 
 _DragonairEventEnd::
-	text "SARA: So DRAGONAIR"
-	line "seem to gather in"
-	cont "SEAFOAM ISLANDS"
-	cont "to acclimatize to"
-	cont "the cold."
-	para "ERIK: And in the"
-	line "process they"
-	cont "evolved new icy"
-	cont "powers! Wow!"
-	para "SARA: Usually they"
-	line "evolve into"
-	cont "DRAGONITE, which"
-	cont "hates ice!"
-	para "ERIK: The frigid"
-	line "splendor of all"
-	cont "the DRAGONAIR was"
-	cont "so beautiful!"
-	para "Hey, <PLAYER>!"
-	para "Take a look at"
-	line "my computer if"
-	cont "you want to check"
-	cont "your DRAGONAIR's"
-	cont "new abilities!"
+	text "САРА: Значит,"
+	line "ДРАГОНЭЙРЫ плывут"
+	cont "на О-ВА ПЕНЫ ради"
+	cont "акклиматизации"
+	cont "к холоду."
+	para "ЭРИК: И в ходе"
+	line "этого они"
+	cont "обрели новые"
+	cont "ледяные силы!"
+	para "САРА: Обычно они"
+	line "растут в"
+	cont "ДРАГОНАЙТА, а те"
+	cont "терпеть не могут"
+	cont "лед!"
+	para "ЭРИК: Морозное"
+	line "величие этих"
+	cont "ДРАГОНЭЙРОВ"
+	cont "было прекрасным!"
+	para "Эй, <PLAYER>!"
+	para "Взгляни на мой"
+	line "ПК, чтобы узнать"
+	cont "о новых силах"
+	cont "твоего любимца!"
 	done
 
 _ErikSarasHouseComputerAfterText::
-	text "WINTER DRAGONAIR"
-	line "ANALYSIS"
-	para "DRAGON / ICE type."
-	para "BASE STATS:"
-	para "HP: 91 ATTACK: 84"
-	line "DEFENSE: 75"
-	para "SPEED: 80"
-	line "SPECIAL: 130"
+	text "АНАЛИЗ ЗИМНЕГО"
+	line "ДРАГОНЭЙРА"
+	para "Тип: ДРАКОН/ЛЕД"
+	para "БАЗ. ПАРАМЕТРЫ:"
+	para "ОЗ: 91 АТК: 84"
+	line "ЗАЩИТА: 75"
+	para "СКОРОСТЬ: 80"
+	line "ОСОБЫЙ: 130"
 	done
 
 _ErikSarasHouseGoBackErikText::
-	text "ERIK: So what do"
-	line "you think about"
-	cont "the analysis of"
-	cont "DRAGONAIR on my"
-	cont "computer?"
-	para "Or should we go"
-	line "back for more"
-	cont "research?"
+	text "ЭРИК: Ну и как"
+	line "тебе разбор"
+	cont "ДРАГОНЭЙРА на"
+	cont "моем ПК?"
+	para "Или вернемся в"
+	line "пещеры ради"
+	cont "новых изысканий?"
 	prompt
 
 _ErikSarasHouseGoBackSaraText::
-	text "SARA: RICKY and"
-	line "I have been"
-	cont "itching to go see"
-	cont "the ice crystals!"
+	text "САРА: Нам с РИКИ"
+	line "уже не терпится"
+	cont "снова взглянуть"
+	cont "на кристаллы!"
 	prompt
 
 _ErikSarasHouseGoBackQuestionText::
-	text "Do you have"
-	line "another DRAGONAIR"
-	cont "to bring to the"
-	cont "SEAFOAM ISLANDS?"
+	text "У тебя есть еще"
+	line "один ДРАГОНЭЙР"
+	cont "для отправки"
+	cont "на острова?"
 	prompt
 
 _DragonairEventLeaveText::
-	text "ERIK: That darn"
-	line "CLOYSTER won't let"
-	cont "you go through!"
-	para "Want to go back"
-	line "home for now?"
-	prompt
+	text "ЭРИК: Этот дура-"
+	line "цкий КЛОЙСТЕР"
+	cont "не пускает нас!"
+	para "Хочешь пока"
+	line "вернуться домой?"
+	done
 
 _DragonairEventHealText::
-	text "SARA: Ack!"
-	para "Why won't that"
-	line "CLOYSTER get out"
-	cont "of the way?!"
-	para "Here let me heal"
-	line "your #MON!"
+	text "САРА: Ой-ой!"
+	para "Почему этот"
+	line "КЛОЙСТЕР никак"
+	cont "не уйдет с пути?"
+	para "Давай я подлечу"
+	line "твоих #МОНов!"
 	prompt
 
 _DragonairEventSaraReturnText::
-	text "SARA: Ahh, I'll"
-	line "never get tired"
-	cont "of seeing these"
-	cont "graceful #MON"
-	cont "floating about."
+	text "САРА: Ах, я"
+	line "никогда не устану"
+	cont "смотреть, как"
+	cont "плавают эти"
+	cont "изящные #МОНы."
 	done
 
 _DragonairEventErikReturnText::
-	text "ERIK: I feel such"
-	line "serenity when"
-	cont "swimming with"
-	cont "these beautiful"
-	cont "DRAGONAIR."
+	text "ЭРИК: Я чувствую"
+	line "такой покой,"
+	cont "когда плаваю"
+	cont "с этими милыми"
+	cont "ДРАГОНЭЙРАМИ."
 	done
 
 _ErikSarasHouseSecondNoteText::
-	text "RESULTS: DRAGONAIR"
-	line "evolved special"
-	cont "abilities in the"
-	cont "presence of ice."
-	para "The source of the"
-	line "cold temperatures"
-	cont "in the SEAFOAM"
-	cont "ISLANDS is still"
-	cont "unknown."
+	text "ИТОГИ: ДРАГОНЭЙР"
+	line "развил особые"
+	cont "силы под"
+	cont "влиянием льда."
+	para "Источник холода"
+	line "на островах"
+	cont "ПЕНЫ все еще"
+	cont "не обнаружен."
 	done

@@ -1,119 +1,117 @@
 _Route18CooltrainerM1BattleText::
-	text "I always check"
-	line "every grassy area"
-	cont "for new #MON."
+	text "Я всегда ищу в"
+	line "каждом кусте"
+	cont "новых #МОНов."
 	done
 
 _Route18CooltrainerM1EndBattleText::
-	text "Tch!"
+	text "Тц!"
 	prompt
 
 _Route18CooltrainerM1AfterBattleText::
-	text "I wish I had a"
-	line "BIKE!"
+	text "Вот бы мне свой"
+	line "ВЕЛИК!"
 	done
 
 _Route18CooltrainerM2BattleText::
-	text "Kurukkoo!"
-	line "How do you like"
-	cont "my bird call?"
+	text "Куруккуу!"
+	line "Как тебе мой"
+	cont "птичий зов?"
 	done
 
 _Route18CooltrainerM2EndBattleText::
-	text "I"
-	line "had to bug you!"
+	text "Зря я"
+	line "приставал к тебе"
 	prompt
 
 _Route18CooltrainerM2AfterBattleText::
-	text "I also collect sea"
-	line "#MON on"
-	cont "weekends!"
+	text "По выходным я"
+	line "также собираю"
+	cont "морских"
+	cont "#МОНов!"
 	done
 
 _Route18AerodactylLearnsetText::
-	text "Bet you didn't"
-	line "expect me to have"
-	cont "an @"
+	text "Спорим, ты не"
+	line "ожидал увидеть у"
+	cont "меня @"
 	text_ram_namebuffer
 	text "!"
-	para "I revived it from"
-	line "OLD AMBER!"
+	para "Я оживил его из"
+	line "СТАРОГО ЯНТАРЯ!"
 	prompt
 
 _Route18CooltrainerM3BattleText::
-	text "This is my turf!"
-	line "Get out of here!"
+	text "Это моя земля!"
+	line "Убирайся отсюда!"
 	done
 
 _Route18CooltrainerM3EndBattleText::
-	text "Darn!"
+	text "Проклятье!"
 	prompt
 
 _Route18CooltrainerM3AfterBattleText::
-	text "This is my fave"
-	line "#MON hunting"
-	cont "area!"
+	text "Это мое любимое"
+	line "место для охоты"
+	cont "на #МОНов!"
 	done
 
 _Route18BattleText4::
-	text "Out of the way!!"
-	para "How do I stop"
-	line "this thing!?"
+	text "С дороги!!"
+	para "Как остановить"
+	line "эту штуку!?"
 	done
 
 _Route18EndBattleText4::
-	text "Phew."
+	text "Фух."
 	prompt
 
 _Route18AfterBattleText4::
-	text "I guess taming"
-	line "a BICYCLE isn't"
-	cont "like taming"
-	cont "#MON."
-	para "I'm still"
-	line "learning how to"
-	cont "ride this."
+	text "Видимо, приру-"
+	line "чить ВЕЛОСИПЕД"
+	cont "сложнее, чем"
+	cont "приручить"
+	cont "#МОНа."
 	done
 
 _Route18BattleText5::
-	text "Ride like the"
-	line "wind!"
-	para "Speed is king!"
-	line "Rock is life!"
+	text "Мчись быстрее"
+	line "ветра!"
+	para "Скорость правит!"
+	line "Рок это жизнь!"
 	done
 
 _Route18EndBattleText5::
-	text "Silenced!"
+	text "Заглушен!"
 	prompt
 
 _Route18AfterBattleText5::
-	text "Live fast and"
-	line "lose hard."
-	para "That's what I"
-	line "always say!"
+	text "Живи быстро и"
+	line "проигрывай ярко."
+	para "Мой девиз!"
 	done
 
 _Route18SignText::
-	text "ROUTE 18"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "ПУТЬ 18"
+	line "СЕЛАДОН СИТИ -"
+	cont "ФУКСИЯ СИТИ"
 	done
 
 _Route18CyclingRoadSignText::
-	text "CYCLING ROAD"
-	line "No pedestrians"
-	cont "permitted!"
+	text "ВЕЛОДОРОЖКА"
+	line "Пешеходам вход"
+	cont "воспрещен!"
 	done
 
 _Route18TipsSign::
 	text "<TIPS>"
-	para "Press SELECT"
-	line "when viewing a"
-	cont "#MON's STATS"
-	cont "to view STAT EXP!"
-	para "STAT EXP is raised"
-	line "by battling and"
-	cont "using vitamins!"
-	para "More EXP means"
-	line "a higher STAT!"
+	para "Нажмите СЕЛЕКТ"
+	line "смотря на СТАТЫ"
+	cont "#МОНа, чтобы уви-"
+	cont "деть СТАТ ОПЫТ!"
+	para "СТАТ ОПЫТ растет"
+	line "в битвах и от"
+	cont "витаминов!"
+	para "Больше ОПЫТА -"
+	line "выше СТАТЫ!"
 	done

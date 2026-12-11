@@ -1,150 +1,149 @@
 _MoveMysticIntro::
-	text "I am the"
-	line "MOVE MYSTIC!"
-	para "Certain #MON"
-	line "have hidden"
-	cont "talents!"
-	para "I can scry for"
-	line "their secrets in"
-	cont "my crystal ball!"
-	para "But only if"
-	line "you've seen the"
-	cont "#MON before!"
+	text "Я - великий"
+	line "МИСТИК ПРИЕМОВ!"
+	para "У некоторых"
+	line "#МОНов скрыты"
+	cont "особые таланты!"
+	para "Я могу узреть их"
+	line "тайны в своем"
+	cont "хрустальном шаре"
+	para "Но лишь если ты"
+	line "видел этого"
+	cont "#МОНа ранее!"
 	prompt
 
 _MoveMysticAgain::
-	text "You've returned to"
-	line "the MOVE MYSTIC!"
+	text "Ты вернулся к"
+	line "МИСТИКУ ПРИЕМОВ!"
 	prompt
 
 _MoveMysticQuestion::
-	text "What #MON"
-	line "shall I divine"
-	cont "the secrets of?"
+	text "Тайны какого"
+	line "#МОН мне"
+	cont "раскрыть?"
 	prompt
 
 _MoveMysticLookDeep::
-	text "Look deep into"
-	line "my crystal ball!"
+	text "Вглядись в глубь"
+	line "моего шара!"
 	prompt
 
 _MoveMysticAhYes::
-	text "Ah yes<...>"
-	line "I see it."
+	text "Ах, да<...>"
+	line "Я вижу это."
 	para "@"
 	text_ram_stringbuffer
-	text ", the@"
+	text ", сей@"
 	text_end
 
 _BeedrillMoveMysticText::
 	text_start
-	line "hypodermic"
-	cont "hornet."
+	line "смертоносный"
+	cont "шершень"
 	prompt
 
 _ArbokMoveMysticText::
 	text_start
-	line "venomous viper."
+	line "ядовитый аспид"
 	prompt
 
 _FearowMoveMysticText::
 	text_start
-	line "bloodthirsty"
-	cont "beak."
+	line "кровожадный"
+	cont "клюв"
 	prompt
 
 _GolemMoveMysticText::
 	text_start
-	line "rolling rock."
+	line "катящийся валун"
 	prompt
 
 _HitmonleeMoveMysticText::
 	text_start
-	line "king of kicks."
+	line "король пинков"
 	prompt
 
 _HitmonchanMoveMysticText::
 	text_start
-	line "furious fist."
+	line "яростный кулак"
 	prompt
 
 _ElectabuzzMoveMysticText::
 	text_start
-	line "voltaic vanguard."
+	line "грозовой боец"
 	prompt
 
 _MagmarMoveMysticText::
 	text_start
-	line "pyroclastic"
-	cont "punisher."
+	line "пирокластический"
+	cont "каратель"
 	prompt
 
 _JynxMoveMysticText::
 	text_start
-	line "glacial goddess."
+	line "ледяная богиня"
 	prompt
 
 _HypnoMoveMysticText::
 	text_start
-	line "hypnotic horror."
+	line "гипно-кошмар"
 	prompt
 
 _DragoniteMoveMysticText::
 	text_start
-	line "mystical monarch."
+	line "скрытный владыка"
 	prompt
 
 _SeakingMoveMysticText::
 	text_start
-	line "fabulous fish."
+	line "сказочный карп"
 	prompt
 	
 _KangaskhanMoveMysticText::
 	text_start
-	line "parental"
-	cont "powerhouse."
+	line "материнская"
+	cont "твердыня"
 	prompt
 	
 _LickitungMoveMysticText::
 	text_start
-	line "salivating"
-	cont "slurper."
+	line "слюнявый"
+	cont "лизун"
 	prompt
 
 _OmastarMoveMysticText::
 	text_start
-	line "ancient ammonite."
+	line "древний аммонит"
 	prompt
 
 _JigglypuffMoveMysticText::
 	text_start
-	line "spherical"
-	cont "songstress."
+	line "сферическая"
+	cont "певунья"
 	prompt
-
+	
 _WigglytuffMoveMysticText::
-	text_start
-	line "globular glory."
+	line "шаровая слава."
 	prompt
 
 _GolduckMoveMysticText::
 	text_start
-	line "dangerous duck."
+	line "опасный селезень"
 	prompt
 
 _DewgongMoveMysticText::
 	text_start
-	line "splendid seal."
+	line "славный тюлень."
 	prompt
 
 _ArcanineMoveMysticText::
 	text_start
-	line "heroic hound."
+	line "геройский пес."
 	prompt
 
 _MoveMysticMasterOfMoveText::
-	text "It's a master"
-	line "of @"
+	text "Он мастер приема"
+	line "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
@@ -153,71 +152,72 @@ _MoveMysticTalentOfMoveText::
 	text "@"
 	text_ram_namebuffer
 	text ""
-	line "is its talent!"
+	line "- его талант!"
 	prompt
 
 _MoveMysticSoulCallsForMoveText::
-	text "Its soul calls"
-	line "for @"
+	text "Его душа зовет"
+	line "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _MoveMysticLovesMoveText::
-	text "It loves to use"
+	text "Он любит прием"
 	line "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _MoveMysticBeedrillText::
-	text "Its deadly"
-	line "stingers help in"
-	cont "multiple ways!"
-	para "POISON STING's"
-	line "POWER triples to"
-	cont "45!"
-	para "On top of that,"
-	line "TWINEEDLE's POWER"
-	cont "increases to 65!"
+	text "Его смертельные"
+	line "жала помогают"
+	cont "по-разному!"
+	para "МОЩЬ ЖАЛА С"
+	line "ЯДОМ утраивается"
+	cont "до 45!"
+	para "Кроме того, МОЩЬ"
+	line "ДВА ЖАЛА"
+	cont "растет до 65!"
 	done
 
 _MoveMysticAccuracy85::
-	text "Its ACCURACY"
-	line "increases to 85%!"
+	text "Его ТОЧНОСТЬ"
+	line "растет до 85%!"
 	done
 
 _MoveMysticAccuracy100::
-	text "Its ACCURACY"
-	line "increases to 100%!"
+	text "Его ТОЧНОСТЬ"
+	line "растет до 100%!"
 	done
 
 _MoveMysticJigglyWigglyOnlyLevel20Text::
 	text_start
-	para "But only when"
-	line "above level 20!"
+	para "Но лишь выше"
+	line "20-го уровня!"
 	done
 
 _GenericMovePowerIncreasesText::
-	text "Its POWER"
-	line "increases to @"
+	text "Его МОЩЬ"
+	line "растет до @"
 	text_decimal w2CharStringBuffer, 1, 3
 	text "!"
 	done
 
 _MoveMysticInfoText::
-	text "If ON, a new house"
-	line "will be available"
-	cont "in SAFFRON CITY."
-	para "The MOVE MYSTIC"
-	line "here will tell"
-	cont "you about #MON"
-	cont "SIGNATURE MOVEs."
-	para "Some #MON will"
-	line "have bonus power"
-	cont "or accuracy when"
-	cont "using some moves."
-	para "If turned OFF,"
-	line "these bonuses are"
-	cont "turned off too."
+	text "Если ВКЛ, в"
+	line "ШАФРАНЕ откро-"
+	cont "ется новый дом."
+	para "МИСТИК ПРИЕМОВ"
+	line "поведает там о"
+	cont "КОРОННЫХ АТАКАХ"
+	cont "разных #МОНов."
+	para "Некоторые"
+	line "#МОНы"
+	cont "получат бонус к"
+	cont "силе или метко-"
+	cont "сти таких атак."
+	para "Если ВЫКЛ, все"
+	line "эти бонусы тоже"
+	cont "отключатся."
 	prompt

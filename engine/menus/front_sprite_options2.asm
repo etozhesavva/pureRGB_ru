@@ -41,14 +41,14 @@ FrontSpriteOptions2Data:
 	dw SevenOptionMenuGenericYCoordXVariableOffsetList
 
 FrontSpriteOptions2Text:
-	db   "SPRITES→FRONT 2"
-	next " SPEAROW:    RB RG"
-	next " NIDORINO:   RB RG"
-	next " GOLBAT:     Y  RB"
-	next " GOLDUCK:    RB RG"
-	next " MANKEY:     RB RG"
-	next " ARCANINE:   RB RG"
-	next " ABRA:       RB RG@"
+	db   "СПРАЙТЫ→ЛИЦО 2"
+	next " СПЕРОУ:     КС КЗ"
+	next " НИДОРИНО:   КС КЗ"
+	next " ГОЛБАТ:     Ж  КС"
+	next " ГОЛДАК:     КС КЗ"
+	next " МАНКИ:      КС КЗ"
+	next " АРКАНИН:    КС КЗ"
+	next " АБРА:       КС КЗ@"
 
 DrawFrontSpriteOptions2Menu:
 	hlcoord 0, 0

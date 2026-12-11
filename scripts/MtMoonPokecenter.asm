@@ -101,7 +101,7 @@ MtMoonPokecenterMagikarpSalesmanText:
 
 
 SalesManName:
-	db "SALESMAN@"
+	db "ПРОДАВЕЦ@"
 
 MtMoonPokecenterLinkReceptionistText:
 	script_cable_club_receptionist

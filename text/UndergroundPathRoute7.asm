@@ -1,5 +1,5 @@
 _UndergroundPathRoute7MiddleAgedManText::
-	text "I heard a sleepy"
-	line "#MON appeared"
-	cont "near CELADON CITY."
+	text "Я слышал, сонный"
+	line "#МОН появился"
+	cont "близ СЕЛАДОНА."
 	done

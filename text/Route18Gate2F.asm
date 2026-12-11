@@ -1,9 +1,9 @@
 _Route18Gate2FLeftBinocularsText::
-	text "PALLET TOWN is in"
-	line "the west!"
+	text "ПАЛИТРА ТАУН на"
+	line "западе!"
 	done
 
 _Route18Gate2FRightBinocularsText::
-	text "There are people"
-	line "swimming!"
+	text "Люди тут"
+	line "купаются!"
 	done

@@ -6,7 +6,7 @@ PrizeDifferentMenuPtrs:
 	dw PrizeMenuTMsEntries,  PrizeMenuTMsCost
 
 NoThanksText:
-	db "NO THANKS@"
+	db "НЕТ СПАСИБО@"
 
 PrizeMenuMon1Entries:
 	db JYNX

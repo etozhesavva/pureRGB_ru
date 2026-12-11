@@ -1,75 +1,74 @@
 _CeruleanCityRivalPreBattleText::
-	text "<RIVAL>: Yo!"
+	text "<RIVAL>: Йо!"
 	line "<PLAYER>!"
 
-	para "You're still"
-	line "struggling along"
-	cont "back here?"
+	para "Всё ещё возишься"
+	line "тут, в хвосте?"
 
-	para "I'm doing great!"
-	line "I caught a bunch"
-	cont "of strong and"
-	cont "smart #MON!"
+	para "А я в порядке!"
+	line "Поймал кучу"
+	cont "сильных и умных"
+	cont "#МОНОВ!"
 
-	para "Here, let me see"
-	line "what you caught,"
+	para "Ну-ка, глянем,"
+	line "кого ты добыл,"
 	cont "<PLAYER>!"
 	done
 
 _CeruleanCityRivalDefeatedText::
-	text "Hey!"
-	line "Take it easy!"
-	cont "You won already!"
+	text "Эй!"
+	line "Полегче!"
+	cont "Ты уже победил!"
 	prompt
 
 _CeruleanCityRivalVictoryText::
-	text "Heh!"
-	line "You're no match"
-	cont "for my genius!"
+	text "Хе!"
+	line "Ты не чета"
+	cont "моему гению!"
 	prompt
 
 _CeruleanCityRivalIWentToBillsText::
-	text "<RIVAL>: Hey,"
-	line "guess what?"
+	text "<RIVAL>: Эй,"
+	line "прикинь что?"
 
-	para "I went to BILL's"
-	line "and got him to"
-	cont "show me his rare"
-	cont "#MON!"
+	para "Я зашёл к БИЛЛУ,"
+	line "и он показал"
+	cont "своих редких"
+	cont "#МОНОВ!"
 
-	para "That added a lot"
-	line "of pages to my"
-	cont "#DEX!"
+	para "Это добавило"
+	line "кучу страниц в"
+	cont "мой #ДЕКС!"
 
-	para "After all, BILL's"
-	line "world famous as a"
-	cont "#MANIAC!"
+	para "Как-никак, БИЛЛ"
+	line "известен как"
+	cont "#МАНЬЯК!"
 
-	para "He invented the"
-	line "#MON Storage"
-	cont "System on <PC>!"
+	para "Он изобрёл"
+	line "систему хранения"
+	cont "#МОНов на <PC>!"
 
-	para "Since you're using"
-	line "his system, go"
-	cont "thank him!"
+	para "Раз пользуешься"
+	line "ею, сходи и"
+	cont "поблагодари!"
 
-	para "Well, I better"
-	line "get rolling!"
-	cont "Smell ya later!"
+	para "Ладно, мне пора"
+	line "сматываться!"
+	cont "Снюхаемся!"
 	done
 
 _CeruleanCityRocketText::
-	text "Hey! Stay out!"
-	line "It's not your"
-	cont "yard! Huh? Me?"
+	text "Эй! Проваливай!"
+	line "Это не твой"
+	cont "двор! А? Я?"
 
-	para "I'm an innocent"
-	line "bystander! Don't"
-	cont "you believe me?"
+	para "Я просто мимо"
+	line "проходил! Не"
+	cont "веришь мне?"
 	done
 
 _CeruleanCityRocketReceivedTM28Text::
-	text "<PLAYER> recovered"
+	text "<PLAYER> вернул"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
@@ -78,265 +77,264 @@ _CeruleanCityRocketReceivedTM28Text::
 _CeruleanCityRocketIBetterGetMovingText::
 	text_start
 
-	para "I better get"
-	line "moving! Bye!@"
+	para "Мне пора валить!"
+	line "Пока!@"
 	text_end
 
 _CeruleanCityRocketTM28NoRoomText::
-	text "Make room for"
-	line "this!"
+	text "Освободи место"
+	line "для этого!"
 
-	para "I can't run until"
-	line "I give it to you!"
+	para "Я не могу убежать"
+	line "не отдав это!"
 	done
 
 _CeruleanCityRocketIGiveUpText::
-	text "Stop!"
-	line "I give up! I'll"
-	cont "leave quietly!"
+	text "Стой!"
+	line "Я сдаюсь! Я"
+	cont "уйду по-тихому!"
 	prompt
 
 _CeruleanCityRocketIllReturnTheTMText::
-	text "OK! I'll return"
-	line "the <TM> I stole!"
+	text "Окей! Я верну"
+	line "краденую <TM>!"
 	prompt
 
 _CeruleanCityCooltrainerMText::
-	text "You're a trainer"
-	line "too? Collecting,"
-	cont "fighting, it's a"
-	cont "tough life."
+	text "Тоже тренер?"
+	line "Ловля, битвы<...>"
+	cont "Тяжёлая жизнь."
 	done
 
 _CeruleanCitySuperNerd1Text::
-	text "That bush in"
-	line "front of the shop"
-	cont "is in the way."
+	text "Тот куст перед"
+	line "магазином мешает"
+	cont "пройти."
 
-	para "There might be a"
-	line "way around."
+	para "Должен быть"
+	line "путь в обход."
 	done
 
 _CeruleanCitySuperNerd1_AfterTreeDelete::
-	text "Some crazy guy"
-	line "with sunglasses"
-	cont "flew in like a"
-	cont "whirlwind!"
-	para "Then his snorlax"
-	line "straight up just"
-	cont "uprooted the tree"
-	cont "that was in front"
-	cont "of the shop!"
-	para "Then they left as"
-	line "quickly as they"
-	cont "arrived!"
-	para "What a sight to"
-	line "behold!"
+	text "Какой-то парень"
+	line "в очках прилетел"
+	cont "как вихрь!"
+	para "Его СНОРЛАКС"
+	line "просто вырвал"
+	cont "с корнем куст"
+	cont "перед входом!"
+	para "А потом они"
+	line "умчались так же"
+	cont "быстро!"
+	para "Ну и зрелище!"
 	done
 
 _CeruleanCitySuperNerd2Text::
-	text "You're making an"
-	line "encyclopedia on"
-	cont "#MON? That"
-	cont "sounds amusing."
+	text "Ты составляешь"
+	line "энциклопедию"
+	cont "#МОНОВ? Это"
+	cont "любопытно."
 	done
 
 _CeruleanCityGuardText::
-	text "The people here"
-	line "were robbed."
+	text "Здесь людей"
+	line "ограбили."
 
-	para "It's obvious that"
-	line "<TEAM><ROCKET> is"
-	cont "behind this most"
-	cont "heinous crime!"
+	para "Очевидно, за"
+	line "этим гнусным"
+	cont "делом стоит"
+	cont "<TEAM><ROCKET>!"
 
-	para "Even our POLICE"
-	line "force has trouble"
-	cont "with the <ROCKET>s!"
+	para "Даже ПОЛИЦИЯ"
+	line "не может с"
+	cont "ними сладить!"
 	done
 
 _CeruleanCityCooltrainerF1SlowbroUseSonicboomText::
-	text "OK! SLOWBRO!"
-	line "Use SONICBOOM!"
-	cont "Come on, SLOWBRO"
-	cont "pay attention!"
+	text "Окей! СЛОУБРО!"
+	line "СВЕРХЗВУК!"
+	cont "СЛОУБРО, ну же,"
+	cont "будь внимателен!"
 	done
 
 _CeruleanCityCooltrainerF1SlowbroPunchText::
-	text "SLOWBRO punch!"
-	line "No! You blew it"
-	cont "again!"
+	text "СЛОУБРО, удар!"
+	line "Нет! Опять ты"
+	cont "всё провалил!"
 	done
 
 _CeruleanCityCooltrainerF1SlowbroWithdrawText::
-	text "SLOWBRO, WITHDRAW!"
-	line "No! That's wrong!"
+	text "СЛОУБРО, ЗАЩИТА!"
+	line "Нет! Не то!"
 
-	para "It's so hard to"
-	line "control #MON!"
+	para "Так трудно управ-"
+	line "лять #МОНом!"
 
-	para "Your #MON's"
-	line "obedience depends"
-	cont "on your abilities"
-	cont "as a trainer!"
+	para "Послушание твоих"
+	line "#МОНОВ зависит"
+	cont "от твоих навыков"
+	cont "тренера!"
 	done
 
 _CeruleanCitySlowbroTookASnoozeText::
-	text "SLOWBRO took a"
-	line "snooze<...>"
+	text "СЛОУБРО"
+	line "вздремнул<...>"
 	done
 
 _CeruleanCitySlowbroIsLoafingAroundText::
-	text "SLOWBRO is"
-	line "loafing around<...>"
+	text "СЛОУБРО"
+	line "прохлаждается<...>"
 	done
 
 _CeruleanCitySlowbroTurnedAwayText::
-	text "SLOWBRO turned"
-	line "away<...>"
+	text "СЛОУБРО"
+	line "отвернулся<...>"
 	done
 
 _CeruleanCitySlowbroIgnoredOrdersText::
-	text "SLOWBRO"
-	line "ignored orders<...>"
+	text "СЛОУБРО"
+	line "игнорирует<...>"
 	done
 
 _CeruleanCityCooltrainerF2Text::
-	text "I want a bright"
-	line "red BICYCLE!"
+	text "Я хочу ярко-"
+	line "красный ВЕЛИК!"
 
-	para "I'll keep it at"
-	line "home, so it won't"
-	cont "get dirty!"
+	para "Буду держать"
+	line "его дома, чтоб"
+	cont "не испачкать!"
 	done
 
 _CeruleanCitySuperNerd3Text::
-	text "This is CERULEAN"
-	line "CAVE! Horribly"
-	cont "strong #MON"
-	cont "live in there!"
+	text "Это ПЕЩЕРА"
+	line "ЛАЗУРИ! Там"
+	cont "живут ужасно"
+	cont "сильные #МОНы!"
 
-	para "The #MON LEAGUE"
-	line "champion is the"
-	cont "only person who"
-	cont "is allowed in!"
+	para "Вход открыт"
+	line "лишь ЧЕМПИОНУ"
+	cont "ЛИГИ #МОНов!"
 	done
 
 _CeruleanCitySignText::
-	text "CERULEAN CITY"
-	para "A Mysterious"
-	line "Blue Aura"
-	cont "Surrounds It"
+	text "ЛАЗУРЬ"
+	para "Окружённая"
+	line "таинственной"
+	cont "синей аурой"
 	done
 
 _CeruleanCityTrainerTipsText::
 	text "<TIPS>"
 
-	para "Pressing B Button"
-	line "during evolution"
-	cont "cancels the whole"
-	cont "process."
+	para "Нажатие кнопки В"
+	line "во время эволюции"
+	cont "прерывает весь"
+	cont "процесс."
 	done
 
 _CeruleanCityBikeShopSign::
-	text "Grass and caves"
-	line "handled easily!"
-	cont "BIKE SHOP"
+	text "Трава и пещеры"
+	line "больше не беда!"
+	cont "ВЕЛО МАГАЗИН"
 	done
 
 _CeruleanCityGymSign::
-	text "CERULEAN CITY"
-	line "#MON GYM"
-	cont "LEADER: MISTY"
+	text "ЛАЗУРЬ"
+	line "ЗАЛ #МОНов"
+	cont "ЛИДЕР: МИСТИ"
 
-	para "The Tomboyish"
-	line "Mermaid!"
+	para "Пацанка-"
+	line "русалка!"
 	done
 
 _OakBattleStartText::
-	text "Hello, <PLAYER>!"
+	text "Привет, <PLAYER>!"
 
-	para "How is your"
-	line "POKéDEX coming"
-	cont "along?"
+	para "Как твой"
+	line "#ДЕКС,"
+	cont "продвигается?"
 
-	para "What am I doing"
-	line "here?"
+	para "Что я здесь"
+	line "делаю?"
 
-	para "Training, of"
-	line "course!"
+	para "Тренируюсь,"
+	line "конечно!"
 
-	para "I've come here"
-	line "once a week to"
-	cont "train since I was"
-	cont "your age!"
+	para "Я хожу сюда"
+	line "раз в неделю"
+	cont "с тех пор, как"
+	cont "был в твоём"
+	cont "возрасте!"
 
-	para "About that third"
-	line "starter #MON:"
+	para "О том третьем"
+	line "стартовом"
+	cont "#МОНЕ:"
 
-	para "I've been raising"
-	line "it since you and"
-	cont "<RIVAL> left."
+	para "Я растил его"
+	line "с тех пор, как"
+	cont "вы с <RIVAL>"
+	cont "ушли."
 
-	para "It's grown into"
-	line "quite a wonderful"
-	cont "battler!"
+	para "Он вырос в"
+	line "прекрасного"
+	cont "бойца!"
 
-	para "I'll show you"
-	line "how we battled"
-	cont "#MON back in"
-	cont "my day!"
+	para "Я покажу тебе,"
+	line "как сражались"
+	cont "#МОНЫ в"
+	cont "мои времена!"
 	done
 
 _OakBattleWinText::
-	text "R-"
-	line "Remarkable!"
+	text "П-"
+	line "Поразительно!"
 	prompt
 
 _OakBattleLoseText::
-	text "Looks"
-	line "like I've still"
-	cont "got it!"
+	text "Похоже,"
+	line "я всё ещё"
+	cont "на коне!"
 	prompt
 
 _OakBeatenText::
-	text "A trainer's job"
-	line "is never truly"
-	cont "done!"
+	text "Работа тренера"
+	line "никогда не"
+	cont "кончается!"
 
-	para "Both you and your"
-	line "#MON should"
-	cont "always keep"
-	cont "aiming to"
-	cont "improve!"
+	para "И ты, и твои"
+	line "#МОНы должны"
+	cont "всегда идти к"
+	cont "совершенству!"
 
-	para "Come train with"
-	line "me sometime."
+	para "Приходи как-"
+	line "нибудь потрени-"
+	cont "роваться со"
+	cont "мной."
 
-	para "I've got some"
-	line "great stories to"
-	cont "tell!"
+	para "У меня есть"
+	line "много классных"
+	cont "историй!"
 	done
 
 _OakFirstLoseText::
-	text "Great battle!"
-	para "As expected of"
-	line "the CHAMPION!"
-	para "I feel like I"
-	line "should reward"
-	cont "you somehow."
-	para "Ah, how about"
-	line "this?"
-	para "Take this note"
-	line "to the lab at"
-	cont "CINNABAR ISLAND."
-	para "My colleague"
-	line "works there!"
-	para "He'll know what"
-	line "to do!"
-	para "<...>"
-	para "<...>"
-	para "<...>"
-	para "PROF.OAK wrote"
-	line "a note for you!@"
+	text "Великая битва!"
+	para "Как и ожидалось"
+	line "от ЧЕМПИОНА!"
+	para "Думаю, мне"
+	line "стоит тебя как-"
+	cont "то наградить."
+	para "А, как насчёт"
+	line "вот этого?"
+	para "Отнеси записку"
+	line "в лабораторию"
+	cont "на КИНОВАРИ."
+	para "Там работает"
+	line "мой коллега!"
+	para "Он будет знать,"
+	line "что делать!"
+	para "..."
+	para "..."
+	para "..."
+	para "ПРОФ. ОУК пишет"
+	line "вам записку!@"
 	text_end

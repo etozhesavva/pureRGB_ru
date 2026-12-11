@@ -226,19 +226,19 @@ OrChar:: print_name OrText
 IsChar:: print_name IsText
 
 
-TrainerCharText:: db "TRAINER@"
-TMCharText::      db "TM@"
-TeamCharText::    db "TEAM @"
-RocketCharText::  db "ROCKET@"
-EnemyText::       db "Enemy @"
+TrainerCharText:: db "ТРЕНЕРУ@"
+TMCharText::      db "ТМ@"
+TeamCharText::    db "КОМАНДА @"
+RocketCharText::  db "РАКЕТ@"
+EnemyText::       db "Враг @"
 ThreeDotsText::   db "...@"
-TrainerTipsText:: db "<TRAINER> TIPS@"
-OpponentText::    db "opponent@"
-TheText::         db "t","he@" ; have to separate with a comma to avoid it entering the same macro again
-YouText::         db "y","ou@" ; have to separate with a comma to avoid it entering the same macro again
-IngText::         db "i","ng@" ; have to separate with a comma to avoid it entering the same macro again
-OrText::          db "o","r@" ; have to separate with a comma to avoid it entering the same macro again
-IsText::          db "i","s@" ; have to separate with a comma to avoid it entering the same macro again
+TrainerTipsText:: db "СОВЕТЫ <TRAINER>@"
+OpponentText::    db "оппонента@"
+TheText::         db "е","го@" ; have to separate with a comma to avoid it entering the same macro again
+YouText::         db "т","ы@" ; have to separate with a comma to avoid it entering the same macro again
+IngText::         db "о","в@" ; have to separate with a comma to avoid it entering the same macro again
+OrText::          db "и","ли@" ; have to separate with a comma to avoid it entering the same macro again
+IsText::          db "-","@" ; have to separate with a comma to avoid it entering the same macro again
 
 ;TextIDErrorText:: ; "[hTextID] ERROR."
 ;	text_far _TextIDErrorText

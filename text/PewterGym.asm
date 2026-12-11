@@ -1,27 +1,27 @@
 _PewterGymBrockPreBattleText::
-	text "I'm BROCK!"
-	line "I'm PEWTER's GYM"
-	cont "LEADER!"
+	text "Я БРОК!"
+    line "Я ЛИДЕР ЗАЛА"
+    cont "в ПЬЮТЕР СИТИ!"
 
-	para "I believe in rock"
-	line "hard defense and"
-	cont "determination!"
+	para "Я верю в твердую,"
+    line "как скала, защиту"
+    cont "и решительность!"
 
-	para "That's why my"
-	line "#MON are all"
-	cont "the rock-type!"
+    para "Вот почему все"
+    line "мои #МОНы"
+    cont "типа КАМЕНЬ!"
 
-	para "Do you still want"
-	line "to challenge me?"
-	cont "Fine then! Show"
-	cont "me your best!"
-	done
+	para "Ты хочешь бросить"
+    line "мне вызов?"
+    cont "Прекрасно! Покажи"
+    cont "на что способен!"
+    done
 
 _PewterGymGuideCallOverText::
-	text "GYM GUIDE: Hey"
-	line "kid! You won!"
-	para "That was a rock-"
-	line "solid battle!"
-	para "Come over"
-	line "here for a sec."
-	done
+	text "ГИД ЗАЛА: Эй,"
+    line "малой Ты победил!"
+    para "Битва камень на"
+    line "камне не оставила"
+    para "Подойди-ка"
+    line "сюда на минуту."
+    done

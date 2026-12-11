@@ -1,20 +1,21 @@
 _ViridianForestSouthGateGirlText::
-	text "Are you going to"
-	line "VIRIDIAN FOREST?"
-	cont "Be careful, it's"
-	cont "a natural maze!"
+	text "Собираешься в ЛЕС"
+	line "ВИРИДИАН? Будь"
+	cont "острожен, это"
+	cont "настоящий"
+	cont "лабиринт!"
 	done
 
 _ViridianForestSouthGateLittleGirlText::
-	text "RATTATA may be"
-	line "small, but its"
-	cont "bite is wicked!"
-	cont "Did you get one?"
+	text "РАТТАТА может и"
+	line "маленький но его"
+	cont "укусы сильны!"
+	cont "Уже есть свой?"
 	done
 
 _ViridianForestSouthGateLittleGirl2Text::
-	text "You did?!"
-	para "Right on!"
-	para "You're on the path"
-	line "to cool school!"
+	text "Есть?!"
+	para "Уважаю!"
+	para "Ты на пути в"
+	line "высшую лигу!"
 	done

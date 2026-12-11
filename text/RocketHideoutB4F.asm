@@ -1,70 +1,72 @@
 _RocketHideoutB4FGiovanniImpressedYouGotHereText::
-	text "So! I must say, I"
-	line "am impressed you"
-	cont "got here!"
+	text "Ого! Я должен"
+	line "признать: ты"
+	cont "меня удивил!"
 	done
 
 _RocketHideoutB4FGiovanniWhatCannotBeText::
-	text "WHAT!"
-	line "This cannot be!"
+	text "ЧТО?!"
+	line "Не может быть!"
 	prompt
 
 _RocketHideoutB4FGiovanniHopeWeMeetAgainText::
-	text "I see that you"
-	line "raise #MON"
-	cont "with utmost care."
+	text "Я вижу, ты"
+	line "растишь"
+	cont "#МОНов"
+	cont "очень бережно."
 
-	para "A child like you"
-	line "would never"
-	cont "understand what I"
-	cont "hope to achieve."
+	para "Но тебе никогда"
+	line "не понять тех"
+	cont "великих целей,"
+	cont "что я преследую."
 
-	para "I shall step"
-	line "aside this time!"
+	para "В этот раз я,"
+	line "так и быть, уйду."
 
-	para "I hope we meet"
-	line "again<...>"
+	para "Надеюсь, мы"
+	line "ещё встретимся<...>"
 	done
 
 _RocketHideoutB4FRocket1BattleText::
-	text "I know you! You"
-	line "ruined our plans"
-	cont "at MT.MOON!"
+	text "Я знаю тебя! Ты"
+	line "испортил планы"
+	cont "на ЛУННОЙ ГОРЕ!"
 	done
 
 _RocketHideoutB4FRocket1EndBattleText::
-	text "Burned"
-	line "again!"
+	text "Опять"
+	line "обжёгся!"
 	prompt
 
 _RocketHideoutB4FRocket1AfterBattleText::
-	text "Do you have"
-	line "something against"
-	cont "<TEAM><ROCKET>?"
+	text "Ты имеешь что-то"
+	line "против нас,"
+	cont "<ROCKET>?"
 	done
 
 _RocketHideoutB4FRocket2BattleText::
-	text "How can you not"
-	line "see the beauty of"
-	cont "our evil?"
+	text "Как ты можешь"
+	line "не видеть всей"
+	cont "красоты зла?!"
 	done
 
 _RocketHideoutB4FRocket2EndBattleText::
-	text "Ayaya!"
+	text "Ай-яй-яй!"
 	prompt
 
 _RocketHideoutB4FRocket2AfterBattleText::
-	text "BOSS! I'm sorry I"
-	line "failed you!"
+	text "БОСС! Простите,"
+	line "я подвёл вас!"
 	done
 
 _RocketHideoutB4FRocket3BattleText::
-	text "The elevator"
-	line "doesn't work? Who"
-	cont "has the LIFT KEY?"
+	text "Лифт сломался?"
+	line "У кого находится"
+	cont "КЛЮЧ ЛИФТА?"
 	done
 
 _RocketHideoutB4FRocket3AfterBattleText::
-	text "Oh no! I dropped"
-	line "the LIFT KEY!"
+	text "О нет! Кажется,"
+	line "я выронил"
+	cont "КЛЮЧ ЛИФТА!"
 	done

@@ -1,28 +1,27 @@
 _CardKeySuccessText1::
-	text "Bingo!@"
+	text "Бинго!@"
 	text_end
 
 _CardKeySuccessText2::
 	text_start
-	line "The CARD KEY"
-	cont "opened the door!"
+	line "КЛЮЧ-КАРТА открыл"
+	cont "дверь!"
 	done
 
 _CardKeyFailText::
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "Чёрт! Тут нужена"
+	line "КЛЮЧ-КАРТА!"
 	done
 
 _CardKeyDoneText::
-	text "All the CARD KEY"
-	line "doors have been"
-	cont "opened!"
+	text "Все двери КЛЮЧ-"
+	line "КАРТЫ открылись!"
 	
-	para "Don't need this"
-	line "CARD KEY anymore."
+	para "КЛЮЧ-КАРТА больше"
+	line "не нужна."
 
-	para "<PLAYER> left it"
-	line "in the card slot!"
+	para "<PLAYER> оставил"
+	line "её в устройстве!"
 	done
 
 _TrainerNameText::
@@ -31,17 +30,17 @@ _TrainerNameText::
 	text_end
 
 _NoNibbleText::
-	text "Not even a nibble!"
+	text "Даже не шевелится!"
 	prompt
 
 _NothingHereText::
-	text "Looks like there's"
-	line "nothing here."
+	text "Похоже, здесь"
+	line "ничего нет."
 	prompt
 
 _ItsABiteText::
-	text "Oh!"
-	line "It's a bite!"
+	text "Оу!"
+	line "Что-то на крючке!"
 	prompt
 
 _ExclamationText::
@@ -54,35 +53,35 @@ _ExclamationText::
 ;	done
 
 _BoulderText::
-	text "This requires"
-	line "STRENGTH to move!"
+	text "Чтобы это сдвинуть"
+	line "нужна СИЛА!"
 	done
 
 _StrengthActive::
-	text "This boulder"
-	line "can be moved!"
+	text "Этот булыжник"
+	line "не сдвинуть!"
 	done
 
 _MartSignText::
-	text "All your item"
-	line "needs fulfilled!"
-	cont "#MON MART"
+	text "Всё необходимое"
+	line "для вас!"
+	cont "#МАРТ"
 	done
 
 _PokeCenterSignText::
-	text "Heal Your #MON!"
-	line "#MON CENTER"
+	text "Лечим #МОНов!"
+	line "#ЦЕНТР"
 	done
 
 _FoundItemText::
-	text "<PLAYER> found"
+	text "<PLAYER> нашёл"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
 
 _FoundMultipleItemText::
-	text "<PLAYER> found"
+	text "<PLAYER> нашёл"
 	line "@"
 	text_ram_stringbuffer
 	text " ×@"
@@ -91,84 +90,83 @@ _FoundMultipleItemText::
 	text_end
 
 _NoMoreRoomForItemText::
-	text "No more room for"
-	line "items!"
+	text "Нет места под"
+	line "вещи!"
 	done
 
 _OaksAideHiText::
-	text "Hi! Remember me?"
-	line "I'm PROF.OAK's"
-	cont "AIDE!"
+	text "Привет! Узнаёшь?"
+	line "Я ПОМОЩНИК ПРОФ."
+	cont "ОУКА!"
 
-	para "If you caught @"
+	para "Если ты поймал @"
 	text_decimal hOaksAideRequirement, 1, 3
 	text_start
-	line "kinds of #MON,"
+	line "видов #МОНов,"
 	cont "I'm supposed to"
-	cont "give you this"
+	cont "я могу дать тебе"
 	cont "@"
 	text_ram wOaksAideRewardItemName
 	text "!"
 
-	para "So, <PLAYER>! Have"
-	line "you caught at"
-	cont "least @"
+	para "Что ж, <PLAYER>! Ты"
+	line "поймал хотя бы"
+	cont "@"
 	text_decimal hOaksAideRequirement, 1, 3
-	text " kinds of"
-	cont "#MON?"
+	text " видов"
+	cont "#МОНов?"
 	done
 
 _OaksAideUhOhText::
-	text "Let's see<...>"
-	line "Uh-oh! You have"
-	cont "caught only @"
+	text "Посмотрим<...>"
+	line "О-о! Ты поймал"
+	cont "лишь @"
 	text_decimal hOaksAideNumMonsOwned, 1, 3
 	text_start
-	cont "kinds of #MON!"
+	cont "видов #МОНов!"
 
-	para "You need @"
+	para "Тебе нужно @"
 	text_decimal hOaksAideRequirement, 1, 3
-	text " kinds"
-	line "if you want the"
+	text " видов"
+	line "если хочешь"
 	cont "@"
 	text_ram wOaksAideRewardItemName
 	text "."
 	done
 
 _OaksAideComeBackText::
-	text "Oh. I see."
+	text "Оу. Ясно."
 
-	para "When you get @"
+	para "Когда поймаешь @"
 	text_decimal hOaksAideRequirement, 1, 3
 	text_start
-	line "kinds, come back"
+	line "видов, приходи за"
 	cont "for @"
 	text_ram wOaksAideRewardItemName
 	text "."
 	done
 
 _OaksAideHereYouGoText::
-	text "Great! You have"
-	line "caught @"
+	text "Отлично! Ты поймал"
+	line "@"
 	text_decimal hOaksAideNumMonsOwned, 1, 3
-	text " kinds"
-	cont "of #MON!"
-	cont "Congratulations!"
+	text " видов"
+	cont "#МОНов!"
+	cont "Поздравляю!"
 
-	para "Here you go!"
+	para "Вот, держи!"
 	prompt
 
 _OaksAideGotItemText::
-	text "<PLAYER> got the"
+	text "<PLAYER> получил"
 	line "@"
 	text_ram wOaksAideRewardItemName
 	text "!@"
 	text_end
 
 _OaksAideNoRoomText::
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for the"
+	text "Оу! У тебя нет"
+	line "места под"
 	cont "@"
 	text_ram wOaksAideRewardItemName
 	text "."
@@ -176,82 +174,82 @@ _OaksAideNoRoomText::
 
 _ConversionEnteredAttackModeText::
 	text "<USER>"
-	line "converted to"
-	cont "ATTACK mode!"
+	line "вошел в режим"
+	cont "АТАКА!"
 	prompt
 
 _ConversionEnteredDefenseModeText::
 	text "<USER>"
-	line "converted to"
-	cont "DEFENSE mode!"
+	line "вошел в режим"
+	cont "ЗАЩИТА!"
 	prompt
 
 _ConversionAlreadyDefenseModeText::
-	text "<USER> is"
-	line "already in"
-	cont "DEFENSE mode."
+	text "<USER> уже"
+	line "в режиме"
+	cont "ЗАЩИТА."
 	prompt
 
 _FuchsiaMeetingRoomOaksAideGreeting::
-	text "Hey <PLAYER>!"
-	line "How's it going?"
-	para "I'm one of PROF."
-	line "OAK's AIDEs!"
-	para "If you've caught 50"
-	line "or more #MON,"
-	para "I'll upgrade"
-	line "your TOWN MAP!"
+	text "Эй <PLAYER>!"
+	line "Как у тебя дела?"
+	para "Я попомщник ПРОФ."
+	line "ОУКа! Если ты"
+	para "поймаешь 50 или"
+	line "больше #МОНов,"
+	para "Я улучшу твою"
+	line "КАРТУ!"
 	prompt
 
 _FuchsiaMeetingRoomOaksAideHowMany::
-	text "How many #MON"
-	line "have you caught?"
+	text "Сколько #МОНов"
+	line "ты поймал?"
 	prompt
 
 _FuchsiaMeetingRoomOaksAideNotEnough::
 	text "@"
 	text_decimal wNumSetBits, 1, 3
-	text "? Not enough"
-	line "yet! Come on!"
-	para "I believe in you,"
-	line "you can do it!"
+	text "? Пока что"
+	line "мало! Давай же!"
+	para "Я верю что ты,"
+	line "справишься!"
 	done
 
 _FuchsiaMeetingRoomOaksAideEnough::
 	text "@"
 	text_decimal wNumSetBits, 1, 3
-	text "? Fantastic!"
-	line "MAP upgrade time!"
-	para "A new function"
-	line "will be added."
-	para "It'll have wild"
-	line "#MON data for"
-	cont "each area!"
-	para "Just press A on an"
-	line "area to check."
-	para "Alright let's see"
-	line "your MAP<...>"
+	text "? Фантастика!"
+	line "Улучшим КАРТУ!"
+	para "Добавится новая"
+	line "функция. На ней"
+	para "будет информация"
+	line "про #МОНов в"
+	cont "кадой области!"
+	para "Нажми А на зоне"
+	line "чтобы проверить."
+	para "Окей! Посмотрим"
+	line "на твою КАРТУ<...>"
 	done
 
 
 _FuchsiaMeetingRoomOaksAideNoTownmap::
-	text "What?!"
-	para "You don't have a"
-	line "TOWN MAP?"
-	para "Head back to"
-	line "PALLET TOWN and"
-	cont "ask around!"
-	para "I'm sure someone'll"
-	line "give you a MAP!"
+	text "Что?!"
+	para "У тебя нет"
+	line "КАРТЫ?"
+	para "Вернись в"
+	line "ПАЛИТРУ и"
+	cont "посправшивай там!"
+	para "Я уверен кто-то"
+	line "даст тебе КАРТУ!"
 	done
 
 _FuchsiaMeetingRoomOaksAideGoodLuck::
-	text "Good luck on"
-	line "your journey!"
-	para "I'm rooting for"
-	line "you, <PLAYER>!"
+	text "Удачи в твоём"
+	line "путешествии!"
+	para "Я болею за тебя"
+	line "<PLAYER>!"
 	done
 
 _GenericThereWeGoText::
-	text "There we go!"
+	text "Вот так-то!"
 	prompt

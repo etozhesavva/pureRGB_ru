@@ -1,74 +1,74 @@
 _PokemonTower6FGhostWasCubonesMotherText::
-	text "The GHOST was the"
-	line "restless soul of"
-	cont "CUBONE's mother!"
+	text "ПРИЗРАК оказался"
+	line "мятежной душой"
+	cont "матери КЬЮБОНА!"
 	done
 
 _PokemonTower6FSoulWasCalmedText::
-	text "The mother's soul"
-	line "was calmed."
+	text "Душа матери"
+	line "успокоилась."
 	prompt
 
 _PokemonTower2Text_toAfterlife::
-	text "It departed to"
-	line "the afterlife!"
+	text "Она ушла"
+	line "в мир иной!"
 	done
 
 _PokemonTower2Text_Caught::
-	text "It wants to"
-	line "fight alongside"
-	cont "you against"
-	cont "<TEAM><ROCKET>!"
-	para "This is its"
-	line "final wish before"
-	cont "departing to the"
-	cont "afterlife!"
+	text "Она хочет"
+	line "сражаться бок"
+	cont "о бок против"
+	cont "<TEAM><ROCKET>А!"
+	para "Это её"
+	line "последняя воля"
+	cont "перед уходом в"
+	cont "мир иной!"
 	done
 
 _PokemonTower6FChanneler1BattleText::
-	text "Give<...>me<...>"
-	line "blood<...>"
+	text "Дай<...>мне<...>"
+	line "крови<...>"
 	done
 
 _PokemonTower6FChanneler1EndBattleText::
-	text "Groan!"
+	text "Аргх!"
 	prompt
 
 _PokemonTower6FChanneler1AfterBattleText::
-	text "I feel anemic and"
-	line "weak<...>"
+	text "Я чувствую"
+	line "слабость<...>"
 	done
 
 _PokemonTower6FChanneler2BattleText::
-	text "Urff<...> Kwaah!"
+	text "Урфф<...> Кваах!"
 	done
 
 _PokemonTower6FChanneler2EndBattleText::
-	text "Some-"
-	line "thing fell out!"
+	text "Что-то"
+	line "выпало!"
 	prompt
 
 _PokemonTower6FChanneler2AfterBattleText::
-	text "Hair didn't fall"
-	line "out! It was an"
-	cont "evil spirit!"
+	text "Волосы не"
+	line "выпали! Это был"
+	cont "злой дух!"
 	done
 
 _PokemonTower6FChanneler3BattleText::
-	text "Ke<...>ke<...>ke<...>"
-	line "ke<...>ke<...>ke!!"
+	text "Ке<...>ке<...>ке<...>"
+	line "ке<...>ке<...>ке!!"
 	done
 
 _PokemonTower6FChanneler3EndBattleText::
-	text "Keee!"
+	text "Ки-и-и!"
 	prompt
 
 _PokemonTower6FChanneler3AfterBattleText::
-	text "What's going on"
-	line "here?"
+	text "Что здесь"
+	line "происходит?"
 	done
 
 _PokemonTower6FBeGoneText::
-	text "Be gone<...>"
-	line "Intruders<...>"
+	text "Уходите<...>"
+	line "Чужаки<...>"
 	done

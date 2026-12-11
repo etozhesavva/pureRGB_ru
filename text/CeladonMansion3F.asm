@@ -1,67 +1,67 @@
 _CeladonMansion3FProgrammerText::
-	text "Me? I'm the"
-	line "programmer!"
+	text "Я? Я"
+	line "программист!"
 	done
 
 _CeladonMansion3FGraphicArtistText::
-	text "I'm the graphic"
-	line "artist!"
-	cont "I drew you!"
+	text "Я художник!"
+	line "Это я нарисовал"
+	cont "тебя!"
 	done
 
 _CeladonMansion3FWriterText::
-	text "I wrote the story!"
-	line "Isn't ERIKA cute?"
+	text "Я автор сюжета!"
+	line "ЭРИКА милашка,"
+	cont "правда?"
 
-	para "I like MISTY a"
-	line "lot too!"
+	para "МИСТИ мне тоже"
+	line "очень нравится!"
 
-	para "Oh, and SABRINA,"
-	line "I like her!"
+	para "О, и САБРИНА,"
+	line "она супер!"
 	done
 
 _CeladonMansion3FGameDesignerText::
-	text "Is that right?"
+	text "Вот оно что?"
 
-	para "I'm the game"
-	line "designer!"
+	para "Я геймдизайнер!"
 
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't quit!"
+	para "Заполнить весь"
+	line "#ДЕКС трудно,"
+	cont "но не сдавайся!"
 
-	para "When you finish,"
-	line "come tell me!"
+	para "Как закончишь,"
+	line "загляни ко мне!"
 	done
 
 _CeladonMansion3FGameDesignerCompletedDexText::
-	text "Wow! Excellent!"
-	line "You completed"
-	cont "your #DEX!"
-	cont "Congratulations!"
+	text "Вау! Отлично!"
+	line "Ты заполнил"
+	cont "свой #ДЕКС!"
+	cont "Поздравляю!"
 	cont "<...>@"
 	text_end
 
 _CeladonMansion3FGameProgramPCText::
-	text "It's the game"
-	line "program! Messing"
-	cont "with it could bug"
-	cont "out the game!"
+	text "Это программный"
+	line "код! Не трогай,"
+	cont "а то игра"
+	cont "сломается!"
 	done
 
 _CeladonMansion3FPlayingGamePCText::
-	text "Someone's playing"
-	line "a game instead of"
-	cont "working!"
+	text "Кто-то играет"
+	line "вместо того,"
+	cont "чтобы работать!"
 	done
 
 _CeladonMansion3FGameScriptPCText::
-	text "It's the script!"
-	line "Better not look"
-	cont "at the ending!"
+	text "Это сценарий!"
+	line "Лучше не знать,"
+	cont "какой финал!"
 	done
 
 _CeladonMansion3FDevRoomSignText::
-	text "GAME FREAK"
-	line "Development Room"
+	text "ГЕЙМ ФРИК"
+	line "Отдел разработки"
 	done

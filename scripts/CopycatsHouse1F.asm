@@ -36,4 +36,4 @@ CopycatsHouse1FChanseyText:
 	rst TextScriptEnd
 
 ParentsName:
-	db "PARENTS@"
+	db "РОДИТЕЛИ@"

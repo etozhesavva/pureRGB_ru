@@ -1,43 +1,43 @@
 _Route15Gate2FOaksAideBoosterChipText::
-	text "A BOOSTER CHIP"
-	line "increases EXP"
-	cont "gained by all"
-	cont "your #MON!"
+	text "БУСТЕР ЧИП"
+	line "повышает ОПЫТ,"
+	cont "получаемый всеми"
+	cont "#МОНами!"
 	
-	para "Just slot it in"
-	line "to your POKéBALL"
-	cont "belt!"
+	para "Просто вставь"
+	line "его в свой пояс"
+	cont "для ПОКЕБОЛЛОВ!"
 	
-	para "It's a bit hard"
-	line "to uninstall"
-	cont "though."
+	para "Но извлечь его"
+	line "обратно будет"
+	cont "трудно."
 
-	para "If you want to,"
-	line "just speak to me!"
+	para "Если захочешь,"
+	line "просто обратись"
+	cont "ко мне!"
 	done
 
 _Route15Gate2FBinocularsText::
-	text "It looks like a"
-	line "small island!"
+	text "Похоже на"
+	line "малый островок!"
 	done
 
 _Route15GateUpstairsRemoveBoosterText::
-	text "Ah, I see you"
-	line "installed the"
-	cont "BOOSTER CHIP that"
-	cont "I gave you!"
+	text "А, я вижу, ты"
+	line "установил мой"
+	cont "БУСТЕР ЧИП!"
 	
-	para "Is it working"
-	line "well?"
+	para "Он хорошо"
+	line "работает?"
 	
-	para "Or would you like"
-	line "me to unplug it?"
+	para "Или хочешь, чтобы"
+	line "я его отключил?"
 	
-	para "I'll give it back"
-	line "to you after.@"
+	para "После, я верну"
+	line "его тебе.@"
 	text_end
 
 _Route15GateUpstairsDoneText::
-	text "Done! Here's the"
-	line "BOOSTER CHIP!@"
+	text "Готово! Вот"
+	line "БУСТЕР ЧИП!@"
 	text_end

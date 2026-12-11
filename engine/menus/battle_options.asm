@@ -63,14 +63,14 @@ BattleOptionsSetCursorPositionActions:
 	dw SetCursorPositionFromBattleOptions
 
 BattleOptionText:
-	db   "BATTLE OPTIONS"
-	next " GHST→PSY: 0× 2×"
-	next " ICE→FIRE: 1× 0.5×"
-	next " BUG→PSN:  2× 0.5×"
-	next " PSN→BUG:  2× 1×"
-	next " EXP BAR:  ON OFF"
-	next " NPC EVs:  ON OFF"
-	next " NPC PP:   ON OFF@"
+	db   "НАСТРОЙКИ БИТВЫ"
+	next " ПРЗР→ПСИ: 0× 2×"
+	next " ЛЁД→ОГОН: 1× 0.5×"
+	next " ЖУК→ЯД:   2× 0.5×"
+	next " ЯД→ЖУК:   2× 1×"
+	next " ШКАЛА:    ДА НЕТ"
+	next " НПС ЕВ:   ДА НЕТ"
+	next " НПС ОД:   ДА НЕТ@"
 
 DrawBattleOptionsMenu:
 	hlcoord 0, 0

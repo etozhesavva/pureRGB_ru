@@ -1,62 +1,60 @@
 _CeladonHotelGrannyText::
-	text "#MON? No, this"
-	line "is a hotel for"
-	cont "people."
+	text "#МОНы? Нет, это"
+	line "отель для людей."
 
-	para "We're full up."
+	para "У нас нет мест."
 	done
 
 _CeladonHotelBeautyText::
-	text "I'm on vacation"
-	line "with my brother"
-	cont "and boyfriend."
+	text "Я в отпуске с"
+	line "братом и парнем."
 
-	para "CELADON is such a"
-	line "pretty city!"
+	para "СЕЛАДОН - такой"
+	line "красивый город!"
 	done
 
 _CeladonHotelSuperNerdText::
-	text "Why did she bring"
-	line "her brother?"
+	text "Зачем она взяла"
+	line "своего брата?"
 	done
 
 _CeladonChannelerIntro::
-	text "My job is to"
-	line "drive out evil"
-	cont "spirits."
-	para "I'm here on"
-	line "reports of a"
-	cont "ghostly computer."
-	para "Have you seen"
-	line "one?"
+	text "Моя работа -"
+	line "изгонять злых"
+	cont "духов."
+	para "Я здесь из-за"
+	line "слухов о призрач-"
+	cont "ном компьютере."
+	para "Ты видел такой?"
 	done
 
 _CeladonChannelerNo1::
-	text "Keep your eyes"
-	line "open!"
-	para "It could be"
-	line "anywhere in here!"
+	text "Держи ухо"
+	line "востро!"
+	para "Он может быть"
+	line "где угодно!"
 	done
 
 _CeladonChannelerQ2::
-	text "Really?!"
-	line "Did you use it?!"
+	text "Правда?!"
+	line "И ты им пользо-"
+	cont "вался?!"
 	done
 
 _CeladonHotelBattleText1::
-	text "You need to be"
-	line "exorcized!!"
+	text "Тебе нужен"
+	line "экзорцизм!!"
 	done
 
 _CeladonHotelEndBattleText1::
-	text "Begone"
-	line "evil spirits!"
+	text "Изыдите,"
+	line "злые духи!"
 	prompt
 
 _CeladonHotelAfterBattleText1::
-	text "This ghostly"
-	line "computer is a"
-	cont "tough one."
-	para "But I'll drive"
-	line "it away someday!"
+	text "Этот призрачный"
+	line "компьютер очень"
+	cont "упрямый."
+	para "Но я когда-ни-"
+	line "будь его прогоню!"
 	done

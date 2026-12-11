@@ -1,169 +1,166 @@
 _SafariZoneEastRestHouseSignText::
-	text "REST HOUSE"
+	text "ДОМ ОТДЫХА"
 	done
 
 _SafariZoneEastTrainerTipsText::
 	text "<TIPS>"
 
-	para "The remaining time"
-	line "declines only"
-	cont "while you walk!"
+	para "Время идет"
+	line "только когда"
+	cont "ты шагаешь!"
 	done
 
 _SafariZoneEastSignText::
-	text "AREA 1"
-	line "WEST: CENTER AREA"
+	text "ЗОНА 1"
+	line "ЗАПАД: ЦЕНТР"
 	done
 
 _SafariZoneEastRangerText::
-	text "Oh my goodness!"
-	line "It seems you've"
-	cont "found me!"
+	text "О боже мой!"
+	line "Похоже, ты меня"
+	cont "нашел!"
 
-	para "I'm RANGER number"
-	line "2! I've been"
-	cont "waiting for you."
+	para "Я РЕЙНДЖЕР № 2!"
+	line "Я давно ждала"
+	cont "тебя."
 	done
 
 _SafariZoneEastRangerEndBattleText::
-	text "Have"
-	line "a lovely day!"
+	text "Чудесного"
+	line "тебе дня!"
 	prompt
 
 _SafariZoneEastRangerAfterBattleText::
-	text "You did great!"
-	line "I love seeing"
-	cont "skilled trainers"
-	cont "battle."
+	text "Отличный бой!"
+	line "Люблю смотреть"
+	cont "на битвы опытных"
+	cont "тренеров."
 
-	para "I'll battle you"
-	line "anytime."
+	para "Сражусь с тобой"
+	line "в любое время."
 	done
 
 _SafariZoneEastPsychicText::
-	text "The tall grass"
-	line "bows deeply to"
-	cont "my telekinesis."
+	text "Высокая трава"
+	line "склоняется пред"
+	cont "моей пси-силой."
 
-	para "A lone trainer"
-	line "approaches, all"
-	cont "but cowering at"
-	cont "the sight of my"
-	cont "abilities."
+	para "Одинокий тренер"
+	line "трепещет"
+	cont "при виде моих"
+	cont "способностей."
 	done
 
 _SafariZoneEastPsychicEndBattleText::
-	text "Now"
-	line "humiliated, I"
-	cont "resign myself to"
-	cont "a state of silent"
-	cont "contemplation."
+	text "Униженный,"
+	line "я погружаюсь"
+	cont "в состояние"
+	cont "тихого созер-"
+	cont "цания."
 	prompt
 
 _SafariZoneEastPsychicAfterBattleText::
-	text "I continued to"
-	line "make a mental"
-	cont "note of my total"
-	cont "failure as the"
-	cont "trainer looked on"
-	cont "in disgust."
+	text "Я мысленно"
+	line "отметил свой"
+	cont "полный провал,"
+	cont "пока тренер"
+	cont "смотрел на меня"
+	cont "с презрением."
 	done
 
 _SafariZoneEastRockerText::
-	text "My band needs"
-	line "another mascot!"
-	para "What's the"
-	line "biggest, baddest"
-	cont "#MON this"
-	cont "place has to"
-	cont "offer?"
+	text "Моей группе ну-"
+	line "жен новый талис-"
+	cont "ман! Какой тут"
+	cont "самый грозный"
+	cont "#МОН?"
 	done
 
 _SafariZoneEastRockerEndBattleText::
-	text "Heavy"
-	line "metal never dies!"
+	text "Хэви-"
+	line "метал вечен!"
 	prompt
 
 _SafariZoneEastRockerAfterBattleText::
-	text "I set my whip on"
-	line "fire when I"
-	cont "play heavy metal"
-	cont "on stage!"
+	text "Я поджигаю кнут,"
+	line "играя хэви-метал"
+	cont "на сцене!"
 
-	para "Pyrotechnics and"
-	line "300BPM are our"
-	cont "mainstays!"
+	para "Пиротехника и"
+	line "300 ударов в"
+	cont "минуту - наша"
+	cont "основа!"
 
-	para "That's why I've"
-	line "got ELECTRODE!"
+	para "Поэтому у меня"
+	line "есть ЭЛЕКТРОД!"
 
-	para "Fast and furious"
-	line "is how we play!"
+	para "Быстро и ярост-"
+	line "но - вот наш"
+	cont "стиль игры!"
 
-	para "Never give up on"
-	line "your dreams, kid!"
+	para "Никогда не пре-"
+	line "давай мечту!"
 	done
 
 _SafariZoneEastCooltrainerMText::
-	text "I have a huge"
-	line "crush on one"
-	cont "of the SAFARI"
-	cont "ZONE RANGERs."
+	text "Я по уши влюблен"
+	line "в одну из"
+	cont "РЕЙНДЖЕРОВ"
+	cont "ЗОНЫ САФАРИ."
 	done
 
 _SafariZoneEastCooltrainerMEndBattleText::
-	text "I'm"
-	line "blinded by love!"
+	text "Я"
+	line "ослеплен любовью"
 	prompt
 
 _SafariZoneEastCooltrainerMAfterBattleText::
-	text "RANGER number 2"
-	line "is the cutest."
+	text "РЕЙНДЖЕР № 2"
+	line "самая милая."
 
-	para "What a lovely"
-	line "girl<...>"
+	para "Какая дивная"
+	line "девушка<...>"
 
-	para "I'm way too"
-	line "nervous to flirt"
-	cont "with her after"
-	cont "we battle."
+	para "Я слишком робкий"
+	line "чтобы заговорить"
+	cont "с ней после"
+	cont "нашего боя."
 
-	para "Do you have any"
-	line "tips for romance?"
+	para "Есть советы как"
+	line "сделать первый"
+	cont "шаг?"
 	done
 
 _SafariZoneEastEngineerText::
-	text "Who's the"
-	line "nincompoop who"
-	cont "designed this"
-	cont "REST HOUSE?"
+	text "Что за глупец"
+	line "спроектировал"
+	cont "этот ДОМ ОТДЫХА?"
 	done
 
 _SafariZoneEastEngineerEndBattleText::
-	text "Quiet!"
-	line "I'm thinking."
+	text "Тихо!"
+	line "Я думаю."
 	prompt
 
 _SafariZoneEastEngineerAfterBattleText::
-	text "Rain pools on"
-	line "the flat roof"
-	cont "and leaks inside."
+	text "Дождь копится на"
+	line "плоской крыше и"
+	cont "течет внутрь."
 
-	para "Just because it"
-	line "doesn't rain much"
-	cont "here doesn't mean"
-	cont "that's okay!"
+	para "Редкие дожди не"
+	line "оправдывают"
+	cont "такой дизайн!"
 
-	para "I can't believe"
-	line "this!"
+	para "Поверить не"
+	line "могу в это!"
 
-	para "The sheer lack of"
-	line "foresight!"
+	para "Полное отсут-"
+	line "ствие расчета!"
 
-	para "Alright, so be it."
-	line "It's fixing time!"
+	para "Ну что ж, пора"
+	line "всё починить!"
 
-	para "I'm going to make"
-	line "this REST HOUSE"
-	cont "my work of art!"
+	para "Я сделаю этот"
+	line "ДОМ ОТДЫХА"
+	cont "шедевром!"
 	done

@@ -1,22 +1,22 @@
 _Route24CooltrainerM2EndBattleText::
-	text "I"
-	line "thought not!"
+	text "Я так"
+	line "и думал!"
 	prompt
 
 _Route24CooltrainerM2AfterBattleText::
-	text "I hid because the"
-	line "people on the"
-	cont "bridge scared me!"
+	text "Я спрятался"
+	line "от людей"
+	cont "на мосту!"
 	done
 
 _Route24CooltrainerM3BattleText::
-	text "OK! I'm No. 5!"
-	line "I'll stomp you!"
+	text "ОК! Я № 5!"
+	line "Я раздавлю тебя!"
 	done
 
 _Route24CooltrainerM3EndBattleText::
-	text "Whoa!"
-	line "Too much!"
+	text "Ого!"
+	line "Перебор!"
 	prompt
 
 _Route24CooltrainerF1AfterBattleText::
@@ -24,51 +24,51 @@ _Route24Youngster2AfterBattleText::
 _Route24CooltrainerF2AfterBattleText::
 _Route24Youngster1AfterBattleText::
 _Route24CooltrainerM3AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "Сделал все что"
+	line "мог и не жалею!"
 	done
 
 _Route24CooltrainerF1BattleText::
-	text "I'm No. 4!"
-	line "Getting tired?"
+	text "Я № 4!"
+	line "Уже устаешь?"
 	done
 
 _Route24CooltrainerF1EndBattleText::
-	text "I lost"
-	line "too!"
+	text "Тоже"
+	line "проиграла!"
 	prompt
 
 _Route24Youngster1BattleText::
-	text "Here's No. 3!"
-	line "I won't be easy!"
+	text "А вот и № 3!"
+	line "Легко не будет!"
 	done
 
 _Route24Youngster1EndBattleText::
-	text "Ow!"
-	line "Stomped flat!"
+	text "Ой!"
+	line "Раздавлен!"
 	prompt
 
 _Route24CooltrainerF2BattleText::
-	text "I'm second!"
-	line "Now it's serious!"
+	text "Я вторая! Теперь"
+	line "всё серьезно!"
 	done
 
 _Route24CooltrainerF2EndBattleText::
-	text "How could I"
-	line "lose?"
+	text "Как я"
+	line "проиграла?"
 	prompt
 
 _Route24Youngster2BattleText::
-	text "This is NUGGET"
-	line "BRIDGE! Beat us 5"
-	cont "trainers and win"
-	cont "a fabulous prize!"
+	text "Это МОСТ"
+	line "САМОРОДКА! Одолей"
+	cont "нас пятерых и"
+	cont "выиграй приз!"
 
-	para "Think you got"
-	line "what it takes?"
+	para "Думаешь, тебе"
+	line "хватит сил?"
 	done
 
 _Route24Youngster2EndBattleText::
-	text "Whoo!"
-	line "Good stuff!"
+	text "Ух ты!"
+	line "Отличный бой!"
 	prompt

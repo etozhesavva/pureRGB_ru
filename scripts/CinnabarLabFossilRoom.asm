@@ -273,10 +273,10 @@ ShowBeforeAfterImages:
 	jp MaxVolume
 
 BeforeString:
-	db "BEFORE@"
+	db "ДО@"
 
 AfterString:
-	db "AFTER@"
+	db "ПОСЛЕ@"
 
 
 DoColorSwap:

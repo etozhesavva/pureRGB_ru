@@ -1,106 +1,106 @@
 _Museum2FYoungsterText::
-	text "MOON STONE?"
+	text "ЛУННЫЙ КАМЕНЬ?"
 
-	para "What's so special"
-	line "about it?"
+	para "Что в нем такого"
+	line "особенного?"
 	done
 
 _Museum2FGrampsText::
-	text "July 20, 1969!"
+	text "20 июля 1969!"
 
-	para "The 1st lunar"
-	line "landing!"
+	para "Первая высадка"
+	line "на Луну!"
 
-	para "I bought a color"
-	line "TV to watch it!"
+	para "Я купил цветной"
+	line "ТВ для этого!"
 	done
 
 _Museum2FScientistText::
-	text "We have a space"
-	line "exhibit now."
+	text "Сейчас у нас"
+	line "выставка космоса."
 	done
 
 _Museum2FBrunetteGirlText::
-	text "I want a PIKACHU!"
-	line "It's so cute!"
+	text "Хочу ПИКАЧУ!"
+	line "Он такой милый!"
 
-	para "I asked my Daddy"
-	line "to catch me one!"
+	para "Я попросила папу"
+	line "поймать его!"
 	done
 
 _Museum2FHikerText::
-	text "Yeah, a PIKACHU"
-	line "soon, I promise!"
+	text "Да, ПИКАЧУ скоро"
+	line "будет, обещаю!"
 	done
 
 _Museum2FSpaceShuttleSignText::
-	text "SPACE SHUTTLE"
-	line "COLUMBIA"
+	text "КОСМО ШАТТЛ"
+	line "КОЛАМБИЯ"
 	done
 
 _Museum2FMoonStoneSignText::
-	text "Meteorite that"
-	line "fell on MT.MOON."
-	cont "(MOON STONE?)"
+	text "Метеорит упавший"
+	line "на ЛУННУЮ ГОРУ."
+	cont "(ЛУННЫЙ КАМЕНЬ?)"
 	done
 
 _Museum2FWalletKid1::
-	text "What's this?"
-	line "A wallet? Huh!"
-	cont "Whoever dropped"
-	cont "it was loaded!"
+	text "Что это? Кошелек?"
+	line "Ого! Тот, кто"
+	cont "его обронил,"
+	cont "был богат!"
 
-	para "I could buy a"
-	line "MAGIKARP with"
-	cont "this much!@"
+	para "Я б мог купить"
+	line "МАДЖИКАРПА"
+	cont "на эти деньги!@"
 	text_end
 
 _Museum2FWalletKidBattle::
-	text "Give it back?"
-	line "Yeah right!"
-	
-	para "How do I know"
-	line "it's your wallet?"
+	text "Отдать его?"
+	line "Ну уж нет!"
 
-	para "Tell you what,"
-	line "if you beat me"
-	cont "in a battle,"
-	cont "it's yours."
+	para "Как мне знать,"
+	line "что он твой?"
+
+	para "Вот что: если"
+	line "победишь меня"
+	cont "в битве, то"
+	cont "он твой."
 	done
 
 _Museum2FWalletKidBattleAfter::
-	text "Not"
-	line "cool!"
+	text "Не"
+	line "круто!"
 	prompt
 
 _Museum2FWalletKidWalletGive::
-	text "Alright alright!"
-	line "Just take it!"
+	text "Ладно, ладно!"
+	line "Просто забери!"
 
-	para "Wish I was old"
-	line "enough to get"
-	cont "one of those"
-	cont "starter #MON!@"
+	para "Жаль, что я еще"
+	line "мал, чтоб иметь"
+	cont "стартового"
+	cont "#МОНа!@"
 	text_end
 
 _GenericReceivedTheText::
 _Museum2FReceivedLostWalletText::
-	text "<PLAYER> received"
-	line "the @"
+	text "<PLAYER> получил"
+	line "@"
 	text_ram_stringbuffer
 	text "!"
 	done
 
 _Museum2FWalletKidEnd::
-	text "My mom wouldn't"
-	line "have let me keep"
-	cont "someone else's"
-	cont "wallet anyway."
+	text "Мама всё равно"
+	line "не дала бы мне"
+	cont "оставить чужой"
+	cont "кошелёк себе."
 
-	para "I had a great"
-	line "battle though."
+	para "Но битва была"
+	line "просто отличной."
 
-	para "So I consider"
-	line "this adventure"
-	cont "a win!"
+	para "Так что это"
+	line "приключение -"
+	cont "моя победа!"
 	done

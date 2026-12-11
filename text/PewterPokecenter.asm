@@ -1,33 +1,33 @@
 _PewterPokecenterGentlemanText::
-	text "What!?"
+	text "Что!?"
 
-	para "<TEAM><ROCKET> is"
-	line "at MT.MOON? Huh?"
-	cont "I'm on the phone!"
+	para "<TEAM><ROCKET>А"
+	line "в ЛУННОЙ ГОРЕ?"
+	cont "На телефоне!"
 
-	para "Scram!"
+	para "Кыш!"
 	done
 
 _PewterPokecenterJigglypuffText::
-	text "JIGGLYPUFF: Puu"
-	line "pupuu!"
+	text "ДЖИГЛИПАФФ: Пуу"
+	line "пупуу!"
 	done
 
 _PewterPokecenterBenchGuyLearnsetText1::
-	text "Oh?"
+	text "А?"
 	done
 
 _PewterPokecenterBenchGuyLearnsetText2::
-	text "You have a"
+	text "У тебя"
 	line "@"
 	text_ram_namebuffer
-	text " of"
-	cont "your own?"
-	para "This one keeps"
-	line "SINGing me to"
-	cont "sleep."
-	para "I've been having"
-	line "weird dreams."
-	para "Maybe you can make"
-	line "sense of them."
+	text " тоже"
+	cont "есть?"
+	para "Этот меня"
+	line "ПЕНИЕм"
+	cont "усыпить пытается."
+	para "У меня были"
+	line "странные сны."
+	para "Может в них"
+	line "есть смысл."
 	prompt

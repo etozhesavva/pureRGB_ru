@@ -1,43 +1,45 @@
 _CinnabarMartSilphWorkerFText::
-	text "Don't they have X"
-	line "ATTACK? It's good"
-	cont "for battles!"
+	text "У них нет"
+	line "ИКС-АТАКИ?"
+	cont "Она хороша"
+	cont "в битвах!"
 	done
 
 _CinnabarMartScientistText::
-	text "It never hurts to"
-	line "have extra items!"
+	text "Лишние вещи"
+	line "никогда не"
+	cont "помешают!"
 	done
 
 _TMKidBringingTMsAnyCost::
-	text "Bringing <TM>s to"
-	line "the place they"
-	cont "should be, at"
-	cont "any cost!@"
+	text "Доставить <TM>"
+	line "куда нужно"
+	cont "любой ценой!@"
 	text_end
 
 _CinnabarMartTMKidFlavor::
-	text "<PARA>My dad found out"
-	line "CINNABAR GYM was"
-	cont "locked when we"
-	cont "arrived."
+	text "<PARA>Мой папа узнал,"
+	line "что ЗАЛ КИНОВАРИ"
+	cont "заперт, когда"
+	cont "мы прибыли."
 
-	para "So he picked the"
-	line "lock and went in!"
+	para "И он просто"
+	line "вскрыл замок"
+	cont "и вошел внутрь!"
 	
-	para "They were so"
-	line "dumbfounded that"
-	cont "they just let him"
-	cont "stay there!@"
+	para "Они так"
+	line "опешили, что"
+	cont "просто дали"
+	cont "ему остаться!@"
 	text_end
 
 _TMKidSellingTMsCopiedDadOriginals::
-	text "<PARA>I'm selling <TM>s"
-	line "that I copied"
-	cont "from my dad's"
-	cont "originals!@"
+	text "<PARA>Я продаю <TM>,"
+	line "скопированные"
+	cont "с оригиналов"
+	cont "моего папы!@"
 	text_end
 
 _TMKidWantSomeText::
-	text "<PARA>Want some?"
+	text "<PARA>Хочешь взять?"
 	done

@@ -1,86 +1,85 @@
 _VictoryRoad2FMoltresBattleText::
-	text "Gyaoo!@"
+	text "Гяо-о!@"
 	text_end
 
 _VictoryRoad2FHikerBattleText::
-	text "VICTORY ROAD is"
-	line "the final test"
-	cont "for trainers!"
+	text "ДОРОГА ПОБЕДЫ"
+	line "главный экзамен"
+	cont "для тренеров!"
 	done
 
 _VictoryRoad2FHikerEndBattleText::
-	text "Aiyah!"
+	text "Ай-яй!"
 	prompt
 
 _VictoryRoad2FHikerAfterBattleText::
-	text "If you get stuck,"
-	line "try moving some"
-	cont "boulders around!"
+	text "Если застрянешь,"
+	line "попробуй подви-"
+	cont "гать валуны!"
 	done
 
 _VictoryRoad2FSuperNerd1BattleText::
-	text "Ah, so you wish"
-	line "to challenge the"
-	cont "ELITE FOUR?"
+	text "А, так ты хочешь"
+	line "бросить вызов"
+	cont "ЭЛИТНОЙ ЧЕТВЕРКЕ?"
 	done
 
 _VictoryRoad2FSuperNerd1EndBattleText::
-	text "You"
-	line "got me!"
+	text "Ты"
+	line "одолел меня!"
 	prompt
 
 _VictoryRoad2FSuperNerd1AfterBattleText::
-	text "<RIVAL> also came"
-	line "through here!"
+	text "<RIVAL> тоже"
+	line "проходил здесь!"
 	done
 
 _VictoryRoad2FCooltrainerMBattleText::
-	text "Come on!"
-	line "I'll whip you!"
+	text "Вперед! Я задам"
+	line "тебе трёпку!"
 	done
 
 _VictoryRoad2FCooltrainerMEndBattleText::
-	text "I got"
-	line "whipped!"
+	text "Мне самому"
+	line "досталось!"
 	prompt
 
 _VictoryRoad2FCooltrainerMAfterBattleText::
-	text "You earned the"
-	line "right to be on"
-	cont "VICTORY ROAD!"
+	text "Ты заслужил"
+	line "право быть на"
+	cont "ДОРОГЕ ПОБЕДЫ!"
 	done
 
 _VictoryRoad2FSuperNerd2BattleText::
-	text "If you can get"
-	line "through here, you"
-	cont "can go meet the"
-	cont "ELITE FOUR!"
+	text "Пройдешь здесь,"
+	line "сможешь встре-"
+	cont "тить ЭЛИТНУЮ"
+	cont "ЧЕТВЕРКУ!"
 	done
 
 _VictoryRoad2FSuperNerd2EndBattleText::
-	text "No!"
-	line "Unbelievable!"
+	text "Нет! Быть"
+	line "того не может!"
 	prompt
 
 _VictoryRoad2FSuperNerd2AfterBattleText::
-	text "I can beat you"
-	line "when it comes to"
-	cont "knowledge about"
-	cont "#MON!"
+	text "Я превзойду тебя"
+	line "в знаниях о"
+	cont "мире #МОН!"
 	done
 
 _VictoryRoad2FSuperNerd3BattleText::
-	text "Is VICTORY ROAD"
-	line "too tough?"
+	text "ДОРОГА ПОБЕДЫ"
+	line "слишком сложна?"
 	done
 
 _VictoryRoad2FSuperNerd3EndBattleText::
-	text "Well"
-	line "done!"
+	text "Отличная"
+	line "работа!"
 	prompt
 
 _VictoryRoad2FSuperNerd3AfterBattleText::
-	text "Many trainers give"
-	line "up the challenge"
-	cont "here."
+	text "Многие тренеры"
+	line "сдаются именно"
+	cont "на этом месте."
 	done

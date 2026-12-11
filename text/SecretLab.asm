@@ -1,291 +1,283 @@
 _SecretLabBattleText1::
-	text "What are you"
-	line "doing here kid?"
-	para "This area's under"
-	line "military"
-	cont "jurisdiction!"
+	text "Что ты здесь"
+	line "делаешь, малец?"
+	para "Эта зона в веде-"
+	line "нии военных!"
 	done
 
 _SecretLabEndBattleText1::
-	text "I need"
-	line "backup here!"
+	text "Мне нужно"
+	line "подкрепление!"
 	prompt
 
 _SecretLabAfterBattleText1::
-	text "Command'll"
-	line "just love hearing"
-	cont "about this!"
+	text "Командование"
+	line "будет в восторге"
+	cont "от этого!"
 	done
 
 _SecretLabBattleText2::
-	text "Stop! This area"
-	line "is for those with"
-	cont "top secret-level"
-	cont "clearance only!"
+	text "Стой! Вход сюда"
+	line "только по выс-"
+	cont "шему допуску!"
 	done
 
 _SecretLabEndBattleText2::
-	text "Power"
-	line "overwhelming!"
+	text "Неодолимая"
+	line "мощь!"
 	prompt
 
 _SecretLabAfterBattleText2::
-	text "The CHIEF will"
-	line "deal with you!"
-	para "I'm out of here!"
+	text "ШЕФ разберется"
+	line "с тобой!"
+	para "Я ухожу отсюда!"
 	done
 
 _SecretLabBattleText3::
-	text "CHIEF: How'd"
-	line "you get in here?"
-	para "<PLAYER>, eh?"
-	para "You're the CHAMP"
-	line "aren't you?"
-	para "That civilian"
-	line "title doesn't"
-	cont "sway me at all."
-	para "This is a top"
-	line "secret military"
-	cont "investigation"
-	cont "area."
-	para "I won't allow you"
-	line "to mess with it!"
+	text "ШЕФ: Как ты"
+	line "проник сюда?"
+	para "<PLAYER>, да?"
+	para "Ты ведь ЧЕМПИОН,"
+	line "верно?"
+	para "Этот гражданский"
+	line "титул меня не"
+	cont "впечатляет."
+	para "Это сверхсекрет-"
+	line "ный военный"
+	cont "объект."
+	para "Я не позволю"
+	line "тебе мешать!"
 	done
 
 _SecretLabEndBattleText3::
-	text "Well just"
-	line "blow me down!"
+	text "Вот так"
+	line "разгром!"
 	prompt
 
 _SecretLabAfterBattleText3::
-	text "LT.SURGE wasn't"
-	line "lying when he"
-	cont "said you had"
-	cont "potential!"
-	para "He's always had"
-	line "a good eye for"
-	cont "quality soldiers."
-	para "That's why I made"
-	line "him a lieutenant!"
-	para "Well, do what you"
-	line "must."
-	para "We haven't opened"
-	line "this door yet."
-	para "Maybe you can"
-	line "figure it out."
+	text "ЛТ. СУРЖ не врал,"
+	line "говоря, что у"
+	cont "тебя есть талант"
+	para "У него всегда"
+	line "был глаз на хо-"
+	cont "роших бойцов."
+	para "Поэтому я и дал"
+	line "ему лейтенанта!"
+	para "Что ж, делай,"
+	line "что должен."
+	para "Мы еще не отк-"
+	line "рыли эту дверь."
+	para "Может, ты смо-"
+	line "жешь разобраться."
 	done
 
 _SecretLabFailedClone1Text::
-	text "SUBJECT ALPHA"
-	line "STATUS: TERMINAL"
-	para "Psychic nodules"
-	line "grew to a massive"
-	cont "size."
-	para "Brain function"
-	line "however failed"
-	cont "to materialize."
+	text "ОБЪЕКТ АЛЬФА"
+	line "СТАТУС: ПОГИБ"
+	para "Пси-узлы выросли"
+	line "до огромных"
+	cont "размеров."
+	para "Но функции мозга"
+	line "так и не"
+	cont "сформировались."
 	done
 
 _SecretLabFailedClone2Text::
-	text "SUBJECT BETA"
-	line "STATUS: TERMINAL"
-	para "Mutation caused"
-	line "the growth of a"
-	cont "third optical"
-	cont "appendage."
-	para "Gestation halted"
-	line "after 12 weeks."
+	text "ОБЪЕКТ БЕТА"
+	line "СТАТУС: ПОГИБ"
+	para "Мутация вызвала"
+	line "рост третьего"
+	cont "глазного отростка"
+	para "Развитие замерло"
+	line "на 12-й неделе."
 	done
 
 _SecretLabFailedClone3Text::
-	text "SUBJECT GAMMA"
-	line "STATUS: TERMINAL"
-	para "Mutation avoided"
-	line "with this clone,"
-	para "but a gestational"
-	line "halt still seemed"
-	cont "to occur."
+	text "ОБЪЕКТ ГАММА"
+	line "СТАТУС: ПОГИБ"
+	para "У этого клона"
+	line "мутаций не было,"
+	para "но развитие всё"
+	line "равно внезапно"
+	cont "остановилось."
 	done
 
 _SecretLabFailedClone4Text::
-	text "SUBJECT DELTA"
-	line "STATUS: TERMINAL"
-	para "For the first"
-	line "time, ambulatory"
-	cont "appendages began"
-	cont "to form."
-	para "However severe"
-	line "lacerations to"
-	cont "sternum occured."
+	text "ОБЪЕКТ ДЕЛЬТА"
+	line "СТАТУС: ПОГИБ"
+	para "Впервые начали"
+	line "формироваться"
+	cont "конечности."
+	para "Однако возникли"
+	line "тяжелые разрывы"
+	cont "грудины."
 	done
 
 _SecretLabFailedClone5Text::
-	text "SUBJECT EPSILON"
-	line "STATUS: TERMINAL"
-	para "Gestation period"
-	line "was longer than"
-	cont "usual."
-	para "Very promising"
-	line "formations as a"
-	cont "result."
-	para "Heart formation"
-	line "still lacking."
+	text "ОБЪЕКТ ЭПСИЛОН"
+	line "СТАТУС: ПОГИБ"
+	para "Срок развития"
+	line "оказался дольше"
+	cont "обычного."
+	para "В итоге вышли"
+	line "очень успешные"
+	cont "структуры."
+	para "Но сердце так и"
+	line "не развилось."
 	done
 
 _SecretLabFailedClone6Text::
-	text "SUBJECT ZETA"
-	line "STATUS: TERMINAL"
-	para "Highly formed"
-	line "with mutation"
-	cont "present."
-	para "However, immune"
-	line "system proved"
-	cont "inadequate."
+	text "ОБЪЕКТ ДЗЕТА"
+	line "СТАТУС: ПОГИБ"
+	para "Хорошо развит,"
+	line "отмечены"
+	cont "мутации."
+	para "Однако иммунная"
+	line "система не"
+	cont "справилась."
 	done
 
 _SecretLabFailedClone7Text::
-	text "SUBJECT IOTA"
-	line "STATUS: TERMINAL"
-	para "Severe cerebral"
-	line "mutation as a"
-	cont "result of a bad"
-	cont "batch of feeding"
-	cont "fluid."
+	text "ОБЪЕКТ ЙОТА"
+	line "СТАТУС: ПОГИБ"
+	para "Тяжелая мутация"
+	line "мозга из-за"
+	cont "бракованной"
+	cont "питательной"
+	cont "смеси."
 	done
 
 _SecretLabFailedClone8Text::
-	text "SUBJECT LAMBDA"
-	line "STATUS: COMATOSE"
-	para "Life signs"
-	line "present but very"
-	cont "faint."
-	para "If all goes well,"
-	line "perhaps the next"
-	cont "subject, MU, will"
-	cont "be a success."
+	text "ОБЪЕКТ ЛЯМБДА"
+	line "СТАТУС: В КОМЕ"
+	para "Признаки жизни"
+	line "есть, но крайне"
+	cont "слабые."
+	para "Если всё пойдет"
+	line "гладко, следующий"
+	cont "объект, МЮ, бу-"
+	cont "дет успешным."
 	done
 
 _SecretLabComputer1Text::
-	text "COOLANT SYSTEM"
-	line "NOMINAL"
+	text "СИСТ. ОХЛАЖДЕНИЯ"
+	line "В НОРМЕ"
 	done
 
 _SecretLabComputer2Text::
-	text "CLONING PROCESS"
-	line "MALFUNCTION"
-	para "CIPHER DISCS"
-	line "BLANK"
+	text "СБОЙ ПРОЦЕССА"
+	line "КЛОНИРОВАНИЯ"
+	para "ДИСКИ ШИФРОВ"
+	line "ПУСТЫ"
 	done
 
 _SecretLabComputer3Text::
-	text "SUBJECT MU"
-	line "STATUS: MISSING"
-	para "The computer"
-	line "screen is showing"
-	cont "lots of info"
-	cont "about a strange"
-	cont "bipedal creature."
+	text "ОБЪЕКТ МЮ"
+	line "СТАТУС: ПРОПАЛ"
+	para "На экране масса"
+	line "данных о стран-"
+	cont "ном двуногом"
+	cont "существе."
 	done
 
 _SecretLabComputer3BText::
-	text "Hold on, is it"
-	line "MEWTWO??"
-	para "This could be"
-	line "useful info!"
+	text "Постой, это же"
+	line "МЬЮТУ??"
+	para "Эти данные могут"
+	line "пригодиться!"
 	done
 
 _SecretLabComputer4Text::
-	text "ARMING SYSTEM"
-	line "READY"
-	para "AWAITING SUBJECT"
-	line "CONTAINMENT"
+	text "СИСТЕМА БРОНИ"
+	line "ГОТОВА"
+	para "ОЖИДАНИЕ ОБЪЕКТА"
+	line "В КАПСУЛЕ"
 	done
 
 _SecretLabMewMachineText::
-	text "A miniaturized"
-	line "version of the"
-	cont "machine on the"
-	cont "right."
-	para "Looks like it's"
-	line "been permanently"
-	cont "shut down."
+	text "Уменьшенная"
+	line "копия машины"
+	cont "справа."
+	para "Похоже, она"
+	line "отключена"
+	cont "навсегда."
 	done
 
 _SecretLabMewReactionText::
-	text "MEW is shuddering"
-	line "when it gets near"
-	cont "this smaller"
-	cont "machine."
-	para "The poor thing"
-	line "is petrified."
+	text "МЬЮ дрожит, при-"
+	line "ближаясь к этой"
+	cont "малой машине."
+	para "Бедняжка просто"
+	line "оцепенел."
 	done
 
 _SecretLabMewtwoMachineText::
-	text "This machine looks"
-	line "big enough for a"
-	cont "person to fit"
-	cont "inside."
-	para "It still has some"
-	line "power."
-	para "There is a dark"
-	line "silhouette within"
-	cont "the viewport."
+	text "Эта машина столь"
+	line "велика, что в"
+	cont "нее влезет чело-"
+	cont "век."
+	para "В ней еще есть"
+	line "энергия."
+	para "В иллюминаторе"
+	line "виден темный"
+	cont "силуэт."
 	done
 
 _SecretLabMewtwoReactionText::
-	text "MEWTWO is eying"
-	line "this machine with"
-	cont "a serious gaze."
-	para "It wants to go"
-	line "inside it."
+	text "МЬЮТУ смотрит"
+	line "на эту машину"
+	cont "серьезным взгля-"
+	cont "дом."
+	para "Он хочет войти"
+	line "внутрь."
 	prompt
 
 _SecretLabMewtwoReactionText3::
-	text "But the entry"
-	line "hatch has to be"
-	cont "open first."
+	text "Но сперва нужно"
+	line "открыть входной"
+	cont "люк."
 	done
 
 _GenericWrongMonText::
 _SecretLabMewtwoReactionText4::
-	text "Wrong #MON."
+	text "Не тот #МОН."
 	done
 
 _SecretLabMewtwoHereWeGoText::
-	text "MEWTWO went"
-	line "inside."
-	para "Time to power"
-	line "this thing up!"
+	text "МЬЮТУ зашел"
+	line "внутрь."
+	para "Пора запустить"
+	line "эту машину!"
 	done
 
 _SecretLabMewtwoTransformText::
-	text "ARMING SYSTEM"
-	line "ACTIVATED"
+	text "СИСТЕМА БРОНИ"
+	line "АКТИВИРОВАНА"
 	prompt
 
 _SecretLabMewtwoTransformArmorText::
-	text "ATTACHING HYPER"
-	line "ARMOR TO SUBJECT"
+	text "КРЕПЛЕНИЕ ГИПЕР-"
+	line "БРОНИ НА ОБЪЕКТ"
 	prompt
 
 _SecretLabMewtwoTransformNormalText::
-	text "DETACHING HYPER"
-	line "ARMOR FROM"
-	cont "SUBJECT"
+	text "СНЯТИЕ ГИПЕР-"
+	line "БРОНИ С ОБЪЕКТА"
 	prompt
 
 _SecretLabMewtwoGotArmorText::
-	text "The machine put"
-	line "armor on MEWTWO!"
+	text "Машина надела"
+	line "броню на МЬЮТУ!"
 	done
 
 _SecretLabMewtwoRemovedArmorText::
-	text "MEWTWO's armor was"
-	line "taken off!"
+	text "Броня МЬЮТУ"
+	line "была снята!"
 	done
 
 _SecretLabMewtwoTransformCompleteText::
-	text "ARMING PROCESS"
-	line "COMPLETED"
-	para "STANDING BY"
+	text "ПРОЦЕСС"
+	line "БРОНИРОВАНИЯ"
+	cont "ЗАВЕРШЕН"
+	para "РЕЖИМ ОЖИДАНИЯ"
 	done

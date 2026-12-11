@@ -6,12 +6,12 @@ _GetBadgeName::
 	
 BadgeNames:
 	table_width ITEM_NAME_LENGTH
-	db "BOULDERBADGE@"
-	db "CASCADEBADGE@"
-	db "THUNDERBADGE@"
-	db "RAINBOWBADGE@"
-	db "SOULBADGE@@@@"
-	db "MARSHBADGE@@@"
-	db "VOLCANOBADGE@"
-	db "EARTHBADGE@@@"
+	db "ЗНАЧОК-ВАЛУН@"
+	db "ЗНАЧОК-КАСКАД"
+	db "ЗНАЧОК-МОЛНИЯ"
+	db "ЗНАЧОК-РАДУГА"
+	db "ЗНАЧОК-ДУША@@"
+	db "ЗНАЧОК-БОЛОТО"
+	db "ЗНАЧОК-ВУЛКАН"
+	db "ЗНАЧОК-ЗЕМЛЯ@"
 	assert_table_length NUM_BADGES

@@ -1,12 +1,13 @@
 _CeladonPokecenterGentlemanText::
-	text "# FLUTE awakens"
-	line "#MON with a"
-	cont "sound that only"
-	cont "they can hear!"
+	text "# ФЛЕЙТА будит"
+	line "#МОНОВ звуком,"
+	cont "который слышат"
+	cont "только они!"
 	done
 
 _CeladonPokecenterBeautyText::
-	text "I rode uphill on"
-	line "CYCLING ROAD from"
-	cont "FUCHSIA!"
+	text "Я поднялась по"
+	line "ВЕЛОДОРОГЕ"
+	cont "прямо из"
+	cont "ФУКСИИ!"
 	done

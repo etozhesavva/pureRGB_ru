@@ -102,7 +102,7 @@ GameCornerPrizeRoomPrizeKingText:
 	text_end
 
 PrizeKingName:
-	db "PRIZE PRO@"
+	db "МАСТЕР ПРИЗОВ@"
 
 PrizeKingTextPointers:
 	dbw JYNX, JynxPrizeKingText

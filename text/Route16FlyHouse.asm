@@ -1,45 +1,45 @@
 _Route16FlyHouseBrunetteGirlText::
-	text "Oh, you found my"
-	line "secret retreat!"
+	text "О, ты нашел мое"
+	line "тайное убежище!"
 
-	para "Please don't tell"
-	line "anyone I'm here."
-	cont "I'll make it up"
-	cont "to you with this!"
+	para "Пожалуйста, ни-"
+	line "кому не говори,"
+	cont "что я здесь. Я"
+	cont "отблагодарю тебя"
 	prompt
 
 _Route16FlyHouseBrunetteGirlReceivedHM02Text::
-	text "<PLAYER> received"
-	line "HM02!"
+	text "<PLAYER> получил"
+	line "ХМ02!"
 	done
 
 _Route16FlyHouseBrunetteGirlHM02ExplanationText::
-	text "HM02 is FLY."
-	line "It will take you"
-	cont "back to any town."
+	text "HM02 это ПОЛЕТ"
+	line "Он перенесет"
+	cont "тебя в любой"
+	cont "город."
 
-	para "Put it to good"
-	line "use!"
+	para "Используй его"
+	line "с умом!"
 	done
 
 _Route16FlyHouseBrunetteGirlHM02NoRoomText::
-	text "You don't have any"
-	line "room for this."
+	text "У тебя"
+	line "нет места."
 	done
 
 _Route16FlyHouseFearowText::
-	text "FEAROW: Kyueen!"
+	text "ФИРОУ: Кью-и-ин!"
 	done
 
 _Route16FlyHouseFearow2Text::
 	text "@"
 	text_ram wTrainerName
-	text ": That's"
-	line "my FEAROW, POLLY."
-	para "She FLYs me around"
-	line "everywhere for"
-	cont "maximum privacy!"
-	para "Such a beautiful"
-	line "affectionate"
-	cont "birdy!"
+	text ": Это"
+	line "мой ФИРОУ, ПОЛЛИ"
+	para "Она возит меня"
+	line "по воздуху."
+	para "Такая красивая"
+	line "и ласковая"
+	cont "птичка!"
 	done

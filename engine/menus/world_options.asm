@@ -52,11 +52,11 @@ WorldOptionsYCoordXVariableOffsetList:
 	db PAGE_CONTROLS_Y_COORD, MAX_OPTIONS_PER_PAGE
 
 WorldOptionsText:
-	db   "WORLD OPTIONS"
-	next " VOLCANO:   ON OFF"
-	next " CLUBS:     ON OFF"
-	next " BALLDESIGN ON OFF"
-	next " MOVEMYSTIC ON OFF@"
+	db   "ОПЦИИ МИРА"
+	next " ВУЛКАН:    ДА НЕТ"
+	next " КЛУБЫ:     ДА НЕТ"
+	next " БОЛЛДИЗАЙН ДА НЕТ"
+	next " МИСТИК     ДА НЕТ@"
 
 DrawWorldOptionsMenu:
 	hlcoord 0, 0

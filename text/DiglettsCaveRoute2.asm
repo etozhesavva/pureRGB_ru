@@ -1,9 +1,9 @@
 _DiglettsCaveRoute2FishingGuruText::
-	text "I went to ROCK"
-	line "TUNNEL, but it's"
-	cont "dark and scary."
+	text "Я был в ТОННЕЛЕ"
+	line "КАМНЯ, но там"
+	cont "темно и страшно."
 
-	para "If a #MON's"
-	line "FLASH could light"
-	cont "it up<...>"
+	para "Если бы ВСПЫШКА"
+	line "#МОНа могла"
+	cont "осветить путь<...>"
 	done

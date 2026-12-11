@@ -1,48 +1,48 @@
 _Route12GuruIntro::
-	text "I'm the FISHING"
-	line "GURU's younger"
-	cont "brother!"
+	text "Я младший брат"
+	line "самого ГУРУ"
+	cont "РЫБАЛКИ!"
 	prompt
 
 _Route12GuruEnd::
-	text "Hello there,"
+	text "Привет,"
 	line "<PLAYER>!"
 
-	para "Use the SUPER ROD"
-	line "in any water!"
-	cont "You can catch"
-	cont "different kinds"
-	cont "of #MON.@"
+	para "С СУПЕР УДОЧКОЙ"
+	line "ловить #МОНов"
+	cont "можно в самых"
+	cont "разных водоемах."
 	text_end
 
 _Route12GuruColor::
-	text "Depending on"
-	line "where you fish,"
-	cont "you may even find"
-	cont "differently"
-	cont "colored #MON!"
+	text "В зависимости от"
+	line "места рыбалки,"
+	cont "ты можешь найти"
+	cont "#МОНа другого"
+	cont "цвета!"
 
-	para "Try fishing"
-	line "wherever you can!"
+	para "Пробуй рыбачить"
+	line "везде, где"
+	cont "только можешь!"
 	done
 
 _LastTwoGurusFishingGuideReceived::
-	text "<PLAYER> received"
-	line "a FISHING GUIDE!@"
+	text "<PLAYER> получил"
+	line "ГИД ПО РЫБАЛКЕ!@"
 	text_end
 
 _LastTwoGurusFishingGuideInfo::
-	text "Since you have"
-	line "a FISHING GUIDE"
-	cont "of your own, your"
-	cont "#DEX will show"
-	cont "fishing locations"
-	cont "of #MON in it!"
+	text "Так как у тебя"
+	line "теперь есть ГИД"
+	cont "ПО РЫБАЛКЕ, твой"
+	cont "#ДЕКС покажет"
+	cont "места обитания"
+	cont "рыб-#МОНов!"
 	done
 
 _FishingGuideBookText::
-	text "It's a big book."
-	para "It says FISHING"
-	line "GUIDE in big"
-	cont "letters."
+	text "Большая книга."
+	para "Крупными буквами"
+	line "написано: ГИД"
+	cont "ПО РЫБАЛКЕ."
 	done

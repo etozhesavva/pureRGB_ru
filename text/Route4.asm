@@ -1,116 +1,119 @@
 _Route4CooltrainerF1Text::
-	text "Ouch! I tripped"
-	line "over a rocky"
-	cont "#MON, GEODUDE!"
+	text "Ой! Я споткнулась"
+	line "о каменного"
+	cont "#МОНа,"
+	cont "ГЕОДЮДА!"
 	done
 
 _Route4CooltrainerF2BattleText::
-	text "I came to get my"
-	line "mushroom #MON!"
+	text "Я пришла поймать"
+	line "грибного"
+	cont "#МОНа!"
 	done
 
 _Route4CooltrainerF2EndBattleText::
-	text "Oh! My cute"
-	line "mushroom #MON!"
+	text "Ох! Мой милый"
+	line "#МОН"
+	cont "грибочек!"
 	prompt
 
 _Route4CooltrainerF2AfterBattleText::
-	text "There might not"
-	line "be any more"
-	cont "mushrooms here."
+	text "Похоже, здесь"
+	line "больше не найти"
+	cont "грибов."
 
-	para "I think I got"
-	line "them all."
+	para "Я собрала их"
+	line "все до единого."
 	done
 
 _Route4MtMoonSignText::
-	text "MT.MOON"
-	line "Tunnel Entrance"
+	text "ЛУННАЯ ГОРА"
+	line "Вход в тоннель"
 	done
 
 _Route4SignText::
-	text "ROUTE 4"
-	line "MT.MOON -"
-	cont "CERULEAN CITY"
+	text "ПУТЬ 4"
+	line "ЛУННАЯ ГОРА -"
+	cont "ЛАЗУРЬ"
 	done
 
 _Route4BattleText2::
-	text "Trying to butt"
-	line "in on our battle?"
-	para "I'll take you"
-	line "all on!"
+	text "Хочешь влезть"
+	line "в нашу битву?"
+	para "Я одолею вас"
+	line "всех разом!"
 	done
 
 _Route4EndBattleText2::
-	text "I"
-	line "overextended!"
+	text "Я"
+	line "переоценил силы!"
 	prompt
 
 _Route4AfterBattleText2::
-	text "This is a great"
-	line "open place to"
-	cont "train with my"
-	cont "rival!"
+	text "Это отличное"
+	line "место для"
+	cont "тренировок"
+	cont "с соперником!"
 	done
 
 _Route4BattleText3::
-	text "You want a piece"
-	line "of me too?"
-	para "Get in here!"
+	text "Тоже нарываешься"
+	line "на драку?"
+	para "Тогда иди сюда!"
 	done
 
 _Route4EndBattleText3::
-	text "You're"
-	line "on my list!"
+	text "Ты"
+	line "у меня в списке!"
 	prompt
 
 _Route4AfterBattleText3::
-	text "Even though we're"
-	line "rivals, when we"
-	cont "battle together"
-	cont "we both improve!"
+	text "Пусть мы и"
+	line "соперники, но"
+	cont "вместе мы"
+	cont "растём над собой!"
 	done
 
 _Route4BattleText4::
-	text "I'm on a journey"
-	line "to MT.MOON to"
-	cont "catch some rare"
-	cont "#MON."
+	text "Я иду к ЛУННОЙ"
+	line "ГОРЕ, чтобы"
+	cont "найти редких"
+	cont "#МОНов."
 	done
 
 _Route4EndBattleText4::
-	text "Almost"
-	line "made it!"
+	text "Я был"
+	line "так близко!"
 	prompt
 
 _Route4AfterBattleText4::
-	text "Luckily you took"
-	line "me down near a"
-	cont "#MON CENTER"
-	cont "or I would've"
-	cont "turned back!"
+	text "К счастью, ты"
+	line "победил меня"
+	cont "около #МОН-"
+	cont "ЦЕНТРА, иначе"
+	cont "я бы повернул!"
 	done
 
 _Route4Text8::
 	text "<TIPS>"
-	para "Press LEFT D-PAD"
-	line "at the top of the"
-	cont "ITEM menu to"
-	cont "jump to the"
-	cont "bottom and back."
+	para "Нажми ВЛЕВО на"
+	line "крестовине в"
+	cont "верху меню"
+	cont "ПРЕДМЕТ, чтобы"
+	cont "перейти вниз"
+	cont "и обратно."
 
-	para "This works with"
-	line "<PC> menus as well!"
+	para "Это работает"
+	line "и в меню <PC>!"
 	done
 
 _Route4Text9::
 	text "<TIPS>"
-	para "You can hold up"
-	line "to 30 items."
-	para "If you run out"
-	line "of item space,"
-	cont "press START in"
-	cont "the ITEM menu to"
-	cont "deposit an item"
-	cont "to your <PC>!"
+	para "Можно носить"
+	line "до 30 предметов."
+	para "Если места нет,"
+	line "нажми СТАРТ в"
+	cont "меню ПРЕДМЕТОВ"
+	cont "чтобы отправить"
+	cont "вещь в <PC>!"
 	done

@@ -38,7 +38,7 @@ _FightingDojoMasterOpenUp::
 	done
 
 _FightingDojoExpertRulesSign::
-	text "Here, your #MON"
+	text "Here, your #МОН"
 	line "can undergo<...>"
 	para "EXPERT SUPER"
 	line "HEAVY TRAINING!"
@@ -46,7 +46,7 @@ _FightingDojoExpertRulesSignJump:
 	para "Just have them"
 	line "wear our special"
 	cont "training weights!"
-	para "#MON under lvl"
+	para "#МОН under lvl"
 	line "45 will receive"
 	cont "triple EXP!"
 	para "Above level 45"
@@ -86,7 +86,7 @@ _FightingDojoExpertClubClerkText::
 
 _FightingDojoExpertClubClerkIntroText::
 	text "A great place"
-	line "for heavy #MON"
+	line "for heavy #МОН"
 	cont "training!@"
 	text_jump _FightingDojoExpertRulesSignJump
 
@@ -150,7 +150,7 @@ _FightingDojoOpponentTamerIntro2::
 	done
 
 _FightingDojoOpponentTamerIntro3::
-	text "My #MON are"
+	text "My #МОН are"
 	line "born to be wild!"
 	done
 

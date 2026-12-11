@@ -41,14 +41,14 @@ FrontSpriteOptions5Data:
 	dw SevenOptionMenuGenericYCoordXVariableOffsetList
 
 FrontSpriteOptions5Text:
-	db   "SPRITES→FRONT 5"
-	next " JYNX:       RG SW"
-	next " ELECTABUZZ: RB RG"
-	next " PINSIR:     RB RG"
-	next " OMANYTE:    RB RG"
-	next " ARTICUNO:   RB Y"
-	next " ZAPDOS:     RB RG"
-	next " MEWTWO:     RB RG@"
+	db   "СПРАЙТЫ→ЛИЦО 5"
+	next " ДЖИНКС:     К  СВ"
+	next " ЭЛЕКТАБАЗЗ: КС КЗ"
+	next " ПИНСИР:     КС КЗ"
+	next " ОМАНИТ:     КС КЗ"
+	next " АРТИКУНО:   КС Ж"
+	next " ЗАПДОС:     КС КЗ"
+	next " МЬЮТУ:      КС КЗ@"
 
 DrawFrontSpriteOptions5Menu:
 	hlcoord 0, 0

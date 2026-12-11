@@ -28,7 +28,7 @@ _FightingDojoKarateMasterIWillGiveYouAPokemonText::
 
 	para "In return, I will"
 	line "give you a prized"
-	cont "fighting #MON!"
+	cont "fighting #МОН!"
 
 	para "Choose whichever"
 	line "one you like!"
@@ -114,7 +114,7 @@ _PrimeapeLearnsetText::
 	cont "learns SONICBOOM!"
 	para "Then it'll be able"
 	line "to deal with"
-	cont "PSYCHIC #MON."
+	cont "PSYCHIC #МОН."
 	para "@"
 	text_end
 

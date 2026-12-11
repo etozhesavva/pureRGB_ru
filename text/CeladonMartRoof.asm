@@ -1,19 +1,19 @@
 _CeladonMartRoofLittleGirlGiveHerWhichDrinkText::
-	text "Give her which"
-	line "drink?"
+	text "Что ей дать"
+	line "попить?"
 	done
 
 _CeladonMartRoofLittleGirlYayText::
-	text "Yay!"
+	text "Ура!"
 
 	para "@"
 	text_ram_namebuffer
 	text "!"
 
-	para "Thank you!"
+	para "Спасибо!"
 
-	para "You can have this"
-	line "from me!@"
+	para "Это тебе от"
+	line "меня!@"
 	text_end
 
 _CeladonMartRoofLittleGirlTM13ExplanationText::
@@ -21,11 +21,11 @@ _CeladonMartRoofLittleGirlTM13ExplanationText::
 
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "ICE BEAM!"
+	text " содержит"
+	line "ЛЕДЯНОЙ ЛУЧ!"
 
-	para "It can freeze the"
-	line "target sometimes!@"
+	para "Он может иногда"
+	line "заморозить!@"
 	text_end
 
 _CeladonMartRoofLittleGirlTM48ExplanationText::
@@ -33,11 +33,11 @@ _CeladonMartRoofLittleGirlTM48ExplanationText::
 
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "ROCK SLIDE!"
+	text " содержит"
+	line "КАМНЕПАД!"
 
-	para "It can spook the"
-	line "target sometimes!@"
+	para "Он может иногда"
+	line "испугать цель!@"
 	text_end
 
 _CeladonMartRoofLittleGirlTM49ExplanationText::
@@ -45,71 +45,71 @@ _CeladonMartRoofLittleGirlTM49ExplanationText::
 
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "GLARE!"
-	para "It paralyzes the"
-	line "target with a"
-	cont "piercing gaze!@"
+	text " содержит"
+	line "ВЗОР!"
+	para "Он парализует"
+	line "цель своим"
+	cont "взглядом!@"
 	text_end
 
 _CeladonMartRoofLittleGirlNoRoomText::
-	text "You don't have"
-	line "space for this!@"
+	text "У тебя нет"
+	line "места для этого!@"
 	text_end
 
 _CeladonMartRoofLittleGirlImNotThirstyText::
-	text "No thank you!"
-	line "I'm not thirsty"
-	cont "after all!@"
+	text "Нет, спасибо!"
+	line "Я передумала"
+	cont "пить!@"
 	text_end
 
 _CeladonMartRoofSuperNerdText::
-	text "My sister is a"
-	line "trainer, believe"
-	cont "it or not."
+	text "Моя сестра -"
+	line "тренер, веришь"
+	cont "или нет."
 
-	para "But, she's so"
-	line "immature, she"
-	cont "drives me nuts!"
+	para "Но она такая"
+	line "незрелая, что"
+	cont "бесит меня!"
 	done
 
 _CeladonMartRoofLittleGirlImThirstyText::
-	text "I'm thirsty!"
-	line "I want something"
-	cont "to drink!"
+	text "Я хочу пить!"
+	line "Дай мне что-"
+	cont "нибудь попить!"
 	done
 
 _CeladonMartRoofLittleGirlGiveHerADrinkText::
-	text "Give her a drink?"
+	text "Дать ей попить?"
 	done
 
 _VendingMachineText1::
-	text "A vending machine!"
-	line "Here's the menu!"
+	text "Автомат!"
+	line "Вот меню!"
 	prompt
 
 _VendingMachineText4::
-	text "Oops, not enough"
-	line "money!"
+	text "Ой, не хватает"
+	line "денег!"
 	done
 
 _VendingMachineText5::
 	text_ram_stringbuffer
 	text_start
-	line "popped out!"
+	line "выпал наружу!"
 	prompt
 	done
 
 _VendingMachineText6::
-	text "There's no more"
-	line "room for stuff!"
+	text "Места больше"
+	line "нет!"
 	done
 
 _VendingMachineText7::
-	text "Not thirsty!"
+	text "Не хочу пить!"
 	done
 
 _VendingMachineText8::
-	text "That's enough"
-	line "of that!"
+	text "Хватит с меня"
+	line "этого!"
 	done

@@ -1,176 +1,186 @@
 _Route3Text1::
-	text "Whew<...> I better"
-	line "take a rest<...>"
-	cont "Groan<...>"
+	text "Уфф<...> Мне бы"
+	line "отдохнуть<...>"
+	cont "Уфф<...>"
 
-	para "That tunnel from"
-	line "CERULEAN takes a"
-	cont "lot out of you!"
+	para "Этот тоннель из"
+	line "ЛАЗУРИ отнял"
+	cont "у меня все силы!"
 	done
 
 _Route3Youngster1BattleText::
-	text "Hey! I met you in"
-	line "VIRIDIAN FOREST!"
+	text "Хэй! Я встречал"
+	line "тебя в ЛЕСу"
+	cont "ВИРИДИАНА!"
 	done
 
 _Route3Youngster1EndBattleText::
-	text "You"
-	line "beat me again!"
+	text "Ты"
+	line "снова победил!"
 	prompt
 
 _Route3Youngster1AfterBattleText::
-	text "There are other"
-	line "kinds of #MON"
-	cont "than those found"
-	cont "in the forest!"
+	text "В отличие от леса,"
+	line "здесь водятся"
+	cont "другие виды"
+	cont "#МОНов!"
 	done
 
 _Route3Youngster2BattleText::
-	text "Hi! I like shorts!"
-	line "They're comfy and"
-	cont "easy to wear!"
+	text "Привет! Я люблю"
+	line "шорты! В них"
+	cont "удобно и носятся"
+	cont "легко!"
 	done
 
 _Route3Youngster2EndBattleText::
-	text "I don't"
-	line "believe it!"
+	text "Поверить не"
+	line "могу!"
 	prompt
 
 _Route3Youngster2AfterBattleText::
-	text "I always wear"
-	line "shorts, even in"
-	cont "winter!"
+	text "Я всегда в шортах"
+	line "даже зимой!"
 	done
 
 _Route3Youngster2AfterBattleText2::
-	text "Do you like"
-	line "shorts?"
+	text "Тебе нравятся"
+	line "шорты?"
 	done
 
 _Route3Youngster2AfterBattleText3Yes::
-	text "Awesome!"
+	text "Супер!"
 	done
 
 _Route3Youngster2AfterBattleText3Yes2::
-	text "Here's some info"
-	line "about RATTATA-"
-	para "from shorts fan"
-	line "to shorts fan!"
+	text "Вот тебе инфа"
+	line "про РАТТАТУ от"
+	para "фаната шортов"
+	line "фанату шортов!"
 	prompt
 
 _Route3Youngster2AfterBattleText3No::
-	text "Lame!"
+	text "Отстой!"
 	done
 
 _Route3CooltrainerF1BattleText::
-	text "You looked at me,"
-	line "didn't you?"
+	text "Ты пялился на,"
+	line "меня, да?"
 	done
 
 _Route3CooltrainerF1EndBattleText::
-	text "You're"
-	line "mean!"
+	text "Ты"
+	line "злюка!"
 	prompt
 
 _Route3CooltrainerF1AfterBattleText::
-	text "Quit staring if"
-	line "you don't want to"
-	cont "fight!"
+	text "Хватит пялиться"
+	line "или нарвёшься"
+	cont "на драку!"
 	done
 
 _Route3Youngster3BattleText::
-	text "Are you a trainer?"
-	line "Let's fight!"
+	text "Ты тренер?"
+	line "Давай сразимся!"
 	done
 
 _Route3Youngster3EndBattleText::
-	text "If I"
-	line "had new #MON I"
-	cont "would've won!"
+	text "Будь"
+	line "у меня новый"
+	cont "#МОН, я бы"
+	cont "выйграл!"
 	prompt
 
 _Route3Youngster3AfterBattleText::
-	text "If a #MON BOX"
-	line "on the <PC> gets"
-	cont "full, just switch"
-	cont "to another BOX!"
+	text "Если BOX с #-"
+	line "МОНами на ПК"
+	cont "заполнился,"
+	cont "просто поменяй"
+	cont "его на другой!"
 	done
 
 _Route3CooltrainerF2BattleText::
-	text "That look you"
-	line "gave me, it's so"
-	cont "intriguing!"
+	text "Этот твой взгляд,"
+	line "он такой"
+	cont "интригующий!"
 	done
 
 _Route3CooltrainerF2EndBattleText::
-	text "Be nice!"
+	text "Будь"
+	line "поласковей!"
 	prompt
 
 _Route3CooltrainerF2AfterBattleText::
-	text "Avoid fights by"
-	line "not letting"
-	cont "people see you!"
+	text "Избегай сражений,"
+	line "не позволяя дру-"
+	cont "гим видеть себя!"
 	done
 
 _Route3Youngster4BattleText::
-	text "Hey! You're not"
-	line "wearing shorts!"
+	text "Хэй! Ты не в"
+	line "шортах!"
 	done
 
 _Route3Youngster4EndBattleText::
-	text "Lost!"
-	line "Lost! Lost!"
+	text "Проиграл!"
+	line "Проиграл!"
+	cont "Проиграл!"
 	prompt
 
 _Route3Youngster4AfterBattleText::
-	text "Are you storing"
-	line "your #MON on"
-	cont "<PC>? Each BOX can"
-	cont "hold 20 #MON!"
+	text "Ты хранишь своих"
+	line "#МОНов в <PC>?"
+	cont "В каждом БОКСе"
+	cont "может быть по"
+	cont "20 #МОНов!"
 	done
 
 _Route3Youngster5BattleText::
-	text "You can fight my"
-	line "new #MON!"
+	text "Можешь сразиться"
+	line "с моим новым"
+	cont "#МОНом!"
 	done
 
 _Route3Youngster5EndBattleText::
-	text "Done"
-	line "like dinner!"
+	text "Стёрт"
+	line "в порошок!"
 	prompt
 
 _Route3Youngster5AfterBattleText::
-	text "Trained #MON"
-	line "are stronger than"
-	cont "the wild ones!"
+	text "Натренированные"
+	line "#МОНы сильнее"
+	cont "чем дикие!"
 	done
 
 _Route3CooltrainerF3BattleText::
-	text "Eek! Did you"
-	line "touch me?"
+	text "Ик! Ты что,"
+	line "тронул меня?"
 	done
 
 _Route3CooltrainerF3EndBattleText::
-	text "That's it?"
+	text "И это"
+	line "всё?"
 	prompt
 
 _Route3CooltrainerF3AfterBattleText::
-	text "ROUTE 4 is at the"
-	line "foot of MT.MOON."
+	text "ПУТЬ 4 находится"
+	line "у подножия ЛУННОЙ"
+	cont "ГОРЫ."
 	done
 
 _Route3CooltrainerF3AfterBattleText2::
-	text "But @"
+	text "Но @"
 	text_ram_namebuffer
 	text_start
-	line "and I met here"
-	cont "on ROUTE 3!"
-	para "What a sweet"
-	line "memory."
+	line "и я встретились"
+	cont "на ПУТИ 3!"
+	para "Какое тёплое"
+	line "воспоминание."
 	para "@"
 	text_end
 
 _Route3SignText::
-	text "ROUTE 3"
-	line "MT.MOON AHEAD"
+	text "ДОРОГА 3"
+	line "ВПЕРЕДИ ЛУННАЯ"
+	cont "ГОРА"
 	done

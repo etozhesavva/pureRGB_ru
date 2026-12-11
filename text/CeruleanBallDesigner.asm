@@ -1,577 +1,586 @@
 _CeruleanBallDesignerSwitchBallMenuStart::
-	text "Change a #MON's"
-	line "#BALL?"
+	text "Сменить #БОЛЛ"
+	line "у #МОНа?"
 	done
 
 _CeruleanBallDesignerCustomizeBallMenuStart::
-	text "Edit custom"
-	line "#BALLs?"
+	text "Настроить свой"
+	line "#БОЛЛ?"
 	done
 
 _NoBallsToSwitch::
-	text "No BALLs"
-	line "available in bag!"
+	text "В сумке нет"
+	line "свободных БОЛЛов!"
 	done
 
 _CurrentlyInABall::
-	text "Currently in:"
+	text "Сейчас в:"
 	line "@"
 	text_ram_namebuffer
 	text_end
 
 _AlreadyInThatBall::
-	text "It's already in"
-	line "that type of BALL."
+	text "Он уже в БОЛЛе"
+	line "этого типа."
 	done
 
 _NoRoomForBall::
-	text "No room for the"
-	line "previous #BALL!"
+	text "Нет места для"
+	line "прежнего БОЛЛа!"
 	done
 
 _ChangedBallText1::
-	text "Put @"
+	text "Убрал @"
 	text_ram_namebuffer
 	text ""
-	line "into a pristine"
+	line "в новенький"
 	cont "@"
 	text_ram_stringbuffer
 	text "!"
 	done
 
 _ChangedBallText2::
-	text "Put the old"
+	text "Положил старый"
 	line "@"
 	text_ram_namebuffer
-	text " into"
-	cont "your bag."
+	text " в"
+	cont "свою сумку."
 	done
 
 _ChangeIntoWarning::
-	text "If you put it"
-	line "in a @"
-	text_ram_stringbuffer
-	text ","
-	para "you can't get the"
+	text "Если ты выберешь"
 	line "@"
 	text_ram_stringbuffer
-	text " back."
-	para "Due to a powerful"
-	line "catch mechanism,"
+	text ","
+	para "то не получишь"
+	line "@"
+	text_ram_stringbuffer
+	text " назад."
+	para "Из-за мощного"
+	line "механизма,"
 	para "@"
 	text_ram_stringbuffer
-	text "s can't"
-	line "be reused!"
-	para "Change anyway?"
+	text " нельзя"
+	line "использовать"
+	cont "повторно!"
+	para "Всё равно"
+	line "сменить?"
 	done
 
 _ChangeOutOfWarning::
-	text "Taking it out of"
-	line "a @"
+	text "Если извлечь из"
+	line "@"
 	text_ram_namebuffer
 	text ""
-	cont "will destroy the"
+	cont "то этот"
 	cont "@"
 	text_ram_namebuffer
-	text "."
-	para "Its powerful catch"
-	line "mechanism can"
-	cont "only work once!"
-	para "Change anyway?"
+	text ""
+	cont "будет сломан."
+	para "Его механизм"
+	line "срабатывает"
+	cont "лишь однажды!"
+	para "Всё равно"
+	line "сменить?"
 	done
 
 _CeruleanBallDesignerBlankPokeballText::
-	text "It's a blank white"
-	line "# BALL!"
-	para "It's ready for a"
-	line "cool design!"
+	text "Это чистый белый"
+	line "# БОЛЛ!"
+	para "Он готов для"
+	line "крутого дизайна!"
 	done
 
 _CeruleanBallDesignerCameraText::
-	text "It's an instant"
-	line "film CAMERA!"
-	para "It prints out a"
-	line "photo right after"
-	cont "taking it!"
+	text "Это КАМЕРА для"
+	line "мгновенных фото!"
+	para "Она печатает"
+	line "снимок сразу же"
+	cont "после съёмки!"
 	done
 
 _CeruleanBallDesignerCamera2Text::
-	text "Time to take some"
-	line "inspiring photos!"
+	text "Пора сделать"
+	line "вдохновляющие"
+	cont "снимки!"
 	prompt
 
 _CeruleanBallDesignerDarkRoomSignText::
-	text "DARKROOM"
-	para "Keep door closed!"
-	para "Photos are"
-	line "developing."
+	text "ФОТОЛАБОРАТОРИЯ"
+	para "Дверь закрывать!"
+	para "Идёт проявка"
+	line "снимков."
 	done
 
 _CeruleanBallDesignerBallDisplayText::
-	text "A solid silver"
-	line "# BALL is on"
-	cont "display!"
-	para "The engraving"
-	line "reads:"
-	para "THANKS FOR YOUR"
-	line "EXCELLENT WORK!"
-	para "-SILPH CO."
+	text "Выставлен литой"
+	line "серебряный БОЛЛ!"
+	para "На гравировке"
+	line "надпись:"
+	para "ЗА ВАШУ"
+	line "ВЕЛИКУЮ РАБОТУ!"
+	para "- СИЛЬФ и Ко."
 	done
 
 _CeruleanBallDesignerPhotosText::
-	text "A bunch of photos"
-	line "are developing!"
-	para "Shouldn't touch!"
+	text "Тут проявляется"
+	line "куча снимков!"
+	para "Лучше не трогать!"
 	done
 
 _CeruleanBallDesignerSinkText::
-	text "Sinks for chemical"
-	line "photo baths,"
-	cont "and an enlarger!"
+	text "Тут ванночки"
+	line "с химикатами и"
+	cont "фотоувеличитель!"
 	done
 
 _CeruleanBallDesignerPosterText::
-	text "A poster"
-	line "advertisement."
-	para "MISTY's wearing"
-	line "a red lifeguard"
-	cont "outfit, blowing"
-	cont "a whistle."
-	para "She's holding a new"
-	line "GREAT BALL up to"
-	cont "the viewer."
-	para "“You won't need"
-	line "saving-"
-	para "when you've got"
-	line "a GREAT BALL!”"
-	para "-SILPH CO."
+	text "Рекламный"
+	line "плакат."
+	para "МИСТИ в красном"
+	line "костюме спасателя"
+	cont "дует в свисток."
+	para "Она протягивает"
+	line "новый ГРЕЙТБОЛЛ"
+	cont "зрителю."
+	para "Вам не нужно"
+	line "спасение -"
+	para "если у вас есть"
+	line "ГРЕЙТБОЛЛ!"
+	para "- СИЛЬФ и Ко."
 	done
 
 _CeruleanBallDesignerDesignerGreeting::
-	text "I'm a # BALL"
-	line "DESIGNER!"
-	para "SILPH CO. creates"
-	line "capture tech, I"
-	cont "design the look!"
-	para "Check out my"
-	line "latest design-"
-	para "In all its blue"
-	line "glory!"
+	text "Я ДИЗАЙНЕР"
+	line "# БОЛЛОВ!"
+	para "СИЛФ КО. создаёт"
+	line "технику, а я -"
+	cont "внешний вид!"
+	para "Зацени мой"
+	line "новый дизайн -"
+	para "во всём его"
+	line "синем величии!"
 	prompt
 
 _CeruleanBallDesignerDesignerSecondTime::
-	text "I'm brainstorming"
-	line "new ideas on this"
-	cont "notepad."
-	para "# BALL design"
-	line "ideas!"
-	para "Agh, I can't think"
-	line "of anything good!"
-	para "Hmm<...>"
-	para "Maybe you could"
-	line "help."
-	para "Want to become my"
-	line "assistant?"
+	text "Я ищу новые"
+	line "идеи в этом"
+	cont "блокноте."
+	para "Идеи для"
+	line "дизайна БОЛЛов!"
+	para "Агрх, ничего"
+	line "не лезет в"
+	cont "голову!"
+	para "Хмм<...>"
+	para "Может, ты"
+	line "поможешь?"
+	para "Хочешь стать"
+	line "моим ассистентом?"
 	done
 
 _CeruleanBallDesignerDesignerBecameAssistant::
-	text "Hooray! I've got"
-	line "an assistant now!"
-	para "Ready to start?<PARA>@"
+	text "Ура! Теперь у"
+	line "меня есть"
+	cont "помощник!"
+	para "Готов начать?<PARA>@"
 	text_end
 
 _CeruleanBallDesignerGoGetCamera::
-	text "Go to my DARKROOM"
-	line "over there and"
-	cont "grab the CAMERA."
+	text "Сходи в мою"
+	line "ЛАБОРАТОРИЮ и"
+	cont "возьми КАМЕРУ."
 
-	para "Take some photos"
-	line "with it, find me"
-	cont "some inspiration!"
+	para "Сделай снимки,"
+	line "найди для меня"
+	cont "вдохновение!"
 	done
 
 _CeruleanBallDesignerDesignerGotCamera::
-	text "Got my new CAMERA?"
-	para "Good!"
-	para "I wrote down some"
-	line "concepts that may"
-	cont "inspire me on"
-	cont "that clipboard!"
-	para "Take a look!"
+	text "Взял мою новую"
+	line "КАМЕРУ?"
+	para "Отлично!"
+	para "Я записал идеи,"
+	line "что могли бы"
+	cont "вдохновить меня,"
+	cont "на планшете!"
+	para "Взгляни!"
 	done
 
 _CeruleanBallDesignerDesignerWaitingForPhotos::
-	text "Got any new"
-	line "photos?"
-	para "No?"
-	para "By the way,"
-	para "You can switch"
-	line "your #MON's"
-	cont "# BALLs at my"
-	cont "work bench!"
-	para "Try it out!"
+	text "Есть новые"
+	line "снимки?"
+	para "Нет?"
+	para "Кстати,"
+	para "ты можешь"
+	line "сменить БОЛЛы"
+	cont "своих #МОНов на"
+	cont "моём верстаке!"
+	para "Попробуй!"
 	done
 
 _CeruleanBallDesignerNewPhoto::
-	text "Oh? You have a"
-	line "new photo?!"
-	para "Ah, so exciting!"
-	line "Show me! Show me!"
+	text "О! У тебя есть"
+	line "новое фото?!"
+	para "Как волнующе!"
+	line "Покажи! Покажи!"
 	prompt
 
 _CeruleanBallDesignerWait::
 	text "!!!"
-	line "Wait a sec<...>"
+	line "Секундочку<...>"
 	prompt
 
 _CeruleanBallDesignerEureka::
-	text "EUREKA!!!"
+	text "ЭВРИКА!!!"
 	prompt
 
 _CeruleanBallDesignerDesigned::
-	text "With your photo's"
-	line "inspiration,"
-	para "I designed the"
+	text "Вдохновившись"
+	line "твоим снимком,"
+	para "я создал"
 	line "@"
 	text_ram_stringbuffer
 	text "!"
 	done
 
 _CeruleanBallDesignerDesigned2::
-	text "<PARA>You can put your"
-	line "#MON in it at"
-	cont "my workbench,"
-	para "or customize it"
-	line "with my tools!"
-	para "Thanks again,"
-	line "my assistant!"
+	text "<PARA>Ты можешь"
+	line "пересадить туда"
+	cont "#МОНов на моём"
+	cont "верстаке,"
+	para "или изменить его"
+	line "моими инструментами!"
+	para "Ещё раз спасибо,"
+	line "мой ассистент!"
 	done
 
 _BallDesignerPokemonBreederReaction::
-	text "#MON and humans"
-	line "living together"
-	cont "off of this green"
-	cont "earth!"
-	para "Our planet is like"
-	line "one big tree!"
+	text "#МОНы и люди"
+	line "живут вместе на"
+	cont "этой зелёной"
+	cont "земле!"
+	para "Наша планета -"
+	line "как одно большое"
+	cont "дерево!"
 	prompt
 
 _BallDesignerPsyduckReaction::
-	text "Its beautiful soul"
-	line "is reflected in"
-	cont "rippling water!"
+	text "Его прекрасная"
+	line "душа отражена в"
+	cont "ряби на воде!"
 	prompt
 
 _BallDesignerFlareonReaction::
-	text "A ball of blazing"
-	line "fluff!"
+	text "Настоящий комок"
+	line "пылающего пуха!"
 	prompt
 
 _BallDesignerJigglypuffReaction::
-	text "OH. MY. GOSH!"
-	para "That is soooo"
-	line "cute!"
+	text "О. МОЙ. БОГ!"
+	para "Это та-а-ак"
+	line "мило!"
 	prompt
 
 _BallDesignerJolteonReaction::
-	text "Shocking!"
-	para "It's lookin' real"
-	line "sharp!"
+	text "Потрясающе!"
+	para "Выглядит очень"
+	line "остро!"
 	prompt
 
 _BallDesignerPorygonReaction::
-	text "Whoa!"
-	para "Is it surfing"
-	line "the virtual web?"
+	text "Ого!"
+	para "Он бродит по"
+	line "виртуальной"
+	cont "сети?"
 	prompt
 
 _BallDesignerFossilReaction::
-	text "These ancient"
-	line "stones:"
-	para "gardens of bone!"
+	text "Эти древние"
+	line "камни -"
+	para "целые сады"
+	line "из костей!"
 	prompt
 
 _BallDesignerArticunoReaction::
-	text "Brrr! You must"
-	line "have froze while"
-	cont "taking that pic!"
+	text "Бр-р! Ты, небось,"
+	line "весь замерз,"
+	cont "пока снимал это!"
 	prompt
 
 _BallDesignerAbraReaction::
-	text "I wonder what"
-	line "it's seeing in"
-	cont "its dreams?"
+	text "Интересно, что"
+	line "он видит в"
+	cont "своих снах?"
 	prompt
 
 _BallDesignerPidgeotReaction::
-	text "Wow! So dynamic!"
-	para "It's soaring on"
-	line "the wind!"
+	text "Вау! Как мощно!"
+	para "Он парит прямо"
+	line "на ветру!"
 	prompt
 
 _BallDesignerGrimerReaction::
-	text "It's somehow cute"
-	line "while also being"
-	cont "toxic sludge!"
+	text "Он даже милый,"
+	line "хоть и является"
+	cont "ядовитой жижей!"
 	prompt
 
 _BallDesignerGastlyReaction::
-	text "What a spooky"
-	line "piece that is!"
+	text "Что за жуть"
+	line "на фото!"
 	prompt
 
 _BallDesignerScytherReaction::
-	text "It's slicing right"
-	line "through a field!"
+	text "Он буквально"
+	line "разрезает поле!"
 	prompt
 
 _BallDesignerLassReaction::
-	text "Look at her"
-	line "beautiful smile!"
-	para "What an angel!"
+	text "Какая у неё"
+	line "улыбка!"
+	para "Просто ангел!"
 	prompt
 
 _BallDesignerMankeyReaction::
-	text "It looks so angry"
-	line "it could explode!"
+	text "Он так зол,"
+	line "что сейчас"
+	cont "взорвётся!"
 	prompt
 
 _BallDesignerGamblerReaction::
-	text "A picture of dice?"
-	para "That's pretty"
-	line "random! Hehe."
+	text "Фото костей?"
+	para "Это довольно"
+	line "неожиданно!"
 	prompt
 
 _BallDesignerPokemonBreederHint::
-	text "A man in a straw"
-	line "hat tending a"
-	cont "green field."
+	text "Человек в шляпе"
+	line "ухаживает за"
+	cont "зелёным полем."
 	prompt
 
 _BallDesignerPsyduckHint::
-	text "A #MON living"
-	line "in a pond near"
-	cont "a port city."
+	text "#МОН в пруду"
+	line "рядом с портовым"
+	cont "городом."
 	prompt
 
 _BallDesignerFlareonHint::
-	text "A fiery #MON"
-	line "living in a rocky"
-	cont "eastern ROUTE."
+	text "Огненный #МОН,"
+	line "живущий на"
+	cont "каменистом"
+	cont "восточном ПУТИ."
 	prompt
 
 _BallDesignerJigglypuffHint::
-	text "A cute round"
-	line "singing #MON"
-	cont "living south of"
-	cont "the gray city."
+	text "Милый, круглый"
+	line "поющий #МОН,"
+	cont "живущий к югу от"
+	cont "серого города."
 	prompt
 
 _BallDesignerJolteonHint::
-	text "An electric"
-	line "#MON living on"
-	cont "the outskirts of"
-	cont "a big city."
+	text "Электро #МОН,"
+	line "живущий на"
+	cont "окраине большого"
+	cont "города."
 	prompt
 
 _BallDesignerPorygonHint::
-	text "A virtual #MON"
-	line "cruising through"
-	cont "cyberspace."
+	text "Виртуальный"
+	line "#МОН живущий в"
+	cont "киберпространстве."
 	prompt
 
 _BallDesignerFossilHint::
-	text "Stone cold proof"
-	line "of prehistoric"
-	cont "#MON!"
+	text "Доказательство"
+	line "существования"
+	cont "доисторических"
+	cont "#МОНов!"
 	prompt
 
 _BallDesignerArticunoHint::
-	text "A super-rare"
-	line "#MON in an"
-	cont "icy area!"
+	text "Очень редкий"
+	line "#МОН из"
+	cont "ледяных краёв!"
 	prompt
 
 _BallDesignerAbraHint::
-	text "A sleepy little"
-	line "#MON living in"
-	cont "a northern ROUTE."
+	text "Сонный маленький"
+	line "#МОН с"
+	cont "северного ПУТИ."
 	prompt
 
 _BallDesignerPidgeotHint::
-	text "A stunning bird"
-	line "#MON in a"
-	cont "ROUTE with many"
-	cont "fences."
+	text "Гордая птица-"
+	line "#МОН на ТРОПЕ"
+	cont "с оградами."
 	prompt
 
 _BallDesignerGrimerHint::
-	text "A #MON living"
-	line "secretly below an"
-	cont "underground path!"
+	text "Скрытный #МОН"
+	line "под подземным"
+	cont "переходом!"
 	prompt
 
 _BallDesignerGastlyHint::
-	text "A little girl who"
-	line "is in touch with"
-	cont "the supernatural!"
+	text "Девочка, что"
+	line "связана с"
+	cont "паранормальным!"
 	prompt
 
 _BallDesignerScytherHint::
-	text "A fast #MON"
-	line "zooming through a"
-	cont "ROUTE with lots"
-	cont "of tall grass."
+	text "Быстрый #МОН"
+	line "на ПУТИ с очень"
+	cont "высокой травой!"
 	prompt
 
 _BallDesignerLassHint::
-	text "A skirt-wearing"
-	line "girly girl who"
-	cont "loves CLEFAIRY."
+	text "Юная леди в"
+	line "юбке, любящая"
+	cont "КЛЕФЭЙРИ."
 	prompt
 
 _BallDesignerMankeyHint::
-	text "An angry looking"
-	line "ball of fluff"
-	cont "living near the"
-	cont "path for BIKERs!"
+	text "Злой пушистый"
+	line "шар у дороги"
+	cont "БАЙКЕРОВ!"
 	prompt
 
 _BallDesignerGamblerHint::
-	text "A lucky man who"
-	line "embraces random"
-	cont "chaos in battle!"
+	text "Везунчик, что"
+	line "любит хаос в"
+	cont "битве!"
 	prompt
 
 _CeruleanBallDesignerThanksForHelp::
-	text "You helped me"
-	line "design so many"
-	cont "new # BALLs!"
-	para "Now customize"
-	line "some of your own!"
-	para "Head to my bench"
-	line "and get busy!"
-	para "Good job,"
-	line "assistant!"
+	text "Ты помог мне"
+	line "создать столько"
+	cont "новых #БОЛЛов!"
+	para "Теперь сделай"
+	line "свой дизайн!"
+	para "Иди к верстаку"
+	line "и приступай!"
+	para "Молодец,"
+	line "ассистент!"
 	done
 
 _CeruleanBallDesignerBenchCustomizeNoPermission::
-	text "A bunch of tools"
-	line "and doodads for"
-	cont "designing new"
-	cont "# BALLs!"
-	para "I don't have"
-	line "permission to use"
-	cont "these yet."
+	text "Тут куча разных"
+	line "инструментов"
+	cont "для создания"
+	cont "#БОЛЛов!"
+	para "Мне пока нельзя"
+	line "ими пользо-"
+	cont "ваться."
 	done
 
 _NeedWorkBenchInfo::
-	text "Need info on using"
-	line "the workbench?"
+	text "Нужна помощь"
+	line "с верстаком?"
 	prompt
 
 _WorkbenchInfoBasic::
-	text "Custom # BALLs"
-	line "are special."
-	para "They have unique"
-	line "animations when"
-	cont "sending out your"
-	cont "#MON!"
-	para "But these custom"
-	line "BALLs don't have"
-	cont "catch mechanisms!"
-	para "You cannot catch"
-	line "wild #MON with"
-	cont "them."
+	text "Крафтовые #-"
+	line "БОЛЛы уникальны."
+	para "У них своя"
+	line "анимация при"
+	cont "выходе #МОНа!"
+	para "Но у них нет"
+	line "механизма для"
+	cont "поимки!"
+	para "Диких #МОНов"
+	line "ими не поймать."
 	prompt
 
 _WorkbenchInfoChangingBalls::
-	text "You can change the"
-	line "# BALLs your"
-	cont "#MON are in."
-	para "For item BALLs,"
-	line "you will need one"
-	cont "in your bag to"
-	cont "switch a #MON"
-	cont "into it."
-	para "But custom BALLs"
-	line "are unlimited!"
-	para "By switching a"
-	line "#MON to a"
-	cont "custom BALL,"
-	para "you can get back"
-	line "your item BALL!"
-	para "Save your money"
-	line "and reuse item"
-	cont "BALLs to catch"
-	cont "more #MON!"
+	text "Ты можешь менять"
+	line "# БОЛЛы в которых"
+	cont "сидят #МОНы."
+	para "Для обычных"
+	line "БОЛЛов вам нужен"
+	cont "запасной в сумке"
+	cont "чтобы пересадить"
+	cont "#МОНа в него."
+	para "Но крафтовые"
+	line "БОЛЛы бесконечны!"
+	para "Пересадив"
+	line "#МОНа в свой"
+	cont "особый БОЛЛ,"
+	para "ты вернёшь свой"
+	line "обычный БОЛЛ!"
+	para "Экономь деньги,"
+	line "используя БОЛЛы"
+	cont "повторно для"
+	cont "ловли #МОНов!"
 	prompt 
 
 _WorkbenchInfoCustomizingBalls::
-	text "You can modify"
-	line "custom BALLs that"
-	cont "you've unlocked."
-	para "You can change"
-	line "their audiovisual"
-	cont "effects!"
-	para "As the DESIGNER"
-	line "makes new BALLs,"
-	cont "you will unlock"
-	cont "more options."
+	text "Можно менять"
+	line "свои открытые"
+	cont "# БОЛЛы."
+	para "Ты можешь менять"
+	line "их аудио и"
+	cont "видео эффекты!"
+	para "Когда ДИЗАЙНЕР"
+	line "создаст новые,"
+	cont "опций будет"
+	cont "ещё больше."
 	prompt
 
 _CeruleanBallDesignerBookshelfText::
-	text "A reel-to-reel"
-	line "audio system!"
-	para "Lots of tapes"
-	line "on the shelf too!"
-	para "Classical, jazz,"
-	line "big band<...>"
+	text "Бобинная аудио-"
+	line "система!"
+	para "На полке много"
+	line "кассет!"
+	para "Классика, джаз,"
+	line "биг-бэнд<...>"
 	done
 
 _CeruleanBallDesignerCannotChangeTile::
-	text "You cannot change"
-	line "tile of this poof"
-	cont "animation."
-	para "OG Poof + Explode"
-	line "animations use"
-	cont "static graphics."
+	text "Нельзя сменить"
+	line "графику этой"
+	cont "анимации."
+	para "Классичесикй Пуф+"
+	line "Взрыв используют"
+	cont "статику."
 	prompt
 
 _CeruleanBallDesignerCannotChangeColor::
-	text "Cannot edit color"
-	line "on this system."
+	text "На этой системе"
+	line "нельзя менять"
+	cont "цвет."
 	prompt
 
 _BallDesignerInfoText::
-	text "If ON, in CERULEAN"
-	line "CITY a new house"
-	cont "will contain the"
-	cont "BALL DESIGNER."
-	para "You can work"
-	line "with the DESIGNER"
-	cont "to create new"
-	cont "# BALLs."
-	para "Customize BALLs"
-	line "with unlockable"
-	cont "audiovisual"
-	cont "effects!"
+	text "Если ДА, в"
+	line "ЛАЗУРИ будет"
+	cont "дом с"
+	cont "ДИЗАЙНЕРОМ."
+	para "Ты можешь помочь"
+	line "ДИЗАЙНЕРУ в"
+	cont "создании новых"
+	cont "# БОЛЛов."
+	para "Настрой БОЛЛы,"
+	line "открывая новые"
+	cont "эффекты!"
 	prompt
 
 _BallDesignerCameraBack::
-	text "By the way,"
-	para "Can I have my"
-	line "CAMERA back?"
+	text "Кстати,"
+	para "могу я забрать"
+	line "мою КАМЕРУ?"
 	done
 
 _BallDesignerCameraBackPC::
-	text "It's in your PC!"
-	line "Retrieve it first."
+	text "Она в твоём <PC>!"
+	line "Сперва забери"
+	cont "её оттуда."
 	done
 
 _BallDesignerCameraBorrowAgain::
-	text "Thanks!"
-	para "Feel free to"
-	line "borrow it again"
-	cont "from my DARKROOM!"
+	text "Спасибо!"
+	para "Можешь снова"
+	line "взять её в моей"
+	cont "ЛАБОРАТОРИИ!"
 	done

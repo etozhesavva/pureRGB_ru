@@ -1,35 +1,36 @@
 _RocketHideoutB3FRocket1BattleText::
-	text "Stop meddling in"
-	line "<TEAM><ROCKET>'s"
-	cont "affairs!"
+	text "Хватит лезть"
+	line "в дела"
+	cont "<ROCKET>!"
 	done
 
 _RocketHideoutB3FRocket1EndBattleText::
-	text "Oof!"
-	line "Taken down!"
+	text "Уф!"
+	line "Уложили!"
 	prompt
 
 _RocketHideoutB3FRocket1AfterBattleText::
-	text "SILPH SCOPE?"
-	line "The machine the"
-	cont "BOSS stole. It's"
-	cont "here somewhere."
+	text "СИЛЬФ СКОП?"
+	line "Прибор, что спер"
+	cont "наш БОСС. Он"
+	cont "где-то здесь."
 	done
 
 _RocketHideout3BattleText::
-	text "We got word from"
-	line "upstairs that you"
-	cont "were coming!"
+	text "Нам передали"
+	line "сверху, что ты"
+	cont "уже идешь!"
 	done
 
 _RocketHideout3EndBattleText3::
-	text "What?"
-	line "I lost? No!"
+	text "Что?"
+	line "Я продул? Нет!"
 	prompt
 
 _RocketHide3AfterBattleText3::
-	text "Go ahead and go!"
-	line "But, you need the"
-	cont "LIFT KEY to run"
-	cont "the elevator!"
+	text "Что ж, проходи!"
+	line "Но тебе нужен"
+	cont "КЛЮЧ ЛИФТА,"
+	cont "чтобы запустить"
+	cont "его!"
 	done

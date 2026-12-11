@@ -1,49 +1,49 @@
 _CeladonDinerCookText::
-	text "Hi!"
+	text "Привет!"
 
-	para "We're taking a"
-	line "break now."
+	para "У нас сейчас"
+	line "перерыв."
 	done
 
 _CeladonDinerMiddleAgedWomanText::
-	text "My #MON are"
-	line "weak, so I often"
-	cont "have to go to the"
-	cont "DRUG STORE."
+	text "Мои #МОНы"
+	line "слабы, так что"
+	cont "я часто хожу в"
+	cont "АПТЕКУ."
 	done
 
 _CeladonDinerMiddleAgedManText::
-	text "Psst! There's a"
-	line "basement under"
-	cont "the GAME CORNER."
+	text "Псст! Под"
+	line "ИГРОВЫМ ЗАЛОМ"
+	cont "есть подвал."
 	done
 
 _CeladonDinerFisherText::
-	text "Munch<...>"
+	text "Хрум<...>"
 
-	para "The man at that"
-	line "table lost it all"
-	cont "at the slots."
+	para "Тот мужик за"
+	line "столом спустил"
+	cont "всё на слотах."
 	done
 
 _CeladonDinerCoinCaseGuyImFlatOutBustedText::
-	text "Go ahead! Laugh!"
+	text "Давай! Смейся!"
 
-	para "I'm flat out"
-	line "busted!"
+	para "Я продулся до"
+	line "нитки!"
 
-	para "No more slots for"
-	line "me! I'm going"
-	cont "straight!"
+	para "Хватит с меня"
+	line "автоматов! Я в"
+	cont "завязке!"
 
-	para "Here! I won't be"
-	line "needing this any-"
-	cont "more!"
+	para "На! Мне это"
+	line "больше не"
+	cont "понадобится!"
 	prompt
 
 _CeladonDinerCoinCaseGuyReceivedCoinCaseText::
-	text "<PLAYER> received"
-	line "a COIN CASE!@"
+	text "<PLAYER> получает"
+	line "ЧЕХОЛ ДЛЯ МОНЕТ!@"
 	text_end
 	
 ;_CeladonDinerCoinCaseGuyCoinCaseNoRoomText::
@@ -52,13 +52,13 @@ _CeladonDinerCoinCaseGuyReceivedCoinCaseText::
 ;	done
 
 _CeladonDinerCoinCaseGuyWinItBackText::
-	text "I always thought"
-	line "I was going to"
-	cont "win it back<...>"
+	text "Я всегда думал,"
+	line "что смогу"
+	cont "отыграться<...>"
 	done
 
 _CeladonDinerOpenText::
-	text "Welcome to"
-	line "CELADON DINER!"
-	cont "Fancy a drink?"
+	text "Добро пожаловать"
+	line "в ЗАКУСОЧНУЮ!"
+	cont "Хочешь выпить?"
 	done

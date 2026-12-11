@@ -1,52 +1,51 @@
 _RedsHouse1FMomWakeUpText::
-	text "MOM: Right."
-	line "All boys leave"
-	cont "home some day."
-	cont "It said so on TV."
+	text "МАМА: Ладно."
+	line "Все мальчики"
+	cont "уходят из дома."
+	cont "Сказали по ТВ."
 
-	para "PROF.OAK, next"
-	line "door, is looking"
-	cont "for you."
+	para "ПРОФ.ОУК, по"
+	line "соседству, искал"
+	cont "тебя."
 	done
 
 _RedsHouse1FMomYouShouldRestText::
-	text "MOM: <PLAYER>!"
-	line "You should take a"
-	cont "quick rest."
+	text "МАМА: <PLAYER>!"
+	line "Тебе стоит чуть-"
+	cont "чуть отдохнуть."
 	prompt
 
 _RedsHouse1FMomLookingGreatText::
-	text "MOM: Oh good!"
-	line "You and your"
-	cont "#MON are"
-	cont "looking great!"
-	cont "Take care now!"
+	text "МАМА: О, хорошо!"
+	line "Ты и твой"
+	cont "#МОН выглядите отлично!"
+	cont "Береги себя!"
 	done
 
 _RedsHouse1FTVStandByMeMovieText::
-	text "There's a movie"
-	line "on TV. Four boys"
-	cont "are walking on"
-	cont "railroad tracks."
+	text "По ТВ идет фильм."
+	line "Четыре мальчика"
+	cont "идут вдаль по"
+	cont "рельсам."
 
-	para "I better go too."
+	para "Мне тоже пора."
 	done
 
 _RedsHouse1FTVWrongSideText::
-	text "Oops, wrong side."
+	text "ОЙ не та сторона."
 	done
 
 _DadHealText1::
-	text "DAD: <PLAYER>!"
-	line "Let's sit down and"
-	cont "talk, maybe play"
-	cont "some SNES."
+	text "ПАПА: <PLAYER>!"
+	line "Давай-ка присядем"
+	cont "поболтаем и поиг-"
+	cont "раем в приставку."
 	prompt
 
 _DadHealText2::
-	text "DAD: Looks like"
-	line "you're raring to"
-	cont "go! Good stuff."
-	para "Get back out"
-	line "there, son!"
+	text "ПАПА: Похоже тебе"
+	line "уже не терпится"
+	cont "идти! Отлично!"
+	para "Возвращайся дома"
+	line "иногда, сынок!"
 	done

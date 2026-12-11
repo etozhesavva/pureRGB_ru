@@ -1,103 +1,104 @@
 _Route16Biker1BattleText::
-	text "What do you want?"
+	text "Что тебе нужно?"
 	done
 
 _Route16Biker1EndBattleText::
-	text "Don't you"
-	line "dare laugh!"
+	text "Даже не"
+	line "смей смеяться!"
 	prompt
 
 _Route16Biker1AfterBattleText::
-	text "We like just"
-	line "hanging here,"
-	cont "what's it to you?"
+	text "Нам нравится"
+	line "тут отвисать"
+	cont "Тебе то что?"
 	done
 
 _Route16Biker2BattleText::
-	text "Nice BIKE!"
-	line "Hand it over!"
+	text "Классный ВЕЛИК!"
+	line "Отдавай его!"
 	done
 
 _Route16Biker2EndBattleText::
-	text "Knock"
-	line "out!"
+	text "Нок-"
+	line "аут!"
 	prompt
 
 _Route16Biker2AfterBattleText::
-	text "Forget it, who"
-	line "needs your BIKE!"
+	text "Забудь, кому"
+	line "нужен твой ВЕЛИК"
 	done
 
 _Route16Biker3BattleText::
-	text "Come out and play,"
-	line "little mouse!"
+	text "Выходи играть,"
+	line "мышонок!"
 	done
 
 _Route16Biker3EndBattleText::
-	text "You"
-	line "little rat!"
+	text "Ах ты"
+	line "мелкая крыса!"
 	prompt
 
 _Route16Biker3AfterBattleText::
-	text "I hate losing!"
-	line "Get away from me!"
+	text "Ненавижу"
+	line "проигрывать!"
+	cont "Убирайся!"
 	done
 
 _Route16biker4BattleText::
-	text "Hey, you just"
-	line "bumped me!"
+	text "Эй, ты что, "
+	line "влетел в меня?"
 	done
 
 _Route16Biker4EndBattleText::
-	text "Kaboom!"
+	text "Ба-бах!"
 	prompt
 
 _Route16Biker4AfterBattleText::
-	text "You can also get"
-	line "to FUCHSIA from"
-	cont "VERMILION using"
-	cont "the coastal road"
-	cont "east of ROUTE 11."
+	text "В ФУКСИЮ из"
+	line "ВЕРМИЛИОНА можно"
+	cont "попасть и по"
+	cont "береговой дороге"
+	cont "восточнее ПУТИ 11"
 	done
 
 _Route16Biker5BattleText::
-	text "I'm feeling"
-	line "hungry and mean!"
+	text "Я голодный"
+	line "и очень злой!"
 	done
 
 _Route16Biker5EndBattleText::
-	text "Bad,"
-	line "bad, bad!"
+	text "Плохо,"
+	line "плохо, плохо!"
 	prompt
 
 _Route16Biker5AfterBattleText::
-	text "I like my #MON"
-	line "ferocious! They"
-	cont "tear up enemies!"
+	text "Я люблю свирепых"
+	line "#МОНов! Они"
+	cont "рвут врагов!"
 	done
 
 _Route16Biker6BattleText::
-	text "Sure, I'll go!"
+	text "Ладно, я в деле!"
 	done
 
 _Route16Biker6EndBattleText::
-	text "Don't make"
-	line "me mad!"
+	text "Не выводи"
+	line "меня!"
 	prompt
 
 _Route16Biker6AfterBattleText::
-	text "I like harassing"
-	line "people with my"
-	cont "vicious #MON!"
+	text "Люблю доставать"
+	line "людей своими"
+	cont "злыми питомцами!"
 	done
 
 _Route16CyclingRoadSignText::
-	text "Enjoy the slope!"
-	line "CYCLING ROAD"
+	text "Наслаждайся"
+	line "спуском! ВЕЛОПУТЬ"
 	done
 
 _Route16SignText::
-	text "ROUTE 16"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "ПУТЬ 16"
+	line "СЕЛАДОН СИТИ -"
+	cont "ФУКСИЯ СИТИ"
 	done

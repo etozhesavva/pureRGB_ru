@@ -1,6 +1,7 @@
 _Route2TradeHouseScientistText::
-	text "A fainted #MON"
-	line "can't fight. But,"
-	cont "it can still use"
-	cont "moves like CUT!"
+	text "Павший #МОН"
+	line "не может биться."
+	cont "Но он всё ещё"
+	cont "применяет приёмы"
+	cont "вроде ПОРЕЗ!"
 	done

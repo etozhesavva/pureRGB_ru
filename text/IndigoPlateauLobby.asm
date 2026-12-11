@@ -1,110 +1,120 @@
 _IndigoPlateauLobbyGymGuideText::
-	text "At #MON LEAGUE,"
-	line "you have to face"
-	cont "the ELITE FOUR in"
-	cont "succession."
+	text "В ЛИГЕ #МОН"
+	line "тебе предстоит"
+	cont "битва с ЭЛИТНОЙ"
+	cont "ЧЕТВЕРКОЙ"
+	cont "подряд."
 
-	para "If you lose, you"
-	line "have to start all"
-	cont "over again! This"
-	cont "is it! Go for it!"
+	para "Проиграешь -"
+	line "и всё придется"
+	cont "начинать сначала"
+	cont "Вперед! Дерзай!"
 
-	para "If you need <TM>s"
-	line "just talk to"
-	cont "my son!"
+	para "Нужны <TM>?"
+	line "Просто поговори"
+	cont "с моим сыном!"
 
-	para "He's a chip off"
-	line "the old block!@"
+	para "Он весь в отца!@"
 	text_end
 
+
 _IndigoPlateauGymGuideChampGreeting::
-	text "Yo! Champ!!"
-	line "Congratulations!"
+	text "Йо! Чемпион!!"
+	line "Поздравляю!"
 
-	para "I saw a fire in"
-	line "your eyes back in"
-	cont "PEWTER CITY<...>"
-	cont "I knew you'd go"
-	cont "places!"
+	para "Я видел огонь в"
+	line "твоих глазах еще"
+	cont "в ПЬЮТЕРЕ<...>"
+	cont "Я знал, что ты"
+	cont "далеко пойдешь!"
 
-	para "By the way, could"
-	line "you sign an auto-"
-	cont "graph for my son?"
-	cont "He's a big fan!@"
+	para "Кстати, не мог"
+	line "бы ты дать"
+	cont "автограф для"
+	cont "моего сына?"
+	cont "Он твой фанат!@"
 	text_end
 
 _IndigoPlateauGymGuideChampApexChips::
-	text "Come talk to me"
-	line "whenever you need"
-	cont "some APEX CHIPs."
+	text "Приходи ко мне,"
+	line "когда тебе"
+	cont "понадобятся"
+	cont "АПЕКС-ЧИПЫ."
 	done
 
-_IndigoPlateauGymGuideChampAfterGreet::
-	text "Yo! Champ!!"
-	line "How's it going?"
 
-	para "My son and I are"
-	line "here to help!@"
+_IndigoPlateauGymGuideChampAfterGreet::
+	text "Йо! Чемпион!!"
+	line "Как поживаешь?"
+
+	para "Мы с сыном"
+	line "всегда готовы"
+	cont "помочь!@"
 	text_end
 
-_IndigoPlateauLobbyCooltrainerFText::
-	text "From here on, you"
-	line "face the ELITE"
-	cont "FOUR one by one!"
 
-	para "If you win, a"
-	line "door opens to the"
-	cont "next trainer!"
-	cont "Good luck!"
+_IndigoPlateauLobbyCooltrainerFText::
+	text "Отсюда ты"
+	line "будешь биться"
+	cont "с ЭЛИТНОЙ"
+	cont "ЧЕТВЕРКОЙ по"
+	cont "одному!"
+
+	para "Победишь - и"
+	line "откроется дверь"
+	cont "к следующему!"
+	cont "Удачи!"
 	done
 
 _IndigoPlateauApexChipsAfterChamp::
-	text "If you beat the"
-	line "ELITE FOUR and"
-	cont "become champ,"
-	cont "remember to come"
-	cont "talk to me."
+	text "Когда одолеешь"
+	line "ЭЛИТНУЮ ЧЕТВЕРКУ"
+	cont "и станешь"
+	cont "чемпионом,"
+	cont "загляни ко мне."
 
-	para "I'll always be"
-	line "here to help,"
-	cont "even after you"
-	cont "become champ!@"
+	para "Я всегда буду"
+	line "здесь, чтобы"
+	cont "помочь тебе!@"
 	text_end
 
 _IndigoPlateauGymGuideSonText::
-	text "It's me! The <TM>"
-	line "Pirate and Gym"
-	cont "Guide in making!"
+	text "Это я! Пират <TM>"
+	line "и будущий"
+	cont "проводник"
+	cont "по залам!"
 	prompt
 
 _IndigoPlateauGymGuideSonChampText::
-	text "Yo! Champ!!"
+	text "Йо! Чемпион!!"
 
-	para "It's me! The <TM>"
-	line "Pirate and Gym"
-	cont "Guide in making!"
+	para "Это я! Пират <TM>"
+	line "и будущий"
+	cont "проводник"
+	cont "по залам!"
 	prompt
 
 _IndigoPlateauGymGuideSonIntro::
-	text "I'm going to be"
-	line "a great gym guide"
-	cont "like my dad some"
-	cont "day!"
+	text "Я стану великим"
+	line "проводником,"
+	cont "как мой папа!"
 
-	para "I'm a certified"
-	line "<TM> engineer now!"
+	para "Теперь я"
+	line "дипломированный"
+	cont "инженер <TM>!"
 
-	para "Got some powerful"
-	line "<TM>s copied from"
-	cont "dad's originals!"
+	para "У меня есть"
+	line "мощные копии"
+	cont "<TM> с папиных"
+	cont "оригиналов!"
 
-	para "Want some?"
+	para "Хочешь взять?"
 	done
 
 _IndigoPlateauGymGuideSonMoreTMs::
-	text "I've got every"
-	line "single <TM> copied"
-	cont "and ready for you"
-	cont "now! Want some?"
+	text "Я скопировал"
+	line "каждую <TM>,"
+	cont "всё готово!"
+	para "Хочешь взять?"
 	done
 	

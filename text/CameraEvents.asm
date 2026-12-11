@@ -1,423 +1,426 @@
 ; CUTE BALL event
 
 _Route2JigglypuffText::
-	text "A JIGGLYPUFF is"
-	line "sitting on a tree"
-	cont "branch, singing"
-	cont "gently."
+	text "ДЖИГЛИПАФФ сидит"
+	line "на ветке дерева"
+	cont "и тихонечко"
+	cont "напевает."
 	done
 
 _Route2JigglypuffCameraText::
-	text "This is a good"
-	line "subject for a"
-	cont "photo!"
+	text "Это отличный"
+	line "кадр для"
+	cont "фотографии!"
 	prompt
 
 _Route2JigglypuffPeacefulText::
-	text "So cute!"
-	para "It looks so happy"
-	line "and content!"
+	text "Как мило!"
+	para "Он выглядит"
+	line "таким весёлым и"
+	cont "довольным!"
 	prompt
 
 ; FOREST BALL event
 
 _Route5BugCatcherText::
-	text "I'm just a lowly"
-	line "BUG CATCHER"
-	cont "tendin' a field!"
-	para "Nothin' like a"
-	line "straw hat and a"
-	cont "good day's work!"
-	para "I work for the"
-	line "DAYCARE."
+	text "Я простой"
+	line "ЖУКОЛОВ,"
+	cont "пашу в поле!"
+	para "Нет ничего лучше"
+	line "соломенной шляпы"
+	cont "и труда!"
+	para "Я работаю на"
+	line "ДЕТСКИЙ САД."
 	done
 
 _Route5BugCatcherCameraText::
-	text "Wow! That's"
-	line "a cool CAMERA!"
-	para "Take a picture"
-	line "of me, would ya?"
-	para "Get this wild"
-	line "BULBASAUR too!"
-	para "It keeps following"
-	line "me around!"
-	prompt
+	text "Ого! Какая"
+	line "крутая КАМЕРА!"
+	para "Сфоткай меня,"
+	line "а?"
+	para "И этого дикого"
+	line "БУЛЬБАЗАВРА!"
+	para "Он вечно ходит"
+	line "за мной хвостом!"
+	done
 
 _Route5BugCatcherBulbasaurText::
-	text "Hoho! BULBASAUR"
-	line "is curious about"
-	cont "the CAMERA!"
+	text "Ого! БУЛЬБАЗАВРУ"
+	line "очень интересна"
+	cont "КАМЕРА!"
 	prompt
 
 _PerfectPhotoText::
-	text "Beautiful photo!"
+	text "Прекрасный кадр!"
 	done
 
 _PerfectPhotoBallDesignerText::
-	text "The #BALL"
-	line "DESIGNER will"
-	cont "want to see this!"
+	text "ДИЗАЙНЕР #"
+	line "БОЛЛОВ точно"
+	cont "захочет"
+	cont "это увидеть!"
 	prompt
 
 _NoPhotosText::
-	text "Nothing cool to"
-	line "photograph here."
+	text "Тут нечего"
+	line "фотографировать."
 	prompt
 
 _PhotosToTurnIn::
-	text "@"
+	text "Есть @"
 	text_decimal w2CharStringBuffer, 1, 2
-	text " photo@"
+	text " фото@"
 	text_pluralize w2CharStringBuffer
-	text " to show"
-	line "to the DESIGNER."
+	text " чтобы показать"
+	line "ДИЗАЙНЕРУ."
 	prompt
 
 _PhotoOpText::
-	text "Feels like there's"
-	line "something good to"
-	cont "photograph here!"
+	text "Кажется, здесь"
+	line "можно сделать"
+	cont "хороший снимок!"
 	prompt
 
 _Route6ShadowText::
-	text "There's a #MON"
-	line "swimming around"
-	cont "underwater."
+	text "Тут под водой"
+	line "плавает #МОН."
 	done
 
 _Route6CameraText::
-	text "Time to wait to"
-	line "snap a pic of"
-	cont "this swimming"
-	cont "#MON!"
+	text "Подожду момент,"
+	line "чтобы снять"
+	cont "этого плывущего"
+	cont "#МОНА!"
 	prompt
 
 _Route6PsyduckText::
-	text "Oh! It's a"
-	line "PSYDUCK!"
+	text "О! Это"
+	line "ПСАЙДАК!"
 	prompt
 
 
 _Route6Psyduck2Text::
-	text "Amazing!"
-	para "It's looking at"
-	line "its reflection in"
-	cont "the pond water!"
+	text "Потрясающе!"
+	para "Он смотрит на"
+	line "своё отражение"
+	cont "в пруду!"
 	prompt
 
 _Route8JolteonCameraText::
-	text "Yes! A photo of a"
-	line "JOLTEON would be"
-	cont "perfect!"
+	text "Да! Фотография"
+	line "ДЖОЛТЕОН будет"
+	cont "идеальной!"
 	prompt
 
 _Route8JolteonText::
-	text "A JOLTEON sits"
-	line "on top of the"
-	cont "SAFFRON CITY GATE."
+	text "ДЖОЛТЕОН сидит"
+	line "на крыше ворот"
+	cont "ШАФРАН СИТИ."
 	done
 
 _Route8JolteonCameraAngleText::
-	text "There's a #MON"
-	line "on the roof of"
-	cont "this building!"
-	para "Can't see it"
-	line "well from here!"
-	para "Maybe from the"
-	line "other side?"
+	text "На крыше этого"
+	line "здания сидит"
+	cont "#МОН!"
+	para "Отсюда его"
+	line "плохо видно!"
+	para "Может быть, с"
+	line "другой стороны?"
 	done
 
 _Route8JolteonCameraAbsorbingText::
-	text "Fascinating! It's"
-	line "absorbing energy"
-	para "from SAFFRON CITY"
-	line "power lines!"
+	text "Поразительно! Он"
+	line "черпает энергию"
+	para "из электросети"
+	line "ШАФРАНА!"
 	prompt
 
 _Route10FlareonText::
-	text "A FLAREON is"
-	line "relaxing on the"
-	cont "cliffside."
+	text "ФЛАРЕОН отдыхает"
+	line "на выступе"
+	cont "скалы."
 	done
 
 _Route10FlareonCameraText::
-	text "Got a good angle"
-	line "for a photo of"
-	cont "the FLAREON!"
+	text "Поймал отличный"
+	line "ракурс для фото"
+	cont "ФЛАРЕОНА!"
 	prompt
 
 _Route10FlareonPoseText::
-	text "Ah! That's a"
-	line "great pose!"
+	text "Ах! Какая"
+	line "чудесная поза!"
 	prompt
 
 _Route10FlareonMajesticText::
-	text "WOW! So majestic!"
-	para "Fiery cinders are"
-	line "floating down!"
+	text "ВАУ! Как величав!"
+	para "Вокруг летают"
+	line "огненные искры!"
 	prompt
 
 ; TRI BALL event
 
 _PorygonNothingMuch::
-	text "Nothing much to"
-	line "see here<...>"
+	text "Тут не на что"
+	line "смотреть<...>"
 	prompt
 
 _PorygonOnScreen::
-	text "Huh?!"
-	para "A PORYGON suddenly"
-	line "appeared on the"
-	cont "screen!"
-	para "Did it travel"
-	line "via cyberspace?"
+	text "А?!"
+	para "Вдруг ПОРИГОН"
+	line "появился на"
+	cont "экране!"
+	para "Он прибыл из"
+	line "киберпространства?"
 	done
 
 _PorygonCameraText::
-	text "May as well take"
-	line "a picture of this"
-	cont "weird PORYGON"
-	cont "screen!"
+	text "Стоит сделать"
+	line "снимок этого"
+	cont "странного экрана"
+	cont "с ПОРИГОНОМ!"
 	prompt
 
 _PorygonVirtualWorldText::
-	text "It's in its own"
-	line "little virtual"
-	cont "world!"
+	text "Он в своём"
+	line "маленьком"
+	cont "виртуальном"
+	cont "мире!"
 	prompt
 
 ; BOULDER BALL event
 
 _FossilCameraText::
-	text "Photos of fossils"
-	line "are always cool!"
+	text "Фото ископаемых"
+	line "- это всегда"
+	cont "круто!"
 	prompt
 
 _MysteriousFossilsText::
-	text "What mysterious"
-	line "ancient relics!"
-	prompt
+	text "Какие загадочные"
+	line "древние реликвии!"
+	done
 
 ; SUBZERO BALL events
 
 _UseCameraArticunoDragonair::
-	text "WOW! Need to take"
-	line "a picture of this"
-	cont "rare #MON!"
+	text "ВАУ! Нужно снять"
+	line "этого редкого"
+	cont "#МОНА!"
 	prompt
 
 _UseCameraArticunoDragonairAurora::
-	text "Its icy powers are"
-	line "bending light"
-	cont "into aurora!"
-	para "Ethereal glory!"
-	prompt
+	text "Его ледяная мощь"
+	line "превращает свет"
+	cont "в сияние!"
+	para "Неземная красота!"
+	done
 
 _UseCameraSurfing::
-	text "Can't hold the"
-	line "CAMERA straight"
-	cont "while SURFing!"
+	text "Не могу держать"
+	line "КАМЕРУ ровно,"
+	cont "когда СЁРФлю!"
 	prompt
 
 _SeafoamIslandsB4FDragonairText::
-	text "Huh? A DRAGONAIR"
-	line "is floating here!"
+	text "А? ДРАГОНЭЙР"
+	line "завис прямо"
+	cont "здесь!"
 	done
 
 _SeafoamIslandsB4FDragonairText2::
-	text "Could it be"
-	line "investigating"
-	para "ARTICUNO's previous"
-	line "territory?"
+	text "Может быть,"
+	line "он изучает"
+	para "старые земли"
+	line "АРТИКУНО?"
 	done
 
 ; MIND BALL events
 
 _AbraCameraEventFakeNothing::
-	text "Nothing cool to<...>"
-	para "<...>Huh?!"
+	text "Тут нет ничего<...>"
+	para "<...>А?!"
 	prompt
 
 _AbraCameraEventSleep::
-	text "An ABRA just"
-	line "TELEPORTed in!"
-	para "Snap a picture"
-	line "quick!"
+	text "АБРА только что"
+	line "ТЕЛЕПОРТИРОВАЛСЯ!"
+	para "Снимай скорее!"
 	prompt
 
 _AbraCameraEventSnoozing::
-	text "It's having a"
-	line "snooze beneath"
-	cont "the tree!"
-	para "Looks comfy!"
+	text "Он прикорнул"
+	line "под деревом!"
+	para "Выглядит уютно!"
 	prompt
 
 ; TORNADO BALL events
 
 _Route13PidgeotText::
-	text "A PIDGEOT is"
-	line "perched on a"
-	cont "lone tree."
+	text "ПИДЖОТ сидит"
+	line "на одиноком"
+	cont "дереве."
 	done
 
 _UseCameraPidgeotText::
-	text "PIDGEOT is a"
-	line "gorgeous bird!"
-	para "Photo time!"
+	text "ПИДЖОТ - просто"
+	line "чудо-птица!"
+	para "Пора снимать!"
 	prompt
 
 _PidgeotPlumageText::
-	text "Cool! PIDGEOT"
-	line "took wing!"
-	para "Look at that"
-	line "magnificent"
-	cont "plumage!"
+	text "Круто! ПИДЖОТ"
+	line "взлетел!"
+	para "Взгляни на"
+	line "это великолепное"
+	cont "оперение!"
 	prompt
 
 ; VENOM BALL events
 
 _GrimerCameraText::
-	text "Whoa! What's"
-	line "that?!"
+	text "Ого! Это"
+	line "ещё что?!"
 	prompt
 
 _GrimerCrazyText::
-	text "Crazy! A GRIMER"
-	line "is living under"
-	cont "the sewer grate!"
+	text "Жесть! ГРАЙМЕР"
+	line "живёт прямо"
+	cont "под решёткой"
+	cont "стока!"
 	prompt
 
 _GrimerCameraStandingOnSewerGrate::
-	text "Is there something"
-	line "in this sewer"
-	cont "grate?"
-	para "Move down off of"
-	line "standing on it"
-	cont "and check again!"
+	text "В этом стоке"
+	line "что-то есть?"
+	para "Сойди с него"
+	line "и проверь"
+	cont "ещё раз!"
 	prompt
 
 _GrimerEventGirlText::
-	text "I'm off to shop"
-	line "in CELADON CITY!"
-	para "Like my outfit?"
-	para "I had it tailored"
-	line "over there!"
+	text "Я за покупками"
+	line "в СЕЛАДОН!"
+	para "Как мой наряд?"
+	para "Мне его сшили"
+	line "прямо там!"
 	done
 
 ; SPOOKY BALL
 
 _GastlyCameraText::
-	text "GIRL: Oh, you"
-	line "want to take my"
-	cont "picture?"
-	para "Hehehe. Okay!"
-	para "Just don't get"
-	line "freaked out!"
+	text "ДЕВУШКА: Ой, ты"
+	line "хочешь меня"
+	cont "сфоткать?"
+	para "Хе-хе. Ладно!"
+	para "Только не"
+	line "пугайся потом!"
 	prompt
 
 _GastlyYikesText::
-	text "YIKES!"
-	para "There's a GASTLY"
-	line "right in front"
-	cont "of the CAMERA!"
-	para "GIRL: Hahaha!"
-	para "Did my GASTLY"
-	line "scare you?"
-	para "It was hiding"
-	line "from view!"
+	text "ОЙ-ЁЙ!"
+	para "Тут ГАСТЛИ"
+	line "прямо перед"
+	cont "КАМЕРОЙ!"
+	para "ДЕВУШКА: Ха-ха!"
+	para "Мой ГАСТЛИ"
+	line "тебя напугал?"
+	para "Он прятался"
+	line "от глаз!"
 	prompt
 
 ; CLEAVE BALL
 
 _ScytherCameraText::
-	text "Can't see anything"
-	line "here<...>"
+	text "Тут ничего"
+	line "не видно<...>"
 	para "<...>"
-	para "Wait!"
-	para "Something is"
-	line "coming!"
+	para "Погоди!"
+	para "Кто-то"
+	line "приближается!"
 	prompt
 
 _ScytherCoolText::
-	text "Awesome!!"
-	para "A SCYTHER's flying"
-	line "low at high speed"
-	cont "over the grass!"
+	text "Потрясно!!"
+	para "САЙЗЕР летит"
+	line "над травой на"
+	cont "дикой скорости!"
 	prompt
 
 ; ANGEL BALL
 
 _LassCameraText::
-	text "Oh, you want to"
-	line "take my picture?"
-	para "Only if I can"
-	line "take yours too!"
-	para "Hehe!"
-	para "Take a pic of me"
-	line "and my CLEFAIRY!"
+	text "О, ты хочешь"
+	line "меня снять?"
+	para "Только если я"
+	line "тоже тебя!"
+	para "Хе-хе!"
+	para "Сфоткай меня"
+	line "и мою КЛЕФЭЙРИ!"
 	prompt
 
 _LassCuteText::
-	text "Ah! The lovely"
-	line "LASS is smiling!"
-	para "Your heart is"
-	line "beating fast!"
+	text "Ах! Милая"
+	line "ДЕВУШКА улыбнулась!"
+	para "Твоё сердце"
+	line "забилось быстрее!"
 	prompt
 
 ; BOMB BALL
 
 _Route16MankeyText::
-	text "A MANKEY's hanging"
-	line "off of a tree."
+	text "МАНКИ свисает"
+	line "с дерева."
 	done
 
 _Route16MankeyText2::
-	text "It's glaring at"
-	line "you angrily."
+	text "Он сердито"
+	line "смотрит на тебя."
 	done
 
 _MankeyCameraText::
-	text "This MANKEY is"
-	line "seething!"
-	para "Such emotion"
-	line "warrants a photo!"
+	text "Этот МАНКИ"
+	line "просто в ярости!"
+	para "Такие эмоции"
+	line "нужно снять!"
 	prompt
 
 _MankeyScowlText::
-	text "Now that's a"
-	line "scowl!"
+	text "Вот это"
+	line "взгляд!"
 	prompt
 
 _GamblerCameraText::
-	text "GAMBLER: A photo?"
-	para "I'm not exactly"
-	line "photogenic!"
-	para "Here! This'll be"
-	line "cool!"
-	para "Try to get an"
-	line "action shot of"
-	cont "my dice throw!"
-	para "Ready?"
-	para "Go! Huah!"
+	text "ИГРОК: Фото?"
+	para "Я не очень-то"
+	line "фотогеничен!"
+	para "Вот! Это будет"
+	line "круто!"
+	para "Сними мой"
+	line "бросок костей"
+	cont "в движении!"
+	para "Готов?"
+	para "Хоп! Опа!"
 	done
 
 _GamblerArtText::
-	text "Perfect form!"
-	para "It's like an art"
-	line "piece on luck!"
-	para "That'll be ¥5000!"
-	para "Huah ha ha!"
-	line "Just kidding!"
+	text "Идеальная форма!"
+	para "Это как картина,"
+	line "на удачу!"
+	para "С тебя ¥5000!"
+	para "Ха-ха-ха!"
+	line "Да шучу я!"
 	prompt
 
 _LastBallPhotoHintNotUnlocked::
-	text "Find the other 15"
-	line "photos to unlock"
-	cont "this last photo."
+	text "Найди остальные"
+	line "15 снимков,"
+	cont "чтобы открыть"
+	cont "последний."
 	prompt
 
 _CameraDisabled::
-	text "The BALLDESIGN"
-	line "option has to be"
-	cont "ON to use this."
-	prompt
+	text "Опция ДИЗАЙНБОЛЛА"
+	line "должна быть"
+	cont "ВКЛ для этого."
+	done

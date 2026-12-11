@@ -1,429 +1,425 @@
 _ViridianSchoolHouseBrunetteGirlText::
-	text "Whew! I'm trying"
-	line "to memorize all"
-	cont "my notes."
-	done
+	text "Ух! Я стараюсь"
+    line "запомнить все"
+    cont "свои записи."
+    done
 
 _ViridianSchoolHouseCooltrainerFText::
-	text "Okay!"
+	text "Окей!"
 
-	para "Be sure to read"
-	line "the blackboard"
-	cont "carefully!"
-	done
+	para "Внимательно"
+    line "изучи классную"
+    cont "доску!"
+    done
 
 _SchoolText3::
-	text "Whew! Detention"
-	line "feels like it"
-	cont "never ends!"
-	done
+	text "Ух! Кажется, это"
+    line "наказание никогда"
+    cont "не закончится!"
+    done
 
 _SchoolText4::
-	text "DETENTION ROOM"
-	done
+	text "КОМНАТА НАКАЗАНИЙ"
+    done
 
 ; basement
 
 _SchoolB1FGuyNearStairs::
-	text "Why do we have"
-	line "our classrooms"
-	cont "in the basement?"
+	text "Ну почему мы"
+    line "должны учиться"
+    cont "в подвале?"
 
-	para "Well, we love"
-	line "GROUND-type"
-	cont "#MON here in"
-	cont "VIRIDIAN CITY!"
+	para "Знаешь, мы в"
+    line "ВИРИДИАН СИТИ"
+    cont "обожаем ЗЕМЛЯНЫХ"
+    cont "#МОНов!"
 
-	para "So it's only"
-	line "natural we study"
-	cont "below ground!"
-	done
+	para "Поэтому естест-"
+    line "венно, что мы под"
+    cont "землей учимся!"
+    done
 
 _SchoolB1FCornerGameboyKid::
-	text "Shh! Don't tell"
-	line "anyone that I'm"
-	cont "hiding here."
+	text "Тссс! Никому не"
+    line "говори, что я"
+    cont "здесь прячусь."
 
-	para "I already"
-	line "memorized the"
-	cont "whole textbook"
-	cont "anyway."
+	para "Да я и так"
+    line "уже весь"
+    cont "учебник выучил"
+    cont "наизусть."
 	
-	para "Gotta beat this"
-	line "videogame!"
+	para "Я должен пройти"
+    line "эту игру!"
 	
-	para "What is it?"
-	line "It's called:"
+	para "Что это?"
+    line "Она называется:"
 	
-	para "FOR THE FROG"
-	line "THE BELL TOLLS"
+    para "ПО ЛЯГУШКЕ"
+    line "ЗВОНИТ КОЛОКОЛ"
 	
-	para "I'm totally"
-	line "hooked!"
-	done
-
+	para "Я конкретно"
+    line "подсел!"
+    done
 
 _SchoolB1FLittleGirlProdigy::
-	text "I skipped 3"
-	line "grades!"
+	text "Я перепрыгнула"
+    line "3 класса!"
 
-	para "Mom says I'm"
-	line "going places!"
+	para "Мама уверена -"
+    line "я добьюсь своего!"
 	
-	para "Did you know?"
+	para "Ты знал?"
 	
-	para "A move that is"
-	line "the same TYPE"
-	cont "as the #MON"
-	cont "using it gets"
-	cont "bonus damage!"
+	para "Если ТИП приема"
+    line "совпадает с"
+    cont "ТИПом #МОНа,"
+    cont "то он бьет"
+    cont "гораздо сильнее!"
 	
-	para "I find that so"
-	line "fascinating!"
-	done
-
+	para "По-моему, это"
+    line "потрясающе!"
+    done
 
 _SchoolB1FNerd::
-	text "Ahh! Don't"
-	line "distract me!"
+	text "А-а! Не"
+    line "отвлекай меня!"
 	
-	para "I won't let this"
-	line "tiny girl insult"
-	cont "my superior"
-	cont "intellect!"
-	
-	para "Here's a smidgen"
-	line "of knowledge from"
-	cont "the vast database"
-	cont "that is my brain:"
-	
-	para "PSYCHIC-type"
-	line "#MON are near"
-	cont "unstoppable due"
-	cont "to having zero"
-	cont "weaknesses!"
-	prompt
+	para "Я не позволю,"
+    line "чтобы эта малявка"
+    cont "оскорбляла мой"
+    cont "превосходный ум!"
+   
+    para "Вот тебе крупица"
+    line "знаний из огро-"
+    cont "много хранилица"
+    cont "в моей голове:"
+   
+    para "#МОНа ТЕЛЕПАТа"
+    line "почти невозможно"
+    cont "победить у них"
+    cont "просто нет"
+    cont "уязвимых мест!"
+    prompt
 
 _SchoolB1FLittleGirlRetort::
-	text "Actually, they're"
-	line "weak to BUG-type."
-	prompt
+	text "Вообще-то, они"
+    line "уязвимы к ЖУКам."
+    prompt
 
 _SchoolB1FLittleGirlRetort2::
-	text "Actually, they're"
-	line "weak to BUG and"
-	cont "GHOST types."
-	prompt
+	text "Вообще, они"
+    line "уязвимы к ЖУКам и"
+    cont "ПРИЗРАКам."
+    prompt
 
 _SchoolB1FNerdSilence::
-	text "Silence!!"
+	text "Молчать!!"
 	prompt
 
 _SchoolB1FLittleGirlBro::
-	text "Don't forget to"
-	line "eat the greens"
-	cont "mom gave you at"
-	cont "lunch, big bro!"
-	prompt
+	text "Не забудь съесть"
+    line "зелень, которую"
+    cont "тебе мама дала на"
+    cont "обед, братик!"
+    prompt
 
 _SchoolB1FNerdAck::
-	text "Ack!!"
+	text "Кхе!!"
 	done
 
 _SchoolB1FRocker::
-	text "GUS: Bah. School"
-	line "is for losers."
-	para "Cool people learn"
-	line "about #MON by"
-	cont "battling theirs!"
-	para "Am I right?"
-	done
+	text "ГУС: Ха. Школа"
+    line "для слабаков."
+    para "Крутые ребята"
+    line "своих #МОНов"
+    cont "качают в боях!"
+    para "Разве я не прав?"
+    done
 
 _SchoolB1FRockerYes::
-	text "Winners like us"
-	line "think the same!"
-	para "You're firin'"
-	line "me up, dude!@"
+	text "У чемпионов"
+    line "мысли сходятся!"
+    para "Ты прямо меня"
+    line "раззадорил, бро!@"
 	text_jump _SchoolB1FRockerBattleNow
 
 _SchoolB1FRockerNo::
-	text "Now I'm angry!"
-	para "Dweebs like you"
-	line "need to be taken"
-	cont "down a peg!"
+	text "Ну все, я злой!"
+    para "Таким задротам,"
+    line "как ты, пора бы"
+    cont "сбить спесь!"
 	; fall through
 _SchoolB1FRockerBattleNow::
-	para "Let's battle right"
-	line "here, right now!!"
+	para "Давай сразимся"
+    line "здесь и сейчас!!"
 	done
 
 _SchoolB1FDetentionText::
-	text "PA: GUS G -"
-	line "PLEASE REPORT"
-	para "TO THE DETENTION"
-	line "ROOM FOR BATTLING"
-	cont "DURING CLASS."
-	para "GUS: Yikes!"
-	done
+	text "ГГ: ГУС Ф. -"
+    line "СРОЧНО ПРОЙДИТЕ"
+    para "В КЛАСС НАКАЗАНИЙ"
+    line "ЗА БИТВЫ ВО"
+    cont "ВРЕМЯ УРОКА."
+    para "ГУС: Попал!"
+    done
 
 _SchoolB1FStudentTeacher::	
-	text "I'm a teacher-in-"
-	line "-training."
-	para "I'm helping out"
-	line "this class!"
-	para "Did you know?"
-	para "There's a move"
-	line "that has elements"
-	cont "of three TYPEs:"
-	para "FIRE, ICE, and"
-	line "ELECTRIC!"
-	para "It's called"
-	line "TRI ATTACK!"
-	done
+	text "Я учитель-"
+    line "практикант. И я"
+    para "помогаю в этом"
+    line "классе! И знаешь"
+    para "что? Есть прием,"
+    para "в котором есть"
+    line "сразу 3 элемента:"
+    cont "ОГОНЬ, ЛЕД и"
+    para "МОЛНИЯ. И этот"
+    line "прием называется"
+    para "ТРИО-АТАКА!"
+    done
 
 _SchoolB1FBrunetteGirl::
-	text "JEN: Psst!"
-	para "What's the answer"
-	line "to number 3?"
-	done
+	text "ДЖЕН: Пссс!"
+    para "Какой ответ"
+    line "в 3 номере?"
+    done
 
 _SchoolB1FDetention2Text::
-	text "PA: JEN J -"
-	line "PLEASE REPORT"
-	para "TO DETENTION FOR"
-	line "TRYING TO CHEAT"
-	cont "ON YOUR QUIZ."
-	prompt
+	text "ГГ: ДЖЕН Э. -"
+    line "СРОЧНО ПРОЙДИТЕ"
+    para "В КЛАСС НАКАЗАНИЙ"
+    line "ЗА ПОПЫТКУ"
+    cont "СПИСАТЬ НА ТЕСТЕ."
+    prompt
 
 _SchoolB1FNotAgainText::
-	text "JEN: Not again!"
-	done
+	text "ДЖЕН: Опять?!"
+    done
 
 _SchoolB1FTutorText::
-	text "You guys have to"
-	line "learn about all"
-	cont "15 #MON types!"
-	para "Not just half of"
-	line "them!"
-	para "You asked me to"
-	line "tutor you after"
-	cont "all!"
-	done
+	text "Ребята, вы должны"
+    line "выучить все 15"
+    cont "типов #МОНов!"
+    para "А не только поло-"
+    line "вину! Вы сами"
+    para "попросили меня"
+    line "подтянуть вас по"
+    cont "учебе!"
+    done
 
 _SchoolB1FLeftTuteeText::
-	text "Moves that do"
-	line "physical damage"
-	cont "are my favorite!"
-	para "That means they"
-	line "use the ATTACK"
-	cont "and DEFENSE stats"
-	cont "to determine"
-	cont "their damage."
-	para "It all depends on"
-	line "the move's TYPE!"
-	para "I wrote down the"
-	line "physical TYPEs"
-	cont "in my notebook."
+	text "Больше всего я"
+    line "люблю физические"
+    cont "атаки! Урон от"
+	para "них зависит от"
+	line "СТАТа АТАКА и"
+	cont "ЗАЩИТА. Всё"
+	cont "зависит от ТИПа"
+	cont "самого приёма!"
+	para "В свой блокнот я"
+	line "выписал все"
+	para "физические ТИПы."
 	done
 
 _SchoolB1FRightTuteeText::
-	text "Flashy special"
-	line "moves are my"
-	cont "favorite!"
-	para "That means they"
-	line "use the SPECIAL"
-	cont "stat to determine"
-	cont "their damage."
-	para "It all depends on"
-	line "the move's TYPE!"
-	para "My tutor wrote"
-	line "the special TYPEs"
-	cont "in her notebook."
+	text "Особые приемы -"
+    line "мои любимые!"
+	cont "В них урон"
+    para "зависит от стата -"
+	line "ОСОБЫЙ. Всё"
+	cont "зависит от ТИПа"
+	cont "самой атаки!"
+	para "Список всех"
+    line "особых ТИПов"
+    cont "как раз есть в"
+    para "блокноте моего"
+    line "наставника."
 	done
 
 _SchoolB1FLeftTuteeNotebook::
-	text "Physical move"
-	line "TYPEs list:"
-	para "NORMAL, FIGHTING," 
-	line "BUG, ROCK, GROUND" 
-	para "POISON, FLYING"
-	done
+	text "Список физических"
+    line "ТИПов: ОБЫЧНЫЙ,"
+    para "БОЕЦ, ЖУК,"
+    line "КАМЕНЬ, ЗЕМЛЯ"
+    para "ЯД, ПОЛЁТ"
+    done
 
 _SchoolB1FTutorNotebook::
-	text "Special move"
-	line "TYPEs list:"
-	para "FIRE, WATER, ICE" 
-	line "GRASS, ELECTRIC" 
-	para "PSYCHIC, DRAGON"
-	done
+	text "Список особых"
+    line "ТИПов:"
+    para "ОГОНЬ, ВОДА, ЛЁД"
+    line "ТРАВА, МОЛНИЯ"
+    para "ТЕЛЕПАТ, ДРАКОН."
+    done
 
 _SchoolB1FBottomLeftNotebook::
-	text "In battle, some"
-	line "moves always go"
-	cont "first!"
-	para "QUICK ATTACK,"
-	line "COMET PUNCH, and"
-	cont "WING ATTACK are"
-	cont "some examples."
-	done
+	text "В бою есть приемы"
+    line "которые всегда"
+    cont "идут первыми!"
+    para "Например:"
+    line "БЛИЦ-АТАКА,"
+    cont "УДАР КОМЕТЫ или"
+    cont "УДАР КРЫЛОМ."
+    done
 
 _SchoolB1FRightBlackboard::
-	text "FIRE beats GRASS"
-	para "GRASS beats WATER"
-	para "WATER beats FIRE!"
-	para "Just like rock-"
-	line "-paper-scissors!"
-	done
+	text "ОГОНЬ бьет ТРАВУ"
+    para "ТРАВА бьет ВОДУ"
+    para "ВОДА бьет ОГОНЬ!"
+    para "Прямо как камень-"
+    line "ножницы-бумага!"
+    done
 
 _SchoolB1FBottomRightNotebook::
-	text "WOW!"
-	para "GHOST-type #MON"
-	line "are immune to"
-	para "both FIGHTING"
-	line "and NORMAL-type"
-	cont "moves!"
-	done
-
+	text "ВАУ!"
+    para "#МОНы ПРИЗРАКи"
+    line "невосприимчивы к"
+    para "атакам БОЙЦа"
+    line "и БАЛАНСа."
+    done
 
 _SchoolB1FNerdTextbook::
-	text "Notes on each"
-	line "#MON stat."
-	prompt
+	text "Заметки о каждом"
+    line "СТАТе #МОНа."
+    prompt
 
 _SchoolB1FNerdNotebookRepeat::
-	text "Read about which"
-	line "stat?"
-	done
+	text "О каком СТАТе"
+    line "хочешь почитать?"
+    done
 
 _SchoolB1FNerdNotebookHP::
-	text "Decides how much"
-	line "HP (Hit points)"
-	cont "a #MON has."
-	para "The more it has,"
-	line "the harder it is"
-	cont "to faint."
-	prompt
+	text "Влияет на запас"
+    line "ОЗ вашего"
+    cont "#МОНа. Чем ОЗ"
+    para "больше, тем"
+    line "дольше он в бою"
+    cont "продержится."
+    prompt
 
 _SchoolB1FNerdNotebookAttack::
-	text "Decides how much"
-	line "damage a #MON's"
-	cont "physical attacks"
-	cont "do."
-	prompt
+	text "Влияет на мощ-"
+    line "ность физических"
+    cont "приёмов"
+    cont "вашего #МОНа."
+    prompt
 
 _SchoolB1FNerdNotebookDefense::
-	text "Decides how much"
-	line "damage a #MON"
-	cont "takes when hit by"
-	cont "physical attacks."
-	prompt
+	text "Влияет на стойко-"
+    line "сть #МОНа к"
+    cont "физическим"
+    cont "атакам"
+	cont "противника."
+    prompt
 
 _SchoolB1FNerdNotebookSpeed::
-	text "Decides which"
-	line "#MON will go"
-	cont "first in battle."
-	para "Whoever has the"
-	line "highest SPEED"
-	cont "will go first."
-	prompt
+	text "Влияет на очере-"
+    line "дность ходов."
+    cont "#МОН с самой"
+    para "высокой СКОРОСТЬЮ"
+    line "всегда ходит"
+    cont "первым."
+    prompt
 
 _SchoolB1FNerdNotebookSpecial::
-	text "Decides how much"
-	line "damage a #MON's"
-	cont "special attacks"
-	cont "do, as well as"
-	cont "how much damage"
-	cont "it will take from"
-	cont "special attacks."
-	prompt
+	text "Влияет на"
+    line "мощность"
+    cont "особых приемов"
+    cont "#МОНа и на"
+    cont "его стойкость к"
+    cont "особому урону"
+    cont "противника."
+    prompt
 
 _SchoolB1FRightTeacher::
-	text "Knowing which"
-	line "TYPEs are good"
-	cont "against which"
-	cont "takes a lot of"
-	cont "memorization!"
-	para "But if you're on"
-	line "a big #MON"
-	cont "adventure, you'll"
-	cont "learn quick!"
-	para "Have fun!"
-	done
+	text "Выучить все"
+    line "уязвимости ТИПов"
+    cont "непростая задача!"
+    cont "Но в большом"
+    cont "приключении с"
+	para "#МОНами ты"
+    line "быстро всему"
+    cont "научишься!"
+    cont "Удачи!"
+    done
 
 _SchoolB1FRockerNotebook::
-	text "It's a bunch of"
-	line "detailed doodles."
-	para "A goofy version"
-	line "of the teacher"
-	cont "is being attacked"
-	cont "by a flock of"
-	cont "angry SPEAROW."
-	done
+	text "Здесь полно"
+    line "всяких зарисовок."
+    para "На одной из них"
+    line "растяпу учителя"
+    cont "атакует стая"
+    cont "злых СПИРОУ."
+    done
 
 _SchoolB1FBrunetteGirlNotebook::
-	text "Cutest #MON:"
-	line "DIGLETT"
-	para "Cutest guy: He"
-	line "sits behind me!"
-	done
+	text "Самый милый"
+    line "#МОН: ДИГЛЕТТ."
+    para "Самый милый"
+    line "парень сидит"
+	cont "прямо за мной!"
+    done
 
 _SchoolB1FBottomCenterNotebook::
-	text "Some moves cause"
-	line "confusion."
-	para "When a #MON is"
-	line "confused, it can"
-	cont "hurt itself by"
-	cont "accident when"
-	cont "attacking."
-	para "This confusion"
-	line "lasts 2-5 turns."
-	para "It goes away by"
-	line "switching #MON"
-	cont "or finishing the"
-	cont "battle."
-	done
+	text "Некоторые приемы"
+    line "вызывают"
+    para "смятение."
+    line "Когда #МОН ра-"
+    cont "стерян, он может"
+    cont "ранить сам себя"
+    cont "во время атаки."
+    para "Смятение длится"
+    line "от 2 до 5 ходов."
+    para "Оно проходит,"
+    line "если сменить"
+    cont "#МОНа или"
+    cont "закончить битву"
+    done
 
 _SchoolB1FLeftClassroomSign::
-	text "CLASS 2A -"
-	line "#MON MOVES"
-	done
+	text "КЛАСС 2А -"
+    line "ПРИЕМЫ #МОНов"
+    done
 
 _SchoolB1FRightClassroomSign::
-	text "CLASS 1A -"
-	line "#MON BASICS"
-	done
+	text "КЛАСС 1А -"
+    line "ОСНОВЫ #МОНов"
+    done
 
 _SchoolB1FRightPoster::
-	text "It's a beautiful"
-	line "landscape artwork"
-	cont "of VIRIDIAN CITY."
-	para "It says in big"
-	line "letters:"
-	para "THE WONDERFUL"
-	line "WORLD OF #MON"
-	para "-It starts with"
-	line "learning!-"
-	done
+	text "Красивая картина"
+    line "с видом на"
+    cont "ВИРИДИАН СИТИ."
+    para "Крупными буквами"
+    line "написано:"
+    para "ЧУДЕСНЫЙ МИР"
+    line "#МОНов. Всё"
+    para "начинается с"
+    line "обучения!"
+    done
 
 _SchoolB1FLeftPoster::
-	text "A chart of all"
-	line "15 #MON TYPEs"
-	cont "as colorful"
-	cont "circular icons."
-	para "Behind it is a"
-	line "sunset photo of"
-	cont "INDIGO PLATEAU."
-	done
+	text "Таблица всех"
+    line "15 ТИПОВ"
+    cont "#МОНов в"
+    cont "виде разноцветных"
+    para "круглых значков."
+    line "Фоном служит"
+    cont "фотография ПЛАТО"
+	cont "ИНДИГО на закате."
+    done
+
 
 _SchoolB1FLeftBlackboard::
-	text "TODAY'S HOMEWORK:"
-	para "Write a poem"
-	line "about 10 #MON"
-	cont "moves you love!"
-	para "EXAMPLE:"
-	para "WATER GUN is fun"
-	line "SQUIRTLE is the"
-	cont "one-a nice shower"
-	cont "waters my flowers!"
+	text "ДОМАШНЕЕ ЗАДАНИЕ:"
+    para "Напиши стих о 10"
+    line "любимых приемах"
+    cont "#МОНов!"
+    para "ПРИМЕР:"
+	para "ВОДОМЁТ -"
+    line "класс."
+	cont "СКВИРТЛ радует"
+    cont "глаз. Славный душ"
+    cont "такой - полил"
+	cont "садик мой!"
 	done
-

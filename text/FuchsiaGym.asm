@@ -1,26 +1,27 @@
 _FuchsiaGymKogaBeforeBattleText::
-	text "KOGA: Fwahahaha!"
+	text "КОГА: Фвахахаха!"
 
-	para "A mere child like"
-	line "you dares to"
-	cont "challenge me?"
+	para "Простое дитя"
+	line "вроде тебя смеет"
+	cont "бросать мне"
+	cont "вызов?"
 
-	para "Very well, I"
-	line "shall show you"
-	cont "true terror as a"
-	cont "ninja master!"
+	para "Отлично, я"
+	line "покажу тебе"
+	cont "истинный ужас"
+	cont "мастера-ниндзя!"
 
-	para "You shall feel"
-	line "the despair of"
-	cont "poison and sleep"
-	cont "techniques!"
+	para "Ты познаешь"
+	line "отчаяние от"
+	cont "техник яда"
+	cont "и усыпления!"
 	done
 
 _FuchsiaGymKogaReceivedSoulBadgeText::
-	text "Humph!"
-	line "You have proven"
-	cont "your worth!"
+	text "Хмпф!"
+	line "Ты доказал"
+	cont "свою силу!"
 
-	para "Here! Take the"
-	line "SOULBADGE!"
+	para "Держи! Возьми"
+	line "ЗНАЧОК ДУШИ!"
 	prompt

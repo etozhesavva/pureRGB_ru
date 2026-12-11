@@ -1,117 +1,118 @@
 _Route5UndergroundPathSignText::
-	text "UNDERGROUND PATH"
-	line "CERULEAN CITY -"
-	cont "VERMILION CITY"
+	text "ПОДЗЕМНЫЙ ПУТЬ"
+	line "ЛАЗУРЬ -"
+	cont "ВЕРМИЛИОН"
 	done
 
 _Route5BattleText1::
-	text "I'm practicing"
-	line "some positive"
-	cont "thinking."
-	para "You know what?"
-	para "I'm positively"
-	line "going to beat you!"
+	text "Я практикую"
+	line "позитивное"
+	cont "мышление."
+	para "И знаешь что?"
+	para "Я абсолютно"
+	line "точно побью тебя!"
 	done
 
 _Route5EndBattleText1::
-	text "I'll get"
-	line "better!"
-	para "Just a matter"
-	line "of time!"
+	text "Я стану"
+	line "лучше!"
+	para "Это лишь"
+	line "вопрос времени!"
 	prompt
 
 _Route5AfterBattleText1::
-	text "Sometimes you'll"
-	line "fail."
-	para "But if you're"
-	line "positive about"
-	cont "your goal,"
-	cont "you'll eventually"
-	cont "achieve it!"
+	text "Иногда случаются"
+	line "неудачи."
+	para "Но если верить"
+	line "в свою цель,"
+	cont "ты обязательно"
+	cont "её добьёшься!"
 	done
 
 _Route5BattleText2::
-	text "I'm practicing"
-	line "some negative"
-	cont "thinking."
-	para "You look tough."
-	para "There's a big"
-	line "chance I might"
-	cont "lose to you!"
+	text "Я практикую"
+	line "негативное"
+	cont "мышление."
+	para "Ты кажешься"
+	line "очень сильным."
+	para "Велик шанс,"
+	line "что я проиграю"
+	cont "тебе в битве!"
 	done
 
 _Route5EndBattleText2::
-	text "See!"
-	line "I told you so."
+	text "Вот!"
+	line "Я так и знал."
 	prompt
 
 _Route5AfterBattleText2::
-	text "When you expect"
-	line "to lose, losing"
-	cont "isn't so bad."
-	para "Both positive"
-	line "and negative"
-	cont "thinking can"
-	cont "be good things."
+	text "Когда ты готов"
+	line "к проигрышу,"
+	cont "то это"
+	cont "не больно."
+	para "И позитивное,"
+	line "и негативное"
+	cont "мышление могут"
+	cont "быть полезны."
 	done
 
 _Route5CharmeleonLearnset::
-	text "Here are some"
-	line "positive aspects"
-	cont "of training a"
+	text "Вот несколько"
+	line "плюсов в том,"
+	cont "чтобы растить"
 	cont "@"
 	text_ram_namebuffer
 	text ":"
 	prompt
 
 _Route5BattleText3::
-	text "Have you been"
-	line "to the DAYCARE?"
-	para "I'm heading"
-	line "there."
+	text "Ты уже бывал"
+	line "в ПРИЮТЕ?"
+	para "Я как раз"
+	line "иду туда."
 	done
 
 _Route5EndBattleText3::
-	text "Raising"
-	line "#MON is hard."
+	text "Растить"
+	line "#МОНа тяжело."
 	prompt
 
 _Route5AfterBattleText3::
-	text "The DAYCARE can"
-	line "help raise an"
-	cont "extra #MON for"
-	cont "you."
-	para "Come back later"
-	line "and it will be"
-	cont "stronger!"
+	text "В ПРИЮТЕ для"
+	line "тебя могут"
+	cont "вырастить"
+	cont "#МОНа."
+	para "Вернись позже,"
+	line "и он станет"
+	cont "куда сильнее!"
 	done
 
 _Route5SquirtleLearnset::
-	text "I put my @"
+	text "Я оставил @"
 	text_ram_namebuffer
 	text_start
-	line "in the DAYCARE"
-	cont "while I studied"
-	cont "how to raise it!"
-	para "That's why it"
-	line "hasn't evolved!"
+	line "в ПРИЮТЕ,"
+	cont "пока изучал,"
+	cont "как его обучать!"
+	para "Вот почему он не"
+	line "эволюционировал!"
 	prompt
 
 _Route5BattleText4::
-	text "On the road"
-	line "again!"
+	text "И снова"
+	line "в путь!"
 	done
 
 _Route5EndBattleText4::
-	text "I'll"
-	line "keep walking."
+	text "Я пойду"
+	line "дальше."
 	prompt
 
 _Route5AfterBattleText4::
-	text "I'll travel"
-	line "far and wide in"
-	cont "search of new"
-	cont "#MON to tame!"
-	para "This is my own"
-	line "quest!"
+	text "Я обойду весь"
+	line "мир в поисках"
+	cont "новых #МОНов"
+	cont "для приручения!"
+	para "Это мой"
+	line "личный путь!"
 	done

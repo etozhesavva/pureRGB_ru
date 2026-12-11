@@ -1,110 +1,110 @@
 _Route22RivalBeforeBattleText1::
-	text "<RIVAL>: Hey!"
-	line "<PLAYER>!"
+	text "<RIVAL>: Привет!"
+    line "<PLAYER>!"
 
-	para "You're going to"
-	line "#MON LEAGUE?"
+	para "Ты направляешься"
+    line "в ЛИГУ #МОНов?"
 
-	para "Forget it! You"
-	line "probably don't"
-	cont "have any BADGEs!"
+	para "Забей! У тебя"
+    line "наверняка даже"
+    cont "нет ЗНАЧКОВ!"
 
-	para "The guard won't"
-	line "let you through!"
+	para "Охранник тебя"
+    line "не пропустит!"
 
-	para "By the way, did"
-	line "your #MON"
-	cont "get any stronger?"
-	done
+	para "Кстати,"
+    line "твои #МОНы"
+    cont "стали сильнее?"
+    done
 
 _Route22RivalAfterBattleText1::
-	text "I heard #MON"
-	line "LEAGUE has many"
-	cont "tough trainers!"
+	text "Говорят, в ЛИГЕ"
+    line "#МОНов много"
+    cont "опытных тренеров!"
 
-	para "I have to figure"
-	line "out how to get"
-	cont "past them!"
+    para "Надо придумать"
+    line "как их"
+    cont "одолеть!"
 
-	para "You should quit"
-	line "dawdling and get"
-	cont "a move on!"
-	done
+    para "Хватить копаться,"
+    line "давай"
+    cont "шевелись!"
+    done
 
 _Route22Rival1DefeatedText::
-	text "Awww!"
-	line "You just lucked"
-	cont "out!"
-	prompt
+	text "Эх-х!"
+    line "Чистое везение,"
+    cont "и только!"
+    prompt
 
 _Route22Rival1VictoryText::
-	text "What?"
-	line "Why do I have 2"
-	cont "#MON?"
+	text "Что?"
+	line "Почему у меня 2"
+    cont "#МОНа?"
 
-	para "You should catch"
-	line "some more too!"
-	prompt
+	para "Тебе тоже стоит"
+    line "наловить побольше!"
+    prompt
 
 _Route22RivalBeforeBattleText2::
-	text "<RIVAL>: What?"
-	line "<PLAYER>! What a"
-	cont "surprise to see"
-	cont "you here!"
+	text "<RIVAL>: Что?"
+    line "<PLAYER>! Что за"
+    cont "сюрприз увидеть"
+    cont "тебя здесь!"
 
-	para "So you're going to"
-	line "#MON LEAGUE?"
+    para "Все таки идешь"
+    line "в ЛИГУ #МОНов?"
 
-	para "You collected all"
-	line "the BADGEs too?"
-	cont "That's cool!"
+    para "Так ты тоже"
+    line "собрал все ЗНАЧКИ?"
+    cont "Уважаю!"
 
-	para "Then I'll whip you"
-	line "<PLAYER> as a"
-	cont "warm up for"
-	cont "#MON LEAGUE!"
+    para "Тогда я наваляю"
+    line "тебе в качестве"
+    cont "разогрева перед"
+    cont "ЛИГОЙ #МОНов!"
 
-	para "Come on!"
-	done
+    para "Нападай!"
+    done
 
 _Route22RivalAfterBattleText2::
-	text "That loosened me"
-	line "up! I'm ready for"
-	cont "#MON LEAGUE!"
+	text "Вот теперь я"
+    line "размялся! Я готов"
+    cont "к ЛИГЕ #МОНов!"
 
-	para "<PLAYER>, you need"
-	line "more practice!"
+    para "<PLAYER>, больше"
+    line "практикуйся!"
 
-	para "But hey, you know"
-	line "that! I'm out of"
-	cont "here. Smell ya!"
-	done
+    para "Но ты и так"
+    line "знаешь это! Ну,"
+    cont "я погнал. Бывай!"
+    done
 
 _Route22Rival2DefeatedText::
-	text "What!?"
+	text "Что!?"
 
-	para "I was just"
-	line "careless!"
+	para "Да я просто"
+	line "расслабился!"
 	prompt
 
 _Route22Rival2VictoryText::
-	text "Hahaha!"
-	line "<PLAYER>! That's"
-	cont "your best? You're"
-	cont "nowhere near as"
-	cont "good as me, pal!"
+	text "Ха-ха-ха!"
+    line "<PLAYER>! Это"
+    cont "твой максимум?"
+    cont "Тебе не тягаться"
+    cont "со мной, парень!"
 
-	para "Go train some"
-	line "more! You loser!"
-	prompt
+    para "Иди тренируйся"
+    line "дальше! Лузер!"
+    prompt
 
 _Route22PokemonLeagueSignText::
-	text "#MON LEAGUE"
-	line "Front Gate"
-	done
+	text "ЛИГА #МОНов"
+    line "Главные ворота"
+    done
 
 _Route22TrainerTipsText::
 	text "<TIPS>"
-	para "Hold B while"
-	line "moving to run."
+	para "Зажми В на"
+	line "ходу для бега."
 	done

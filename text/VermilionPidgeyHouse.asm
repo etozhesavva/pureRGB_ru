@@ -1,36 +1,36 @@
 _VermilionPidgeyHouseYoungsterText::
-	text "I'm getting my"
-	line "PIDGEY to fly a"
-	cont "letter to SAFFRON"
-	cont "in the north!"
+	text "Я отправляю"
+	line "ПИДЖИ с письмом"
+	cont "на север, в"
+	cont "ШАФРАН!"
 	done
 
 _VermilionPidgeyHouseYoungsterLearnset::
 	text "@"
 	text_ram_namebuffer
-	text " is actually"
-	line "a very capable"
-	cont "letter deliverer!"
-	para "Amazing sense of"
-	line "direction!"
-	para "So useful."
-	para "Interested in"
-	line "hearing more?"
-	para "Have a seat!"
+	text " на деле"
+	line "очень толковый"
+	cont "почтальон!"
+	para "Чудесное чувство"
+	line "направления!"
+	para "Очень полезно."
+	para "Хочешь узнать"
+	line "побольше?"
+	para "Присаживайся!"
 	prompt
 
 _VermilionPidgeyHousePidgeyText::
-	text "PIDGEY: Kurukkoo!"
+	text "ПИДЖИ: Курукку!"
 	done
 
 _VermilionPidgeyHouseLetterText::
-	text "Dear PIPPI, I hope"
-	line "to see you soon."
+	text "Милая ПИППИ,"
+	line "скоро увидимся."
 
-	para "I heard SAFFRON"
-	line "has problems with"
-	cont "<TEAM><ROCKET>."
+	para "В ШАФРАНЕ"
+	line "проблемы с"
+	cont "<TEAM><ROCKET>А."
 
-	para "VERMILION appears"
-	line "to be safe."
+	para "В ВЕРМИЛИОНЕ"
+	line "пока спокойно."
 	done

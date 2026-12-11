@@ -1,21 +1,20 @@
 _SeafoamIslandsB4FArticunoBattleText::
-	text "Gyaoo!@"
+	text "Гяо-о!@"
 	text_end
 
 _SeafoamIslandsB4FBouldersSignText::
-	text "Boulders might"
-	line "change the flow"
-	cont "of water!"
+	text "Валуны могут"
+	line "изменить поток"
+	cont "воды!"
 	done
 
 _SeafoamIslandsB4FDangerSignText::
-	text "DANGER"
-	line "Fast current!"
+	text "ОПАСНО"
+	line "Быстрое течение!"
 	done
 
 _BoulderBlockingCurrent::
-	text "The boulders are"
-	line "blocking the flow"
-	cont "of the current!"
+	text "Валуны перекрыли"
+	line "путь течению!"
 	done
 

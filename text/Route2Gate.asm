@@ -1,12 +1,14 @@
 _Route2GateOaksAideFlashExplanationText::
-	text "The HM FLASH"
-	line "lights even the"
-	cont "darkest dungeons."
+	text "ХМ-приём ВСПЫШКА"
+	line "осветит даже"
+	cont "самые тёмные"
+	cont "подземелья."
 	done
 
 _Route2GateYoungsterText::
-	text "Once a #MON"
-	line "learns FLASH, you"
-	cont "can get through"
-	cont "ROCK TUNNEL."
+	text "Как только твой"
+	line "#МОН выучит"
+	cont "ВСПЫШКУ, ты сразу"
+	cont "пройдёшь через"
+	cont "ТОННЕЛЬ КАМНЯ."
 	done

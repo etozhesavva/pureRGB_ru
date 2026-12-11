@@ -1,188 +1,185 @@
 _ViridianCityYoungster1Text::
-	text "Those # BALLs"
-	line "at your waist!"
-	cont "You have #MON!"
+	text "Эти # БОЛЛы"
+	line "на поясе! У тебя"
+	cont "есть #МОН!"
 
-	para "It's great that"
-	line "you can carry and"
-	cont "use #MON any"
-	cont "time, anywhere!"
+	para "Как же здорово"
+	line "носить #МОНов"
+	cont "когда угодно и"
+	cont "куда угодно!"
 	done
 
 _ViridianCityGambler1GymAlwaysClosedText::
-	text "This #MON GYM"
-	line "is always closed."
+	text "Этот ЗАЛ #МОНов"
+	line "всегда закрыт."
 
-	para "I wonder who the"
-	line "LEADER is?"
+	para "Интересно, кто"
+	line "его ЛИДЕР?"
 	done
 
 _ViridianCityGambler1GymLeaderReturnedText::
-	text "VIRIDIAN GYM's"
-	line "LEADER returned!"
+	text "ЛИДЕР ЗАЛА ВИРИДИ-"
+	line "АН вернулся!"
 	done
 
 _ViridianCityYoungster2YouWantToKnowAboutText::
-	text "You want to know"
-	line "about the 2 kinds"
-	cont "of caterpillar"
-	cont "#MON?"
+	text "Хочешь узнать о 2"
+	line "видах #МОНов-"
+	cont "гусениц?"
 	done
 
 ViridianCityYoungster2OkThenText::
-	text "Oh, OK then!"
+	text "Оу, ну ладно!"
 	done
 
 ViridianCityYoungster2CaterpieAndWeedleDescriptionText::
-	text "CATERPIE has no"
-	line "poison, but"
-	cont "WEEDLE does."
+	text "КАТЕРПАЙ не"
+	line "ядовит, в отличие"
+	cont "от ВИДЛа."
 
-	para "Watch out for its"
-	line "POISON STING!"
+	para "Берегись его"
+	line "ЯДОВИТОГО ЖАЛА!"
 	done
 
 _ViridianCityGirlHasntHadHisCoffeeYetText::
-	text "Oh Grandpa! Don't"
-	line "be so mean!"
-	cont "He hasn't had his"
-	cont "coffee yet."
+	text "Оу, деда! Не будь"
+	line "так груб!"
+	cont "Он ещё не выпил"
+	cont "свой кофе."
 	done
 
 _ViridianCityGirlWhenIGoShopText::
-	text "When I go shop in"
-	line "PEWTER CITY, I"
-	cont "have to take the"
-	cont "winding trail in"
-	cont "VIRIDIAN FOREST."
+	text "Каждый раз, когда"
+	line "я иду в магазин в"
+	cont "ПЬЮТЕР СИТИ, мне"
+	cont "приходится изви-"
+	cont "ваться по ЛЕСУ"
+	cont "ВИРИДИАНА."
 	done
 
 _ViridianCityOldManSleepyPrivatePropertyText::
-	text "You can't go"
-	line "through here!"
+	text "Тебе сюда нельзя!"
 
-	para "This is private"
-	line "property!"
+	para "Это частная"
+	line "территория!"
 	done
 
 ViridianCityFisherYouCanHaveThisText::
-	text "Yawn!"
-	line "I must have dozed"
-	cont "off in the sun."
+	text "Ох!"
+	line "Похоже, я прикор-"
+	cont "нул под солнцем."
 
-	para "I had this dream"
-	line "about a GASTLY"
-	cont "eating my dream."
-	cont "What's this?"
-	cont "Where did this <TM>"
-	cont "come from?"
+	para "У меня был сон о"
+	line "ДРАУЗИ, который"
+	cont "его пожирал."
+	cont "А это ещё что?"
+	cont "Откуда взялась"
+	cont "эта ТМ?"
 
-	para "This is spooky!"
-	line "Here, you can"
-	cont "have this <TM>."
+	para "Вот это жуть!"
+	line "Вот, можешь"
+	cont "забрать эту ТМ."
 	prompt
 
 _ViridianCityFisherTM42ExplanationText::
-	text "<TM>42 contains"
-	line "LOVELY KISS<...>"
-	cont "<...>Snore<...>"
+	text "<TM>42 содержит"
+	line "НЕЖНЫЙ ЧМОК<...>"
+	cont "<...>Хрр<...>"
 	done
 
 _ViridianCityFisherGastlyLearnset::
-	text "Hmm?"
-	para "Describe the dream"
-	line "I had in detail?"
-	para "It was about"
-	line "a giant @"
+	text "Хм?"
+	para "Описать свой сон"
+	line "в деталях? Ну"
+	para "он был о"
+	line "гигантском @"
 	text_ram_namebuffer
 	text "."
-	para "Here goes<...>"
+	para "Вот<...>"
 	prompt
 
 
 _ViridianCityFisherTM42NoRoomText::
-	text "You have too much"
-	line "stuff already."
+	text "У тебя уже слишком"
+	line "много вещей."
 	done
 
 _ViridianCityOldManHadMyCoffeeNowText::
-	text "Ahh, I've had my"
-	line "coffee now and I"
-	cont "feel great!"
+	text "Ах, я выпил свой"
+	line "кофе и чувствую"
+	cont "себя прекрасно!"
 
-	para "Sure you can go"
-	line "through!"
+	para "Конечно, можешь"
+	line "проходить!"
 
-	para "Are you in a"
-	line "hurry?"
+	para "А ты спешишь?"
 	done
 
 _ViridianCityOldManKnowHowToCatchPokemonText::
-	text "I see you're using"
-	line "a #DEX."
+	text "Вижу, у тебя есть"
+	line "#ДЕКС."
 
-	para "When you catch a"
-	line "#MON, #DEX"
-	cont "is automatically"
-	cont "updated."
+	para "Когда ловишь"
+	line "#МОНа,"
+	cont "#ДЕКС"
+	cont "автоматически"
+	cont "обновляется."
 
-	para "What? Don't you"
-	line "know how to catch"
-	cont "#MON?"
+	para "Что? Не знаешь,"
+	line "как ловить"
+	cont "#МОНов?"
 
-	para "I'll show you"
-	line "how to then."
+	para "Тогда я тебе"
+	line "покажу."
 	done
 
 _ViridianCityOldManTimeIsMoneyText::
-	text "Time is money<...>"
-	line "Go along then."
+	text "Время - деньги<...>"
+	line "Иди своим путём."
 	done
 
 _ViridianCityOldManYouNeedToWeakenTheTargetText::
-	text "First, you need"
-	line "to weaken the"
-	cont "target #MON."
+	text "Сперва необходимо"
+	line "ослабить #МОНа."
 	done
 
 _ViridianCitySignText::
-	text "VIRIDIAN CITY"
-	para "The Eternally"
-	line "Green Paradise"
+	text "ВИРИДИАН СИТИ "
+	line "Вечнозелёный рай"
 	done
 
 _ViridianCityTrainerTips1Text::
 	text "<TIPS>"
 
-	para "Catch #MON"
-	line "and expand your"
-	cont "collection!"
+	para "Лови #МОНов и"
+	line "расширяй свою"
+	cont "коллекцию!"
 
-	para "The more you have,"
-	line "the easier it is"
-	cont "to fight!"
+	para "Чем их больше, тем"
+	line "легче сражаться!"
 	done
 
 _ViridianCityTrainerTips2Text::
 	text "<TIPS>"
 
-	para "The battle moves"
-	line "of #MON are"
-	cont "limited by their"
-	cont "POWER POINTs, PP."
+	para "Движения в битвах"
+	line "#МОНов ограни-"
+	cont "чены их ОЧКАМИ"
+	cont "ДЕЙСТВИЙ, ОД."
 
-	para "To replenish PP,"
-	line "rest your tired"
-	cont "#MON at a"
-	cont "#MON CENTER!"
+	para "Для восполнения"
+	line "ОД, давай #-"
+	cont "МОНам отдыхать"
+	cont "в ЦЕНТРе"
+	cont "#МОНов!"
 	done
 
 _ViridianCityGymSignText::
-	text "VIRIDIAN CITY"
-	line "#MON GYM"
+	text "ВИРИДИАН СИТИ"
+	line "ЗАЛ #МОНов"
 	done
 
 _ViridianCityGymLockedText::
-	text "The GYM's doors"
-	line "are locked<...>"
+	text "Двери ЗАЛа"
+	line "закрыты<...>"
 	done

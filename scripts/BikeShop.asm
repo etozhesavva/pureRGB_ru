@@ -90,8 +90,8 @@ BikeShopClerkText:
 	rst TextScriptEnd
 
 BikeShopMenuText:
-	db   "BICYCLE"
-	next "CANCEL@"
+	db   "ВЕЛОСИПЕД"
+	next "ОТМЕНА@"
 
 BikeShopMenuPrice:
 	db "¥1000000@"

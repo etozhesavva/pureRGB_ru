@@ -1,113 +1,118 @@
 _SSAnne2FRoomsGentleman3Text::
-	text "In all my travels"
-	line "I've never seen"
-	cont "any #MON sleep"
-	cont "like this one!"
+	text "За все поездки я"
+	line "не видел"
+	cont "#МОНа,"
+	cont "спящего так, как"
+	cont "этот!"
 
-	para "It was something"
-	line "like this!"
+	para "Это выглядело"
+	line "примерно так!"
 	prompt
 
 _SSAnne2FRoomsGentleman4Text::
-	text "Ah yes, I have"
-	line "seen some #MON"
-	cont "ferry people"
-	cont "across the water!"
+	text "Ах да, я видел,"
+	line "как #МОНы"
+	cont "возят людей"
+	cont "по воде!"
 	done
 
 _SSAnne2FRoomsGrampsText::
-	text "#MON can CUT"
-	line "down small bushes."
+	text "#МОНы могут"
+	line "СРЕЗАТЬ мелкие"
+	cont "кусты."
 	done
 
 _SSAnne2FRoomsGentleman5Text::
-	text "Have you gone to"
-	line "the SAFARI ZONE"
-	cont "in FUCHSIA CITY?"
+	text "Ты бывал в ЗОНЕ"
+	line "САФАРИ в ГОРОДЕ"
+	cont "ФУКСИЯ?"
 
-	para "It had many rare"
-	line "kinds of #MON!!"
+	para "Там полно редких"
+	line "видов #МОН!!"
 	done
 
 _SSAnne2FRoomsLittleBoyText::
-	text "Me and my Daddy"
-	line "think the SAFARI"
-	cont "ZONE is awesome!"
+	text "Мы с папой счи-"
+	line "таем, что ЗОНА"
+	cont "САФАРИ супер!"
 	done
 
 _SSAnne2FRoomsBrunetteGirlText::
-	text "The CAPTAIN looked"
-	line "really sick and"
-	cont "pale!"
+	text "КАПИТАН выглядел"
+	line "совсем больным и"
+	cont "бледным!"
 	done
 
 _SSAnne2FRoomsBeautyText::
-	text "I hear many people"
-	line "get seasick!"
+	text "Слышала, многих"
+	line "укачивает в море"
 	done
 
 _SSAnne2FRoomsGentleman1BattleText::
-	text "Competing against"
-	line "the young keeps"
-	cont "me youthful."
+	text "Соперничество с"
+	line "молодыми бодрит"
+	cont "меня."
 	done
 
 _SSAnne2FRoomsGentleman1EndBattleText::
-	text "Good"
-	line "fight! Ah, I feel"
-	cont "young again!"
+	text "Славный"
+	line "бой! Ах, я снова"
+	cont "чувствую юность!"
 	prompt
 
 _SSAnne2FRoomsGentleman1AfterBattleText::
-	text "15 years ago, I"
-	line "would have won!"
+	text "15 лет назад я"
+	line "бы победил!"
 	done
 
 _SSAnne2FRoomsFisherBattleText::
-	text "Check out what I"
-	line "fished up!"
+	text "Глянь, кого я"
+	line "выловил!"
 	done
 
 _SSAnne2FRoomsFisherEndBattleText::
-	text "I'm"
-	line "all out!"
+	text "Я весь"
+	line "выдохся!"
 	prompt
 
 _SSAnne2FRoomsFisherAfterBattleText::
-	text "Party?"
+	text "Вечеринка?"
 
-	para "The cruise ship's"
-	line "party should be"
-	cont "over by now."
+	para "Прием на лайнере"
+	line "уже должен был"
+	cont "закончиться."
 	done
 
 _SSAnne2FRoomsGentleman2BattleText::
-	text "Which do you like,"
-	line "a strong or a"
-	cont "rare #MON?"
+	text "Какие #МОНы"
+	line "тебе по душе:"
+	cont "сильные или ред-"
+	cont "кие?"
 	done
 
 _SSAnne2FRoomsGentleman2EndBattleText::
-	text "I must"
-	line "salute you!"
+	text "Снимаю"
+	line "перед тобой шля-"
+	cont "пу!"
 	prompt
 
 _SSAnne2FRoomsGentleman2AfterBattleText::
-	text "I prefer strong"
-	line "and rare #MON."
+	text "Я предпочитаю"
+	line "сильных и редких"
+	cont "#МОНов."
 	done
 
 _SSAnne2FRoomsCooltrainerFBattleText::
-	text "I never saw you"
-	line "at the party."
+	text "Я не видела тебя"
+	line "на вечеринке."
 	done
 
 _SSAnne2FRoomsCooltrainerFEndBattleText::
-	text "Take"
-	line "it easy!"
+	text "Полегче!"
 	prompt
 
 _SSAnne2FRoomsCooltrainerFAfterBattleText::
-	text "Oh, I adore your"
-	line "strong #MON!"
+	text "О, я обожаю"
+	line "твоих сильных"
+	cont "#МОНов!"
 	done

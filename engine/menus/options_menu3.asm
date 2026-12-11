@@ -55,12 +55,12 @@ Options3SetCursorPositionActions:
 	dw SetCursorPositionFromOptions3
 
 OptionsMenu3Text:
-	db   "OPTIONS 3"
-	next " LEARNSETS: ON OFF"
-	next " TITLE:    OG Pure"
-	next " INTRO:    ON SKIP"
-	next " FLASHING: OG LESS"
-	next " UNITS:    IMP MET@"
+	db   "НАСТРОЙКИ 3"
+	next " НАВЫКИ:    ДА НЕТ"
+	next " МЕНЮ:     СТ Чист"
+	next " ИНТРО:    ДА НЕТ"
+	next " МЕРЦАНИЕ: СТ МЕНШ"
+	next " МЕРЫ:     ИМП МЕТ@"
 
 DrawOptionsMenu3:
 	hlcoord 0, 0

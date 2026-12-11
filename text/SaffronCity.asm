@@ -1,152 +1,149 @@
 _SaffronCityRocket1Text::
-	text "What do you want?"
-	line "Get lost!"
+	text "Что тебе нужно?"
+	line "Исчезни!"
 	done
 
 _SaffronCityRocket2Text::
-	text "BOSS said he'll"
-	line "take this town!"
+	text "БОСС сказал, что"
+	line "возьмет город!"
 	done
 
 _SaffronCityRocket3Text::
-	text "Get out of the"
-	line "way!"
+	text "Уйди с дороги!"
 	done
 
 _SaffronCityRocket4Text::
-	text "SAFFRON belongs"
-	line "to <TEAM><ROCKET>!"
+	text "ШАФРАНОМ теперь"
+	line "владеет"
+	cont "<TEAM><ROCKET>А!"
 	done
 
 _SaffronCityRocket5Text::
-	text "Being evil makes"
-	line "me feel so alive!"
+	text "Творить зло так"
+	line "бодрит душу!"
 	done
 
 _SaffronCityRocket6Text::
-	text "Ow! Watch where"
-	line "you're walking!"
+	text "Ой! Смотри, куда"
+	line "идешь!"
 	done
 
 _SaffronCityRocket7Text::
-	text "With SILPH under"
-	line "control, we can"
-	cont "exploit #MON"
-	cont "around the world!"
+	text "Захватив СИЛЬФ,"
+	line "мы подчиним"
+	cont "#МОНов по"
+	cont "всему миру!"
 	done
 
 _SaffronCityScientistText::
-	text "You beat <TEAM>"
-	line "<ROCKET> all alone?"
-	cont "That's amazing!"
+	text "Ты одолел"
+	line "<ROCKET> в одиноч-"
+	cont "ку? Потрясающе!"
 	done
 
 _SaffronCitySilphWorkerMText::
-	text "Yeah! <TEAM><ROCKET>"
-	line "is gone!"
-	cont "It's safe to go"
-	cont "out again!"
+	text "Да! <TEAM><ROCKET>А"
+	line "ушла! Снова"
+	cont "безопасно гулять"
 	done
 
 _SaffronCitySilphWorkerFText::
-	text "People should be"
-	line "flocking back to"
-	cont "SAFFRON now."
+	text "Теперь люди"
+	line "должны вернуться"
+	cont "в ШАФРАН."
 	done
 
 _SaffronCityGentlemanText::
-	text "I flew here on my"
-	line "PIDGEOT when I"
-	cont "read about SILPH."
+	text "Я прилетел на"
+	line "ПИДЖЕОТЕ, узнав"
+	cont "про СИЛЬФ."
 
-	para "It's already over?"
-	line "I missed the"
-	cont "media action."
+	para "Уже всё кончено?"
+	line "Я пропустил всю"
+	cont "шумиху."
 	done
 
 _SaffronCityPidgeotText::
-	text "PIDGEOT: Bi bibii!@"
+	text "ПИДЖЕОТ: Би би!@"
 	text_end
 
 _SaffronCityRockerText::
-	text "I saw <ROCKET>"
-	line "BOSS escaping"
-	cont "SILPH's building."
+	text "Я видел, как"
+	line "БОСС <ROCKET>"
+	cont "бежал из СИЛЬФ."
 	done
 
 _SaffronCityRocket8Text::
-	text "I'm a security"
-	line "guard."
+	text "Я охранник."
 
-	para "Suspicious kids I"
-	line "don't allow in!"
+	para "Подозрительных"
+	line "детей не пускаю!"
 	done
 
 _SaffronCityRocket9Text::
 	text "<...>"
-	line "Snore<...>"
+	line "-храпит-<...>"
 
-	para "Hah! He's taking"
-	line "a snooze!"
+	para "Ха! Он просто"
+	line "дремлет!"
 	done
 
 _SaffronCitySignText::
-	text "SAFFRON CITY"
-	para "Shining, Golden"
-	line "Land of Commerce"
+	text "ШАФРАН СИТИ"
+	para "Сияющий, золотой"
+	line "край торговли"
 	done
 
 _SaffronCityFightingDojoSignText::
-	text "FIGHTING DOJO"
+	text "БОЕВОЕ ДОДЗЁ"
 	done
 
 _SaffronCityGymSignText::
-	text "SAFFRON CITY"
-	line "#MON GYM"
-	cont "LEADER: SABRINA"
+	text "ШАФРАН СИТИ"
+	line "ЗАЛ #МОНОВ"
+	cont "ЛИДЕР: САБРИНА"
 
-	para "The Master of"
-	line "Psychic #MON!"
+	para "Мастер псионики"
+	line "#МОНов!"
 	done
 
 _SaffronCityTrainerTips1Text::
 	text "<TIPS>"
 
-	para "FULL HEAL cures"
-	line "all ailments like"
-	cont "sleep and burns."
+	para "ОЗДОРОВЛЕНИЕ"
+	line "лечит все недуги"
+	cont "вроде сна"
+	cont "и ожогов."
 
-	para "It costs a bit"
-	line "more, but it's"
-	cont "more convenient."
+	para "Стоит дороже,"
+	line "но так удобнее."
 	done
 
 _SaffronCityTrainerTips2Text::
 	text "<TIPS>"
 
-	para "New GREAT BALL"
-	line "offers improved"
-	cont "capture rates."
+	para "Новый ГРЕЙТ-БОЛЛ"
+	line "повышает шансы"
+	cont "на поимку."
 
-	para "Try it on those"
-	line "hard-to-catch"
-	cont "#MON."
+	para "Испытай его на"
+	line "редких #МОНах"
 	done
 
 _SaffronCitySilphCoSignText::
-	text "SILPH CO."
-	line "OFFICE BUILDING →"
+	text "СИЛЬФ и КО."
+	line "ОФИСНОЕ ЗДАНИЕ →"
 	done
 
 _SaffronCityMrPsychicsHouseSignText::
-	text "MR.PSYCHIC's"
-	line "HOUSE"
+	text "ДОМ М-РА"
+	line "ЭКСТРАСЕНСА"
 	done
 
 _SaffronCitySilphCoLatestProductSignText::
-	text "SILPH's latest"
-	line "product!"
+	text "Новейший продукт"
+	line "компании СИЛЬФ!"
 
-	para "Release to be"
-	line "determined<...>"
+	para "Дата релиза"
+	line "уточняется<...>"
 	done

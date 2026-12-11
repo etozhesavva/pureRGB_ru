@@ -1,49 +1,49 @@
 _LavenderMartBaldingGuyText::
-	text "I'm searching for"
-	line "items that raise"
-	cont "the abilities of"
-	cont "#MON during a"
-	cont "single battle."
+	text "Я ищу предметы,"
+	line "что повышают"
+	cont "силы #МОНа"
+	cont "в течение"
+	cont "одного боя."
 
-	para "X ATTACK, X"
-	line "DEFEND, X SPEED"
-	cont "and X SPECIAL are"
-	cont "what I'm after."
+	para "ИКС-АТАКА, ИКС-"
+	line "ЗАЩИТА, ИКС-"
+	cont "СКОРОСТЬ и ИКС-"
+	cont "ОСОБЫЙ - вот"
+	cont "что мне нужно."
 
-	para "Do you know where"
-	line "I can get them?"
+	para "Не знаешь, где"
+	line "их можно достать"
 	done
 
 _LavenderMartCooltrainerMReviveText::
-	text "You know REVIVE?"
-	line "It revives any"
-	cont "fainted #MON!"
+	text "Знаешь ОЖИВЛЕНИЕ?"
+	line "Оно возвращает"
+	cont "павшего #МОНа!"
 	done
 
 _LavenderMartCooltrainerMNuggetText::
-	text "I found a NUGGET"
-	line "in the mountains."
+	text "Я нашел САМОРОДОК"
+	line "в горах."
 
-	para "I thought it was"
-	line "useless, but it"
-	cont "sold for ¥5000!"
+	para "Думал, он беспо-"
+	line "лезен, но его"
+	cont "купили за ¥5000!"
 	done
 
 _LavenderMartTMKidFlavor::
-	text "<PARA>Me and my dad"
-	line "were on our way"
-	cont "to CELADON CITY"
-	cont "when he got food"
-	cont "poisoning!"
+	text "<PARA>Мы с папой"
+	line "направлялись в"
+	cont "СЕЛАДОН СИТИ,"
+	cont "но он отравился"
+	cont "едой!"
 	
-	para "Can you believe"
-	line "it?"
+	para "Представляешь?"
 	
-	para "Must have been"
-	line "the barbecue eel"
-	cont "he had on the"
-	cont "S.S. ANNE."
+	para "Должно быть,"
+	line "это из-за угря"
+	cont "барбекю, что он"
+	cont "ел на С.С. АННА."
 
-	para "He's recovering"
-	line "in the hotel.@"
+	para "Он поправляется"
+	line "в отеле.@"
 	text_end

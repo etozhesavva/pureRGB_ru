@@ -1,71 +1,73 @@
 _PokemonTower5FChanneler1Text::
-	text "Come, child! I"
-	line "sealed this space"
-	cont "with white magic!"
+	text "Иди сюда, дитя!"
+	line "Я защитила это"
+	cont "место белой"
+	cont "магией!"
 
-	para "You can rest here!"
+	para "Отдохни здесь!"
 	done
 
 _PokemonTower5FChanneler2BattleText::
-	text "Give<...>me<...>"
-	line "your<...>soul<...>"
+	text "Отдай<...>мне<...>"
+	line "свою<...>душу<...>"
 	done
 
 _PokemonTower5FChanneler2EndBattleText::
-	text "Gasp!"
+	text "Ах!"
 	prompt
 
 _PokemonTower5FChanneler2AfterBattleText::
-	text "I was under"
-	line "possession!"
+	text "Мной завладел"
+	line "злой дух!"
 	done
 
 _PokemonTower5FChanneler3BattleText::
-	text "You<...>shall<...>"
-	line "join<...>us<...>"
+	text "Ты<...>станешь<...>"
+	line "одним<...>из нас<...>"
 	done
 
 _PokemonTower5FChanneler3EndBattleText::
-	text "What"
-	line "a nightmare!"
+	text "Какой"
+	line "ужасный кошмар!"
 	prompt
 
 _PokemonTower5FChanneler3AfterBattleText::
-	text "I was possessed!"
+	text "Я была одержима!"
 	done
 
 _PokemonTower5FChanneler4BattleText::
-	text "Zombies!"
+	text "Зомби!"
 	done
 
 _PokemonTower5FChanneler4EndBattleText::
-	text "Ha?"
+	text "А?"
 	prompt
 
 _PokemonTower5FChanneler4AfterBattleText::
-	text "I regained my"
-	line "senses!"
+	text "Я снова пришла"
+	line "в себя!"
 	done
 
 _PokemonTower5FChanneler5BattleText::
-	text "Urgah<...>"
-	line "Urff<...>."
+	text "Ургах<...>"
+	line "Урфф<...>."
 	done
 
 _PokemonTower5FChanneler5EndBattleText::
-	text "Whoo!"
+	text "Уф!"
 	prompt
 
 _PokemonTower5FChanneler5AfterBattleText::
-	text "I fell to evil"
-	line "spirits despite"
-	cont "my training!"
+	text "Я поддалась"
+	line "злым духам,"
+	cont "хоть и училась!"
 	done
 
 _PokemonTower5FPurifiedZoneText::
-	text "Entered purified,"
-	line "protected zone!"
+	text "Вход в"
+	line "защищенную зону!"
 
-	para "<PLAYER>'s #MON"
-	line "are fully healed!"
+	para "#МОНы"
+	line "полностью"
+	cont "исцелены!"
 	done

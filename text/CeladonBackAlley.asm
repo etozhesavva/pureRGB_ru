@@ -1,216 +1,221 @@
 _CeladonBackAlleyCircleBiker1Text::
-	text "What're you"
-	line "lookin' at?"
+	text "На что"
+	line "уставился?"
 	done
 
 _CeladonBackAlleyCircleBiker2Text::
-	text "Beat it, kid!"
+	text "Вали отсюда,"
+	line "малой!"
 	done
 
 _CeladonBackAlleyCircleBiker3Text::
-	text "Heh, you admiring"
-	line "my motorbike?"
+	text "Хе, любуешься"
+	line "моим байком?"
 	done
 
 _CeladonBackAlleyCircleGamblerText::
-	text "Any bets on the"
-	line "next fight?"
+	text "Есть ставки на"
+	line "следующий бой?"
 	done
 
 _CeladonBackAlleyCircleRocker1Text::
-	text "Join the circle"
-	line "and fight!"
+	text "Вступай в круг"
+	line "и дерись!"
 	done
 
 _CeladonBackAlleyCircleRocker2Text::
-	text "Ready to rock"
-	line "and roll!"
+	text "Готов зажечь"
+	line "по полной!"
 	done
 
 _CeladonBackAlleyCircleLeftBikerText::
-	text "This alley's our"
-	line "turf!"
-	para "NO <ROCKET>s"
-	line "ALLOWED!"
+	text "Этот переулок -"
+	line "наша территория!"
+	para "Вход <ROCKET>М"
+	line "ЗАПРЕЩЁН!"
 	done
 
 _CeladonBackAlleyCircleRightRockerText::
-	text "I want to join"
-	line "the BATTLE CLUB,"
-	para "but I'm trying to"
-	line "come up with a"
-	cont "battle cry first."
-	para "How about this:"
-	para "Time to ROCK OUT"
-	line "with ARBOK OUT!"
+	text "Хочу вступить"
+	line "в БОЕВОЙ КЛУБ,"
+	para "но сперва надо"
+	line "придумать клич."
+	para "Как тебе такой:"
+	para "ПРИШЛА ПОРА"
+	line "АРБОК-РОКА!"
 	done
 
 _CeladonBackAlleyCircleRightRockerThinkText::
-	text "What do you think?"
-	line "Was it cool?"
+	text "Ну как тебе?"
+	line "Было круто?"
 	done
 
 _CeladonBackAlleyCircleRightRockerYesText::
-	text "I'm not so sure."
+	text "Я не уверен."
 	done
 
 _CeladonBackAlleyCircleRightRockerNoText::
-	text "Back to the"
-	line "drawing board!"
+	text "Ладно, надо"
+	line "подумать ещё!"
 	done
 
 _CeladonBackAlleyCircleHooliganText::
-	text "BACK ALLEY"
-	line "BATTLE CLUB!"
+	text "БОЕВОЙ КЛУБ"
+	line "ПЕРЕУЛКА!"
 	prompt
 
 _CeladonBackAlleyCircleHooliganExplainText::
-	text "We allow #MON"
-	line "under level 32!"
-	para "We hype them up so"
-	line "much they'll earn"
-	cont "triple EXP!"
+	text "Берём #МОНов"
+	line "до 32 уровня!"
+	para "Мы так их"
+	line "раскачаем, что"
+	cont "опыт попрёт"
+	cont "втройне!"
 	prompt
 
 _CeladonBackAlleyCircleHooliganBattleText::
-	text "You want in?"
+	text "Ты в деле?"
 	done
 
 _CeladonBackAlleyOpponentBikerIntro1::
-	text "I'm the steel"
-	line "lord on wheels!"
+	text "Я стальной"
+	line "лорд на колёсах!"
 	done
 
 _CeladonBackAlleyOpponentBikerIntro2::
-	text "I've got a date"
-	line "with a BEAUTY!"
+	text "У меня свидание"
+	line "с КРАСОТКОЙ!"
 	done
 
 _CeladonBackAlleyOpponentBikerIntro3::
-	text "Four strokes of"
-	line "fury coming down!"
+	text "Четыре такта"
+	line "ярости в деле!"
 	done
 
 _CeladonBackAlleyOpponentBikerIntro4::
-	text "CAN'T HEAR YOU!"
-	para "MOTOR'S TOO LOUD!"
+	text "ТЕБЯ НЕ СЛЫШНО!"
+	para "МОТОР СЛИШКОМ"
+	line "СИЛЬНО РЕВЁТ!"
 	done
 
 _CeladonBackAlleyOpponentCueBallIntro1::
-	text "How do you like my"
-	line "WEEPINBELL belt"
-	cont "buckle?"
+	text "Как тебе пряжка"
+	line "с ВИПИНБЕЛЛОМ"
+	cont "на моём ремне?"
 	done
 
 _CeladonBackAlleyOpponentCueBallIntro2::
-	text "Don't chicken out"
-	line "now!"
+	text "Только не"
+	line "струсь теперь!"
 	done
 
 _CeladonBackAlleyOpponentCueBallIntro3::
-	text "Nice #MON"
-	line "you've got there."
-	para "Can I have them?"
+	text "У тебя славные"
+	line "#МОНЫ."
+	para "Отдашь их"
+	line "мне?"
 	done
 
 _CeladonBackAlleyOpponentCueBallIntro4::
-	text "I'm hungrier than"
-	line "a SNORLAX!"
+	text "Я голоднее,"
+	line "чем СНОРЛАКС!"
 	done
 
 _CeladonBackAlleyOpponentRockerIntro1::
-	text "No fate! Only the"
-	line "power of will!"
+	text "Судьбы нет!"
+	line "Только воля!"
 	done
 	
 _CeladonBackAlleyOpponentRockerIntro2::
-	text "Hear this cry of"
-	line "a restless soul!"
+	text "Услышь же крик"
+	line "мятежной души!"
 	done
 	
 _CeladonBackAlleyOpponentRockerIntro3::
-	text "I prefer guitar"
-	line "battles."
-	para "Oh well! Let's go!"
+	text "Я бы лучше на"
+	line "гитарах сразился."
+	para "Ну да ладно!"
+	line "Вперёд!"
 	done
 	
 _CeladonBackAlleyOpponentRockerIntro4::
-	text "RAOH!"
-	line "YAOW!"
-	para "I specialize in"
-	line "growled vocals!"
+	text "РАОХ!"
+	line "ЯОУ!"
+	para "Я мастер"
+	line "гроулинга!"
 	done
 
 _CeladonBackAlleyOpponentGamblerIntro1::
-	text "I'm the break-"
-	line "dancing GAMBLER!"
-	para "Hit that funky"
-	line "music!"
+	text "Я брейк-данс"
+	line "ИГРОК!"
+	para "Врубай этот"
+	line "фанк!"
 	done
 	
 _CeladonBackAlleyOpponentGamblerIntro2::
-	text "Want to see a"
-	line "magic trick?"
-	para "Your #MON's"
-	line "HP will disappear!"
+	text "Хочешь фокус?"
+	para "ОЗ твоего"
+	line "#МОНА"
+	cont "исчезнут!"
 	done
 	
 _CeladonBackAlleyOpponentGamblerIntro3::
-	text "It's snake eyes"
-	line "for you!"
+	text "Твоя карта"
+	line "бита!"
 	done
 	
 _CeladonBackAlleyOpponentGamblerIntro4::
-	text "Don't gamble"
-	line "with your life!"
-	para "That's my job!"
+	text "Не играй со"
+	line "своей жизнью!"
+	para "Это моя работа!"
 	done
 
 _CeladonBackAlleyKoffingGraffiti::
-	text "Spray painted"
-	line "graffiti art of"
-	cont "a KOFFING!"
-	para "Wow! So detailed."
-	line "What a frown!"
+	text "Граффити с"
+	line "КОФФИНГОМ!"
+	para "Вау! Как точно."
+	line "Ну и рожа!"
 	done
 
 _CeladonSeniorHouseGrampsText::
-	text "Nothing like a"
-	line "good book!"
-	para "My wife and I"
-	line "love to read!"
-	para "We've got a"
-	line "beautiful library!"
+	text "Нет ничего"
+	line "лучше книги!"
+	para "Мы с женой"
+	line "обожаем читать!"
+	para "У нас шикарная"
+	line "библиотека!"
 	done
 
 _CeladonSeniorHouseGrannyText::
-	text "Oh, looks like the"
-	line "boys out back are"
-	cont "playing again!"
-	para "I should bake them"
-	line "some cookies!"
+	text "Ох, похоже,"
+	line "мальчишки сзади"
+	cont "снова играют!"
+	para "Надо бы испечь"
+	line "им печенья!"
 	done
 
 _CeladonRuffianHouseHooliganText::
-	text "Not much to see"
-	line "here kid."
-	para "But check out"
-	line "back!"
-	para "That's where the"
-	line "real action is!"
+	text "Тут особо"
+	line "не на что"
+	cont "смотреть."
+	para "Но загляни"
+	line "на задний двор!"
+	para "Вот там-то"
+	line "вся движуха!"
 	done
 
 _CeladonRuffianHouseRockerText::
-	text "Damn!"
-	para "This place is"
-	line "a dump!"
+	text "Чёрт!"
+	para "Ну и дыра!"
+	line "Просто помойка!"
 	done
 
 _CeladonRuffianHouseBikerText::
-	text "Only I'm permitted"
-	line "to bike indoors!"
-	para "Got a problem"
-	line "with that?"
+	text "Только мне"
+	line "можно ездить на"
+	cont "байке внутри!"
+	para "Какие-то"
+	line "проблемы?"
 	done
 
 ; TODO: add back in?

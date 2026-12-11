@@ -1,38 +1,39 @@
 _CeruleanMartCooltrainerMText::
-	text "Use REPEL to keep"
-	line "bugs and weak"
-	cont "#MON away."
+	text "Используй"
+	line "РЕПЕЛЕНТ чтобы"
+	cont "отпугнуть диких"
+	cont "#МОНов."
 
-	para "Put your strongest"
-	line "#MON at the"
-	cont "top of the list"
-	cont "for best results!"
+	para "Ставь самого"
+	line "сильного #МОНА"
+	cont "первым в списке"
+	cont "для лучшего"
+	cont "эффекта!"
 	done
 
 _CeruleanMartCooltrainerFText::
-	text "Have you seen any"
-	line "RARE CANDY?"
+	text "Тебе попадалась"
+	line "КОНФЕТА?"
 
-	para "It's supposed to"
-	line "make #MON go"
-	cont "up one level!"
+	para "Говорят, она"
+	line "поднимает уровень"
+	cont "#МОНА на один!"
 	done
 
 _TMKidGreet::
-	text "Yo! It's me!"
-	line "The <TM> Pirate!"
+	text "Йо! Это я!"
+	line "Пират <TM>!"
 	prompt
 
 _IndigoPlateauGymGuideSonShopStart::
 _TMKidQuick::
-	text "Want some <TM>s?"
+	text "Нужны <TM>?"
 	done
 
 _CeruleanMartTMKidFlavor::
-	text "<PARA>Me and my dad"
-	line "travel a lot, so"
-	cont "you'll probably"
-	cont "see me at MARTs"
-	cont "in other places"
-	cont "too!@"
+	text "<PARA>Мы с папой"
+	line "много ездим,"
+	cont "так что увидимся"
+	cont "в МАГАЗИНАХ и в"
+	cont "других местах!@"
 	text_end

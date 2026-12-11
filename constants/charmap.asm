@@ -10,7 +10,7 @@
 	charmap "you",       $42 ; PureRGBnote: ADDED: single byte version of you
 	charmap "<opponent>",$43 ; PureRGBnote: ADDED: single byte version of opponent
 	charmap "<user>",    $44 ; PureRGBnote: ADDED: single byte version of user
-	charmap "#MON",      $45 ; POKéMON
+	charmap "#МОН",      $45 ; POKéMON
 	charmap "<TIPS>",    $46 ; PureRGBnote: ADDED: single byte version of TRAINER TIPS
 	charmap "<TEAM>",    $47 ; PureRGBnote: ADDED: single byte version of TEAM
 	charmap "<BAGE>",    $48 ; PureRGBnote: ADDED: same as PAGE, but can watch more buttons than just A or B for being pressed
@@ -103,7 +103,7 @@
 	; needed for PrintAlphabet (see engine/menus/naming_screen.asm)
 	charmap "<ED>",      $f0 ; gfx/font/ED.1bpp
 
-; Actual characters (from gfx/font/font.png)
+; Old English characters map(from gfx/font/font.png)
 
 	charmap "A",         $80
 	charmap "B",         $81
@@ -172,6 +172,87 @@
 	charmap "'s",        $bd
 	charmap "'t",        $be
 	charmap "'v",        $bf
+
+; Current Russian characters map(from gfx/font/font.png)
+
+	charmap "А",         $80
+	charmap "Б",         $81
+	charmap "В",         $82
+	charmap "Г",         $83
+	charmap "Д",         $84
+	charmap "Е",         $85
+	charmap "Ё",         $86
+	charmap "Ж",         $87
+	charmap "З",         $88
+	charmap "И",         $89
+	charmap "Й",         $8a
+	charmap "К",         $8b
+	charmap "Л",         $8c
+	charmap "М",         $8d
+	charmap "Н",         $8e
+	charmap "О",         $8f
+	charmap "П",         $90
+	charmap "Р",         $91
+	charmap "С",         $92
+	charmap "Т",         $93
+	charmap "У",         $94
+	charmap "Ф",         $95
+	charmap "Х",         $96
+	charmap "Ц",         $97
+	charmap "Ч",         $98
+	charmap "Ш",         $99
+	charmap "Щ",         $a0
+	charmap "Ъ",         $a1
+	charmap "Ы",         $a2
+	charmap "Ь",         $a3
+	charmap "Э",         $a4
+	charmap "Ю",         $a5
+	charmap "Я",         $a6
+
+	charmap "а",         $a7
+	charmap "б",         $a8
+	charmap "в",         $a9
+	charmap "г",         $aa
+	charmap "д",         $ab
+	charmap "е",         $ac
+	charmap "ё",         $ad
+	charmap "ж",         $ae
+	charmap "з",         $af
+	charmap "и",         $b0
+	charmap "й",         $b1
+	charmap "к",         $b2
+	charmap "л",         $b3
+	charmap "м",         $b4
+	charmap "н",         $b5
+	charmap "о",         $b6
+	charmap "п",         $b7
+	charmap "р",         $b8
+	charmap "с",         $b9
+	charmap "т",         $ba
+	charmap "у",         $bb
+	charmap "ф",         $bc
+	charmap "х",         $bd
+	charmap "ц",         $be
+	charmap "ч",         $bf
+
+	; ш and щ mapped to font.png at $e4-$e5
+	charmap "ш",         $e4
+	charmap "щ",         $e5
+
+	; Remaining 6 Russian lowercase letters directly in font.png at $d0-$d5
+	;charmap "ъ",         $d0
+	;charmap "ы",         $d1
+	;charmap "ь",         $d2
+	;charmap "э",         $d3
+	;charmap "ю",         $d4
+	;charmap "я",         $d5
+
+	charmap "ъ",         $d8
+	charmap "ы",         $d9
+	charmap "ь",         $da
+	charmap "э",         $db
+	charmap "ю",         $dc
+	charmap "я",         $dd
 
 	charmap "'",         $e0
 	charmap "<PK>",      $e1

@@ -1,45 +1,49 @@
 _FuchsiaMeetingRoomSafariZoneWorker1::
-	text "We nicknamed the"
-	line "WARDEN SLOWPOKE."
+	text "Мы прозвали"
+	line "СМОТРИТЕЛЯ"
+	cont "СЛОУПОКОМ."
 
-	para "He and SLOWPOKE"
-	line "both look vacant!"
+	para "Они с СЛОУПОКОМ"
+	line "оба выглядят"
+	cont "отрешенно!"
 	done
 
 _FuchsiaMeetingRoomSafariZoneWorker2::
-	text "SLOWPOKE is very"
-	line "knowledgeable"
-	cont "about #MON!"
+	text "СЛОУПОК очень"
+	line "много знает о"
+	cont "#МОНах!"
 
-	para "He even has some"
-	line "fossils of rare,"
-	cont "extinct #MON!"
+	para "У него даже есть"
+	line "кости редких,"
+	cont "вымерших"
+	cont "#МОНов!"
 	done
 
 _FuchsiaMeetingRoomSafariZoneWorker3::
-	text "SLOWPOKE came in,"
-	line "but I couldn't"
-	cont "understand him."
+	text "СЛОУПОК заходил,"
+	line "но я ничего не"
+	cont "смог разобрать."
 
-	para "I think he's got"
-	line "a speech problem!"
+	para "Похоже, у него"
+	line "проблемы с"
+	cont "речью!"
 	done
 
 _FuchsiaMeetingRoomPoster::
-	text "A landscape photo"
-	line "taken from a"
-	cont "helicopter."
-	para "The whole SAFARI"
-	line "ZONE is visible!"
+	text "Пейзажное фото,"
+	line "снятое прямо"
+	cont "с вертолета."
+	para "Вся САФАРИ-ЗОНА"
+	line "как на ладони!"
 	done
 
 _FuchsiaMeetingRoomDeskPapers::
-	text "An interesting"
-	line "result of zoo"
-	cont "captivity:"
-	para "Our resident"
-	line "VOLTORB explodes"
-	cont "much less often"
-	cont "on average when"
-	cont "around people."
+	text "Интересный факт"
+	line "о жизни в"
+	cont "зоопарке:"
+	para "Наш местный"
+	line "ВОЛЬТОРБ ввиду"
+	cont "присутствия"
+	cont "людей взрывает-"
+	cont "ся куда реже."
 	done

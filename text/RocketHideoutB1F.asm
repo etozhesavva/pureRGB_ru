@@ -1,74 +1,78 @@
 _RocketHideoutB1FRocket5EndBattleText::
-	text "Why<...>?@"
+	text "Почему<...>?@"
 	text_end
 
 _RocketHideoutB1FRocket1BattleText::
-	text "Who are you? How"
-	line "did you get here?"
+	text "Ты кто? Как ты"
+	line "вообще сюда"
+	cont "пробрался?"
 	done
 
 _RocketHideoutB1FRocket1EndBattleText::
-	text "Oww!"
-	line "Beaten!"
+	text "Ой!"
+	line "Разбит!"
 	prompt
 
 _RocketHideoutB1FRocket1AfterBattleText::
-	text "Are you dissing"
-	line "<TEAM><ROCKET>?"
+	text "Ты что, идешь"
+	line "против"
+	cont "<TEAM><ROCKET>А?"
 	done
 
 _RocketHideoutB1FRocket2BattleText::
-	text "You broke into"
-	line "our operation?"
+	text "Ты решил сорвать"
+	line "нашу операцию?"
 	done
 
 _RocketHideoutB1FRocket2EndBattleText::
-	text "Burnt!"
+	text "Обжегся!"
 	prompt
 
 _RocketHideoutB1FRocket2AfterBattleText::
-	text "You're not going"
-	line "to get away with"
-	cont "this, brat!"
+	text "Тебе это так"
+	line "просто с рук"
+	cont "не сойдет, щегол"
 	done
 
 _RocketHideoutB1FRocket3BattleText::
-	text "Intruder alert!"
+	text "Тревога!"
+	line "Нарушитель!"
 	done
 
 _RocketHideoutB1FRocket3EndBattleText::
-	text "I"
-	line "can't do it!"
+	text "Я"
+	line "не справляюсь!"
 	prompt
 
 _RocketHideoutB1FRocket3AfterBattleText::
-	text "SILPH SCOPE?"
-	line "I don't know"
-	cont "where it is!"
+	text "СИЛЬФ СКОП?"
+	line "Я без понятия,"
+	cont "где он лежит!"
 	done
 
 _RocketHideoutB1FRocket4BattleText::
-	text "Why did you come"
-	line "here?"
+	text "Зачем ты вообще"
+	line "сюда пришел?"
 	done
 
 _RocketHideoutB1FRocket4EndBattleText::
-	text "This"
-	line "won't do!"
+	text "Так"
+	line "не пойдет!"
 	prompt
 
 _RocketHideoutB1FRocket4AfterBattleText::
-	text "OK, I'll talk!"
-	line "Take the elevator"
-	cont "to see my BOSS!"
+	text "Ладно, я скажу!"
+	line "Жми на лифт,"
+	cont "чтобы увидеть"
+	cont "моего БОССА!"
 	done
 
 _RocketHideoutB1FRocket5BattleText::
-	text "Are you lost, you"
-	line "little rat?"
+	text "Ты что, заплутал"
+	line "тут, крысеныш?"
 	done
 
 _RocketHideoutB1FRocket5AfterBattleText::
-	text "Uh-oh, that fight"
-	line "opened the door!"
+	text "Ой-ой, этот бой"
+	line "открыл дверь!"
 	done

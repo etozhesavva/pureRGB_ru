@@ -188,6 +188,6 @@ DrawCurrentBoxPrompt::
 	jp PlaceString
 
 BoxText:
-	db "BOX@"
+	db "БОКС@"
 BoxOutOf20:
 	db "/20@"

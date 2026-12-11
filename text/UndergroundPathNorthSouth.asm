@@ -1,69 +1,71 @@
 _UndergroundPathNorthSouthBattleText1::
-	text "I've got a"
-	line "business trip"
-	cont "in CERULEAN CITY!"
+	text "У меня"
+	line "командировка"
+	cont "в ЛАЗУРЬ СИТИ!"
 	done
 
 _UndergroundPathNorthSouthEndBattleText1::
-	text "Not"
-	line "bad!"
+	text "Не"
+	line "плохо!"
 	prompt
 
 _UndergroundPathNorthSouthAfterBattleText1::
-	text "I've been taking"
-	line "this path between"
-	cont "CERULEAN CITY and"
-	cont "VERMILION CITY"
-	cont "for years."
-	para "Walking is great"
-	line "exercise!"
+	text "Я хожу по этому"
+	line "пути между"
+	cont "ЛАЗУРЬЮ"
+	cont "и ВЕРМИЛИОНОМ"
+	cont "уже много лет."
+	para "Пешие прогулки"
+	line "- отличная"
+	cont "тренировка!"
 	done
 
 _UndergroundPathNorthSouthBattleText2::
-	text "Underground fight"
-	line "club!"
-	para "Challenge start!"
+	text "Подпольный"
+	line "бойцовский клуб!"
+	para "Битва началась!"
 	done
 
 _UndergroundPathNorthSouthEndBattleText2::
-	text "Knock-"
-	line "out!"
+	text "Нок-"
+	line "аут!"
 	prompt
  
 _UndergroundPathNorthSouthAfterBattleText2::
-	text "Battling in low-"
-	line "light conditions"
-	cont "is one of the"
-	cont "coolest things!"
-	para "Don't you agree?"
+	text "Сражаться при"
+	line "тусклом свете"
+	cont "- это одна из"
+	cont "самых крутых идей"
+	para "Согласен?"
 	done
 
 _UndergroundPathNorthSouthBattleText3::
-	text "Underground fight"
-	line "club!"
-	para "Invitational!"
-	para "Let's go!"
+	text "Подпольный"
+	line "бойцовский клуб!"
+	para "Только"
+	line "по приглашениям!"
+	para "Погнали!"
 	done
 
 _UndergroundPathNorthSouthEndBattleText3::
-	text "You're"
-	line "good!"
+	text "Ты"
+	line "хорош!"
 	prompt
 
 _UndergroundPathNorthSouthAfterBattleText3::
-	text "We need strong"
-	line "trainers to join"
-	cont "our club."
-	para "Are you in or are"
-	line "you out?"
+	text "Нам нужны такие"
+	line "сильные тренеры"
+	cont "в нашем клубе."
+	para "Ты с нами или"
+	line "ты пасуешь?"
 	done
 
 _LearnsetKrabbyKid::
-	text "My @"
+	text "Мой @"
 	text_ram_namebuffer
-	text " always"
-	line "likes a good"
-	cont "scrap!"
-	para "What a great"
-	line "little guy!"
+	text_start
+	line "всегда готов"
+	cont "к хорошей драке!"
+	para "Какой крутой"
+	line "малютка!"
 	prompt

@@ -66,10 +66,10 @@ LinkCableHelpText2:
 	text_end
 
 HowToLinkText:
-	db   "HOW TO LINK"
-	next "COLOSSEUM"
-	next "TRADE CENTER"
-	next "STOP READING@"
+	db   "О СВЯЗИ"
+	next "КОЛЛИЗЕЙ"
+	next "ЦЕНТР ОБМЕНА"
+	next "НАЗАД@"
 
 LinkCableInfoTexts:
 	dw LinkCableInfoText1
@@ -183,14 +183,14 @@ ViridianSchoolBlackboardText2:
 	text_end
 
 StatusAilmentText1:
-	db   " SLP"
-	next " PSN"
-	next " PAR@"
+	db   " СОН"
+	next " ОТР"
+	next " КОН@"
 
 StatusAilmentText2:
-	db   " BRN"
-	next " FRZ"
-	next " QUIT@"
+	db   " ОЖГ"
+	next " ЗМР"
+	next " ВЫХД@"
 
 	db "@" ; unused
 

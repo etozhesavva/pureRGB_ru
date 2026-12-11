@@ -1,1509 +1,1495 @@
 _RhydonDexEntry::
-	text "Protected by an"
-	next "armor-like hide,"
-	next "it is capable of"
+	text "Защищен кожей"
+	next "похожей на броню"
+	next "Способен жить"
 
-	bage "living in molten"
-	next "lava of 3,600"
-	next "degrees"
+	bage "в жидкой лаве"
+	next "около 3600"
+	next "градусов"
 	dex
 
 _KangaskhanDexEntry::
-	text "The infant rarely"
-	next "ventures out of"
-	next "its mother's"
+	text "Младенец редко"
+	next "выходит из"
+	next "материнского"
 
-	bage "protective pouch"
-	next "until it is 3"
-	next "years old"
+	bage "защитного мешка"
+	next "пока не"
+	next "исполнится 3 года"
 	dex
 
 _NidoranMDexEntry::
-	text "Stiffens its ears"
-	next "to sense danger."
-	next "The larger its"
+	text "Поджимает уши"
+	next "чтобы услышать"
+	next "опаность. Чем"
 
-	bage "horns, the more"
-	next "powerful its"
-	next "secreted venom"
+	bage "больше рога"
+	next "тем сильнее"
+	next "выделяемый яд"
 	dex
 
 _ClefairyDexEntry::
-	text "Its magical and"
-	next "cute appeal has"
-	next "many admirers."
+	text "Многим нравится"
+	next "милый и"
+	next "волшебный вид."
 
-	bage "It is rare and"
-	next "found only in"
-	next "certain areas"
+	bage "Редкая. Была"
+	next "замечена только в"
+	next "паре мест"
 	dex
 
 _SpearowDexEntry::
-	text "Eats bugs in"
-	next "grassy areas. It"
-	next "has to flap its"
+	text "Ест жуков в"
+	next "траве."
+	next "Приходится махать"
 
-	bage "short wings at"
-	next "high speed to"
-	next "stay airborne"
+	bage "крылышками очень"
+	next "быстро чтобы"
+	next "летать"
 	dex
 
 _VoltorbDexEntry::
-	text "Usually found in"
-	next "power plants."
-	next "Easily mistaken"
+	text "Обычно обитает на"
+	next "электростанциях."
+	next "Легко спутать"
 
-	bage "for a # BALL,"
-	next "they have zapped"
-	next "many people"
+	bage "с # БОЛЛом"
+	next "Многие так"
+	next "попадались"
 	dex
 
 _NidokingDexEntry::
-	text "It uses its"
-	next "powerful tail in"
-	next "battle to smash,"
+	text "Использует"
+	next "мощный хвост"
+	next "чтобы сбить,"
 
-	bage "constrict, then"
-	next "break the prey's"
-	next "bones"
+	bage "сжать, и"
+	next "сломать кости"
+	next "жертвы"
 	dex
 
 _SlowbroDexEntry::
-	text "The SHELLDER that"
-	next "is latched onto"
-	next "SLOWPOKE's tail"
+	text "ШЕЛЛДЕР прицепив-"
+	next "шийся к хвосту"
+	next "СЛОУПОКа"
 
-	bage "is said to feed"
-	next "on the host's left"
-	next "over scraps"
+	bage "Питается"
+	next "остатками еды"
+	next "хозяина"
 	dex
 
 _IvysaurDexEntry::
-	text "When the bulb on"
-	next "its back grows"
-	next "large, it appears"
+	text "Когда луковица на"
+	next "спине вырастает"
+	next "он теряет способ-"
 
-	bage "to lose the"
-	next "ability to stand"
-	next "on its hind legs"
+	bage "ность стоять"
+	next "на задних"
+	next "лапах"
 	dex
 
 _ExeggutorDexEntry::
-	text "Legend has it that"
-	next "on rare occasions,"
-	next "one of its heads"
+	text "Легенда гласит,"
+	next "что иногда,"
+	next "одна из голов"
 
-	bage "will drop off and"
-	next "continue on as an"
-	next "EXEGGCUTE"
+	bage "падает и продол-"
+	next "жает жить как"
+	next "ЭКЗЕГГКУТ"
 	dex
 
 _LickitungDexEntry::
-	text "Its tongue can be"
-	next "extended like a"
-	next "chameleon's. It"
+	text "Язык может"
+	next "растягиваться как"
+	next "у хамелиона."
 
-	bage "leaves a tingling"
-	next "sensation when it"
-	next "licks enemies"
+	bage "Оставляет щекочу-"
+	next "щее ощущение"
+	next "облизав врага"
 	dex
 
 _ExeggcuteDexEntry::
-	text "Often mistaken"
-	next "for eggs."
-	next "When disturbed,"
+	text "Часто путают с"
+	next "яйцами."
+	next "Потревоженные,"
 
-	bage "they quickly"
-	next "gather and attack"
-	next "in swarms"
+	bage "они быстро соби-"
+	next "раются в кучу"
+	next "и атакуют"
 	dex
 
 _GrimerDexEntry::
-	text "Appears in filthy"
-	next "areas. Thrives by"
-	next "sucking up"
+	text "Обитает в грязных"
+	next "местах. Питается"
+	next "высасывая"
 
-	bage "polluted sludge"
-	next "that is pumped"
-	next "out of factories"
+	bage "токсичную слизь"
+	next "которую выбрасы-"
+	next "вают заводы"
 	dex
 
 _GengarDexEntry::
-	text "Under a full moon,"
-	next "this #MON"
-	next "likes to mimic"
+	text "Под полной луной,"
+	next "этот #МОН любит"
+	next "имитировать тени"
 
-	bage "the shadows of"
-	next "people and laugh"
-	next "at their fright"
+	bage "людей и смеяться"
+	next "над их испугом"
 	dex
 
 _NidoranFDexEntry::
-	text "Although small,"
-	next "its venomous"
-	next "barbs render this"
+	text "Иглы малы"
+	next "но их яд"
+	next "делает этого"
 
-	bage "#MON dangerous."
-	next "The female has"
-	next "smaller horns"
+	bage "#МОНа опасным"
+	next "У самки"
+	next "рога меньше"
 	dex
 
 _NidoqueenDexEntry::
-	text "Its hard scales"
-	next "provide strong"
-	next "protection. It"
+	text "Его твердая чешуя"
+	next "отлично защищает."
+	next "Он использует"
 
-	bage "uses its hefty"
-	next "bulk to execute"
-	next "powerful moves"
+	bage "свою большую"
+	next "массу для мощных"
+	next "приемов"
 	dex
 
 _CuboneDexEntry::
-	text "Because it never"
-	next "removes its skull"
-	next "helmet, no one"
+	text "Из-за того что"
+	next "он не снимает"
+	next "костяной шлем,"
 
-	bage "has ever seen"
-	next "this #MON's"
-	next "real face"
+	bage "никто не видел"
+	next "лицо этого"
+	next "#МОНа"
 	dex
 
 _RhyhornDexEntry::
-	text "Its massive bones"
-	next "are 1000 times"
-	next "harder than human"
+	text "Кости в 1000"
+	next "раз тверже"
+	next "чем у человека."
 
-	bage "bones. It can"
-	next "easily knock a"
-	next "trailer flying"
+	bage "Легко отправляет"
+	next "преследователя"
+	next "в полёт"
 	dex
 
 _LaprasDexEntry::
-	text "A #MON that"
-	next "has been over-"
-	next "hunted almost to"
+	text "#МОН который"
+	next "почти исчез из-за"
+	next "охоты."
 
-	bage "extinction. It"
-	next "can ferry people"
-	next "across the water"
+	bage "Может перевозить"
+	next "людей через воду"
 	dex
 
 _ArcanineDexEntry::
-	text "A #MON that"
-	next "has been admired"
-	next "since the past"
+	text "#МОН который"
+	next "восхищает"
+	next "с давних времен"
 
-	bage "for its beauty."
-	next "It runs agilely"
-	next "as if on wings"
+	bage "своей красотой."
+	next "Бегает ловко"
+	next "будто на крыльях"
 	dex
 
 _MewDexEntry::
-	text "So rare that it"
-	next "is still said to"
-	next "be a mirage by"
+	text "Настолько редкий"
+	next "что считается ми-"
+	next "ражом многими"
 
-	bage "many experts. Only"
-	next "a few people have"
-	next "seen it worldwide"
+	bage "экспертами. Лишь"
+	next "несколько людей"
+	next "в мире видели его"
 	dex
 
 _GyaradosDexEntry::
-	text "Rarely seen in"
-	next "the wild. Huge"
-	next "and vicious, it"
+	text "Редко встречается"
+	next "в дикой природе."
+	next "Огромный и злой"
 
-	bage "is capable of"
-	next "destroying entire"
-	next "cities in a rage"
+	bage "Способен"
+	next "разрушать города"
+	next "в приступе ярости"
 	dex
 
 _ShellderDexEntry::
-	text "Its hard shell"
-	next "repels any kind"
-	next "of attack."
+	text "Твердая оболочка"
+	next "отбивает любые"
+	next "атаки."
 
-	bage "It is vulnerable"
-	next "only when its"
-	next "shell is open"
+	bage "Уязвим только"
+	next "когда панцирь"
+	next "открыт"
 	dex
 
 _TentacoolDexEntry::
-	text "Drifts in shallow"
-	next "seas. Anglers who"
-	next "hook them by"
+	text "Плывает в мелких"
+	next "морях. Рыболовы"
+	next "поймавшие его"
 
-	bage "accident are"
-	next "often punished by"
-	next "its stinging acid"
+	bage "наказываются"
+	next "жгучей"
+	next "кислотой"
 	dex
 
 _GastlyDexEntry::
-	text "Almost invisible,"
-	next "this gaseous"
-	next "#MON cloaks"
+	text "Почти невидимый"
+	next "Этот газообразный"
+	next "#МОН накрывает"
 
-	bage "the target and"
-	next "puts it to sleep"
-	next "without notice"
+	bage "цель и незаметно"
+	next "усыпляет"
+	next "её"
 	dex
 
 _ScytherDexEntry::
-	text "With ninja-like"
-	next "agility and speed,"
-	next "it can create the"
+	text "С ловкостью и"
+	next "скоростью ниндзя"
+	next "он может создать"
 
-	bage "illusion that"
-	next "there is more"
-	next "than one"
+	bage "иллюзию что его"
+	next "здесь больше чем"
+	next "один"
 	dex
 
 _StaryuDexEntry::
-	text "An enigmatic"
-	next "#MON that can"
-	next "effortlessly"
+	text "Загадочный"
+	next "#МОН который"
+	next "может без труда"
 
-	bage "regenerate any"
-	next "appendage it"
-	next "loses in battle"
+	bage "восстановить"
+	next "придаток потеря-"
+	next "ный в бою"
 	dex
 
 _BlastoiseDexEntry::
-	text "A brutal #MON"
-	next "with pressurized"
-	next "water jets on its"
+	text "Жестокий #МОН"
+	next "с водяными пуш-"
+	next "ками на панцире"
 
-	bage "shell. They are"
-	next "used for high"
-	next "speed tackles"
+	bage "Они используются"
+	next "для скоростных"
+	next "ударов"
 	dex
 
 _PinsirDexEntry::
-	text "If it fails to"
-	next "crush the victim"
-	next "in its pincers,"
+	text "Если не удается"
+	next "раздавить жертву"
+	next "своими клешнями,"
 
-	bage "it will swing it"
-	next "around and toss"
-	next "it hard"
+	bage "то раскрутит её"
+	next "и сильно бросит"
 	dex
 
 _TangelaDexEntry::
-	text "The whole body is"
-	next "swathed with wide"
-	next "vines that are"
+	text "Все тело обвито"
+	next "широкими лианами"
+	next "которые похожи на"
 
-	bage "similar to sea-"
-	next "weed. Its vines"
-	next "shake as it walks"
+	bage "водоросли. Лианы"
+	next "колеблются, когда"
+	next "ходит"
 	dex
 
 _GrowlitheDexEntry::
-	text "Very protective"
-	next "of its territory."
-	next "It will bark and"
+	text "Очень территори-"
+	next "альный. Будет"
+	next "лаять и кусаться"
 
-	bage "bite to repel"
-	next "intruders from"
-	next "its space"
+	bage "чтобы отпугнуть"
+	next "вторженцев от"
+	next "своего места"
 	dex
 
 _OnixDexEntry::
-	text "As it grows, the"
-	next "stone portions of"
-	next "its body harden"
+	text "По мере роста"
+	next "каменные части"
+	next "тела твердеют"
 
-	bage "to become similar"
-	next "to a diamond, but"
-	next "colored black"
+	bage "и становятся как"
+	next "алмазы, но"
+	next "черного цвета"
 	dex
 
 _FearowDexEntry::
-	text "With its huge and"
-	next "magnificent wings,"
-	next "it can keep aloft"
+	text "С его огромными и"
+	next "великолепными"
+	next "крыльями он может"
 
-	bage "without ever"
-	next "having to land"
-	next "for rest"
+	bage "долго держаться в"
+	next "воздухе без"
+	next "отдыха"
 	dex
 
 _PidgeyDexEntry::
-	text "A common sight in"
-	next "forests and woods."
-	next "It flaps its"
+	text "Часто встречается"
+	next "в лесах и рощах."
+	next "Машет своими"
 
-	bage "wings at ground"
-	next "level to kick up"
-	next "blinding sand"
+	bage "крыльями на земле"
+	next "ослепляя поднятым"
+	next "песком цель"
 	dex
 
 _SlowpokeDexEntry::
-	text "Incredibly slow"
-	next "and dopey. It"
-	next "takes 5 seconds"
+	text "Невероятно мед-"
+	next "ленный и туповат"
+	next "Ему требуется 5"
 
-	bage "for it to feel"
-	next "pain when under"
-	next "attack"
+	bage "секунд чтобы по-"
+	next "чуствовать боль"
+	next "от удара"
 	dex
 
 _KadabraDexEntry::
-	text "It emits special"
-	next "alpha waves from"
-	next "its body that"
+	text "Испускает"
+	next "особые альфа"
+	next "волны из тела"
 
-	bage "induce headaches"
-	next "just by being"
-	next "close by"
+	bage "которые вызывают"
+	next "мигрень просто"
+	next "будучи рядом"
 	dex
 
 _GravelerDexEntry::
-	text "Rolls down slopes"
-	next "to move. It rolls"
-	next "over any obstacle"
+	text "Передвигается ка-"
+	next "тясь по склонам."
+	next "Катится через"
 
-	bage "without slowing"
-	next "or changing its"
-	next "direction"
+	bage "препятствия не"
+	next "замедлясь в одном"
+	next "направлении"
 	dex
 
 _ChanseyDexEntry::
-	text "A rare and elusive"
-	next "#MON that is"
-	next "said to bring"
+	text "Редкий и неуло-"
+	next "вимый #МОН кото-"
+	next "рый, говорят"
 
-	bage "happiness to those"
-	next "who manage to get"
-	next "it"
+	bage "приносит счастье"
+	next "тем кто поймает"
+	next "его"
 	dex
 
 _MachokeDexEntry::
-	text "Its muscular body"
-	next "is so powerful, it"
-	next "must wear a power"
+	text "Мускулистое"
+	next "тело настолько"
+	next "сильно что ему"
 
-	bage "save belt to be"
-	next "able to regulate"
-	next "its motions"
+	bage "нужно носить осо-"
+	next "бый пояс, чтобы"
+	next "сдерживать себя"
 	dex
 
 _MrMimeDexEntry::
-	text "If interrupted"
-	next "while it is"
-	next "miming, it will"
+	text "Если прервать"
+	next "представление"
+	next "мима, он начнет"
 
-	bage "slap around the"
-	next "offender with its"
-	next "broad hands"
+	bage "шлепать наруши-"
+	next "теля своими широ-"
+	next "кими руками"
 	dex
 
 _HitmonleeDexEntry::
-	text "When in a hurry,"
-	next "its legs lengthen"
-	next "progressively."
+	text "В спешке ноги"
+	next "постепенно удли-"
+	next "няются. Он плавно"
 
-	bage "It runs smoothly"
-	next "with extra long,"
-	next "loping strides"
+	bage "бегает с иногда"
+	next "очень длинными"
+	next "прыжками"
 	dex
 
 _HitmonchanDexEntry::
-	text "While apparently"
-	next "doing nothing, it"
-	next "fires punches in"
+	text "Кажется будто он"
+	next "просто стоит, но"
+	next "удары настолько"
 
-	bage "lightning fast"
-	next "volleys that are"
-	next "impossible to see"
+	bage "быстры что"
+	next "не видны невоо-"
+	next "ружённым глазом"
+	
 	dex
 
 _ArbokDexEntry::
-	text "It is rumored that"
-	next "the ferocious"
-	next "warning markings"
+	text "Ходят слухи, что"
+	next "свирепые метки"
+	next "на брюхе"
 
-	bage "on its belly"
-	next "differ from area"
-	next "to area"
+	bage "отличаются от"
+	next "области к области"
 	dex
 
 _ParasectDexEntry::
-	text "A host-parasite"
-	next "pair in which the"
-	next "parasite mushroom"
+	text "Пара хозяин"
+	next "паразит в которой"
+	next "гриб-паразит зах-"
 
-	bage "has taken over the"
-	next "host bug. Prefers"
-	next "damp places"
+	bage "ватил хозяина."
+	next "Любит влажные"
+	next "места"
 	dex
 
 _PsyduckDexEntry::
-	text "While lulling its"
-	next "enemies with its"
-	next "vacant look, this"
+	text "Усыпляя"
+	next "врагов своим"
+	next "пустым взглядом,"
 
-	bage "wily #MON will"
-	next "use psychokinetic"
-	next "powers"
+	bage "этот #МОН затем"
+	next "использует "
+	next "ТЕЛЕПАТию"
 	dex
 
 _DrowzeeDexEntry::
-	text "Puts enemies to"
-	next "sleep then eats"
-	next "their dreams."
+	text "Усыпляет врагов"
+	next "затем питается их"
+	next "снами. Иногда"
 
-	bage "Occasionally gets"
-	next "sick from eating"
-	next "bad dreams"
+	bage "болеет съев"
+	next "плохой сон"
 	dex
 
 _GolemDexEntry::
-	text "Its boulder-like"
-	next "body is extremely"
-	next "hard. It can"
+	text "Тело, похожее"
+	next "на валун крайне"
+	next "твердое. Легко"
 
-	bage "easily withstand"
-	next "dynamite blasts"
-	next "without damage"
+	bage "выдерживает"
+	next "взрывы динамитом"
 	dex
 
 _MagmarDexEntry::
-	text "Its body always"
-	next "burns with an"
-	next "orange glow that"
+	text "Его тело всегда"
+	next "горит оранжевым"
+	next "светом"
 
-	bage "enables it to"
-	next "hide perfectly"
-	next "among flames"
+	bage "позволяющее"
+	next "идеально скрыться"
+	next "среди пламени"
 	dex
 
 _ElectabuzzDexEntry::
-	text "Normally found"
-	next "near power plants,"
-	next "they can wander"
+	text "Обычно обитает"
+	next "в электростанциях"
+	next "Могут бродить"
 
-	bage "away and cause"
-	next "major blackouts"
-	next "in cities"
+	bage "в другие места"
+	next "и вызывать сбои"
+	next "в городах"
 	dex
 
 _MagnetonDexEntry::
-	text "Formed by several"
-	next "MAGNEMITEs linked"
-	next "together. They"
+	text "Образуются из"
+	next "несолкьих МАГНЕ-"
+	next "МАЙТов связанных"
 
-	bage "frequently appear"
-	next "when sunspots"
-	next "flare up"
+	bage "между собой. Так"
+	next "происходит после"
+	next "вспышек на солнце"
 	dex
 
 _KoffingDexEntry::
-	text "Because it stores"
-	next "several kinds of"
-	next "toxic gases in"
+	text "Поскольку хранит"
+	next "несколько"
+	next "видов газа в"
 
-	bage "its body, it is"
-	next "prone to exploding"
-	next "without warning"
+	bage "своем теле, то"
+	next "временами спон-"
+	next "танно взрывается"
 	dex
 
 _MankeyDexEntry::
-	text "Extremely quick to"
-	next "anger. It could"
-	next "be docile one"
+	text "Очень быстро при-"
+	next "ходит в ярость."
+	next "Может быть послу-"
 
-	bage "moment then"
-	next "thrashing away"
-	next "the next instant"
+	bage "шным поначалу и"
+	next "начать буешвать"
+	next "в мгновение ока"
 	dex
 
 _SeelDexEntry::
-	text "The protruding"
-	next "horn on its head"
-	next "is very hard."
+	text "Выступающий рог"
+	next "на голове"
+	next "очень твёрдый."
 
-	bage "It is used for"
-	next "bashing through"
-	next "thick ice"
+	bage "Он используется"
+	next "для пробивания"
+	next "толстого льда"
 	dex
 
 _DiglettDexEntry::
-	text "Lives about one"
-	next "yard underground"
-	next "where it feeds on"
+	text "Живёт примерно"
+	next "1 метр под землей"
+	next "где питается"
 
-	bage "plant roots. It"
-	next "sometimes appears"
-	next "above ground"
+	bage "корнями растений."
+	next "Иногда появляется"
+	next "на поверхности"
 	dex
 
 _TaurosDexEntry::
-	text "When it targets"
-	next "an enemy, it"
-	next "charges furiously"
+	text "После нацеливания"
+	next "на врага он не-"
+	next "сется на него с"
 
-	bage "while whipping its"
-	next "body with its"
-	next "long tails"
+	bage "яростью подгоняя"
+	next "себя своими хлес-"
+	next "ткими хвостами"
 	dex
 
 _FarfetchdDexEntry::
-	text "The sprig of"
-	next "green onions it"
-	next "holds is its"
+	text "Веточка зелёного"
+	next "лука при нем яв-"
+	next "ляется оружием."
 
-	bage "weapon. It is"
-	next "used much like a"
-	next "metal sword"
+	bage "Она используется"
+	next "почти как меч из"
+	next "металла"
 	dex
 
 _VenonatDexEntry::
-	text "Lives in the"
-	next "shadows of tall"
-	next "trees where it"
+	text "Живет в тени вы-"
+	next "соких деревьев"
+	next "где поедает насе-"
 
-	bage "eats insects. It"
-	next "is attracted by"
-	next "light at night"
+	bage "комых. Его прив-"
+	next "лекает свет ночью"
 	dex
 
 _DragoniteDexEntry::
-	text "An extremely"
-	next "rarely seen"
-	next "marine #MON."
+	text "Крайне редкий"
+	next "морской #МОН."
+	next "Говорят его ин-"
 
-	bage "Its intelligence"
-	next "is said to match"
-	next "that of humans"
+	bage "теллект сравним"
+	next "с человеческим"
 	dex
 
 _DoduoDexEntry::
-	text "A bird that makes"
-	next "up for its poor"
-	next "flying with its"
+	text "Птица которая"
+	next "компенсирует сла-"
+	next "бые крылья очень"
 
-	bage "fast foot speed."
-	next "Leaves giant"
-	next "footprints"
+	bage "быстрыми лапами."
+	next "Оставляет боль-"
+	next "шие отпечатки"
 	dex
 
 _PoliwagDexEntry::
-	text "Its newly grown"
-	next "legs prevent it"
-	next "from running. It"
+	text "Недавно вырос-"
+	next "шие ноги не"
+	next "позволяют бегать."
 
-	bage "appears to prefer"
-	next "swimming than"
-	next "trying to stand"
+	bage "Похоже предпочи-"
+	next "тает плавать"
+	next "попыткам встать"
 	dex
 
 _JynxDexEntry::
-	text "It seductively"
-	next "wiggles its hips"
-	next "as it walks. It"
+	text "Соблазнительно"
+	next "покачивает"
+	next "бёдрами пока идёт"
 
-	bage "can cause people"
-	next "to dance in"
-	next "unison with it"
+	bage "Может побудить"
+	next "людей танцевать с"
+	next "ней в унисон"
 	dex
 
 _MoltresDexEntry::
-	text "Known as the"
-	next "legendary bird of"
-	next "fire. Every flap"
+	text "Известна как"
+	next "легендарная птица"
+	next "огня. Каждый взмах"
 
-	bage "of its wings"
-	next "creates a dazzling"
-	next "flash of flames"
+	bage "крыльев создаёт"
+	next "ослепительную"
+	next "ную вспышку огня"
 	dex
 
 _ArticunoDexEntry::
-	text "A legendary bird"
-	next "#MON that is"
-	next "said to appear to"
+	text "Легендарная птица"
+	next "Говорят появляет-"
+	next "ся перед людьми"
 
-	bage "doomed people who"
-	next "are lost in icy"
-	next "mountains"
+	bage "потерявшимися"
+	next "в ледяных"
+	next "горах"
 	dex
 
 _ZapdosDexEntry::
-	text "A legendary bird"
-	next "#MON that is"
-	next "said to appear"
+	text "Легендарная птица"
+	next "#МОН который,"
+	next "как говорят,"
 
-	bage "from clouds while"
-	next "dropping enormous"
-	next "lightning bolts"
+	bage "появляется в"
+	next "облаках обрушивая"
+	next "мириаду молний"
 	dex
 
 _DittoDexEntry::
-	text "Capable of copying"
-	next "an enemy's genetic"
-	next "code to instantly"
+	text "Может копировать"
+	next "гены врага чтобы"
+	next "мгновенно превра-"
 
-	bage "transform itself"
-	next "into a duplicate"
-	next "of the enemy"
+	bage "тить себя в копию"
+	next "противника"
 	dex
 
 _MeowthDexEntry::
-	text "Adores circular"
-	next "objects. Wanders"
-	next "the streets on a"
+	text "Обожает круглые"
+	next "предметы. Бродит"
+	next "по улицам каждую"
 
-	bage "nightly basis to"
-	next "look for dropped"
-	next "loose change"
+	bage "ночь в поисках"
+	next "выпавшей из"
+	next "кармана мелочи"
 	dex
 
 _KrabbyDexEntry::
-	text "Its pincers are"
-	next "not only powerful"
-	next "weapons, they are"
+	text "Клешни не"
+	next "просто мощное"
+	next "оружие, они также"
 
-	bage "used for balance"
-	next "when walking"
-	next "sideways"
+	bage "используются для"
+	next "баланса при"
+	next "ходьбе боком"
 	dex
 
 _VulpixDexEntry::
-	text "At the time of"
-	next "birth, it has"
-	next "just one tail."
+	text "При рождении име-"
+	next "ет только один"
+	next "хвост. Хвост на-"
 
-	bage "The tail splits"
-	next "from its tip as"
-	next "it grows older"
+	bage "чинает делиться"
+	next "на с кончика по"
+	next "мере взросления"
 	dex
 
 _NinetalesDexEntry::
-	text "Very smart and"
-	next "very vengeful."
-	next "Grabbing one of"
+	text "Очень умный и"
+	next "мстительный."
+	next "Схватив один из"
 
-	bage "its many tails"
-	next "could result in a"
-	next "1000-year curse"
+	bage "хвостов вы риску-"
+	next "ете быть прокля-"
+	next "тым на 1000 лет"
 	dex
 
 _PikachuDexEntry::
-	text "When several of"
-	next "these #MON"
-	next "gather, their"
+	text "Когда несколько"
+	next "этих #МОНов"
+	next "собирается,"
 
-	bage "electricity could"
-	next "build and cause"
-	next "lightning storms"
+	bage "статика от них"
+	next "накапливается вы-"
+	next "зывая грозу"
 	dex
 
 _RaichuDexEntry::
-	text "Its long tail"
-	next "serves as a"
-	next "ground to protect"
+	text "Длинный хвост"
+	next "служит заземле-"
+	next "нием чтобы защи-"
 
-	bage "itself from its"
-	next "own high voltage"
-	next "power"
+	bage "тить себя самого"
+	next "от силы высокого"
+	next "напряжения"
 	dex
 
 _DratiniDexEntry::
-	text "Long considered a"
-	next "mythical #MON"
-	next "until recently"
+	text "Долгое время"
+	next "считался мифом,"
+	next "пока недавно"
 
-	bage "when a small"
-	next "colony was found"
-	next "living underwater"
+	bage "под водой не была"
+	next "найдена их ма-"
+	next "ленькая колония"
 	dex
 
 _DragonairDexEntry::
-	text "A mystical #MON"
-	next "that exudes a"
-	next "gentle aura."
+	text "Мистический"
+	next "#МОН излучаю-"
+	next "щий нежную ауру."
 
-	bage "Has the ability"
-	next "to change climate"
-	next "conditions"
+	bage "Обладает способ-"
+	next "ностью менять"
+	next "климат"
 	dex
 
 _KabutoDexEntry::
-	text "A #MON that"
-	next "was resurrected"
-	next "from a fossil"
+	text "#МОН который"
+	next "был воскрешён из"
+	next "окаменелости най-"
 
-	bage "found in what was"
-	next "once the ocean"
-	next "floor eons ago"
+	bage "денной в месте"
+	next "что было океаном"
+	next "млн. лет  назад"
 	dex
 
 _KabutopsDexEntry::
-	text "Its sleek shape is"
-	next "perfect for swim-"
-	next "ming. It slashes"
+	text "Обтекаемая форма"
+	next "идеальна для пла-"
+	next "вания. Кромсает"
 
-	bage "prey with its"
-	next "claws and drains"
-	next "the body fluids"
+	bage "свою добычу ког-"
+	next "тями и высасывает"
+	next "жидкости"
 	dex
 
 _HorseaDexEntry::
-	text "Known to shoot"
-	next "down flying bugs"
-	next "with precision"
+	text "Известен тем что"
+	next "сбивает летающих"
+	next "насекомых струями"
 
-	bage "blasts of ink"
-	next "from the surface"
-	next "of the water"
+	bage "чернил, стреляя"
+	next "у поверхности"
+	next "воды"
 	dex
 
 _SeadraDexEntry::
-	text "Capable of swim-"
-	next "ming backwards by"
-	next "rapidly flapping"
+	text "Способен плавать"
+	next "назад быстро"
+	next "махая крылообраз-"
 
-	bage "its wing-like"
-	next "pectoral fins and"
-	next "stout tail"
+	bage "ными грудными"
+	next "плавниками и"
+	next "крепким хвостом"
 	dex
 
 _SandshrewDexEntry::
-	text "Burrows deep"
-	next "underground in"
-	next "arid locations"
+	text "Зарывается глубо-"
+	next "ко под землю в"
+	next "засушливых местах"
 
-	bage "far from water."
-	next "It only emerges"
-	next "to hunt for food"
+	bage "вдали от воды."
+	next "Поднимается лишь"
+	next "для охоты на еду"
 	dex
 
 _SandslashDexEntry::
-	text "Curls up into a"
-	next "spiny ball when"
-	next "threatened. It"
+	text "Сворачивается в"
+	next "колючий комок при"
+	next "опасности. Может"
 
-	bage "can roll while"
-	next "curled up to"
-	next "attack or escape"
+	bage "кататься свернув-"
+	next "шись для атаки"
+	next "или побега"
 	dex
 
 _OmanyteDexEntry::
-	text "Although long"
-	next "extinct, in rare"
-	next "cases, it can be"
+	text "Хоть давно вымер"
+	next "в редких случаях"
+	next "может быть генно"
 
-	bage "genetically"
-	next "resurrected from"
-	next "fossils"
+	bage "восстановлен на"
+	next "основе окамене-"
+	next "лостей"
 	dex
 
 _OmastarDexEntry::
-	text "A prehistoric"
-	next "#MON that died"
-	next "out when its"
+	text "Доисторический"
+	next "#МОН вымерший"
+	next "когда его ракови-"
 
-	bage "heavy shell made"
-	next "it impossible to"
-	next "catch prey"
+	bage "на стала слишком"
+	next "тяжёлой чтобы"
+	next "ловить добычу"
 	dex
 
 _JigglypuffDexEntry::
-	text "When its huge eyes"
-	next "light up, it sings"
-	next "a mysteriously"
+	text "Когда огромные"
+	next "глаза загораются,"
+	next "поет загадочную"
 
-	bage "soothing melody"
-	next "that lulls its"
-	next "enemies to sleep"
+	bage "успокаивающую"
+	next "мелодию убаюки-"
+	next "вающую врагов"
 	dex
 
 _WigglytuffDexEntry::
-	text "The body is soft"
-	next "and rubbery. When"
-	next "angered, it will"
+	text "Тело мягкое и ре-"
+	next "зиновое. Когда"
+	next "разгневан втяги-"
 
-	bage "suck in air and"
-	next "inflate itself to"
-	next "an enormous size"
+	bage "вает воздух и на-"
+	next "дувается до ог-"
+	next "ромныых размеров"
 	dex
 
 _EeveeDexEntry::
-	text "Its genetic code"
-	next "is irregular."
-	next "It may mutate if"
+	text "Её генетический"
+	next "код непостоянен."
+	next "Может мутировать"
 
-	bage "it is exposed to"
-	next "radiation from"
-	next "element STONEs"
+	bage "Если подвергнется"
+	next "излучению КАМНЕЙ"
+	next "элементов"
 	dex
 
 _FlareonDexEntry::
-	text "When storing"
-	next "thermal energy in"
-	next "its body, its"
+	text "Накопляя термаль-"
+	next "ную энергию в"
+	next "своём теле, её"
 
-	bage "temperature could"
-	next "soar to over 1600"
-	next "degrees"
+	bage "температура может"
+	next "подниматься более"
+	next "1000 градусов"
 	dex
 
 _JolteonDexEntry::
-	text "It accumulates"
-	next "negative ions in"
-	next "the atmosphere to"
+	text "Накапливает нега-"
+	next "тивные ионы из"
+	next "атмосферы чтобы"
 
-	bage "blast out 10000-"
-	next "volt lightning"
-	next "bolts"
+	bage "выбрасывать мол-"
+	next "нии более 10000"
+	next "Вольт"
 	dex
 
 _VaporeonDexEntry::
-	text "Lives close to"
-	next "water. Its long"
-	next "tail is ridged"
+	text "Живет рядом с во-"
+	next "дой. Хвостовой"
+	next "плавник имеет"
 
-	bage "with a fin which"
-	next "is often mistaken"
-	next "for a mermaid's"
+	bage "ребристость и по-"
+	next "крыт чешуёй как"
+	next "у русалки"
 	dex
 
 _MachopDexEntry::
-	text "Loves to build"
-	next "its muscles."
-	next "It trains in all"
+	text "Любит качать свои"
+	next "мышцы. Трениру-"
+	next "ется во всех"
 
-	bage "styles of martial"
-	next "arts to become"
-	next "even stronger"
+	bage "стилях боевых"
+	next "искусств чтобы"
+	next "стать ещё сильнее"
 	dex
 
 _ZubatDexEntry::
-	text "Forms colonies in"
-	next "perpetually dark"
-	next "places. Uses"
+	text "Образует колонии"
+	next "в местах с кроме-"
+	next "шной тьмой. Испо-"
 
-	bage "ultrasonic waves"
-	next "to identify and"
-	next "approach targets"
+	bage "льзует ультра во-"
+	next "лны чтобы найти и"
+	next "преследовать цель"
 	dex
 
 _EkansDexEntry::
-	text "Moves silently"
-	next "and stealthily."
-	next "Eats the eggs of"
+	text "Двигается бесшум-"
+	next "но и незаметно."
+	next "Ест яйца птиц,"
 
-	bage "birds, such as"
-	next "PIDGEY and"
-	next "SPEAROW, whole"
+	bage "таких как ПИДЖИ"
+	next "и СПЕРОУ целиком"
 	dex
 
 _ParasDexEntry::
-	text "Burrows to suck"
-	next "tree roots. The"
-	next "mushrooms on its"
+	text "Роет норы, чтобы"
+	next "сосать корни."
+	next "Грибы на спине"
 
-	bage "back grow by draw-"
-	next "ing nutrients from"
-	next "the bug host"
+	bage "растут высасывая"
+	next "питательные в-ва"
+	next "из жука-хозяина"
 	dex
 
 _PoliwhirlDexEntry::
-	text "Capable of living"
-	next "in or out of"
-	next "water. When out"
+	text "Способен жить в"
+	next "воде и вне неё."
+	next "Находясь вне воды"
 
-	bage "of water, it"
-	next "sweats to keep"
-	next "its body slimy"
+	bage "потеет чтобы"
+	next "сохранить"
+	next "тело склизким"
 	dex
 
 _PoliwrathDexEntry::
-	text "An adept swimmer"
-	next "at both the front"
-	next "crawl and breast"
+	text "Искусный пловец"
+	next "как в стиле кроль"
+	next "так и брасом"
 
-	bage "stroke. Easily"
-	next "overtakes the best"
-	next "human swimmers"
+	bage "Легко обогнал"
+	next "лучших пловцов"
+	next "среди людей"
 	dex
 
 _WeedleDexEntry::
-	text "Often found in"
-	next "forests, eating"
-	next "leaves."
+	text "Часто встречается"
+	next "в лесах. Поедает"
+	next "листья. У него"
 
-	bage "It has a sharp"
-	next "venomous stinger"
-	next "on its head"
+	bage "острое ядовитое"
+	next "жало на голове"
 	dex
 
 _KakunaDexEntry::
-	text "Almost incapable"
-	next "of moving, this"
-	next "#MON can only"
+	text "Практически нес-"
+	next "пособен двигаться"
+	next "поэтому"
 
-	bage "harden its shell"
-	next "to protect itself"
-	next "from predators"
+	bage "может только ук-"
+	next "реплять оболочку"
+	next "от хишников"
 	dex
 
 _BeedrillDexEntry::
-	text "Flies at high"
-	next "speed and attacks"
-	next "using its large"
+	text "Летает на большой"
+	next "скорости и атаку-"
+	next "ет своими больши-"
 
-	bage "venomous stingers"
-	next "on its forelegs"
-	next "and tail"
+	bage "ми ядовитыми жа-"
+	next "лами на передних"
+	next "лапах и хвосте"
 	dex
 
 _DodrioDexEntry::
-	text "Uses its three"
-	next "brains to execute"
-	next "complex plans."
+	text "Использует три"
+	next "головы в своих"
+	next "сложных планах."
 
-	bage "While two heads"
-	next "sleep, one head"
-	next "stays awake"
+	bage "Пока две головы"
+	next "спят, одна оста-"
+	next "ётся на стороже"
 	dex
 
 _PrimeapeDexEntry::
-	text "Always furious"
-	next "and tenacious to"
-	next "boot. It will not"
+	text "Всегда в ярости"
+	next "и впридачу нас-"
+	next "тырный. Не"
 
-	bage "abandon chasing"
-	next "its quarry until"
-	next "it is caught"
+	bage "остановится в по-"
+	next "гоне за добычей"
+	next "пока не поймает"
 	dex
 
 _DugtrioDexEntry::
-	text "A team of DIGLETT"
-	next "triplets."
-	next "It triggers huge"
+	text "Команда из трио"
+	next "ДИГГЛЕТов. Прово-"
+	next "цируют большие"
 
-	bage "earthquakes by"
-	next "burrowing 60 miles"
-	next "underground"
+	bage "землетрясения за-"
+	next "капываясь на 100"
+	next "км под землю"
 	dex
 
 _VenomothDexEntry::
-	text "The dust-like"
-	next "scales covering"
-	next "its wings are"
+	text "Похожие на пыль"
+	next "чешуйки покрывают"
+	next "крылья окра-"
 
-	bage "color coded to"
-	next "indicate the kinds"
-	next "of poison it has"
+	bage "шенные в цвета"
+	next "индикаторы его"
+	next "ядовитости"
 	dex
 
 _DewgongDexEntry::
-	text "Stores thermal"
-	next "energy in its"
-	next "body. Swims at a"
+	text "Хранит термальную"
+	next "энергию в своём"
+	next "теле. Плавает со"
 
-	bage "steady 8 knots"
-	next "even in intensely"
-	next "cold waters"
+	bage "скоростью 8 узлов."
+	next "даже в очень"
+	next "холодных водах"
 	dex
 
 _CaterpieDexEntry::
-	text "Its short feet"
-	next "are tipped with"
-	next "suction pads that"
+	text "На коротких"
+	next "лапках есть при-"
+	next "соски, позволяю-"
 
-	bage "enable it to"
-	next "tirelessly climb"
-	next "slopes and walls"
+	bage "щие неутомимо"
+	next "лазать по склонам"
+	next "и стенам"
 	dex
 
 _MetapodDexEntry::
-	text "This #MON is"
-	next "vulnerable to"
-	next "attack while its"
+	text "Этот #МОН"
+	next "уязвим к атакам"
+	next "пока его оболочка"
 
-	bage "shell is soft,"
-	next "exposing its weak"
-	next "and tender body"
+	bage "мягкая, открывая"
+	next "его слабые и неж-"
+	next "ные места на теле"
 	dex
 
 _ButterfreeDexEntry::
-	text "In battle, it"
-	next "flaps its wings"
-	next "at high speed to"
+	text "В бою машет"
+	next "крыльями на"
+	next "высокой скорости"
 
-	bage "release highly"
-	next "toxic dust into"
-	next "the air"
+	bage "чтобы выделять"
+	next "крайне токсичную"
+	next "пыльцу в воздух"
 	dex
 
 _MachampDexEntry::
-	text "Using its heavy"
-	next "muscles, it throws"
-	next "powerful punches"
+	text "Использует свои"
+	next "массивные мышцы"
+	next "для мощных ударов"
 
-	bage "that can send the"
-	next "victim clear over"
-	next "the horizon"
+	bage "которые могут от-"
+	next "править жертву в"
+	next "полёт за горизонт"
 	dex
 
 _GolduckDexEntry::
-	text "Often seen swim-"
-	next "ming elegantly by"
-	next "lake shores. It"
+	text "Часто элегантно"
+	next "плавает вдоль бе-"
+	next "регов озёр. Его"
 
-	bage "is often mistaken"
-	next "for the Japanese"
-	next "monster, Kappa"
+	bage "часто путают с"
+	next "Японским монстром"
+	next "Каппа"
 	dex
 
 _HypnoDexEntry::
-	text "When it locks eyes"
-	next "with an enemy, it"
-	next "will use a mix of"
+	text "Встречаясь взгля-"
+	next "дом с врагом"
+	next "использует комбо"
 
-	bage "PSI moves such as"
-	next "HYPNOSIS and"
-	next "CONFUSION"
+	bage "из ПСИ умений как"
+	next "ГИПНОЗ и"
+	next "СМЯТЕНИЕ"
 	dex
 
 _GolbatDexEntry::
-	text "Once it strikes,"
-	next "it will not stop"
-	next "draining energy"
+	text "Нанеся удар, не"
+	next "прекратит высасы-"
+	next "вать энергию из"
 
-	bage "from the victim"
-	next "even if it gets"
-	next "too heavy to fly"
+	bage "жертвы даже когда"
+	next "станет слишком"
+	next "тяжело летать"
 	dex
 
 _MewtwoDexEntry::
-	text "It was created by"
-	next "a scientist after"
-	next "years of horrific"
+	text "Был создан"
+	next "ученым после мно-"
+	next "голетних ужасных"
 
-	bage "gene splicing and"
-	next "DNA engineering"
-	next "experiments"
+	bage "опытов над его"
+	next "ДНК и генной"
+	next "инжинерии"
 	dex
 
 _SnorlaxDexEntry::
-	text "Very lazy. Just"
-	next "eats and sleeps."
-	next "As its rotund"
+	text "Очень ленивый."
+	next "Только ест и спит"
+	next "Поскольку стано-"
 
-	bage "bulk builds, it"
-	next "becomes steadily"
-	next "more slothful"
+	bage "вится только боль"
+	next "ше, то и лени в"
+	next "нём прибавляется"
 	dex
 
 _MagikarpDexEntry::
-	text "In the distant"
-	next "past, it was"
-	next "somewhat stronger"
+	text "В далеком прошлом"
+	next "был намного"
+	next "сильнее чем"
 
-	bage "than the horribly"
-	next "weak descendants"
-	next "that exist today"
+	bage "ужасающе слабые"
+	next "потомки существу-"
+	next "ющие ныне"
 	dex
 
 _MukDexEntry::
-	text "Thickly covered"
-	next "with a filthy,"
-	next "vile sludge. It"
+	text "Густо покрыт"
+	next "грязной мерзкой"
+	next "слизью. Настолько"
 
-	bage "is so toxic, even"
-	next "its footprints"
-	next "contain poison"
+	bage "токсичный"
+	next "что даже его"
+	next "следы ядовиты"
 	dex
 
 _KinglerDexEntry::
-	text "The large pincer"
-	next "has 10000 hp of"
-	next "crushing power."
+	text "Большая клешня"
+	next "имеет 10000 ед."
+	next "разрушительной"
 
-	bage "However, its huge"
-	next "size makes it"
-	next "unwieldy to use"
+	bage "силы. Однако её"
+	next "размер на деле"
+	next "очень неудобный"
 	dex
 
 _CloysterDexEntry::
-	text "When attacked, it"
-	next "launches its"
-	next "horns in quick"
+	text "Когда не него на-"
+	next "падают, запускает"
+	next "свои рога в серии"
 
-	bage "volleys. Its"
-	next "innards have"
-	next "never been seen"
+	bage "ударов. Его внут-"
+	next "ренности никогда"
+	next "не видели"
 	dex
 
 _ElectrodeDexEntry::
-	text "It stores electric"
-	next "energy under very"
-	next "high pressure."
+	text "Накапливает"
+	next "электричество под"
+	next "выскоим давлением"
 
-	bage "It often explodes"
-	next "with little or no"
-	next "provocation"
+	bage "Часто взрывается"
+	next "даже при малейшей"
+	next "провокации"
 	dex
 
 _ClefableDexEntry::
-	text "A timid fairy"
-	next "#MON that is"
-	next "rarely seen. It"
+	text "Боязливая фея."
+	next "Этого #МОНа"
+	next "редко видели. Она"
 
-	bage "will run and hide"
-	next "the moment it"
-	next "senses people"
+	bage "убежит и спрячет-"
+	next "ся как только"
+	next "почует людей"
 	dex
 
 _WeezingDexEntry::
-	text "Where two kinds"
-	next "of poison gases"
-	next "meet, 2 KOFFINGs"
+	text "В метсах где два"
+	next "вида газа смеши-"
+	next "вается 2 КОФФИНГа"
 
-	bage "can fuse into a"
-	next "WEEZING over many"
-	next "years"
+	bage "могут слиться в"
+	next "ВИЗЗИНГа спустя"
+	next "много лет"
 	dex
 
 _PersianDexEntry::
-	text "Although its fur"
-	next "has many admirers,"
-	next "it is tough to"
+	text "Хоть у его меха"
+	next "и есть много пок-"
+	next "лонников, его тя-"
 
-	bage "raise as a pet"
-	next "because of its"
-	next "fickle meanness"
+	bage "жело вырастить"
+	next "из-за каприз-"
+	next "ной злобности"
 	dex
 
 _MarowakDexEntry::
-	text "The bone it holds"
-	next "is its key weapon."
-	next "It throws the"
+	text "Кость которую он"
+	next "держит - оружие"
+	next "Он бросает кость"
 
-	bage "bone skillfully"
-	next "like a boomerang"
-	next "to KO targets"
+	bage "мастерски как бу-"
+	next "меранг нокаутируя"
+	next "противников"
 	dex
 
 _HaunterDexEntry::
-	text "Because of its"
-	next "ability to slip"
-	next "through block"
+	text "Из-за способности"
+	next "проходить"
+	next "сквозь стены,"
 
-	bage "walls, it is said"
-	next "to be from an-"
-	next "other dimension"
+	bage "говорят что он"
+	next "из другого"
+	next "измерения"
 	dex
 
 _AbraDexEntry::
-	text "Using its ability"
-	next "to read minds, it"
-	next "will identify"
+	text "Используя"
+	next "способности"
+	next "чтения мыслей он"
 
-	bage "impending danger"
-	next "and TELEPORT to"
-	next "safety"
+	bage "может предвидеть"
+	next "опасность и испо-"
+	next "льзовать ТЕЛЕПОРТ"
 	dex
 
 _AlakazamDexEntry::
-	text "Its brain can out-"
-	next "perform a super-"
-	next "computer."
+	text "Его мозг превос-"
+	next "ходит супер ком-"
+	next "пьютер. Говорят"
 
-	bage "Its intelligence"
-	next "quotient is said"
-	next "to be 5,000"
+	bage "его коэффициент"
+	next "интеллекта равен"
+	next "5,000"
 	dex
 
 _PidgeottoDexEntry::
-	text "Very protective"
-	next "of its sprawling"
-	next "territorial area,"
+	text "Очень территори-"
+	next "ален на своих об-"
+	next "ширных владениях,"
 
-	bage "this #MON will"
-	next "fiercely peck at"
-	next "any intruder"
+	bage "этот #МОН бу-"
+	next "дет яростно кле-"
+	next "вать нарушителя"
 	dex
 
 _PidgeotDexEntry::
-	text "When hunting, it"
-	next "skims the surface"
-	next "of water at high"
+	text "Охотясь скользит"
+	next "по поверхности"
+	next "воды на высокой"
 
-	bage "speed to pick off"
-	next "unwary prey such"
-	next "as MAGIKARP"
+	bage "скорости."
+	next "Любит ловить"
+	next "МАДЖИКАРПов"
 	dex
 
 _StarmieDexEntry::
-	text "Its central core"
-	next "glows with the"
-	next "seven colors of"
+	text "Ядро в центре"
+	next "светится семью"
+	next "цветами радуги."
 
-	bage "the rainbow. Some"
-	next "people value the"
-	next "core as a gem"
+	bage "Некоторые люди"
+	next "ценят ядро как"
+	next "украшение"
 	dex
 
 _BulbasaurDexEntry::
-	text "A strange seed was"
-	next "planted on its"
-	next "back at birth."
+	text "Странное семечко"
+	next "посажено на спину"
+	next "при рождении"
 
-	bage "The plant sprouts"
-	next "and grows with"
-	next "this #MON"
+	bage "Растение растёт и"
+	next "цветёт вместе с"
+	next "ростом #МОНа"
 	dex
 
 _VenusaurDexEntry::
-	text "The plant blooms"
-	next "when it is"
-	next "absorbing solar"
+	text "Растение цветёт"
+	next "поглощая солнеч-"
+	next "ную энергию. Оно"
 
-	bage "energy. It stays"
-	next "on the move to"
-	next "seek sunlight"
+	bage "остаётся в дви-"
+	next "жении для поиска"
+	next "солнечного света"
 	dex
 
 _TentacruelDexEntry::
-	text "The tentacles are"
-	next "normally kept"
-	next "short. On hunts,"
+	text "Щупальца обычно"
+	next "короткие. Во"
+	next "время охоты они"
 
-	bage "they are extended"
-	next "to ensnare and"
-	next "immobilize prey"
+	bage "удлиняются чтобы"
+	next "опутать и обезд-"
+	next "вижить жертву"
 	dex
 
 _GoldeenDexEntry::
-	text "Its tail fin"
-	next "billows like an"
-	next "elegant ballroom"
+	text "Хвостовой плавник"
+	next "развевается"
+	next "как эелегантное"
 
-	bage "dress, giving it"
-	next "the nickname of"
-	next "the Water Queen"
+	bage "бальное платье."
+	next "Отсюда прозвище"
+	next "Водяная Королева"
 	dex
 
 _SeakingDexEntry::
-	text "In the autumn"
-	next "spawning season,"
-	next "they can be seen"
+	text "Осенью в период"
+	next "нереста, их можно"
+	next "увидеть плывущими"
 
-	bage "swimming power-"
-	next "fully up rivers"
-	next "and creeks"
+	bage "вверх по течению"
+	next "рек и ручьёв"
 	dex
 
 _PonytaDexEntry::
-	text "Its hooves are 10"
-	next "times harder than"
-	next "diamonds. It can"
+	text "Её копыта в 10"
+	next "раз твёрже алмаза"
+	next "Они могут растоп-"
 
-	bage "trample anything"
-	next "completely flat"
-	next "in little time"
+	bage "тать что угодно"
+	next "влепёшку за"
+	next "короткое время"
 	dex
 
 _RapidashDexEntry::
-	text "Very competitive,"
-	next "this #MON will"
-	next "chase anything"
+	text "Очень игривая."
+	next "Этот #МОН"
+	next "преследует всё"
 
-	bage "that moves fast"
-	next "in the hopes of"
-	next "racing it"
+	bage "что быстро дви-"
+	next "жется в надежде"
+	next "на гонку"
 	dex
 
 _RattataDexEntry::
-	text "Bites anything"
-	next "when it attacks."
-	next "Small and very"
+	text "Атакуя кусает все"
+	next "подряд. Маленький"
+	next "и очень быстрый."
 
-	bage "quick, it is a"
-	next "common sight in"
-	next "many places"
+	bage "Его можно увидеть"
+	next "в большом коли-"
+	next "честве мест"
 	dex
 
 _RaticateDexEntry::
-	text "It uses its whis-"
-	next "kers to maintain"
-	next "its balance."
+	text "Использует свои"
+	next "усы как балансир."
+	next "По-видимому он."
 
-	bage "It apparently"
-	next "slows down if"
-	next "they are cut off"
+	bage "замедляется если"
+	next "их отрезать"
 	dex
 
 _NidorinoDexEntry::
-	text "An aggressive"
-	next "#MON that is"
-	next "quick to attack."
+	text "Агрессивный"
+	next "#МОН который"
+	next "быстр на расправу"
 
-	bage "The horn on its"
-	next "head secretes a"
-	next "powerful venom"
+	bage "Рог на голове вы-"
+	next "деляет мощный яд"
 	dex
 
 _NidorinaDexEntry::
-	text "The female's horn"
-	next "develops slowly."
-	next "Prefers physical"
+	text "У самок рог раз-"
+	next "вивается медленно"
+	next "Предпочитает физ."
 
-	bage "attacks such as"
-	next "clawing and"
-	next "biting"
+	bage "атаки такие как"
+	next "царапание и"
+	next "кусание"
 	dex
 
 _GeodudeDexEntry::
-	text "Found in fields"
-	next "and mountains."
-	next "Mistaking them"
+	text "Встречаются в"
+	next "полях и горах."
+	next "Люди часто споты-"
 
-	bage "for boulders,"
-	next "people often step"
-	next "or trip on them"
+	bage "каются об них"
+	next "принимая за"
+	next "булыжник"
 	dex
 
 _PorygonDexEntry::
-	text "A #MON that"
-	next "consists entirely"
-	next "of programming"
+	text "#МОН состоящий"
+	next "исключительно из"
+	next "програмного кода."
 
-	bage "code. Capable of"
-	next "moving freely in"
-	next "cyberspace"
+	bage "Способен свободно"
+	next "передвигаться в"
+	next "киберпространстве"
 	dex
 
 _AerodactylDexEntry::
-	text "A ferocious, pre-"
-	next "historic #MON"
-	next "that goes for the"
+	text "Яростный доисто-"
+	next "рический #МОН"
+	next "метящийся в горло"
 
-	bage "enemy's throat"
-	next "with its serrated"
-	next "saw-like fangs"
+	bage "врага своими за-"
+	next "зубренными как"
+	next "пила клыками"
 	dex
 
 _MagnemiteDexEntry::
-	text "Uses anti-gravity"
-	next "to stay suspended."
-	next "Appears without"
+	text "Использует анти-"
+	next "гравитацию. Появ-"
+	next "ляется без преду-"
 
-	bage "warning and uses"
-	next "THUNDER WAVE and"
-	next "similar moves"
+	bage "преждения и ис-"
+	next "пользует приём"
+	next "ВОЛНА ГРОМА"
 	dex
 
 _CharmanderDexEntry::
-	text "Obviously prefers"
-	next "hot places. When"
-	next "it rains, steam"
+	text "Предпочитает"
+	next "жаркие места."
+	next "Во время дождя"
 
-	bage "is said to spout"
-	next "from the tip of"
-	next "its tail"
+	bage "из кончика его"
+	next "хвоста бьёт пар"
 	dex
 
 _SquirtleDexEntry::
-	text "After birth, its"
-	next "back swells and"
-	next "hardens into a"
+	text "После рождения"
+	next "спина набухает и"
+	next "твердеет превра-"
 
-	bage "shell. Powerfully"
-	next "sprays foam from"
-	next "its mouth"
+	bage "щаясь в панцирь."
+	next "С силой брызжет"
+	next "пеной изо рта"
 	dex
 
 _CharmeleonDexEntry::
-	text "When it swings"
-	next "its burning tail,"
-	next "it elevates the"
+	text "Когда машет своим"
+	next "горящим хвостом,"
+	next "то поднимает"
 
-	bage "temperature to"
-	next "unbearably high"
-	next "levels"
+	bage "температуру до"
+	next "невыносимо"
+	next "высокого уровня"
 	dex
 
 _WartortleDexEntry::
-	text "Often hides in"
-	next "water to stalk"
-	next "unwary prey. For"
+	text "Часто прячется в"
+	next "воде выслеживая"
+	next "неосторожную до-"
 
-	bage "swimming fast, it"
-	next "moves its ears to"
-	next "maintain balance"
+	bage "бычу. Когда пла-"
+	next "вает быстро, уши"
+	next "держат баланс"
 	dex
 
 _CharizardDexEntry::
-	text "Spits fire that"
-	next "is hot enough to"
-	next "melt boulders."
+	text "Плюётся огнём,"
+	next "способным плавить"
+	next "валуны. Известено"
 
-	bage "Known to cause"
-	next "forest fires"
-	next "unintentionally"
+	bage "что вызывает лес-"
+	next "ные пожары, но"
+	next "непреднамеренно"
 	dex
 
 _OddishDexEntry::
-	text "During the day,"
-	next "it keeps its face"
-	next "buried in the"
+	text "Днём, держит своё"
+	next "лицо закопанным"
+	next "под землю. Ночью"
 
-	bage "ground. At night,"
-	next "it wanders around"
-	next "sowing its seeds"
+	bage "же бродит по"
+	next "округе. Разбрасы-"
+	next "вая свои семена"
 	dex
 
 _GloomDexEntry::
-	text "The fluid that"
-	next "oozes from its"
-	next "mouth isn't drool."
+	text "Жидкость вытекаю-"
+	next "щая изо рта"
+	next "не слюна."
 
-	bage "It is a nectar"
-	next "that is used to"
-	next "attract prey"
+	bage "Это нектар"
+	next "для првлечения"
+	next "добычи"
 	dex
 
 _VileplumeDexEntry::
-	text "The larger its"
-	next "petals, the more"
-	next "toxic pollen it"
+	text "Чем больше"
+	next "лепестки, тем"
+	next "больше токсичной"
 
-	bage "contains. Its big"
-	next "head is heavy and"
-	next "hard to hold up"
+	bage "пыльцы они содер-"
+	next "жат. Его голова"
+	next "очень тяжёлая"
 	dex
 
 _BellsproutDexEntry::
-	text "A carnivorous"
-	next "#MON that traps"
-	next "and eats bugs."
+	text "Это хищный"
+	next "#МОН который"
+	next "ловит и ест жуков"
 
-	bage "It uses its root"
-	next "feet to soak up"
-	next "needed moisture"
+	bage "Он использует"
+	next "корни впитывая"
+	next "необходимую влагу"
 	dex
 
 _WeepinbellDexEntry::
-	text "It spits out"
-	next "POISONPOWDER to"
-	next "immobilize the"
+	text "Он выплевывает"
+	next "ЯДО-ПОРОШОК чтобы"
+	next "обездвижить врага"
 
-	bage "enemy and then"
-	next "finishes it with"
-	next "a spray of ACID"
+	bage "и затем кончает"
+	next "его бразгами"
+	next "КИСЛОТЫ"
 	dex
 
 _VictreebelDexEntry::
-	text "Said to live in"
-	next "huge colonies"
-	next "deep in jungles,"
+	text "Говорят что оби-"
+	next "тает большими ко"
+	next "лониями глубоко в"
 
-	bage "although no one"
-	next "has ever returned"
-	next "from there"
+	bage "джунглях. Хотя"
+	next "оттуда никто и не"
+	next "вернулся"
 	dex

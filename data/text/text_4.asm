@@ -1,101 +1,102 @@
 _PokemartGreetingText::
-	text "Hi there!"
-	next "May I help you?"
+	text "Привет!"
+	next "Чем могу помочь?"
 	done
 
 _PokemonFaintedText::
 	text_ram_namebuffer
 	text_start
-	line "fainted!"
+	line "повержен!"
 	done
 
 _PlayerBlackedOutText::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
+	text "у <PLAYER> больше"
+	line "нет #МОНов!"
 
-	para "<PLAYER> blacked"
-	line "out!"
+	para "<PLAYER> упал"
+	line "в обморок!"
 	prompt
 
 _RepelWoreOffText::
-	text "REPEL's effect"
-	line "wore off."
+	text "РЕПЕЛЕНТ"
+	line "выветрился."
 	prompt
 
 _RepelUseAnotherText::
-	text "Use another?"
+	text "Использовать"
+	line "другой?"
 	done
 
 _PokemartBuyingGreetingText::
-	text "Take your time."
+	text "Не спеши."
 	done
 
 _PokemartTellBuyPriceText::
 	text_ram_stringbuffer
 	text "?"
-	line "That will be"
+	line "Это стоит"
 	cont "¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text ". OK?"
+	text ". ОК?"
 	done
 
 _PokemartBoughtItemText::
-	text "Here you are!"
-	line "Thank you!"
+	text "Держи!"
+	line "Спасибо!"
 	prompt
 
 _GenericYouDontHaveEnoughMoneyText::
 _PokemartNotEnoughMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "Тебе не хватает"
+	line "денег."
 	prompt
 
 _PokemonSellingGreetingText::
-	text "What would you"
-	line "like to sell?"
+	text "Что бы вы хотели"
+	line "продать?"
 	done
 
 _PokemartTellSellPriceText::
-	text "I can pay you"
+	text "Я дам"
 	line "¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text " for that."
+	text " за это."
 	done
 
 _PokemartItemBagEmptyText::
-	text "You don't have"
-	line "anything to sell."
+	text "У вас ничего на"
+	line "продажу."
 	prompt
 
 _PokemartUnsellableItemText::
-	text "I can't put a"
-	line "price on that."
+	text "На это я не могу"
+	line "установить цену."
 	prompt
 
 _PokemartThankYouText::
-	text "Thank you!"
+	text "Спасибо!"
 	done
 
 _PokemartAnythingElseText::
-	text "Is there anything"
-	line "else I can do?"
+	text "Что-то ещё могу"
+	line "сделать для вас?"
 	done
 
 _LearnedMove1Text::
 	text_ram wLearnMoveMonName
-	text " learned"
+	text " выучил"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
 
 _WhichMoveToForgetText::
-	text "Which move should"
-	next "be forgotten?"
+	text "Какое умение"
+	next "забыть?"
 	prompt
 
 _AbandonLearningText::
-	text "Abandon learning"
+	text "Не учить"
 	line "@"
 	text_ram_stringbuffer
 	text "?"
@@ -104,7 +105,7 @@ _AbandonLearningText::
 _DidNotLearnText::
 	text_ram wLearnMoveMonName
 	text_start
-	line "did not learn"
+	line "не выучил"
 	cont "@"
 	text_ram_stringbuffer
 	text "!"
@@ -112,54 +113,54 @@ _DidNotLearnText::
 
 _TryingToLearnText::
 	text_ram wLearnMoveMonName
-	text " is"
-	line "trying to learn"
+	text " пытается"
+	line "выучить"
 	cont "@"
 	text_ram_stringbuffer
 	text "!"
 	prompt
 
 _ButCantLearnMoreThanFourMoves::
-	text "But, @"
+	text "Но, @"
 	text_end
 
 _CantLearnMoreThanFourMoves::
 	text "@"
 	text_ram wLearnMoveMonName
 	text_start
-	line "can't learn more"
-	cont "than 4 moves!"
+	line "не может учить"
+	cont "больше 4 умений!"
 
-	para "Delete an older"
-	line "move to make room"
-	cont "for @"
+	para "Удалить старое"
+	line "умение для замены"
+	cont "на @"
 	text_ram_stringbuffer
 	text "?"
 	done
 
 _PressStartToLearnText::
-	text "Press START to"
-	line "select a move.@"
+	text "Нажми СТАРТ чтобы"
+	line "выбрать умение.@"
 	text_end
 
 _OneTwoAndText::
-	text "1, 2 and<...>@"
+	text "1, 2 и<...>@"
 	text_end
 
 _PoofText::
-	text " Poof!@"
+	text " Пуф!@"
 	text_end
 
 _ForgotAndText::
 	text_start
 	para "@"
 	text_ram wLearnMoveMonName
-	text " forgot"
+	text " забыл"
 	line "@"
 	text_ram_namebuffer
 	text "!"
 
-	para "And<...>"
+	para "И<...>"
 	prompt
 
 ;_HMCantDeleteText::
@@ -168,80 +169,80 @@ _ForgotAndText::
 ;	prompt
 
 _PokemonCenterWelcomeText::
-	text "Welcome to our"
-	line "#MON CENTER!"
+	text "Добро пожаловать в"
+	line "#ЦЕНТР!"
 
-	para "We heal your"
-	line "#MON back to"
-	cont "perfect health!"
+	para "Ваши #МОНы"
+	line "будут полностью"
+	cont "вылечены!"
 	prompt
 
 _ShallWeHealYourPokemonText::
-	text "Shall we heal your"
-	line "#MON?"
+	text "Вылечить ваших"
+	line "#МОНов?"
 	done
 
 _NeedYourPokemonText::
-	text "OK. We'll need"
-	line "your #MON."
+	text "Хорошо! Передайте"
+	line "свои #БОЛЛы."
 	done
 
 _PokemonCenterFastWelcomeText::
-	text "We'll heal your"
-	line "#MON quick."
+	text "Мы  подлатаем"
+	line "ваших #МОНов."
 	done
 
 _PokemonFightingFitText::
-	text "Thank you!"
-	line "Your #MON are"
-	cont "fighting fit!"
+	text "Готово!"
+	line "Ваши #МОНы в"
+	cont "отличной форме!"
 	prompt
 
 _PokemonCenterFarewellText::
-	text "We hope to see"
-	line "you again!"
+	text "Будем рады видеть"
+	line "вас снова!"
 	done
 
 _CableClubNPCAreaReservedFor2FriendsLinkedByCableText::
-	text "This area is"
-	line "reserved for 2"
-	cont "friends who are"
-	cont "linked by cable."
+	text "Это место предна-"
+	line "значено для 2"
+	cont "друзей, соединён-"
+	cont "ных кабелем."
 	done
 
 _CableClubNPCWelcomeText::
-	text "Welcome to the"
-	line "Cable Club!"
+	text "Добро пожаловать"
+	line "в Кабельный Клуб!"
 	done
 
 _CableClubNPCPleaseApplyHereHaveToSaveText::
-	text "Please apply here."
+	text "Подключитесь тут."
 
-	para "Before opening"
-	line "the link, we have"
-	cont "to save the game."
+	para "Перед соединением"
+	line "мы сохраним"
+	cont "игру."
 	done
 
 _CableClubNPCPleaseWaitText::
-	text "Please wait.@"
+	text "Подождите.@"
 	text_end
 
 _CableClubNPCLinkClosedBecauseOfInactivityText::
 	vc_patch Change_link_closed_inactivity_message
 IF DEF(_RED_VC) || DEF(_BLUE_VC)
-	text "Please come again!"
+	text "Будем ждать!"
 	done
 	text_start
-	db   "osed because of"
-	cont "inactivity."
+	db   "Закрыто из-за"
+	cont "неактива."
 ELSE
-	text "The link has been"
-	line "closed because of"
-	cont "inactivity."
+	text "Связь"
+	line "закрыта из-за"
+	cont "неактива."
 ENDC
 	vc_patch_end
 
-	para "Please contact"
-	line "your friend and"
-	cont "come again!"
+	para "Пожалуйста"
+	line "попробуйте"
+	cont "еще раз!"
 	done

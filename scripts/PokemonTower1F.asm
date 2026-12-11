@@ -37,7 +37,7 @@ PokemonTower1FGirlText:
 	predef_jump LearnsetTrainerScriptMain
 
 .pensivegirl
-	db "SAD LADY@"
+	db "ГРУСТНАЯ@"
 
 PokemonTower1FChannelerText:
 	text_far _PokemonTower1FChannelerText

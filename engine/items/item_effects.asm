@@ -1014,8 +1014,8 @@ ItemUseMedicine:
 	ld [wActionResultOrTookBattleTurn], a ; item use failed
 	jp PrintText
 .emptyPartyText
-	text "You don't have"
-	line "any #MON!"
+	text "У вас нет"
+	line "#МОНов!"
 	prompt
 .notUsingSoftboiled
 	call DisplayPartyMenu

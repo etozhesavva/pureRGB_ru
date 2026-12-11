@@ -1,210 +1,221 @@
 _GameCornerBeauty1Text::
-	text "Welcome!"
+	text "Добро"
+	line "пожаловать!"
 
-	para "You can exchange"
-	line "your coins for"
-	cont "fabulous prizes"
-	cont "next door."
+	para "Обменять монеты"
+	line "на шикарные"
+	cont "призы можно"
+	cont "по соседству."
 	done
 
 _GameCornerClerk1DoYouNeedSomeGameCoinsText::
-	text "Welcome to ROCKET"
-	line "GAME CORNER!"
+	text "Добро пожаловать"
+	line "в ИГРОВОЙ ЗАЛ"
+	cont "<ROCKET>А!"
 
-	para "Do you need some"
-	line "game coins?"
+	para "Нужны монеты"
+	line "для игры?"
 
-	para "It's ¥8000 for"
-	line "500 coins. Would"
-	cont "you like some?"
+	para "¥8000 за"
+	line "500 монет. Жела-"
+	cont "ете приобрести?"
 	done
 
 _GameCornerClerk1ThanksHereAre50CoinsText::
-	text "Thanks! Here are"
-	line "your 500 coins!"
+	text "Спасибо! Вот"
+	line "ваши 500 монет!"
 	prompt
 
 _CeladonGameCornerText_another500::
-	text "Want another 500?"
+	text "Взять еще 500?"
 	prompt
 
 _GameCornerClerk1PleaseComePlaySometimeText::
-	text "No? Please come"
-	line "play sometime!"
+	text "Нет?"
+	line "Заходите ещё!"
 	done
 
 _GameCornerClerk1CantAffordTheCoinsText::
-	text "You can't afford"
-	line "the coins!"
+	text "У вас не хватает"
+	line "денег!"
 	done
 
 _GameCornerClerk1CoinCaseIsFullText::
-	text "Oops! Your COIN"
-	line "CASE is full."
+	text "Упс! Твой ЧЕХОЛ"
+	line "ДЛЯ МОНЕТ полон."
 	done
 
 _GameCornerClerk1DontHaveCoinCaseText::
-	text "You don't have a"
-	line "COIN CASE!"
+	text "У тебя нет"
+	line "ЧЕХЛА ДЛЯ МОНЕТ!"
 	done
 
 _GameCornerMiddleAgedMan1Text::
-	text "Keep this quiet."
+	text "Тише, не шуми."
 
-	para "It's rumored that"
-	line "this place is run"
-	cont "by <TEAM><ROCKET>."
+	para "Ходят слухи,"
+	line "что это место"
+	cont "держит"
+	cont "<TEAM><ROCKET>А."
 	done
 
 _GameCornerBeauty2Text::
-	text "I think these"
-	line "machines have"
-	cont "different odds."
+	text "Мне кажется,"
+	line "у этих автоматов"
+	cont "разные шансы."
 	done
 
 _GameCornerFishingGuruWantToPlayText::
-	text "Kid, do you want"
-	line "to play?"
+	text "Малец, хочешь"
+	line "поиграть?"
 	prompt
 
 _GameCornerFishingGuruReceived10CoinsText::
-	text "<PLAYER> received"
-	line "10 coins!@"
+	text "<PLAYER> получил"
+	line "10 монет!@"
 	text_end
 
 _GameCornerFishingGuruDontNeedMyCoinsText::
-	text "You don't need my"
-	line "coins!"
+	text "Тебе не нужны"
+	line "мои монеты!"
 	done
 
 _GameCornerFishingGuruWinsComeAndGoText::
-	text "Wins seem to come"
-	line "and go."
+	text "Удача то прихо-"
+	line "дит, то уходит."
 	done
 
 _GameCornerMiddleAgedWomanText::
-	text "I'm having a"
-	line "wonderful time!"
+	text "Я замечательно"
+	line "провожу время!"
 	done
 
 _GameCornerGymGuideChampInMakingText::
-	text "Hey!"
+	text "Эй!"
 
-	para "You have better"
-	line "things to do,"
-	cont "champ in making!"
+	para "У тебя есть дела"
+	line "поважнее"
+	cont "будущий чемпион!"
 
-	para "CELADON GYM's"
-	line "LEADER is ERIKA!"
-	cont "She uses grass-"
-	cont "type #MON!"
+	para "ЛИДЕР ЗАЛА"
+	line "СЕЛАДОНА -"
+	cont "ЭРИКА!"
+	cont "Она использует"
+	cont "травяных"
+	cont "#МОНов"
 
-	para "She might appear"
-	line "docile, but don't"
-	cont "be fooled!"
+	para "Она кажется"
+	line "кроткой, но не"
+	cont "дай себя"
+	cont "обдурить!"
 	done
 
 _CeladonGameCornerText_gymguide::
-	text "I hear you beat"
-	line "ERIKA!"
+	text "Слышал, ты"
+	line "одолел ЭРИКУ!"
 	prompt
 
 _CeladonGameCornerGymGuideApexChipGrassText::
-	text "For grass #MON,"
-	line "an APEX CHIP will"
-	cont "evoke a lush"
-	cont "green forest or"
-	cont "jungle with a"
-	cont "thick canopy and"
-	cont "endless amounts"
-	cont "of plantlife."
+	text "Для травяных"
+	line "#МОНов АПЕКС"
+	cont "ЧИП воссоздаст"
+	cont "образ сочного"
+	cont "зеленого леса"
+	cont "или джунглей"
+	cont "с густой кроной"
+	cont "и обилием флоры"
 	prompt
 
 _GameCornerGymGuideTheyOfferRarePokemonText::
-	text "How about this"
-	line "Game Corner?"
+	text "Как тебе этот"
+	line "Игровой уголок?"
 
-	para "They offer rare"
-	line "#MON that can"
-	cont "be exchanged for"
-	cont "your coins."
+	para "Здесь предлагают"
+	line "редких #МОНов"
+	cont "в обмен на твои"
+	cont "монеты."
 
-	para "But, I just can't"
-	line "seem to win!"
+	para "Но я никак не"
+	line "могу выиграть!"
 	done
 
 _GameCornerGamblerText::
-	text "Games are scary!"
-	line "It's so easy to"
-	cont "get hooked!"
+	text "Игры - это зло!"
+	line "Так легко под-"
+	cont "сесть на крючок!"
 	done
 
 _GameCornerClerk2WantSomeCoinsText::
-	text "What's up? Want"
-	line "some coins?"
+	text "Как дела? Хочешь"
+	line "немного монет?"
 	prompt
 
 _GameCornerGentlemanReceived20CoinsText::
 _GameCornerClerk2Received20CoinsText::
-	text "<PLAYER> received"
-	line "20 coins!@"
+	text "<PLAYER> получил"
+	line "20 монет!@"
 	text_end
 
 _GameCornerClerk2YouHaveLotsOfCoinsText::
-	text "You have lots of"
-	line "coins!"
+	text "У тебя и так"
+	line "полно монет!"
 	done
 
 _GameCornerClerk2INeedMoreCoinsText::
-	text "Darn! I need more"
-	line "coins for the"
-	cont "#MON I want!"
+	text "Черт! Мне нужно"
+	line "больше монет на"
+	cont "#МОНа который"
+	cont "мне нужен!"
 	done
 
 _GameCornerGentlemanThrowingMeOffText::
-	text "Hey, what? You're"
-	line "throwing me off!"
-	cont "Here are some"
-	cont "coins, shoo!"
+	text "Эй, ты сбиваешь"
+	line "меня с толку!"
+	cont "Вот тебе монеты,"
+	cont "брысь отсюда!"
 	prompt
 
 _GameCornerGentlemanYouGotYourOwnCoinsText::
-	text "You've got your"
-	line "own coins!"
+	text "У тебя полно"
+	line "своих монет!"
 	done
 
 _GameCornerGentlemanCloselyWatchTheReelsText::
-	text "The trick is to"
-	line "watch the reels"
-	cont "closely!"
+	text "Весь секрет -"
+	line "внимательно"
+	cont "следить за"
+	cont "барабанами!"
 	done
 
 _GameCornerRocketImGuardingThisPosterText::
-	text "I'm guarding this"
-	line "poster!"
-	cont "Go away, or else!"
+	text "Я охраняю этот"
+	line "плакат!"
+	cont "Уходи, хуже"
+	cont "будет!"
 	done
 
 _Route21Fisher1EndBattleText::
 _GameCornerRocketBattleEndText::
-	text "Dang!"
+	text "Проклятье!"
 	prompt
 
 _GameCornerRocketAfterBattleText::
-	text "Our hideout might"
-	line "be discovered! I"
-	cont "better tell BOSS!"
+	text "Наше убежище"
+	line "могут раскрыть!"
+	cont "Надо доложить"
+	cont "БОССУ!"
 	done
 
 _GameCornerPosterSwitchBehindPosterText::
-	text "Hey!"
+	text "Эй!"
 
-	para "A switch behind"
-	line "the poster!?"
-	cont "Let's push it!@"
+	para "Переключатель"
+	line "за плакатом!?"
+	cont "Давай нажмем!@"
 	text_end
 
 _GameCornerOopsForgotCoinCaseText::
-	text "Oops! Forgot the"
-	line "COIN CASE!"
+	text "Упс! Позабыл"
+	line "ЧЕХОЛ ДЛЯ"
+	cont "МОНЕТ!"
 	done

@@ -382,31 +382,31 @@ SpecialEnterMap::
 	jp EnterMap
 
 ContinueText:
-	db "CONTINUE"
+	db "ПРОДОЛЖИТЬ"
 	next ""
 	; fallthrough
 
 NewGameText:
-	db   "NEW GAME"
-	next "OPTION@"
+	db   "НОВАЯ ИГРА"
+	next "НАСТРОЙКИ@"
 
 CableClubOptionsText:
-	db   "TRADE CENTER"
-	next "COLOSSEUM"
-	next "CANCEL@"
+	db   "ТОЧКА ОБМЕНА"
+	next "КОЛЛИЗЕЙ"
+	next "ОТМЕНА@"
 
 VersionText:
 db " "
 IF DEF(_RED)
-	db "PureRed"
+	db "ЧистоКрасный"
 ENDC
 IF DEF(_BLUE)
-	db "PureBlue"
+	db "ЧистоСиний"
 ENDC
 IF DEF(_GREEN)
-	db "PureGreen"
+	db "ЧистоЗеленый"
 ENDC
-db " v"
+db ""
 INCLUDE "version_number.asm"
 db "@"
 
@@ -491,10 +491,10 @@ PrintPlayTime:
 	jp PrintNumber
 
 SaveScreenInfoText:
-	db   "PLAYER"
-	next "BADGES    "
-	next "#DEX    "
-	next "TIME@"
+	db   "ИГРОК"
+	next "ЗНАЧКИ    "
+	next "#ДЕКС    "
+	next "ВРЕМЯ@"
 
 CheckForPlayerNameInSRAM:
 ; Check if the player name data in SRAM has a string terminator character

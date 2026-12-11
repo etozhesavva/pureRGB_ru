@@ -1,60 +1,60 @@
 _Route24CooltrainerM1YouBeatOurContestText::
-	text "Congratulations!"
-	line "You beat our 5"
-	cont "contest trainers!@"
+	text "Поздравляю!"
+	line "Ты победил всех"
+	cont "5-ых тренеров!@"
 	text_end
 
 _Route24CooltrainerM1YouJustEarnedAPrizeText::
 	text_start
 
-	para "You just earned a"
-	line "fabulous prize!"
+	para "Ты заслужил"
+	line "ценный приз!"
 	prompt
 
 _Route24CooltrainerM1NoRoomText::
-	text "You don't have"
-	line "any room!"
+	text "У тебя нет"
+	line "места!"
 	done
 
 _Route24CooltrainerM1JoinTeamRocketText::
-	text "By the way, would"
-	line "you like to join"
-	cont "<TEAM><ROCKET>?"
+	text "Кстати, не хо-"
+	line "чешь вступить в"
+	cont "<TEAM><ROCKET>А?"
 
-	para "We're a group"
-	line "dedicated to evil"
-	cont "using #MON!"
+	para "Мы группа, что"
+	line "творит зло при"
+	cont "помощи #МОНов"
 
-	para "Want to join?"
+	para "Хочешь к нам?"
 
-	para "Are you sure?"
+	para "Ты уверен?"
 
-	para "Come on, join us!"
+	para "Давай, вступай!"
 
-	para "I'm telling you"
-	line "to join!"
+	para "Я говорю тебе"
+	line "вступать к нам!"
 
-	para "OK, you need"
-	line "convincing!"
+	para "Надо тебя"
+	line "убедить!"
 
-	para "I'll make you an"
-	line "offer you can't"
-	cont "refuse!"
+	para "Я сделаю предло-"
+	line "жение, от кото-"
+	cont "рого не уйти!"
 	done
 
 _Route24CooltrainerM1DefeatedText::
-	text "Arrgh!"
-	line "You are good!"
+	text "Аргх!"
+	line "Ты хорош!"
 	prompt
 
 _Route24CooltrainerM1YouCouldBecomeATopLeaderText::
-	text "With your ability,"
-	line "you could become"
-	cont "a top leader in"
-	cont "<TEAM><ROCKET>!"
+	text "С твоими силами"
+	line "ты мог бы стать"
+	cont "главарем в"
+	cont "<TEAM><ROCKET>А!"
 	done
 
 _Route24CooltrainerM2BattleText::
-	text "I saw your feat"
-	line "from the grass!"
+	text "Я видел твой"
+	line "подвиг из травы!"
 	done

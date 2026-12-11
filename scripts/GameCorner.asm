@@ -575,10 +575,10 @@ GameCornerDrawCoinBox:
 	jp ClearScreenArea
 
 GameCornerMoneyText:
-	db "MONEY@"
+	db "ДЕНЬГИ@"
 
 GameCornerCoinText:
-	db "COIN@"
+	db "МОНЕТЫ@"
 
 Has9990Coins:
 	ld a, $99

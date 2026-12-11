@@ -114,7 +114,7 @@ StoreHoFAltPaletteFlag:
 
 
 HallOfFameText:
-	db "HALL OF FAME@"
+	db "ЗАЛ СЛАВЫ@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen
@@ -198,9 +198,9 @@ HoFDisplayMonInfo:
 	jp PlayCry
 
 HoFMonInfoText:
-	db   "LEVEL/"
-	next "TYPE1/"
-	next "TYPE2/@"
+	db   "УРВ. /"
+	next "ТИП1/"
+	next "ТИП2/@"
 
 ; PureRGBnote: CHANGED: updated to be able to display higher quality back sprite if option turned on.
 HoFLoadPlayerPics:
@@ -281,10 +281,10 @@ HoFPrintTextAndDelay:
 	ret
 
 HoFPlayTimeText:
-	db "PLAY TIME@"
+	db "ВРЕМЯ@"
 
 HoFMoneyText:
-	db "MONEY@"
+	db "ДЕНЬГИ@"
 
 DexSeenOwnedText:
 	text_far _DexSeenOwnedText

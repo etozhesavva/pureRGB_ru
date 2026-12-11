@@ -1,49 +1,51 @@
 _Route12Gate2FBrunetteGirlYouCanHaveThisText::
-	text "My #MON's"
-	line "ashes are stored"
-	cont "in #MON TOWER."
+	text "Прах моего"
+	line "#МОНа"
+	cont "покоится в"
+	cont "БАШНЕ #МОНОВ."
 
-	para "You can have this"
-	line "<TM>. I don't need"
-	cont "it any more<...>"
+	para "Можешь взять"
+	line "эту <TM>. Мне она"
+	cont "больше не нужна<...>"
 	prompt
 
 _Route12Gate2FBrunetteGirlTM39ExplanationText::
-	text "<TM>39 is"
-	line "FILTHY SLAM."
+	text "<TM>39 это"
+	line "ШВЫРЯНИЕ."
 
-	para "It's a strong"
-	line "POISON type move."
-	para "Use it in battles"
-	line "you can't afford"
-	cont "to lose."
+	para "Это ЯДОВИТЫЙ"
+	line "прием."
+	para "Используй его в"
+	line "битвах, где ты"
+	cont "не имеешь права"
+	cont "проиграть."
 	done
 
 _ArbokLearnset::
-	text "What #MON"
-	line "did I have?"
-	para "Ah<...>my lovely"
+	text "Какой #МОН"
+	line "у меня был?"
+	para "Ах<...> мой милый"
 	line "@"
 	text_ram_namebuffer
 	text "<...>"
-	para "I'll miss you"
-	line "QUEENIE<...>"
+	para "Я буду скучать,"
+	line "КВИННИ<...>"
 	prompt
 
 _Route12Gate2FBrunetteGirlTM39NoRoomText::
-	text "You don't have"
-	line "room for this."
+	text "У тебя нет"
+	line "места."
 	done
 
 _GenericLookedIntoTheBinocularsText::
-	text "Looked into the" 
-	line "binoculars<...><PARA>@"
+	text "Взгляд в" 
+	line "бинокль<...><PARA>@"
 	text_end
 
 _Route12Gate2FLeftBinocularsText::
-	text "A man fishing!"
+	text "Там рыбак!"
 	done
 
 _Route12Gate2FRightBinocularsText::
-	text "It's #MON TOWER!"
+	text "Это БАШНЯ #МОНОВ!"
 	done

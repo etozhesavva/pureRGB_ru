@@ -134,10 +134,10 @@ CheckLoadTypes:
 	ret
 
 MenuType1Text:
-	db "TYPE1:@"
+	db "ТИП 1:@"
 
 MenuType2Text:
-	db "TYPE2:@"
+	db "ТИП 2:@"
 
 CustomListMenuHoverTextSaveScreenTileMethods:
 	dw CheckSaveTMTextScreenTiles

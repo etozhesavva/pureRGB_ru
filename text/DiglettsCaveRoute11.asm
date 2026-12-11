@@ -1,8 +1,8 @@
 _DiglettsCaveRoute11GamblerText::
-	text "What a surprise!"
-	line "DIGLETTs dug this"
-	cont "long tunnel!"
+	text "Вот так сюрприз!"
+	line "ДИГЛЕТТЫ прорыли"
+	cont "этот туннeль!"
 
-	para "It goes right to"
-	line "VIRIDIAN CITY!"
+	para "Он ведет прямо"
+	line "к ВИРИДИАНУ!"
 	done

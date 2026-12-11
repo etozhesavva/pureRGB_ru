@@ -107,24 +107,24 @@ ShowWhichSpriteList:
 
 ; based on what character is +2 x-index from the cursor, we choose what text will display when viewing the sprite
 SpriteTypeMapping:
-	dbw "B", RedBlueText
-	dbw "G", RedGreenText
-	dbw "W", SpaceworldText
+	dbw "С", RedBlueText
+	dbw "З", RedGreenText
+	dbw "В", SpaceworldText
 	db -1 
 
 RedBlueText:
-	db "International"
-	next "Red/Blue Sprite@"
+	db "Международная"
+	next "Красная / Синяя@"
 
 RedGreenText:
-	db "Japanese Red /"
-	next "Green Sprite@"
+	db "Японская Крас-"
+	next "ная / Зелёная@"
 
 YellowText:
-	db "Yellow Version"
-	next "Sprite@"
+	db "Спрайт Жёлтой"
+	next "версии@"
 
 SpaceworldText:
-	db "Spaceworld '97"
-	next "Sprite@"
+	db "Спейсворлд '97"
+	next "спрайт@"
 

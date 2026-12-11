@@ -1,35 +1,36 @@
 _CeruleanOldRodHouseImTheFishingGuruText::
-	text "I'm the FISHING"
-	line "GURU!@"
-	text_end
+    text "Я - ГУРУ"
+    line "рыбалки!@" 
+    text_end
 
 _CeruleanOldRodHouseFishingIsAWayOfLifeText::
 	text_start
 
-	para "Fishing is a way"
-	line "of life!"
+	para "Рыбалка - это"
+	line "образ жизни!"
 
-	para "From the seas to"
-	line "rivers, go out"
-	cont "and land the big"
-	cont "one, young one!"
+	para "От морей до рек,"
+	line "иди и поймай"
+	cont "крупную рыбу,"
+	cont "малыш!"
 	done
 
 _CeruleanOldRodHouseOldRodInfo::
-	text "<PARA>My trusty OLD ROD"
-	line "is perfect for"
-	cont "hooking MAGIKARP"
-	cont "and GOLDEEN!"
+	text "<PARA>Моя СТАР. УДОЧКА"
+	line "идеальна для"
+	cont "ловли МАДЖИКАРПА"
+	cont "и ГОЛДИН!"
 	done
 
 _CeruleanOldRodHouseFoodText::
-	text "Wow! Quite a"
-	line "fancy fishy dish!"
+	text "Ого! Какое"
+	line "изысканное блюдо"
+	cont "из рыбки!"
 	prompt
 
 _CeruleanOldRodHouseFoodText2::
-	text "What can I say!"
-	para "I love cooking"
-	line "fish as much as I"
-	cont "do catching them!"
+	text "Что тут скажешь!"
+	para "Я люблю готовить"
+	line "рыбу так же,"
+	cont "как и ловить её!"
 	done

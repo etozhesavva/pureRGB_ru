@@ -1,164 +1,167 @@
 _PokemonFanClubPikachuFanNormalText::
-	text "Won't you admire"
-	line "my PIKACHU's"
-	cont "adorable tail?"
+	text "Разве хвостик"
+	line "моего ПИКАЧУ"
+	cont "не прелесть?"
 	done
 
 _PokemonFanClubPikachuFanYoursText::
-	text "Humph! My PIKACHU"
-	line "is twice as cute"
-	cont "as yours!"
+	text "Хмпф! Мой ПИКАЧУ"
+	line "вдвое милее,"
+	cont "чем твой!"
 	done
 
 _PokemonFanClubPikachuFanBetterText::
-	text "Pfft, my PIKACHU"
-	line "is way cuter"
-	cont "than her SEEL!"
+	text "Пфф, мой ПИКАЧУ"
+	line "куда милее,"
+	cont "чем её СИИЛ!"
 	done
 
 _PokemonFanClubSeelFanNormalText::
-	text "I just love my"
-	line "SEEL!"
+	text "Я просто обожаю"
+	line "своего СИИЛА!"
 
-	para "It squeals when I"
-	line "hug it!"
+	para "Он пищит, когда"
+	line "я обнимаю его!"
 	done
 
 _PokemonFanClubSeelFanBetterText::
-	text "His PIKACHU pales"
-	line "in comparison to"
-	cont "my beautiful SEEL!"
+	text "Его ПИКАЧУ мерк-"
+	line "нет рядом с моим"
+	cont "чудесным СИИЛОМ!"
 	done
 
 _PokemonFanClubSeelFanYoursText::
-	text "Oh dear!"
+	text "О боже мой!"
 
-	para "My SEEL is far"
-	line "more attractive"
-	cont "than yours!"
+	para "Мой СИИЛ куда"
+	line "привлекательнее"
+	cont "твоего!"
 	done
 
 _PokemonFanClubPikachuText::
-	text "PIKACHU: Chu!"
-	line "Pikachu!"
+	text "ПИКАЧУ: Чу!"
+	line "Пикачу!"
 	done
 
 _PokemonFanClubSeelText::
-	text "SEEL: Kyuoo!"
+	text "СИИЛ: Кью-о-о!"
 	done
 
 _PokemonFanClubChairmanIntroText::
-	text "I chair the"
-	line "#MON Fan Club!"
+	text "Я председатель"
+	line "Фан-клуба"
+	cont "#МОН!"
 
-	para "I have collected"
-	line "over 100 #MON!"
+	para "Я собрал более"
+	line "100 #МОНов!"
 
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#MON!"
+	para "Я очень придир-"
+	line "чив во всём, что"
+	cont "касается"
+	cont "#МОНов!"
 
-	para "So<...>"
+	para "Итак<...>"
 
-	para "Did you come"
-	line "visit to hear"
-	cont "about my #MON?"
+	para "Ты зашел в гости"
+	line "послушать про"
+	cont "моих #МОН?"
 	done
 
 _PokemonFanClubChairmanStoryText::
-	text "Good!"
-	line "Then listen up!"
+	text "Славно!"
+	line "Тогда слушай!"
 
-	para "My favorite"
-	line "RAPIDASH<...>"
+	para "Мой любимый"
+	line "РАПИДЭШ<...>"
 
-	para "It<...>cute<...>"
-	line "lovely<...>smart<...>"
-	cont "plus<...>amazing<...>"
-	cont "you think so?<...>"
-	cont "oh yes<...>it<...>"
-	cont "stunning<...>"
-	cont "kindly<...>"
-	cont "love it!"
+	para "Он<...> милый<...>"
+	line "чудный<...> умный<...>"
+	cont "плюс<...> дивный<...>"
+	cont "согласен?<...>"
+	cont "о да<...> он<...>"
+	cont "потрясный<...>"
+	cont "добрый<...>"
+	cont "обожаю его!"
 
-	para "Hug it<...>when<...>"
-	cont "sleeping<...>warm"
-	cont "and cuddly<...>"
-	cont "spectacular<...>"
-	cont "ravishing<...>"
-	cont "<...>Oops! Look at"
-	cont "the time! I kept"
-	cont "you too long!"
+	para "Обнять<...> когда<...>"
+	cont "спит<...> теплый"
+	cont "и уютный<...>"
+	cont "шикарный<...>"
+	cont "пленительный<...>"
+	cont "<...>Упс! Глянь"
+	cont "на время! Я"
+	cont "задержал тебя!"
 
-	para "Thanks for hearing"
-	line "me out! I want"
-	cont "you to have this!"
+	para "Спасибо, что вы-"
+	line "слушал! Хочу"
+	cont "подарить это!"
 	prompt
 
 _PokemonFanClubExplainBikeVoucherText::
 	text_start
 
-	para "Exchange that for"
-	line "a BICYCLE!"
+	para "Обменяй это на"
+	line "ВЕЛОСИПЕД!"
 
-	para "Don't worry, my"
-	line "FEAROW will FLY"
-	cont "me anywhere!"
+	para "Не волнуйся, мой"
+	line "ФИРОУ умчит меня"
+	cont "куда угодно!"
 
-	para "So, I don't need a"
-	line "BICYCLE!"
+	para "Так что ВЕЛОСИ-"
+	line "ПЕД мне ни к чему"
 
-	para "I hope you like"
-	line "cycling!"
+	para "Надеюсь, ты"
+	line "любишь кататься!"
 	done
 
 _PokemonFanClubNoStoryText::
-	text "Oh. Come back"
-	line "when you want to"
-	cont "hear my story!"
+	text "Оу. Возвращайся,"
+	line "когда захочешь"
+	cont "послушать меня!"
 	done
 
 _PokemonFanClubChairFinalText::
-	text "Hello, <PLAYER>!"
+	text "Привет, <PLAYER>!"
 
-	para "Did you come see"
-	line "me about my"
-	cont "#MON again?"
+	para "Снова зашел по-"
+	line "слушать о моих"
+	cont "#МОНах?"
 
-	para "No? Too bad!"
+	para "Нет? Как жаль!"
 	done
 
 _PokemonFanClubBagFullText::
-	text "Make room for"
-	line "this!"
+	text "Освободи место"
+	line "для этого!"
 	done
 
 _PokemonFanClubReceptionistText::
-	text "Our Chairman is"
-	line "very vocal about"
-	cont "#MON."
+	text "Наш Председатель"
+	line "очень красноре-"
+	cont "чив о #МОНах."
 	done
 
 _PokemonFanClubSign1Text::
-	text "Let's all listen"
-	line "politely to other"
-	cont "trainers!"
+	text "Давайте вежливо"
+	line "слушать других"
+	cont "тренеров!"
 	done
 
 _PokemonFanClubSign2Text::
-	text "If someone brags,"
-	line "brag right back!"
+	text "Если кто-то хва-"
+	line "стает, хвастай"
+	cont "в ответ!"
 	done
 
 _PokemonFanClubChairMoreText::
-	text "Oh, <PLAYER>!"
-	para "Want to hear"
-	line "another story"
-	cont "about my RAPIDASH?"
+	text "О, <PLAYER>!"
+	para "Хочешь послушать"
+	line "другую байку про"
+	cont "моего РАПИДАША?"
 	done
 
 _PokemonFanClubChairLongOne::
-	text "Okay, get ready!"
-	para "This is a long"
-	line "story!"
+	text "Ладно, готовься!"
+	para "Это долгая"
+	line "история!"
 	done

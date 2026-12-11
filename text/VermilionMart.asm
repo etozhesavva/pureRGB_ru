@@ -1,44 +1,44 @@
 _VermilionMartCooltrainerMText::
-	text "There are evil"
-	line "people who will"
-	cont "use #MON for"
-	cont "criminal acts."
+	text "Злые люди ис-"
+	line "пользуют"
+	cont "#МОНов"
+	cont "в преступных"
+	cont "целях."
 
-	para "<TEAM><ROCKET>"
-	line "traffics in rare"
-	cont "#MON."
+	para "<TEAM><ROCKET>А"
+	line "торгует редкими"
+	cont "#МОНами."
 
-	para "They also abandon"
-	line "#MON that they"
-	cont "consider not to"
-	cont "be popular or"
-	cont "useful."
+	para "Они также броса-"
+	line "ют #МОНов, "
+	cont "если считают их"
+	cont "бесполезными."
 	done
 
 _VermilionMartCooltrainerFText::
-	text "I think #MON"
-	line "can be good or"
-	cont "evil. It depends"
-	cont "on the trainer."
+	text "Думаю, #МОНы"
+	line "могут быть доб-"
+	cont "рыми или злыми."
+	cont "Зависит от"
+	cont "тренера."
 	done
 
 _VermilionMartTMKidFlavor::
-	text "<PARA>The clerk here"
-	line "thinks copying"
-	cont "and selling <TM>s"
-	cont "is wrong!"
+	text "<PARA>Местный продавец"
+	line "считает, что ко-"
+	cont "пировать и сбы-"
+	cont "вать <TM> плохо!"
 
-	para "Little do they"
-	line "know that my dad"
-	cont "helped create"
-	cont "the software for"
-	cont "<TM>s!"
+	para "Он и не знает,"
+	line "что мой отец"
+	cont "помогал писать"
+	cont "программы для"
+	cont "этих <TM>!"
 
-	para "He gave my little"
-	line "“business” his"
-	cont "approval!@"
+	para "Он одобрил мой"
+	line "малый “бизнес”!@"
 	text_end
 
 _TMKidWantSomeTMsText::
-	text "<PARA>Want some <TM>s?"
+	text "<PARA>Нужны <TM>?"
 	done

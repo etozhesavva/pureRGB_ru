@@ -1,202 +1,200 @@
 _VermilionCityBeautyText::
-	text "We're careful"
-	line "about pollution!"
+	text "Мы следим за"
+	line "чистотой!"
 
-	para "We've heard GRIMER"
-	line "multiplies in"
-	cont "toxic sludge!"
+	para "Мы слышали"
+	line "ГРАЙМЕР плодится"
+	cont "в ядовитой грязи"
 	done
 
 _VermilionCityGambler1DidYouSeeText::
-	text "Did you see S.S."
-	line "ANNE moored in"
-	cont "the harbor?"
+	text "Видел С.С.АННА"
+	line "в гавани?"
 	done
 
 _VermilionCityGambler1SSAnneDepartedText::
-	text "So, S.S.ANNE has"
-	line "departed!"
+	text "Итак, С.С.АННА"
+	line "отплыла!"
 
-	para "She'll be back in"
-	line "about a year."
+	para "Она вернется"
+	line "через год."
 	done
 
 _VermilionCitySailor1WelcomeToSSAnneText::
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "Добро пожаловать"
+	line "на С.С.АННА!"
 	done
 
 _VermilionCitySailor1DoYouHaveATicketText::
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "Добро пожаловать"
+	line "на С.С.АННА!"
 
-	para "Excuse me, do you"
-	line "have a ticket?"
+	para "Простите, у вас"
+	line "есть билет?"
 	prompt
 
 _VermilionCitySailor1FlashedTicketText::
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET!"
+	text "<PLAYER> показал"
+	line "С.С.БИЛЕТ"
 
-	para "Great! Welcome to"
-	line "S.S.ANNE!"
+	para "Отлично! Прохо-"
+	line "дите на С.С.АННА"
 	done
 
 _VermilionCity1OhItsYouText::
-	text "Oh! <PLAYER>!"
-	para "You're a friend"
-	line "of the CAPTAIN!"
-	para "Come on through!"
+	text "О! <PLAYER>!"
+	para "Ты друг"
+	line "КАПИТАНА!"
+	para "Проходи!"
 	done
 
 _VermilionCitySailor1YouNeedATicketText::
-	text "<PLAYER> doesn't"
-	line "have the needed"
-	cont "S.S.TICKET."
+	text "У <PLAYER> нет"
+	line "нужного"
+	cont "С.С.БИЛЕТА."
 
-	para "Sorry!"
+	para "Извините!"
 
-	para "You need a ticket"
-	line "to get aboard."
+	para "Для посадки"
+	line "нужен билет."
 	done
 
 _VermilionCitySailor1ShipSetSailText::
-	text "The ship set sail."
+	text "Корабль отплыл."
 	done
 
 _VermilionCityGambler2Text::
-	text "I'm putting up a"
-	line "building on this"
-	cont "plot of land."
+	text "Я строю здание"
+	line "на этом участке."
 
-	para "My #MON is"
-	line "tamping the land."
+	para "Мой #МОН"
+	line "ровняет землю."
 	done
 
 _VermilionCityMachopText::
-	text "MACHOP: Guoh!"
-	line "Gogogoh!@"
+	text "МАЧОП: Гуох!"
+	line "Гогогох!@"
 	text_end
 
 _VermilionCityMachopStompingTheLandFlatText::
 	text_start
-	para "A MACHOP is"
-	line "stomping the land"
-	cont "flat."
+	para "МАЧОП утаптывает"
+	line "землю вровень."
 	done
 
 _VermilionCitySailor2Text::
-	text "S.S.ANNE is a"
-	line "famous luxury"
-	cont "cruise ship."
+	text "С.С. АННА из-"
+	line "вестный круизный"
+	cont "лайнер."
 
-	para "We visit VERMILION"
-	line "once a year."
+	para "Мы заходим в"
+	line "ВЕРМИЛИОН раз"
+	cont "в год."
 	done
 
 _VermilionCitySignText::
-	text "VERMILION CITY"
-	para "The Port of"
-	line "Exquisite Sunsets"
+	text "ВЕРМИЛИОН СИТИ"
+	para "Порт дивных"
+	line "закатов"
 	done
 
 _VermilionCityNoticeSignText::
-	text "NOTICE!"
+	text "ВНИМАНИЕ!"
 
-	para "ROUTE 12 may be"
-	line "blocked off by a"
-	cont "sleeping #MON."
+	para "ПУТЬ 12 может"
+	line "быть закрыт из-"
+	cont "за спящего"
+	cont "#МОНа."
 
-	para "Detour through"
-	line "ROCK TUNNEL to"
-	cont "LAVENDER TOWN."
+	para "Обход в ЛАВАНДУ"
+	line "через ТОННЕЛЬ"
+	cont "КАМНЯ."
 
-	para "VERMILION POLICE"
+	para "ПОЛИЦИЯ"
+	line "ВЕРМИЛЛИОН"
 	done
 
 _VermilionCityPokemonFanClubSignText::
-	text "#MON FAN CLUB"
-	line "All #MON fans"
-	cont "welcome!"
+	text "ФАН-КЛУБ #МОН"
+	line "Рады всем фанам"
+	cont "#МОН!"
 	done
 
 _VermilionCityGymSignText::
-	text "VERMILION CITY"
-	line "#MON GYM"
-	cont "LEADER: LT.SURGE"
+	text "ВЕРМИЛИОН СИТИ"
+	line "ЗАЛ #МОН"
+	cont "ЛИДЕР: ЛТ.СУРЖ"
 
-	para "The Lightning"
-	line "American!"
+	para "Молниеносный"
+	line "Американец!"
 	done
 
 _VermilionCityHarborSignText::
-	text "VERMILION HARBOR"
+	text "ГАВАНЬ ВЕРМИЛИОН"
 	done
 
 _VermilionCityText15::
-	text "The S.S.ANNE"
-	line "is back!"
+	text "С.С.АННА"
+	line "вернулась!"
 	
-	para "After a long"
-	line "journey it's"
-	cont "back in port."
+	para "После долгого"
+	line "плавания она"
+	cont "снова в порту."
 	done
 
 _VermilionCityDockBeautyGreeting::
-	text "Ack!! You found"
-	line "my top secret"
-	cont "suntanning dock!"
-	para "Don't tell anyone"
-	line "I'm here!"
-	para "Take this!"
+	text "Ах!! Ты нашел"
+	line "мой тайный пирс"
+	cont "для загара!"
+	para "Никому не говори"
+	line "что я здесь!"
+	para "Возьми это!"
 	prompt
 
 _VermilionCityDockBeautyEndText::
-	text "This is where I"
-	line "come to relax and"
-	cont "get a beautiful"
-	cont "tan!"
-	para "I love the peace"
-	line "and the calm"
-	cont "sound of the"
-	cont "gentle waves."
+	text "Сюда я прихожу"
+	line "отдохнуть и"
+	cont "красиво загореть"
+	para "Люблю тишину и"
+	line "спокойный шум"
+	cont "нежных волн."
 	done
 
 _VermilionCityTradeHouseGameboyKidText::
-	text "Trade you my"
-	line "FARFETCH'D?"
-	para "Why would I ever"
-	line "do that?!"
-	para "DUX is my best"
-	line "#MON!"
-	para "Go catch your"
-	line "own."
+	text "Обменять моего"
+	line "ФАРФЕТЧДА?"
+	para "С чего бы мне"
+	line "это делать?!"
+	para "ДАКС - мой лучший"
+	line "#МОН!"
+	para "Поймай себе"
+	line "своего."
 	done
 
 _VermilionCityTradeHouseGameboyKidLearnsetText::
-	text "Hey! Can't you"
-	line "see I'm busy?"
-	para "Here!"
-	para "Take my notes from"
-	line "training DUX!"
+	text "Эй! Не видишь,"
+	line "я занят?"
+	para "На!"
+	para "Возьми записи о"
+	line "тренировке ДАКСА"
 	prompt
 
 _VermilionCityTradeHouseDUXText::
-	text "DUX: Quack!"
+	text "ДАКС: Кря!"
 	done
 
 _VermilionCityTradeHouseDUX2Text::
-	text "It hands you a"
-	line "sprig of onion."
-	para "Looks like it has"
-	line "extras!"
+	text "Он протягивает"
+	line "стебель лука."
+	para "Похоже, у него"
+	line "есть лишний!"
 	done
 
 
 _VermilionCityTradeHouseClipboardText::
-	text "Secret tips for"
-	line "the video game"
-	cont "he's playing."
-	para "He must've phoned"
-	line "NINTENDO HOTLINE!"
+	text "Секреты игры"
+	line "в которую он"
+	cont "играет."
+	para "Видно, звонил на"
+	line "ЛИНИЮ НИНТЕНДО!"
 	done

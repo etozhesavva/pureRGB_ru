@@ -1,247 +1,250 @@
 _Route14CooltrainerM1BattleText::
-	text "You need to use"
-	line "<TM>s to teach good"
-	cont "moves to #MON!"
+	text "<TM> позволяет"
+	line "учить #МОНов"
+	cont "новым приёмам!"
 	done
 
 _Route14CooltrainerM1EndBattleText::
-	text "Not"
-	line "good enough!"
+	text "Не"
+	line "очень-то умело!"
 	prompt
 
 _Route14CooltrainerM1AfterBattleText::
-	text "You have some HMs"
-	line "right?"
-	para "HM moves can be"
-	line "replaced just"
-	cont "like other moves"
-	cont "can, anytime,"
-	cont "anywhere!"
-	para "No worries!"
+	text "У тебя ведь"
+	line "есть ХМ, так?"
+	para "ХМ-приемы можно"
+	line "заменять так же,"
+	cont "как и другие,"
+	cont "в любой момент"
+	cont "и где угодно!"
+	para "Не переживай!"
 	done
 
 _Route14CooltrainerM2BattleText::
-	text "My bird #MON"
-	line "should be ready"
-	cont "for battle."
+	text "Мои #МОНы-"
+	line "птицы должны быть"
+	cont "готовы к бою."
 	done
 
 _Route14CooltrainerM2EndBattleText::
-	text "Not"
-	line "ready yet!"
+	text "Еще"
+	line "не готовы!"
 	prompt
 
 _Route14CooltrainerM2AfterBattleText::
-	text "They need to learn"
-	line "better moves."
+	text "Им нужно выучить"
+	line "приемы получше."
 	done
 
 _Route14CooltrainerM3BattleText::
-	text "<TM>s are on sale"
-	line "in CELADON!"
-	cont "But, only a few"
-	cont "people have HMs!"
+	text "<TM> продаются в"
+	line "СЕЛАДОНЕ! Но"
+	cont "мало у кого"
+	cont "есть ХМ!"
 	done
 
 _Route14CooltrainerM3EndBattleText::
-	text "Aww,"
-	line "bummer!"
+	text "Оу,"
+	line "облом!"
 	prompt
 
 _Route14CooltrainerM3AfterBattleText::
-	text "Teach #MON"
-	line "moves of the same"
-	cont "element type for"
-	cont "more power."
+	text "Учи #МОНов"
+	line "приемам того же"
+	cont "типа стихии для"
+	cont "большей мощи."
 	done
 
 _Route14CooltrainerM4BattleText::
-	text "Have you taught"
-	line "your bird #MON"
-	cont "how to FLY?"
+	text "Ты уже обучил"
+	line "своих птиц"
+	cont "приему ПОЛЁТ?"
 	done
 
 _Route14CooltrainerM4EndBattleText::
-	text "Shot"
-	line "down in flames!"
+	text "Сбит!"
 	prompt
 
 _Route14CooltrainerM4AfterBattleText::
-	text "Bird #MON are"
-	line "my true love!"
+	text "Птицы-#МОНы"
+	line "моя настоящая"
+	cont "любовь!"
 	done
 
 _Route14CooltrainerM5BattleText::
-	text "Have you heard of"
-	line "the legendary"
-	cont "#MON?"
+	text "Ты слышал о"
+	line "легендарных"
+	cont "#МОНах?"
 	done
 
 _Route14CooltrainerM5EndBattleText::
-	text "Why?"
-	line "Why'd I lose?"
+	text "Почему?"
+	line "Почему я продул?"
 	prompt
 
 _Route14CooltrainerM5AfterBattleText::
-	text "The 3 legendary"
-	line "#MON are all"
-	cont "birds of prey."
+	text "Все 3 легендар-"
+	line "ных #МОНа -"
+	cont "хищные птицы."
 	done
 
 _LegendaryBirdLearnsetAn::
-	text "WHAT?!?"
-	para "You caught an"
+	text "ЧТО?!?"
+	para "Ты поймал"
 	line "@"
 	text_ram_namebuffer
 	text "?!"
 	prompt
 
 _LegendaryBirdLearnsetA::
-	text "WHAT?!?"
-	para "You caught a"
+	text "ЧТО?!?"
+	para "Ты поймал"
 	line "@"
 	text_ram_namebuffer
 	text "?!"
 	prompt
 
 _LegendaryBirdLearnset::
-	text "You're a legend!"
-	para "That's one of the"
-	line "legendary birds!"
-	para "Can I see it?!"
-	para "I'll tell you"
-	line "everything I know"
-	cont "about it!"
+	text "Ты легенда!"
+	para "Это же одна из"
+	line "легендарных"
+	cont "птиц!"
+	para "Можно взглянуть?"
+	para "Я расскажу всё,"
+	line "что знаю о ней!"
 	done
 
 _Route14CooltrainerM6BattleText::
-	text "I'm not into it,"
-	line "but OK! Let's go!"
+	text "Я не особо за,"
+	line "но ладно! В бой!"
 	done
 
 _Route14CooltrainerM6EndBattleText::
-	text "I"
-	line "knew it!"
+	text "Так"
+	line "и знал!"
 	prompt
 
 _Route14CooltrainerM6AfterBattleText::
-	text "Winning, losing,"
-	line "it doesn't matter"
-	cont "in the long run!"
+	text "Победа, проиг-"
+	line "рыш, в"
+	cont "перспективе это"
+	cont "не важно."
 	done
 
 _Route14Biker1BattleText::
-	text "C'mon, c'mon."
-	line "Let's go, let's"
-	cont "go, let's go!"
+	text "Живее, живее."
+	line "Вперед, вперед,"
+	cont "вперед!"
 	done
 
 _Route14Biker1EndBattleText::
-	text "Arrg!"
-	line "Lost! Get lost!"
+	text "Аргх!"
+	line "Проиграл! Вали!"
 	prompt
 
 _Route14Biker1AfterBattleText::
-	text "What, what, what?"
-	line "What do you want?"
+	text "Что, что, что?!"
+	line "Что тебе нужно?"
 	done
 
 _Route14Biker2BattleText::
-	text "Perfect! I need to"
-	line "burn some time!"
+	text "Отлично! Как"
+	line "раз нужно убить"
+	cont "немного времени!"
 	done
 
 _Route14Biker2EndBattleText::
-	text "What?"
-	line "You!?"
+	text "Что?"
+	line "Ты!?"
 	prompt
 
 _Route14Biker2AfterBattleText::
-	text "Raising #MON"
-	line "is a drag, man."
+	text "Растить #МОН"
+	line "это обуза"
+	cont "чувае."
 	done
 
 _Route14Biker3BattleText::
-	text "We ride out here"
-	line "because there's"
-	cont "more room!"
+	text "Мы катаемся тут,"
+	line "потому что здесь"
+	cont "больше места!"
 	done
 
 _Route14Biker3EndBattleText::
-	text "Wipe out!"
+	text "Крушение!"
 	prompt
 
 _Route14Biker3AfterBattleText::
-	text "It's cool you"
-	line "made your #MON"
-	cont "so strong!"
+	text "Это круто, что"
+	line "твои #МОН"
+	cont "такие сильные!"
 
-	para "Might is right!"
-	line "And you know it!"
+	para "Сильный"
+	line "прав! И ты"
+	cont "это знаешь!"
 	done
 
 _Route14Biker4BattleText::
-	text "#MON fight?"
-	line "Cool! Rumble!"
+	text "Битва #МОНов?"
+	line "Круто!"
 	done
 
 _Route14Biker4EndBattleText::
-	text "Blown"
-	line "away!"
+	text "Сдуло"
+	line "меня!"
 	prompt
 
 _Route14Biker4AfterBattleText::
-	text "You know who'd"
-	line "win, you and me"
-	cont "one on one!"
+	text "Ты ведь знаешь,"
+	line "кто победил бы"
+	cont "один на один!"
 	done
 
 _Route14BattleText11::
-	text "Initiate"
-	line "power dive!"
+	text "Начать"
+	line "крутое пике!"
 	done
 
 _Route14EndBattleText11::
-	text "Pull"
-	line "up!"
+	text "Выходим"
+	line "из пике!"
 	prompt
 
 _Route14AfterBattleText11::
-	text "Looks like we"
-	line "lost another one,"
-	cont "flyboys."
+	text "Похоже, мы"
+	line "проиграли,"
+	cont "асы."
 	done
 
 _Route14BattleText12::
-	text "Lots of burly"
-	line "BIKERs here,"
-	cont "aren't there?"
+	text "Тут полно"
+	line "крепких"
+	cont "БАЙКЕРОВ, да?"
 	done
 
 _Route14EndBattleText12::
-	text "Goodness!"
+	text "Боже!"
 	prompt
 
 _Route14AfterBattleText12::
-	text "I've seen those"
-	line "BIKERs around"
-	cont "here before."
-	para "They might look"
-	line "scary, but they"
-	cont "are actually nice"
-	cont "guys."
-	done	
+	text "Я уже видел этих"
+	line "БАЙКЕРОВ здесь"
+	cont "раньше."
+	para "Они могут"
+	line "выглядеть грозно"
+	cont "но на самом деле"
+	cont "они милые парни."
+	done		
 
 _Route14SignText::
-	text "ROUTE 14"
-	line "West to FUCHSIA"
-	cont "CITY"
+	text "ПУТЬ 14"
+	line "Запад к ФУКСИЯ"
+	cont "СИТИ"
 	done
 
 _Route14Text12::
 	text "<TIPS>"
-	para "Press SELECT to"
-	line "use your BICYCLE."
-	para "Make sure to keep"
-	line "it in your bag."
+	para "Нажми СЕЛЕКТ,"
+	line "чтобы сесть на"
+	cont "ВЕЛОСИПЕД."
 	done

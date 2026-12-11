@@ -1,95 +1,95 @@
 _PewterSpeechHouseGamblerText::
-	text "#MON learn new"
-	line "techniques as"
-	cont "they grow!"
+	text "С ростом #-"
+	line "МОНы изучают"
+	cont "новые техники!"
 
-	para "But, some moves"
-	line "must be taught by"
-	cont "the trainer!"
+	para "Однако некоторым"
+	line "приёмам их"
+	cont "должен обучить"
+	cont "сам тренер!"
 	done
 
 _PewterSpeechHouseYoungsterText::
-	text "#MON become"
-	line "easier to catch"
-	cont "when they are"
-	cont "hurt or asleep!"
+	text "#МОНов легче"
+	line "ловить, когда"
+	cont "они ранены или"
+	cont "спят!"
 
-	para "But, it's not a"
-	line "sure thing!"
+	para "Но это не"
+	line "наверняка!"
 	done
 
 _PewterHouse2Text3Intro::
-	text "My husband lost"
-	line "his wallet!"
+	text "Мой муж потерял"
+	line "кошелёк!"
 
-	para "He's very absent-"
-	line "minded! He's not"
-	cont "even concerned!"
+	para "Он такой растяпа!"
+	line "Но ему всё"
+	cont "равно!"
 
-	para "I'll reward who-"
-	line "ever finds it!"
+	para "Я назначила за"
+	line "него награду!"
 
-	para "He probably"
-	line "left it at the"
-	cont "PEWTER MUSEUM."
+	para "Он наверное"
+	line "оставил его в"
+	cont "МУЗЕЕ ПЬЮТЕР."
 	done
 
 _PewterHouse2Text3Found::
-	text "You found it!"
-	line "Thank goodness!"
+	text "Ты нашел его!"
+	line "О боже, спасибо!"
 
-	para "Our S.S.TICKETs"
-	line "were in there!"
+	para "Наш С.С.БИЛЕТ"
+	line "был здесь!"
 
-	para "We're going on"
-	line "an ocean cruise"
-	cont "vacation soon!"
+	para "Мы собираемся в"
+	line "круиз на днях!"
 
-	para "I'm a fashion"
-	line "designer and"
-	cont "#MON Breeder!"
+	para "Я дизайнер и"
+	line "разводчик"
+	cont "#МОНов!"
 
-	para "This is my newest"
-	line "idea:"
+	para "Это моя новая"
+	line "идея:"
 
-	para "#MON fit in"
-	line "your pocket when"
-	cont "in their Poké"
-	cont "Balls."
+	para "#МОНы лежат в"
+	line "карманах пока"
+	cont "сидят в #"
+	cont "БОЛЛах."
 
-	para "But cute #MON"
-	line "are meant to be"
-	cont "seen!"
+	para "Но милые #МОНы"
+	line "должны быть"
+	cont "видны всем!"
 
-	para "We need #MON"
-	line "to carry around"
-	cont "and show off!"
+	para "Нам нужен #МОН"
+	line "который будет"
+	cont "красоваться!"
 
-	para "So I'm breeding"
-	line "tinier #MON!"
+	para "Так что я ращу"
+	line "кроху #МОНа!"
 
-	para "POCKET #MON,"
-	line "if you will!"
+	para "Карманный #МОН,"
+	line "если угодно!"
 
-	para "My first one!"
-	line "The POCKET ABRA!"
+	para "Мой первый!"
+	line "КАРМАННЫЙ АБРА!"
 
-	para "It fits in your"
-	line "bag, and can"
-	cont "TELEPORT you back"
-	cont "home whenever you"
-	cont "like! Useful!"
+	para "Он помещается в"
+	line "в сумке и может"
+	cont "ТЕЛЕПОРТировать"
+	cont "тебя домой когда"
+	cont "захочешь!"
 
-	para "I want you to"
-	line "have one!"
+	para "Я хочу подарить"
+	line "тебе такого!"
 	prompt
 
 
 _PewterHouse2Text3After::
-	text "How's ABRA doing?@"
+	text "Как там АБРА?@"
 	text_end
 
 _ReceivedPocketAbraText::
-	text "<PLAYER> received"
-	line "a POCKET ABRA!@"
+	text "<PLAYER> получил"
+	line "КАРМАННЫЙ АБРА!@"
 	text_end

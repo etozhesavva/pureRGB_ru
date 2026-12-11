@@ -1,31 +1,31 @@
 _CopycatsHouse1FMiddleAgedWomanText::
-	text "My daughter is so"
-	line "self-centered."
-	cont "She only has a"
-	cont "few friends."
+	text "Моя дочь такая"
+	line "эгоистка."
+	cont "У нее очень"
+	cont "мало друзей."
 	done
 
 _CopycatsHouse1FMiddleAgedManText::
-	text "My daughter likes"
-	line "to mimic people."
+	text "Моя дочь любит"
+	line "передразнивать"
+	cont "людей."
 
-	para "Her mimicry has"
-	line "earned her the"
-	cont "nickname COPYCAT"
-	cont "around here!"
+	para "За это её"
+	line "прозвали"
+	cont "КОПИРКА!"
 	done
 
 _CopycatsHouse1FChanseyText::
-	text "CHANSEY: Chaan!"
-	line "Sii!@"
+	text "ЧЕНСИ: Че-ен!"
+	line "Си-и!@"
 	text_end
 
 _CopycatsHouse1FChanseyText2::
-	text "LADY: That's our"
-	line "CHANSEY."
-	para "She's named"
-	line "SMILY."
-	para "She loves to lay"
-	line "eggs for us!"
-	para "Very nutritious!"
+	text "ДАМА: Это наша"
+	line "ЧЕНСИ."
+	para "Её зовут"
+	line "СМАЙЛИ."
+	para "Она обожает"
+	line "нести нам яйца!"
+	para "Очень питательно"
 	prompt

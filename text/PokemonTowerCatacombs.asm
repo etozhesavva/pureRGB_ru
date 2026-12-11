@@ -1,32 +1,32 @@
 _PokemonTowerCatacombsTorchedGraveText::
-	text "HERE LIES KOKO"
-	line "THE EXEGGUTOR"
-	para "KOKO tragically"
-	line "perished in a"
-	cont "house fire."
+	text "ЗДЕСЬ ЛЕЖИТ КОКО"
+	line "ЭКЗЕГУТОР"
+	para "КОКО трагически"
+	line "погиб во время"
+	cont "пожара в доме."
 	; fall through
 _PokemonTowerCatacombsWavedStaff::
-	para "<PLAYER> waved the"
-	line "CHANNELER's STAFF."
+	para "<PLAYER> взмахнул"
+	line "ПОСОХОМ МЕДИУМА."
 	prompt 
 
 _PokemonTowerCatacombsTorchedGraveText2::
-	text "NEED@"
+	text "НУЖНА@"
 	text_dots 3
 	text ""
-	para "WATER@"
+	para "ВОДА@"
 	text_dots 3
 	text ""
-	para "NOW!@"
+	para "СЕЙЧАС!@"
 	text_dots 3
 	text ""
 	done
 
 _PokemonTowerCatacombsMonSpeaksText::
-	text "Listen, child!"
-	para "The #MON's"
-	line "spirit speaks"
-	cont "through me:"
+	text "Слушай, дитя!"
+	para "Дух #МОНа"
+	line "говорит через"
+	cont "меня:"
 	para "@"
 	text_dots 3
 	text ""
@@ -34,365 +34,369 @@ _PokemonTowerCatacombsMonSpeaksText::
 
 _PokemonTowerCatacombsTorchedAfterText::
 	text ""
-	para "My trainer didn't"
-	line "own a fire"
-	cont "extinguisher!"
-	para "Why were they so"
-	line "short sighted??"
+	para "У моего тренера"
+	line "не было дома"
+	cont "огнетушителя!"
+	para "Ну почему он был"
+	line "так беспечен??"
 	; fall through
 _PokemonTowerCatacombsSpiritDissipatedText::
 	para "@"
 	text_dots 3
 	text ""
-	para "The spirit"
-	line "seems satisfied."
-	para "It departed to"
-	line "the afterlife!"
+	para "Кажется, дух"
+	line "умиротворен."
+	para "Он отошел"
+	line "в мир иной!"
 	done
 
 _PokemonTowerCatacombsChunkyGraveText::
-	text "HERE LIES ZAPPY"
-	line "THE RAICHU"
-	para "ZAPPY had a sudden"
-	line "heart attack"
-	cont "while sleeping.@"
+	text "ЗДЕСЬ ЛЕЖИТ ЗАППИ"
+	line "РАЙЧУ"
+	para "У ЗАППИ случился"
+	line "сердечный приступ"
+	cont "прямо во сне.@"
 	text_jump _PokemonTowerCatacombsWavedStaff
 
 _PokemonTowerCatacombsChunkyGraveText2::
-	text "I HUNGER@"
+	text "Я ГОЛОДЕН@"
 	text_dots 3
 	text ""
 	done
 
 _PokemonTowerCatacombsChunkyAfterText::
 	text ""
-	para "I loved my trainer"
-	line "very much!"
-	para "She gave me lots"
-	line "of yummy food!"
-	para "But I ate too"
-	line "much I think!"
-	para "Whoops!"
-	para "Do you have"
-	line "anything to eat?"
-	para "No?"
-	para "Oh well!"
-	para "I'll wait for my"
-	line "trainer in the"
-	cont "great beyond!@"
+	para "Я очень сильно"
+	line "любил тренера!"
+	para "Она давала мне"
+	line "много вкусняшек!"
+	para "Но я, кажется,"
+	line "переел!"
+	para "Упс!"
+	para "У тебя есть"
+	line "что-нибудь поесть"
+	para "Нет?"
+	para "Ну и ладно!"
+	para "Я подожду своего"
+	line "тренера в мире"
+	cont "ином!@"
 	text_jump _PokemonTowerCatacombsSpiritDissipatedText
 
 _PokemonTowerCatacombsPainlessGraveText::
-	text "HERE LIES TUFF"
-	line "THE WIGGLYTUFF"
-	para "TUFF passed away"
-	line "due to blunt"
-	cont "force trauma.@" 
+	text "ЗДЕСЬ ЛЕЖИТ ТАФФ"
+	line "ВИГГЛИТАФФ"
+	para "ТАФФ скончался"
+	line "от тяжелой"
+	cont "травмы тупым" 
+	cont "предметом.@"
 	text_jump _PokemonTowerCatacombsWavedStaff
 
 _PokemonTowerCatacombsPainlessGraveText2::
-	text "MUST@"
+	text "НАДО@"
 	text_dots 3
 	text ""
-	para "FIGHT@"
+	para "ДРАТЬСЯ@"
 	text_dots 3
 	text ""
-	para "HARDER@"
+	para "СИЛЬНЕЕ@"
 	text_dots 3
 	text ""
 	done
 
 _PokemonTowerCatacombsPainlessAfterText::
 	text ""
-	para "My trainer made me"
-	line "fight so hard,"
-	cont "I got permanent"
-	cont "brain damage!"
-	para "I just wanted to"
-	line "make him happy!"
-	para "We should have"
-	line "known our limits!@"
+	para "Тренер заставлял"
+	line "меня биться так"
+	cont "жестко, что я"
+	cont "повредил мозг!"
+	para "Я просто хотел"
+	line "порадовать его!"
+	para "Нам следовало"
+	line "знать меру!@"
 	text_jump _PokemonTowerCatacombsSpiritDissipatedText
 
 _PokemonTowerCatacombsIrradiatedGraveText::
-	text "HERE LIES BOB"
-	line "THE HITMONCHAN"
-	para "BOB perished with"
-	line "their trainer"
-	cont "due to radiation"
-	cont "sickness.@"
+	text "ЗДЕСЬ ЛЕЖИТ БОБ"
+	line "ХИТМОНЧАН"
+	para "БОБ погиб вместе"
+	line "с тренером от"
+	cont "лучевой"
+	cont "болезни.@"
 	text_jump _PokemonTowerCatacombsWavedStaff
 
 _PokemonTowerCatacombsIrradiatedGraveText2::
-	text "WHAT IS"
-	line "HAPPENING@"
+	text "ЧТО ВСЕ-ТАКИ"
+	line "СО МНОЙ@"
 	text_dots 3
 	text ""
-	cont "TO ME??@"
+	cont "ПРОИСХОДИТ??@"
 	text_dots 3
 	text ""
 	done
 
 _PokemonTowerCatacombsIrradiatedAfterText::
 	text ""
-	para "My trainer and I"
-	line "trespassed in a"
-	cont "restricted cave!"
-	para "We had no idea"
-	line "it was nuclear"
-	cont "waste storage!"
-	para "We shouldn't"
-	line "have gone there!@"
+	para "Мы с тренером"
+	line "забрели в"
+	cont "закрытую пещеру!"
+	para "Мы и не знали,"
+	line "что там склад"
+	cont "ядерных отходов!"
+	para "Ох, не стоило нам"
+	line "туда соваться!@"
 	text_jump _PokemonTowerCatacombsSpiritDissipatedText
 
 _PokemonTowerCatacombsDarkChannelerText::
-	text "Kekeke, are you"
-	line "getting a bit too"
-	cont "spooked out?"
-	para "Want to go back"
-	line "upstairs?"
+	text "Ке-ке-ке, уже"
+	line "небось"
+	cont "перепугался?"
+	para "Хочешь вернуться"
+	line "наверх?"
 	done
 
 _PokemonTowerCatacombsDarkChannelerTextYes::
-	text "Follow me, child!"
+	text "За мной, дитя!"
 	done
 
 _GhostMarowakAfterGiovanniText::
 	text "<PLAYER>!"
-	para "This is GHOST"
-	line "MAROWAK speaking"
-	cont "through the"
-	cont "KARATE KING."
-	para "Thank you for"
-	line "defeating <TEAM>"
-	cont "<ROCKET>."
-	para "It was my last"
-	line "wish to help get"
-	cont "rid of them."
-	para "If you could,"
-	line "please take me"
-	cont "to the basement"
-	cont "of #MON TOWER."
-	para "There I can"
-	line "finally be laid"
-	cont "to rest."
+	para "Это ПРИЗРАК"
+	line "МАРОВАК говорит"
+	cont "через КОРОЛЯ"
+	cont "КАРАТЭ."
+	para "Спасибо за"
+	line "победу над <TEAM>"
+	cont "<ROCKET>А."
+	para "Моей последней"
+	line "волей было"
+	cont "изгнать их."
+	para "Если можешь,"
+	line "отнеси меня"
+	cont "в подземелье"
+	cont "БАШНИ #МОНОВ."
+	para "Там я наконец"
+	line "смогу обрести"
+	cont "вечный покой."
 	done
 
 _ViridianGymHiker3WhatText::
-	text "Huh??"
-	para "What happened?"
-	para "How'd I get over"
-	line "here?"
+	text "А??"
+	para "Что случилось?"
+	para "Как я вообще"
+	line "сюда попал?"
 	done
 
 _DarkChannelerGoDownText::
-	text "Hmm? I sense a"
-	line "spirit among your"
-	cont "#MON."
-	para "Hoho! The mother"
-	line "MAROWAK?"
-	para "She wishes to be"
-	line "laid to rest at"
-	cont "her grave now,"
-	cont "is that it?"
-	para "It's downstairs"
-	line "in the catacombs."
-	para "I'll let you go"
-	line "down for this one"
-	cont "special case."
-	para "Want to go?"
+	text "Хм? Я чую дух"
+	line "среди твоих"
+	cont "#МОН."
+	para "Хо-хо! Мать"
+	line "МАРОВАК?"
+	para "Она желает"
+	line "упокоиться в"
+	cont "своей могиле,"
+	cont "верно?"
+	para "Она внизу,"
+	line "в катакомбах."
+	para "Я пущу тебя вниз"
+	line "ради такого"
+	cont "особого случая."
+	para "Хочешь спуститься?"
 	done
 
 _DarkChannelerCatacombsIntroText::
-	text "Just follow the"
-	line "path to reach"
-	cont "MAROWAK's grave!"
-	para "But you'll probably"
-	line "encounter some"
-	cont "restless spirits"
-	cont "along the way."
-	para "Here! Use my"
-	line "CHANNELER's STAFF."
-	para "It'll reveal and"
-	line "purify spirits"
-	cont "better than a"
-	cont "SILPH SCOPE!"
-	para "All because of the"
-	line "special hexes I"
-	cont "put on it!"
-	para "<PLAYER> borrowed"
-	line "CHANNELER's STAFF!"
+	text "Иди по тропе,"
+	line "чтобы найти"
+	cont "могилу МАРОВАКА!"
+	para "Но на пути тебе"
+	line "наверняка"
+	cont "встретятся злые"
+	cont "мятежные духи."
+	para "На! Возьми мой"
+	line "ПОСОХ МЕДИУМА."
+	para "Он видит и очи-"
+	line "щает духов куда"
+	cont "лучше, чем любой"
+	cont "СИЛЬФ СКОП!"
+	para "А всё из-за моих"
+	line "особых чар на"
+	cont "нем!"
+	para "<PLAYER> одолжил"
+	line "ПОСОХ МЕДИУМА!"
 	done
 
 _TorchedOnFire::
 	text "@"
 	text_ram wEnemyMonNick
 	text_start
-	line "is consumed by"
-	cont "scorching flames!"
+	line "объят палящим"
+	cont "пламенем!"
 	prompt
 
 _PainlessBattleInitText::
-	text "PAINLESS won't feel"
-	line "any pain from"
-	cont "your attacks!"
+	text "НЕУЯЗВИМЫЙ"
+	line "не ощутит боли"
+	cont "от твоих атак!"
 	prompt
 
 _IrradiatedBattleInitText::
-	text "Radiation spreads"
-	line "everywhere!"
+	text "Радиация"
+	line "распространяется!"
 	prompt
 
 _IrradiatedGrowsLarger::
-	text "IRRADIATED twists"
-	line "and contorts as"
-	cont "its body grows"
-	cont "ever larger!"
+	text "ОБЛУЧЁННЫЙ дух"
+	line "искажается,"
+	cont "разрастаясь до"
+	cont "диких размеров!"
 	prompt
 
 _CatacombsCuboneText::
-	text "Looks like CUBONE"
-	line "is visiting its"
-	cont "mother's grave."
+	text "Похоже, КЬЮБОН"
+	line "пришел на"
+	cont "могилу матери."
 	done
 
 _CatacombsMarowakTouchedText::
 	text "@"
 	text_ram_namebuffer
-	text " seems"
-	line "really happy!"
+	line " выглядит"
+	cont "очень счастливым!"
 	done
 
 _DarkChannelerReunionText::
-	text "What a touching"
-	line "reunion!"
-	para "But @"
+	text "Какое трогатель-"
+	line "ное воссоедине-"
+	cont "ние!"
+	para "Но @"
 	text_ram_namebuffer
 	text ""
-	line "can't be laid to"
-	cont "rest yet!"
-	para "There's still a"
-	line "dark presence"
-	cont "around here!"
-	para "Once it's gone"
-	line "everything should"
-	cont "be ready!"
+	line "еще не может"
+	cont "упокоиться!"
+	para "Здесь всё еще"
+	line "веет темным"
+	cont "присутствием!"
+	para "Когда оно уйдет,"
+	line "всё будет"
+	cont "готово!"
 	done
 
 _PokemonTowerCatacombsTheMawGraveText::
-	text "HERE LIES A"
-	line "NOTORIOUS GOLBAT"
-	para "This GOLBAT killed"
-	line "its own trainer"
-	cont "and continued on"
-	cont "a violent spree."
-	para "It is unknown"
-	line "whether it had a"
-	cont "nickname.@"
+	text "ЗДЕСЬ ЛЕЖИТ"
+	line "ПЕЧАЛЬНО"
+	cont "ИЗВЕСТНЫЙ ГОЛБАТ"
+	para "Этот ГОЛБАТ убил"
+	line "своего тренера"
+	cont "и продолжил"
+	cont "череду зверств."
+	para "Неизвестно,"
+	line "было ли у него"
+	cont "прозвище.@"
 	text_jump _PokemonTowerCatacombsWavedStaff
 
 _PokemonTowerCatacombsTheMawGraveText2::
-	text "YOU DIE NOW"
+	text "ТЕПЕРЬ ТЫ УМРЕШЬ"
 	done
 
 _PokemonTowerB1FTheMawUsedHyperBeamText::
-	text "The dark spirit"
-	line "used HYPER BEAM!"
+	text "Темный дух"
+	line "использовал"
+	cont "ГИПЕР ЛУЧ!"
 	done
 
 _PokemonTowerB1FMarowakBlockedHyperBeamText::
 	text "@"
 	text_ram_namebuffer
-	text " blocked"
-	line "the HYPER BEAM"
-	cont "from hitting"
-	cont "CUBONE!"
-	para "But the beam was"
-	line "too powerful!"
+	text " прикрыл"
+	line "собой КЬЮБОНА"
+	cont "от мощного"
+	cont "ГИПЕР ЛУЧА!"
+	para "Но этот луч был"
+	line "слишком силен!"
 	para "@"
 	text_ram_namebuffer
-	text " can't"
-	line "maintain its"
-	cont "physical form"
-	cont "anymore!"
+	text " больше"
+	line "не может"
+	cont "удерживать свою"
+	cont "физическую форму"
 	done
 
 _PokemonTowerB1FMarowakBuffedCubone::
-	text "@"
+	text "Дух @"
 	text_ram_namebuffer
-	text "'s spirit"
-	line "cradled CUBONE,"
-	cont "and transferred"
-	cont "all of its power!"
-	para "CUBONE joined"
-	line "your party."
+	text_start
+	line "обнял КЬЮБОНА и"
+	cont "передал ему всю"
+	cont "свою силу!"
+	para "КЬЮБОН вступил"
+	line "в твою команду."
 	prompt
 
 _PokemonTowerB1FTheMawAttacked::
-	text "It's time to"
-	line "fight!"
-	para "The dark spirit"
-	line "attacked!"
+	text "Пора драться!"
+	para "Темный дух"
+	line "пошел в атаку!"
 	done
 
 _CubonePoweredUp::
-	text "@"
+	text "Дух @"
 	text_ram wTrainerName
-	text "'s spirit"
-	line "bestowed divine"
-	cont "energy on CUBONE!"
+	text_start
+	line "наделил КЬЮБОНА"
+	cont "божественной"
+	cont "энергией!"
 	prompt
 
 _CuboneGainedUltimateProtection::
-	text "CUBONE gained"
-	line "ultimate"
-	cont "protection!"
+	text "КЬЮБОН обрел"
+	line "абсолютную"
+	cont "защиту!"
 	prompt
 
 _TheMawMeltedIntoShadows::
-	text "The dark spirit"
-	line "faded into the"
-	cont "shadows, never to"
-	cont "return."
+	text "Темный дух"
+	line "растворился в"
+	cont "тенях навсегда."
 	done
 
 _GhostMarowakOneLastTime::
 	text "@"
 	text_ram wTrainerName
-	text " used"
-	line "the remnants of"
-	cont "its energy to"
-	cont "show itself one"
-	cont "last time."
+	text " собрал"
+	line "остатки сил,"
+	cont "чтобы явиться"
+	cont "в последний раз."
 	prompt
 
 _PokemonTowerGhostMarowakAfterText::
 	text ""
-	para "Thank you"
+	para "Спасибо тебе,"
 	line "<PLAYER>!"
-	para "I can finally"
-	line "rest in peace!"
-	para "I love you CUBONE!"
-	para "But it's time for"
-	line "mother to go."
-	para "Don't be sad."
-	para "Enjoy life while"
-	line "you can-"
-	para "Goodbye<...>"
+	para "Я наконец могу"
+	line "покоиться с"
+	cont "миром!"
+	para "Я люблю тебя,"
+	line "КЬЮБОН!"
+	para "Но маме пора"
+	line "уходить."
+	para "Не грусти."
+	para "Радуйся жизни,"
+	line "пока можешь-"
+	para "Прощай<...>"
 	prompt
 
 _PokemonTowerCatacombsDoneText::
-	text "Well, thanks for"
-	line "doing my job for"
-	cont "me!"
-	para "The DARK CHANNELER"
-	line "took back her"
-	cont "CHANNELER's STAFF."
-	para "Time to go back"
-	line "upstairs!"
+	text "Что ж, спасибо,"
+	line "что выполнил"
+	cont "мою работу!"
+	para "ТЕМНЫЙ МЕДИУМ"
+	line "забрала свой"
+	cont "ПОСОХ обратно."
+	para "Пора идти"
+	line "наверх!"
 	done
 
 _PokemonTowerCatacombsGoBackDown::
-	text "Want to go"
-	line "back downstairs?"
+	text "Хочешь снова"
+	line "спуститься?"
 	done

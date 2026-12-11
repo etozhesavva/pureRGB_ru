@@ -1,28 +1,28 @@
 
 _SaffronPidgeyHousePaperText:: ; PureRGBnote: FIXED: this text entry was originally mixed up with the text for talking to the girl.
-	text "Thank you for"
-	line "writing. I hope"
-	cont "to see you soon!"
+	text "Спасибо за пись-"
+	line "мо. Надеюсь,"
+	cont "скоро увидимся!"
 
-	para "Hey! Don't look"
-	line "at my letter!"
+	para "Эй! Не читай"
+	line "мое письмо!"
 	done
 
 _SaffronPidgeyHousePidgeyText::
-	text "PIDGEY: Kurukkoo!@"
+	text "ПИДЖИ: Курукку!@"
 	text_end
 
 _SaffronPidgeyHouseYoungsterText::
-	text "The COPYCAT is"
-	line "cute! I'm getting"
-	cont "her a # DOLL!"
+	text "КОПИРКА"
+	line "милая! Я куплю ей"
+	cont "#МОН КУКЛУ !"
 	done
 
 _SaffronPidgeyHouseBrunetteGirlText:: ; PureRGBnote: FIXED: this text entry was originally mixed up with the text for the letter.
-	text "I was given a PP"
-	line "UP as a gift."
+	text "Мне подарили"
+	line "ОД +."
 
-	para "It's used for"
-	line "increasing the PP"
-	cont "of techniques!"
+	para "Она повышает"
+	line "запас ОД у"
+	cont "приемов!"
 	done

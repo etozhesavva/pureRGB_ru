@@ -1,101 +1,107 @@
 _WardensHouseWardenGibberish1Text::
-	text "WARDEN: Hif fuff"
-	line "hefifoo!"
+	text "СМОТРИТЕЛЬ: Хыф"
+	line "фуф хефифо-о!"
 
-	para "Ha lof ha feef ee"
-	line "hafahi ho. Heff"
-	cont "hee fwee!"
+	para "Ха лоф ха фиф и"
+	line "хафахи хо. Хеф"
+	cont "хи фви-и!"
 	done
 
 _WardensHouseWardenGibberish2Text::
-	text "Ah howhee ho hoo!"
-	line "Eef ee hafahi ho!"
+	text "А хоухи хо ху-у!"
+	line "Иф и хафахи хо!"
 	done
 
 _WardensHouseWardenGibberish3Text::
-	text "Ha? He ohay heh"
-	line "ha hoo ee haheh!"
+	text "Ха? Хи охай хех"
+	line "ха ху и хахех!"
 	done
 
 _WardensHouseWardenGaveTheGoldTeethText::
-	text "<PLAYER> gave the"
-	line "GOLD TEETH to the"
-	cont "WARDEN!@"
+	text "<PLAYER> отдал"
+	line "ЗОЛОТЫЕ ЗУБЫ"
+	cont "СМОТРИТЕЛЮ!@"
 	text_end
 
 _WardensHouseWardenTeethPoppedInHisTeethText::
 	text_start
 
-	para "The WARDEN popped"
-	line "in his teeth!"
+	para "СМОТРИТЕЛЬ вста-"
+	line "вил свои зубы!"
 	prompt
 
 _WardensHouseWardenThanksText::
-	text "WARDEN: Thanks,"
-	line "kid!"
-	para "No one could"
-	line "understand a word"
-	cont "that I said."
+	text "СМОТРИТЕЛЬ: На-"
+	line "до же, спасибо!"
+	para "Никто не мог"
+	line "разобрать ни"
+	cont "слова из того,"
+	cont "что я говорил."
 
-	para "I couldn't work"
-	line "that way."
-	para "Let me give you"
-	line "something for"
-	cont "your trouble."
+	para "Я не мог так"
+	line "работать."
+	para "Позволь мне"
+	line "наградить тебя"
+	cont "за эти хлопоты."
 	prompt
 
 _WardensHouseWardenHM04ExplanationText::
-	text "WARDEN: HM04"
-	line "teaches STRENGTH!"
+	text "СМОТРИТЕЛЬ: ХМ04"
+	line "учит СИЛЕ!"
 
-	para "It lets #MON"
-	line "move boulders"
-	cont "when you're out-"
-	cont "side of battle."
+	para "Она позволяет"
+	line "#МОНу двигать"
+	cont "валуны, когда"
+	cont "ты находишься"
+	cont "вне боя."
 	prompt
 
 _WardensHouseWardenHM03ExplanationText::
-	text "Oh yes,"
-	line "Did you find the"
-	cont "SECRET HOUSE in"
-	cont "the SAFARI ZONE?"
+	text "Ах да,"
+	line "Ты нашел тот"
+	cont "СЕКРЕТНЫЙ ДОМ в"
+	cont "САФАРИ-ЗОНЕ?"
 
-	para "If you do, you"
-	line "win an HM!"
+	para "Если найдешь,"
+	line "то выиграешь ХМ!"
 
-	para "I hear it's the"
-	line "rare SURF HM."
+	para "Я слышал, это"
+	line "редкая ХМ"
+	cont "с приемом СЁРФ!"
 	done
 
 _WardensHouseWardenHM03AlreadyText::
-	text "Oh! You found the"
-	line "SECRET HOUSE in"
-	cont "the SAFARI ZONE?"
+	text "О! Ты уже нашел"
+	line "СЕКРЕТНЫЙ ДОМ в"
+	cont "САФАРИ-ЗОНЕ?"
 
-	para "Congratulations!"
+	para "Мои поздравления"
 	
-	para "Have fun with"
-	line "that SURF HM too!"
+	para "Повеселись"
+	line "с этой ХМ"
+	cont "на СЁРФЕ!"
 	done
 
 _WardensHouseWardenHM04NoRoomText::
-	text "Your pack is"
-	line "stuffed full!"
+	text "Твой рюкзак"
+	line "забит доверху!"
 	done
 
 _WardensHouseDisplayPhotosAndFossilsText::
-	text "#MON photos"
-	line "and fossils."
+	text "Фотографии и"
+	line "окаменелости"
+	cont "#МОНов."
 	done
 
 _WardensHouseDisplayMerchandiseText::
-	text "Old #MON"
-	line "merchandise."
+	text "Старинный"
+	line "мерчендайз"
+	cont "#МОН."
 	done
 
 _WardensHouseDeskPapersText::
-	text "A document that"
-	line "reads:"
-	para "DENTAL IMPLANTS"
-	line "REQUISITION"
+	text "Документ, на"
+	line "котором написано"
+	para "ЗАЯВКА НА"
+	line "ЗУБНЫЕ ИМПЛАНТЫ"
 	done

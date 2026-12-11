@@ -1,7 +1,7 @@
 _Route15Gate1FGuardText::
-	text "Are you working"
-	line "on a #DEX?"
+	text "Ты работаешь над"
+	line "#ДЕКСОМ?"
 
-	para "PROF.OAK's AIDE"
-	line "came by here."
+	para "АССИСТЕНТ ОУКА"
+	line "проходил здесь."
 	done

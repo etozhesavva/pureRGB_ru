@@ -1,197 +1,198 @@
 _PewterGymBrockPostBattleAdviceText::
-	text "There are all"
-	line "kinds of trainers"
-	cont "in the world!"
+	text "В мире полно"
+    line "самых разных"
+    cont "тренеров!"
 
-	para "You appear to be"
-	line "very gifted as a"
-	cont "#MON trainer!"
+	para "Видно, что ты"
+    line "очень талантливый"
+    cont "тренер #МОНов!"
 
-	para "Go to the GYM in"
-	line "CERULEAN and test"
-	cont "your abilities!"
-	done
+	para "Отправляйся в ЗАЛ"
+    line "в ЛАЗУРЬ СИТИ и"
+    cont "проверь себя!"
+    done
 
 _PewterGymBrockWaitTakeThisText::
-	text "Wait! Take this"
-	line "with you!"
-	done
+	text "Подожди! Возьми"
+    line "это с собой!"
+    done
 
 _TM34ExplanationText::
 	text_start
 
-	para "A <TM> contains a"
-	line "technique that"
-	cont "can be taught to"
-	cont "#MON!"
+	para "В <TM> записан"
+    line "прием, которому"
+    cont "можно обучить"
+    cont "#МОНа!"
 
-	para "A <TM> is good only"
-	line "once! So when you"
-	cont "use one to teach"
-	cont "a new technique,"
-	cont "pick the #MON"
-	cont "carefully!"
+	para "<TM> - штука"
+    line "одноразовая! Если"
+    cont "решишь выучить"
+    cont "новый приём,"
+    cont "выбирай #МОНа"
+    cont "с умом!"
 
 	para "@"
-	text_ram_stringbuffer
-	text " contains"
-	line "BIDE!"
+    text_ram_stringbuffer
+    text " Содержит"
+    line "приём ВЫЖИДАНИЕ!"
 
-	para "Your #MON will"
-	line "steel itself,"
-	cont "raising ATTACK"
-	cont "and DEFENSE!"
-	done
+	para "#МОН станет"
+    line "крепче стали,"
+    cont "повышая свою"
+    cont "АТАКУ и ЗАЩИТУ!"
+    done
 
 _GenericNoRoomText::
 _PewterGymTM34NoRoomText::
-	text "You don't have"
-	line "room for this!"
-	done
+	text "Твой инвентарь"
+    line "переполнен!"
+    done
 
 _PewterGymBrockReceivedBoulderBadgeText::
-	text "I took"
-	line "you for granted."
+	text "Я тебя"
+    line "неодоценил."
 
-	para "As proof of your"
-	line "victory, here's"
-	cont "the BOULDERBADGE!"
+	para "В знак твоей"
+	line "победы, вручаю"
+    cont "КАМЕННЫЙ ЗНАЧОК!"
 
-	para "<PLAYER> received"
-	line "the BOULDERBADGE!@"
-	text_end
+	para "<PLAYER> получает"
+    line "КАМЕННЫЙ ЗНАЧОК!@"
+    text_end
 
 _PewterGymBrockBoulderBadgeInfoText::
 	text_start
 
-	para "That's an official"
-	line "#MON LEAGUE"
-	cont "BADGE!"
+	para "Это официальный"
+    line "ЗНАЧОК ЛИГИ"
+    cont "#МОНов!"
 
-	para "Its bearer's"
-	line "#MON become"
-	cont "more powerful!"
+	para "С ним #МОНы"
+    line "игрока становятся"
+    cont "сильнее!"
 
-	para "The technique"
-	line "FLASH can now be"
-	cont "used any time!"
-	prompt
+	para "Прием ВСПЫШКА"
+    line "можно"
+    cont "использовать"
+    cont "в любое время!"
+    prompt
 
 _PewterGymCooltrainerMBattleText::
-	text "Stop right there,"
-	line "kid!"
+	text "А ну, стоять,"
+    line "малой!"
 
-	para "You're still light"
-	line "years from facing"
-	cont "BROCK!"
-	done
+	para "Ты и близко не"
+    line "готов ко встрече"
+    cont "с БРОКОМ!"
+    done
 
 _PewterGymCooltrainerMEndBattleText::
-	text "Darn!"
+	text "Чёрт!"
 
-	para "Light years isn't"
-	line "time! It measures"
-	cont "distance!"
+	para "Световые года"
+	line "измеряют не время"
+	cont "а расстояние!"
 	prompt
 
 _PewterGymCooltrainerMAfterBattleText::
-	text "You're pretty hot,"
-	line "but not as hot"
-	cont "as BROCK!"
+	text "Ты горячий,"
+	line "но не так горяч"
+	cont "как БРОК!"
 	done
 
 _PewterGymGuidePreAdviceText::
-	text "Hiya! I can tell"
-	line "you have what it"
-	cont "takes to become a"
-	cont "#MON champ!"
+	text "Хей! Я чувствую,"
+    line "в тебе задатки"
+    cont "настоящего чем-"
+    cont "пиона #МОНов!"
 
-	para "I'm no trainer,"
-	line "but I can tell"
-	cont "you how to win!"
+	para "Я не тренер, но"
+    line "могу рассказать"
+    cont "как побеждать!"
 
-	para "Let me take you"
-	line "to the top!"
-	done
+	para "Я помогу тебе"
+    line "стать лучшим!"
+    done
 
 _PewterGymGuideBeginAdviceText::
-	text "All right! Let's"
-	line "get happening!"
-	prompt
+	text "Ладно! Давай"
+    line "приступим к делу!"
+    prompt
 
 _PewterGymGuideAdviceText::
-	text "The 1st #MON"
-	line "out in a match is"
-	cont "at the top of the"
-	cont "#MON LIST!"
+	text "#МОН"
+    line "вверху списка,"
+    cont "выходит в бой"
+    cont "первым!"
 
-	para "By changing the"
-	line "order of #MON,"
-	cont "matches could be"
-	cont "made easier!"
-	done
+	para "Меняя порядок"
+    line "#МОНов, можно"
+    cont "упростить про-"
+    cont "хождение матчей"
+    done
 
 _PewterGymGuideFreeServiceText::
-	text "It's a free"
-	line "service! Let's"
-	cont "get happening!"
-	prompt
+	text "Это бесплатная"
+    line "услуга! Ну что,"
+    cont "приступим?"
+    prompt
 
 _PewterGymGuidePostBattleText::
-	text "Just as I thought!"
-	line "You're #MON"
-	cont "champ material!"
+	text "Так я и думал!"
+    line "Ты прирожденный"
+	cont "чемпион #МОНов!"
 	prompt
 
 _PewterGymGuideApexChipText::
-	text "I want you"
-	line "to have these!"
-	prompt
+	text "Я хочу, чтобы"
+    line "это было у тебя!"
+    prompt
 
 _ReceivedApexChipsText::
-	text "<PLAYER> received"
-	line "2 APEX CHIPs!@"
+	text "<PLAYER> получили"
+	line "2 ЧИПа АПЕКС!@"
 	text_end
 
 _ApexChipExplanationText::
 	text_start
 
-	para "The APEX CHIP is a"
-	line "special microchip"
-	cont "I developed."
+	para "АПЕКС ЧИП - это"
+    line "особый микрочип,"
+    cont "моей разработки."
 	
-	para "You install it"
-	line "onto a #MON's"
-	cont "Poké Ball."
+	para "Он ставится"
+    line "прямо на #БОЛЛ"
+    cont "#МОНа."
 
-	para "It simulates the"
-	line "natural wild"
-	cont "environment of"
-	cont "the #MON"
-	cont "inside its Poké"
-	cont "Ball!"
+	para "Он имитирует"
+    line "естественную"
+    cont "дикую среду"
+    cont "#МОНа прямо"
+    cont "внутри его"
+    cont "#БОЛЛа!"
 
-	para "It makes #MON"
-	line "happy and helps"
-	cont "achieve their"
-	cont "max potential!"
+	para "Так #МОНы"
+    line "будут довольны и"
+    cont "покажут весь"
+    cont "свой потенциал!"
 
-	para "Use them on your"
-	line "best #MON!"
+	para "Используй их на"
+    line "лучших #МОНах!"
 
-	para "For Rock-type"
-	line "#MON, an APEX"
-	cont "CHIP simulates"
-	cont "a jagged craggy"
-	cont "ridge with cave"
-	cont "systems and steep"
-	cont "mountain terrain."
-	prompt
+	para "Для каменных"
+    line "#МОНов АПЕКС"
+    cont "ЧИП воссоздает"
+    cont "зазубренный"
+	cont "скалистый хребет"
+    cont "с пещерами и"
+    cont "горными склонами."
+    prompt
 
 _AlreadyReceivedApexChipsText::
-	text "Talk to me at"
-	line "the next GYM if"
-	cont "you defeat the"
-	cont "LEADER for more"
-	cont "APEX CHIPs!"
-	done
+	text "Победи ЛИДЕРА"
+    line "в следующем зале"
+    cont "и найди меня -"
+    cont "получишь еще"
+    cont "ЧИПы АПЕКС!"
+    done

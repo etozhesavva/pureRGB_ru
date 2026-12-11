@@ -1,93 +1,98 @@
 _LavenderCuboneHouseCuboneText::
-	text "CUBONE: Kyarugoo!@"
+	text "КЬЮБОН: Кяругу!@"
 	text_end
 
 _LavenderCuboneHouseBrunetteGirlPoorCubonesMotherText::
-	text "I hate those"
-	line "horrible <ROCKET>s!"
+	text "Я ненавижу этих"
+	line "ужасных <ROCKET>!"
 
-	para "That poor CUBONE's"
-	line "mother<...>"
+	para "Мать этого"
+	line "бедного КЬЮБОНА<...>"
 
-	para "It was killed"
-	line "trying to escape"
-	cont "from <TEAM><ROCKET>!"
+	para "Она погибла,"
+	line "пытаясь сбежать"
+	cont "от"
+	cont "<TEAM><ROCKET>А!"
 	done
 
 _LavenderCuboneHouseBrunetteGirlGhostIsGoneText::
-	text "The GHOST of"
-	line "#MON TOWER is"
-	cont "gone!"
+	text "ПРИЗРАК из"
+	line "БАШНИ #МОН"
+	cont "исчез!"
 
-	para "Someone must have"
-	line "soothed its"
-	cont "restless soul!"
+	para "Кто-то, должно"
+	line "быть, упокоил"
+	cont "его мятежную"
+	cont "душу!"
 	done
 
 _LavenderCuboneLearnset::
-	text "You were the one"
-	line "who did it??"
-	para "Thank you!"
-	para "Maybe CUBONE"
-	line "will get some"
-	cont "peace of mind."
-	para "The poor thing!"
+	text "Это ты сделал"
+	line "всё это??"
+	para "Спасибо тебе!"
+	para "Может, КЬЮБОН"
+	line "наконец-то"
+	cont "обретет покой"
+	cont "в душе."
+	para "Бедняжка!"
 	prompt
 
 _LightChannelerGreeting::
-	text "I'm the LIGHT"
-	line "CHANNELER."
-	para "I love charms,"
-	line "divination,"
-	cont "enchantments,"
-	cont "and especially"
-	cont "purifications!"
-	para "I can lift any"
-	line "curse."
-	para "If you have a"
-	line "#MON you think"
-	cont "has been cursed,"
-	cont "come to me."
+	text "Я - СВЕТЛЫЙ"
+	line "МЕДИУМ."
+	para "Я люблю амулеты,"
+	line "гадания, чары,"
+	cont "а в особенности"
+	cont "- очищения!"
+	para "Я могу снять"
+	line "любое проклятие."
+	para "Если твой"
+	line "#МОН, как"
+	cont "тебе кажется,"
+	cont "проклят,"
+	cont "приходи ко мне."
 	done
 
 _LightChannelerHaunter::
-	text "I can sense it,"
-	line "your HAUNTER has"
-	cont "been cursed."
-	para "Want me to remove"
-	line "this curse?"
-	para "It should go back"
-	line "to looking like a"
-	cont "GENGAR again."
+	text "Я чувствую это,"
+	line "твой ХАНТЕР"
+	cont "был проклят."
+	para "Хочешь, чтобы я"
+	line "сняла это"
+	cont "проклятие?"
+	para "Он должен вновь"
+	line "принять облик"
+	cont "ГЕHГАРА."
 	done
 
 _LightChannelerHaunterNo::
-	text "Curses are not"
-	line "to be trifled"
-	cont "with."
-	para "Come speak to me"
-	line "when you wish to"
-	cont "remove the curse."
+	text "С проклятиями"
+	line "шутки плохи."
+	para "Приходи, когда"
+	line "захочешь"
+	cont "избавиться"
+	cont "от него."
 	done
 
 _LightChannelerHaunterYes::
-	text "So be it!"
-	para "Let's start the"
-	line "purification!"
+	text "Да будет так!"
+	para "Начнем обряд"
+	line "очищения!"
 	prompt
 
 _LightChannelerPurificationTime::
-	text "CAST PURIFYING"
-	line "LIGHT ON THIS"
-	cont "CORRUPT SOUL!"
+	text "ИЗЛЕЙ ОЧИЩАЮЩИЙ"
+	line "СВЕТ НА ЭТУ"
+	cont "ПОРОЧНУЮ ДУШУ!"
 	prompt
 
 _LightChannelerPurificationComplete::
-	text "Wonderful!"
-	para "The curse is gone."
-	para "It looks just"
-	line "like a GENGAR"
-	cont "should again."
-	para "Safe travels!"
+	text "Чудесно!"
+	para "Проклятие снято."
+	para "Теперь он снова"
+	line "выглядит как"
+	cont "и подобает"
+	cont "ГЕHГАРУ."
+	para "Доброго пути!"
 	done
 	

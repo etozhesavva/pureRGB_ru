@@ -1,132 +1,130 @@
 _PokemonMansion2FSuperNerdBattleText::
-	text "I can't get out!"
-	line "This old place is"
-	cont "one big puzzle!"
+	text "Мне не выбраться"
+	line "Этот старый дом"
+	cont "- сплошной ребус"
 	done
 
 _PokemonMansion2FSuperNerdEndBattleText::
-	text "Oh no!"
-	line "My bag of loot!"
+	text "О нет!"
+	line "Мой мешок добра!"
 	prompt
 
 _PokemonMansion2FSuperNerdAfterBattleText::
-	text "Switches open and"
-	line "close alternating"
-	cont "sets of doors!"
+	text "Рычаги поочеред-"
+	line "но открывают и"
+	cont "закрывают двери!"
 	done
 
 _Mansion2BattleText2::
-	text "Man."
-	para "Exploring"
-	line "abandoned places"
-	cont "is amazing."
+	text "Мужик."
+	para "Исследовать"
+	line "заброшенные"
+	cont "места - кайф."
 	done
 
 _Mansion2EndBattleText2::
 	text ""
-	line "Whoops!"
+	line "Упс!"
 	prompt
 
 _Mansion2AfterBattleText2::
-	text "An abandoned"
-	line "researcher's"
-	cont "mansion."
-	para "So cool."
-	para "Wonder if they"
-	line "did any weird"
-	cont "experiments?"
+	text "Заброшенный"
+	line "особняк"
+	cont "исследователя."
+	para "Так круто."
+	para "Интересно, они"
+	line "ставили жуткие"
+	cont "эксперименты?"
 	done
 
 _Mansion2BattleText3::
-	text "I'm an urban"
-	line "spelunker!"
+	text "Я городской"
+	line "диггер!"
 	done
 
 _Mansion2EndBattleText3::
-	text "Ker-"
-	line "plunk!"
+	text "Бул-"
+	line "тых!"
 	prompt
 
 _Mansion2AfterBattleText3::
-	text "It's my hobby"
-	line "to explore"
-	cont "abandoned places."
-	para "Have you been to"
-	line "the POWER PLANT?"
-	para "That place is"
-	line "so cool!"
-	para "But this place"
-	line "really takes the"
-	cont "cake."
+	text "Мое хобби -"
+	line "изучать разные"
+	cont "заброшки."
+	para "Ты бывал на"
+	line "ЭЛЕКТРОСТАНЦИИ?"
+	para "Там просто"
+	line "обалденно!"
+	para "Но это место"
+	line "бьет все"
+	cont "рекорды."
 	done
 
 _Mansion2BattleText4::
-	text "Don't touch"
-	line "anything!"
+	text "Ничего здесь"
+	line "не трогай!"
 	done
 
 _Mansion2EndBattleText4::
-	text "Hey!"
-	line "Careful!"
+	text "Эй!"
+	line "Осторожнее!"
 	prompt
 
 _Mansion2AfterBattleText4::
-	text "Sometimes data"
-	line "that was hidden"
-	cont "from the public"
-	cont "is sequestered"
-	cont "away in these"
-	cont "facilities."
-	para "Then they forget"
-	line "to destroy data"
-	cont "when the research"
-	cont "lab is abandoned."
-	para "As a researcher"
-	line "it's my job to"
-	cont "uncover these"
-	cont "experiments!"
+	text "Порой данные,"
+	line "скрытые от"
+	cont "публики, прячут"
+	cont "в подобных"
+	cont "заброшенных"
+	cont "комплексах."
+	para "А при эвакуации"
+	line "их забывают"
+	cont "уничтожить."
+	para "Как ученый, я"
+	line "обязан раскрыть"
+	cont "эти тайные"
+	cont "эксперименты!"
 	done
 
 _Mansion2BattleText5::
-	text "Groan! Another"
-	line "dead end?"
+	text "Угх! Снова"
+	line "тупик?"
 	done
 
 _Mansion2EndBattleText5::
 	text ""
-	line "Augh!!"
+	line "Аргх!!"
 	prompt
 
 _Mansion2AfterBattleText5::
-	text "I'm getting"
-	line "totally fed up"
-	cont "with this place!"
+	text "Меня уже"
+	line "достало это"
+	cont "чертово место!"
 	done
 
 _PokemonMansion2FDiary1Text::
-	text "Diary: July 5"
-	line "Guyana,"
-	cont "South America"
+	text "Дневник: 5 июля"
+	line "Гайана,"
+	cont "Южная Америка"
 
-	para "A new #MON was"
-	line "discovered deep"
-	cont "in the jungle."
+	para "В глухих джунг-"
+	line "лях открыт"
+	cont "новый #МОН."
 	done
 
 _PokemonMansion2FDiary2Text::
-	text "Diary: July 10"
-	line "We christened the"
-	cont "newly discovered"
-	cont "#MON, MEW."
+	text "Дневник: 10 июля"
+	line "Мы нарекаем"
+	cont "открытого нами"
+	cont "#МОНа - МЬЮ."
 	done
 
-
 _PokemonMansion2FDiary3Text::
-	text "Diary: Sept 6"
-	para "We have tested"
-	line "the abilities of"
-	cont "the captive MEW."
-	para "Its learning"
-	line "capacity seems"
-	cont "almost limitless."
+	text "Дневник: 6 сент."
+	para "Мы испытали"
+	line "способности"
+	cont "пленного МЬЮ."
+	para "Его обучаемость"
+	line "кажется почти"
+	cont "безграничной."
 	done

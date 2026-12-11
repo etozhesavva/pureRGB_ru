@@ -528,25 +528,25 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "SEEN@"
+	db "ВСТР@"
 
 PokedexOwnText:
-	db "OWN@"
+	db "ПОЙМ@"
 
 PokedexContentsText:
-	db "CONTENTS@"
+	db "СОДЕРЖАНИЕ@"
 
 
 PokedexDataText:
-	db  "DATA@"
+	db  "ИНФО@"
 
 PokedexMoveText:
-	db  "MOVE@"
+	db  "НАВК@"
 
 PokedexMenuItemsText:
-	db   "CRY "
-	next "AREA"
-	next "QUIT@"
+	db   "КРИК"
+	next "ЗОНА"
+	next "УЙТИ@"
 
 ; tests if a pokemon's bit is set in the seen or owned pokemon bit fields
 ; INPUT:
@@ -1107,11 +1107,11 @@ ShowNextPokemonData:
 	jp ShowNextPokemonData
 
 HeightWeightText:
-	db   "HT  ?′??″"
-	next "WT   ???lb@"
+	db   "Рост ?′??″"
+	next "Вес  ???lb@"
 HeightWeightTextMetric:
-	db   "HT   ???<M>"
-	next "WT   ???<K><G>@"
+	db   "Рост ???<M>"
+	next "Вес  ???<K><G>@"
 
 ; XXX does anything point to this? ; PureRGBnote: CHANGED: no, so comment out
 ;PokeText:
@@ -1203,31 +1203,31 @@ PrintDexWeight:
 INCLUDE "data/pokemon/dex_order.asm"
 
 DexType1Text:
-	db "TYPE1/@"
+	db "ТИП 1/@"
 
 DexType2Text:
-	db "TYPE2/@"
+	db "ТИП 2/@"
 
 BaseStatsText:
-	db "BASE STATS@"
+	db "БАЗА СТАТЫ@"
 
 HPText:
-	db "HP@"
+	db "ОЗ@"
 
 AtkText:
-	db "ATK@"
+	db "АТК@"
 
 DefText:
-	db "DEF@"
+	db "ЗАЩ@"
 
 SpdText:
-	db "SPD@"
+	db "СКР@"
 
 SpcText:
-	db "SPC@"
+	db "ОСБ@"
 
 TotalText:
-	db "TOTAL@"
+	db "ИТОГО@"
 
 
 

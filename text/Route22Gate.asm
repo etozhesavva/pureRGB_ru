@@ -1,26 +1,26 @@
 _Route22GateGuardNoBoulderbadgeText::
-	text "Only truly skilled"
-	line "trainers are"
-	cont "allowed through."
+	text "Проход разрешен"
+    line "только лучшим"
+    cont "тренерам."
 
-	para "You don't have the"
+	para "У тебя нет"
 	line "@"
 	text_ram_namebuffer
-	text " yet!@"
+	text " ещё!@"
 	text_end
 
 _Route22GateGuardICantLetYouPassText::
 	text_start
 
-	para "The rules are"
-	line "rules. I can't"
-	cont "let you pass."
+	para "Правила есть пра-"
+    line "вила. Я не могу"
+    cont "тебя пропустить."
 	done
 
 _Route22GateGuardGoRightAheadText::
-	text "Oh! That is the"
+	text "О! Так это же"
 	line "@"
 	text_ram_namebuffer
 	text "!"
-	cont "Go right ahead!@"
+	cont "Можешь идти!@"
 	text_end

@@ -18,29 +18,29 @@ TwoOptionMenuStrings:
 	assert_table_length NUM_TWO_OPTION_MENUS
 
 .NoYesMenu:
-	db   "NO"
-	next "YES@"
+	db   "НЕТ"
+	next "ДА@"
 
 .YesNoMenu:
-	db   "YES"
-	next "NO@"
+	db   "ДА"
+	next "НЕТ@"
 
 .NorthWestMenu:
-	db   "NORTH"
-	next "WEST@"
+	db   "СЕВЕР"
+	next "ЗАПАД@"
 
 .SouthEastMenu:
-	db   "SOUTH"
-	next "EAST@"
+	db   "ЮГ"
+	next "ВОСТОК@"
 
 .NorthEastMenu:
-	db   "NORTH"
-	next "EAST@"
+	db   "СЕВЕР"
+	next "ВОСТОК@"
 
 .TradeCancelMenu:
-	db   "TRADE"
-	next "CANCEL@"
+	db   "ОБМЕН"
+	next "ОТМЕНА@"
 
 .HealCancelMenu:
-	db   "HEAL"
-	next "CANCEL@"
+	db   "ЛЕЧИТЬ"
+	next "ОТМЕНА@"

@@ -1,18 +1,18 @@
 _SafariZoneEastRestHouseScientistText::
-	text "How many did you"
-	line "catch? I'm bushed"
-	cont "from the work!"
+	text "Сколько поймал?"
+	line "Я вымотался от"
+	cont "этой работы!"
 	done
 
 _SafariZoneEastRestHouseRockerText::
-	text "I caught a"
-	line "CHANSEY!"
+	text "Я поймал"
+	line "ЧЕНСИ!"
 
-	para "That makes this"
-	line "all worthwhile!"
+	para "Это оправдывает"
+	line "все мои труды!"
 	done
 
 _SafariZoneEastRestHouseSilphWorkerMText::
-	text "Whew! I'm tired"
-	line "from all the fun!"
+	text "Уф! Я устал от"
+	line "всего веселья!"
 	done

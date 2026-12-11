@@ -1,76 +1,78 @@
 _MrFujisHouseSuperNerdMrFujiIsntHereText::
-	text "That's odd, MR.FUJI"
-	line "isn't here."
-	cont "Where'd he go?"
+	text "Странно, М-РА"
+	line "ФУДЗИ здесь нет."
+	cont "Куда он пошел?"
 	done
 
 _MrFujisHouseSuperNerdMrFujiHadBeenPrayingText::
-	text "MR.FUJI had been"
-	line "praying alone for"
-	cont "CUBONE's mother."
+	text "М-Р ФУДЗИ один"
+	line "молился за"
+	cont "маму КЬЮБОНА."
 	done
 
 _MrFujisHouseLittleGirlThisIsMrFujisHouseText::
-	text "This is really"
-	line "MR.FUJI's house."
+	text "Это правда дом"
+	line "М-РА ФУДЗИ."
 
-	para "He's really kind!"
+	para "Он очень добрый!"
 
-	para "He looks after"
-	line "abandoned and"
-	cont "orphaned #MON!"
+	para "Он присматривает"
+	line "за брошенными и"
+	cont "осиротевшими"
+	cont "#МОНами!"
 	done
 
 _MrFujisHouseLittleGirlPokemonAreNiceToHugText::
-	text "It's so warm!"
-	line "#MON are so"
-	cont "nice to hug!"
+	text "Так тепло!"
+	line "#МОНа так"
+	cont "приятно обнимать!"
 	done
 
 _MrFujisHousePsyduckText::
-	text "PSYDUCK: Gwappa!@"
+	text "ПСАЙДАК: Гваппа!@"
 	text_end
 
 _MrFujisHousePsyduck2Text::
-	text "GIRL: Our PSYDUCK"
-	line "is named DUCKET."
-	para "It's a bit dopey."
-	para "It fell into a"
-	line "well."
-	para "We got it out"
-	line "with a bucket!"
-	para "I'm keeping an eye"
-	line "on it so it stays"
-	cont "out of trouble!"
+	text "ДЕВОЧКА: Нашего"
+	line "ПСАЙДАКА зовут"
+	cont "ВЕДЕРКО."
+	para "Он глуповатый."
+	para "Он упал прямо"
+	line "в колодец."
+	para "Мы вытащили его"
+	line "в ведре!"
+	para "Я слежу за ним,"
+	line "чтобы он не"
+	cont "попал в беду!"
 	done
 
 _MrFujisHouseNidorinoText::
-	text "NIDORINO: Gaoo!"
+	text "НИДОРИНО: Гаоо!"
 	done
 
 _MrFujisHouseNidorino2Text::
-	text "That's our"
-	line "NIDORINO."
-	para "His name is SPIKE."
-	para "We rescued him!"
-	para "He had a leg"
-	line "injury from a big"
-	cont "rock slide on"
-	cont "ROUTE 10."
-	para "Now he's strong"
-	line "and healthy!"
+	text "Это наш"
+	line "НИДОРИНО."
+	para "Его зовут СПАЙК."
+	para "Мы спасли его!"
+	para "Он повредил"
+	line "лапу при обвале"
+	cont "на ПУТИ 10."
+	para "Теперь он силен"
+	line "и здоров!"
 	done
 
 _MrFujisHouseMrFujiIThinkThisMayHelpYourQuestText::
-	text "MR.FUJI: <PLAYER>."
+	text "М-Р ФУДЗИ:"
+	line "<PLAYER>."
 
-	para "Your #DEX quest"
-	line "may fail without"
-	cont "love for your"
-	cont "#MON."
+	para "Твоё исследование"
+	line "#ДЕКС провалится"
+	cont "без любви к твоим"
+	cont "#МОНам."
 
-	para "I think this may"
-	line "help your quest."
+	para "Думаю, это"
+	line "поможет в пути."
 	prompt
 
 _PokemonFanClubReceivedBikeVoucherText::
@@ -78,8 +80,8 @@ _LastTwoGurusReceivedItemText::
 _MrFujisHouseMrFujiReceivedPokeFluteText::
 _Route24CooltrainerM1ReceivedNuggetText::
 _GenericReceivedItemA::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER> получил"
+	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
@@ -87,33 +89,35 @@ _GenericReceivedItemA::
 _MrFujisHouseMrFujiPokeFluteExplanationText::
 	text_start
 
-	para "Upon hearing #"
-	line "FLUTE, sleeping"
-	cont "#MON will"
-	cont "spring awake."
+	para "Услышав #"
+	line "ФЛЕЙТУ, спящий"
+	cont "#МОН сразу"
+	cont "проснется."
 
-	para "It works on all"
-	line "sleeping #MON."
+	para "Она действует"
+	line "на всех спящих"
+	cont "#МОН."
 	done
 
 _MrFujisHouseMrFujiPokeFluteNoRoomText::
-	text "You must make"
-	line "room for this!"
+	text "Освободи место"
+	line "для этого!"
 	done
 
 _MrFujisHouseMrFujiHasMyFluteHelpedYouText::
-	text "MR.FUJI: Has my"
-	line "FLUTE helped you?"
+	text "М-Р ФУДЗИ: Моя"
+	line "ФЛЕЙТА помогла"
+	cont "тебе?"
 	done
 
 _MrFujisHouseMrFujiPokedexText::
-	text "#MON Monthly"
-	line "Grand Prize"
-	cont "Drawing!"
+	text "Ежемесячный"
+	line "розыгрыш призов"
+	cont "#МОН!"
 
-	para "The application"
-	line "form is<...>"
+	para "Бланк заявки<...>"
 
-	para "Gone! It's been"
-	line "clipped out!"
+	para "Пропал! Его"
+	line "аккуратно"
+	cont "вырезали!"
 	done

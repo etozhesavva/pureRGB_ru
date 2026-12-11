@@ -1,46 +1,48 @@
 _AgathaBeforeBattleText::
-	text "I am AGATHA of"
-	line "the ELITE FOUR!"
+	text "Я АГАТА из"
+	line "ЭЛИТНОЙ ЧЕТВЁРКИ!"
 
-	para "OAK's taken a lot"
-	line "of interest in"
-	cont "you, child!"
+	para "ОУК проявляет к"
+	line "тебе большой"
+	cont "интерес, дитя!"
 
-	para "That old duff was"
-	line "once tough and"
-	cont "handsome! That"
-	cont "was decades ago!"
+	para "Этот старик был"
+	line "когда-то силён и"
+	cont "красив! Десятки"
+	cont "лет назад!"
 
-	para "Now he just wants"
-	line "to fiddle with"
-	cont "his #DEX! He's"
-	cont "wrong! #MON"
-	cont "are for fighting!"
+	para "А теперь он лишь"
+	line "возится со своим"
+	cont "#ДЕКСом! Он не"
+	cont "прав! #МОНы"
+	cont "нужны для битв!"
 
-	para "<PLAYER>! I'll show"
-	line "you how a real"
-	cont "trainer fights!"
+	para "<PLAYER>! Я тебе"
+	line "покажу, как бьют-"
+	cont "ся настоящие"
+	cont "тренеры!"
 	done
 
+
 _AgathaEndBattleText::
-	text "Oh ho!"
-	line "You're something"
-	cont "special, child!"
+	text "О-хо!"
+	line "А ты не прост,"
+	cont "малыш!"
 	prompt
 
 _AgathaAfterBattleText::
-	text "You win! I see"
-	line "what the old duff"
-	cont "sees in you now!"
+	text "Ты победил! Я"
+	line "поняла, что тот"
+	cont "старик в тебе"
+	cont "разглядел!"
 
-	para "I have nothing"
-	line "else to say! Run"
-	cont "along now, child!"
+	para "Мне больше не-"
+	line "чего сказать!"
+	cont "Ступай же, дитя!"
 	done
-	
 _LoreleisRoomLoreleiDontRunAwayText::
 _BrunosRoomBrunoDontRunAwayText::
 _AgathasRoomAgathaDontRunAwayText::
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "Чей-то голос:"
+	line "Не убегай!"
 	done

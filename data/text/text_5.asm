@@ -1,188 +1,190 @@
 _CableClubNPCPleaseComeAgainText::
-	text "Please come again!"
+	text "Приходите снова!"
 	done
 
 _CableClubNPCMakingPreparationsText::
-	text "We're making"
-	line "preparations."
-	cont "Please wait."
+	text "Подготавливаем"
+	line "связь."
+	cont "Подождите."
 	done
 
 _UsedStrengthText::
 	text_ram_namebuffer
-	text " used"
-	line "STRENGTH.@"
+	text " использует"
+	line "СИЛУ.@"
 	text_end
 
 _CanMoveBouldersText::
 	text_ram_namebuffer
-	text " can"
-	line "move boulders."
+	text " может"
+	line "двигать валуны."
 	done
 
 _CurrentTooFastText::
 	text_start
 _CurrentTooFastTextEntry::
-	db "The current is"
-	line "much too fast!"
+	db "Течение слишком"
+	line "быстрое!"
 	done
 
 _CurrentTooFastText2::
-	text "Can't SURF here!"
+	text "Тут не поСЁРФить!"
 	para "@"
 	text_jump _CurrentTooFastTextEntry
 
 _CyclingIsFunText::
-	text "Cycling is fun!"
-	line "Forget SURFing!"
+	text "Кататься клёво!"
+	line "Забудь СЁРФинг!"
 	prompt
 
 _FlashLightsAreaText::
-	text "A blinding FLASH"
-	line "lights the area!"
+	text "Яркая ВСПЫШКА"
+	line "всё осветила!"
 	prompt
 
 _EscapeText::
-	text "Escape@"
+	text "Выбраться@"
 	text_end
 
 _WarpText::
-	text "Warp@"
+	text "Перенестись@"
 	text_end
 
 _ToLastPkmnCenterText::
-	text " to the last"
-	line "#MON CENTER?"
+	text " до"
+	line "#ЦЕНТРа?"
 	prompt
 
 _PocketAbraFlavorText1::
 	text_ram wPocketAbraNick
 	text " "
-	line "grabbed your"
-	cont "hand quickly in"
-	cont "anticipation."
+	line "схватил твою"
+	cont "руку в"
+	cont "ожидании."
 	prompt
 
 _PocketAbraFlavorText2::
 	text_ram wPocketAbraNick
-	text " looks"
-	line "very excited!"
+	text " выглядит"
+	line "очень радостным!"
 	prompt
 
 _PocketAbraFlavorText3::
 	text_ram wPocketAbraNick
-	text " was"
-	line "dozing off in"
-	cont "your bag."
+	text " дремал"
+	line "у тебя в"
+	cont "сумке."
 	prompt
 
 _PocketAbraFlavorText4::
 	text_ram wPocketAbraNick
-	text " sat"
-	line "on your shoulder"
-	cont "comfily."
+	text " уселся"
+	line "на твоём"
+	cont "плече."
 	prompt
 
 _PocketAbraFlavorText5::
 	text_ram wPocketAbraNick
 	text_start
-	line "focused with"
-	cont "all its might!"
+	line "сфокусировал"
+	cont "всю силу!"
 	prompt
 
 _PocketAbraNo::
 	text_ram wPocketAbraNick
-	text " looks"
-	line "disappointed<...>"
+	text " выглядит"
+	line "расстроеным<...>"
 	prompt
 
 _WarpToLastPokemonCenterText::
-	text "Warp to the last"
-	line "#MON CENTER."
-	prompt
+	text "Перемещение в"
+	line "последний"
+	cont "#ЦЕНТР."
+	done
 
 _CannotUseTeleportNowText::
 	text_ram_namebuffer
-	text " can't"
-	line "use TELEPORT now."
+	line " не может исполь-"
+	cont "зовать ТЕЛЕПОРТ"
+	cont "сейчас."
 	prompt
 
 _CannotFlyHereText::
 	text_ram_namebuffer
-	text " can't"
-	line "FLY here."
-	prompt
+	line " не может исполь-"
+	cont "зовать ПОЛЁТ"
+	cont "здесь."
 
 _CannotDigHereText::
 	text_ram_namebuffer
-	text " can't"
-	line "DIG here."
+	text " не может"
+	line "ПОДКОПать тут."
 	prompt
 
 _CannotDigWhileSurfingText::
-	text "Can't DIG while"
-	line "SURFing on water!"
+	text "Не ПОДКОПать"
+	line "на СЁРФе!"
 	prompt
 
 _NoWhereToDigDown::
-	text "You'll hit water"
-	line "if you dig here."
-	para "Find some"
-	line "stabler ground."
+	text "Тут под землей"
+	line "вода."
+	para "Найди место"
+	line "получше."
 	prompt
 
 _NotHealthyEnoughText::
-	text "Not healthy"
-	line "enough."
+	text "Недостаточно"
+	line "здоров."
 	prompt
 
 _AlreadyBrightText::
-	text "It's already"
-	line "bright enough."
+	text "Уже достаточно"
+	line "ярко."
 	prompt
 
 _NewBadgeRequiredText::
-	text "No! A new BADGE"
-	line "is required."
+	text "Нет! Тут нужен"
+	line "новый ЗНАЧОК."
 	prompt
 
 _CannotUseItemsHereText::
-	text "You can't use items"
-	line "here."
+	text "Здесь нельзя ис-"
+	line "пользовать ВЕЩИ."
 	prompt
 
 _CannotGetOffHereText::
-	text "You can't get off"
-	line "here."
+	text "Здесь нельзя"
+	line "сойти."
 	prompt
 
 _GotMonText::
-	text "<PLAYER> got"
+	text "<PLAYER> поймал"
 	line "@"
 	text_ram_namebuffer
 	text "!@"
 	text_end
 
 _SentToBoxText::
-	text "There's no more"
-	line "room for #MON!"
+	text "Не места для"
+	line "#МОНов!"
 	cont "@"
 	text_ram wBoxMonNicks
-	text " was"
-	cont "sent to #MON"
-	cont "BOX @"
+	text " был"
+	cont "отправлен в"
+	cont "БОКС @"
 	text_ram_stringbuffer
-	text " on <PC>!"
+	text " на <PC>!"
 	prompt
 
 _BoxIsFullText::
-	text "There's no more"
-	line "room for #MON!"
+	text "Нет места для"
+	line "#МОНов!"
 
-	para "The #MON BOX"
-	line "is full and can't"
-	cont "accept any more!"
+	para "БОКС переполнен"
+	line "и в него больше"
+	cont "не поместится!"
 
-	para "Change the BOX at"
-	line "a #MON CENTER!"
+	para "Поменяй БОКС в"
+	line "#ЦЕНТРе!"
 	done

@@ -1,31 +1,33 @@
 _RockTunnelPokecenterGentlemanText::
-	text "The element types"
-	line "of #MON make"
-	cont "them stronger"
-	cont "than some types"
-	cont "and weaker than"
-	cont "others!"
+	text "Стихийные типы"
+	line "#МОНов делают"
+	cont "их сильнее"
+	cont "одних типов"
+	cont "и слабее"
+	cont "других!"
 	done
 
 _RockTunnelPokecenterFisherText::
-	text "I sold a useless"
-	line "NUGGET for ¥5000!"
+	text "Я продал жалкий"
+	line "САМОРОДОК"
+	cont "аж за ¥5000!"
 	done
 
 _RockTunnelCharityNurseText1::
-	text "Welcome to our"
-	line "#MON CENTER!"
-	para "Would you like to"
-	line "donate ¥3000 to"
-	cont "helping sick"
-	cont "#MON?"
+	text "Добро пожаловать"
+	line "в #МОН-ЦЕНТР!"
+	para "Хочешь пожертво-"
+	line "вать ¥3000 на"
+	cont "помощь больным"
+	cont "#МОНам?"
 	done
 
 _RockTunnelCharityNurseText2::
-	text "How generous!"
-	para "Here's a #MON"
-	line "CENTER secret:"
-	para "Hold B before"
-	line "talking to the"
-	cont "nurse!"
+	text "Как щедро!"
+	para "Вот тебе секрет"
+	line "#МОН-ЦЕНТРА:"
+	para "Зажми кнопку В"
+	line "перед тем, как"
+	cont "подойти к"
+	cont "мед сестре!"
 	done

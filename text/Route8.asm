@@ -1,216 +1,225 @@
 _Route8SuperNerd1BattleText::
-	text "You look good at"
-	line "#MON, but"
-	cont "how's your chem?"
+	text "Ты хорош в"
+	line "#МОНах, но"
+	cont "как насчёт"
+	cont "химии?"
 	done
 
 _Route8SuperNerd1EndBattleText::
-	text "Ow!"
-	line "Meltdown!"
+	text "Ай!"
+	line "Коллапс!"
 	prompt
 
 _Route8SuperNerd1AfterBattleText::
-	text "I am better at"
-	line "school than this!"
+	text "В школе мои"
+	line "успехи получше!"
 	done
 
 _Route8Gambler1BattleText::
-	text "All right! Let's"
-	line "roll the dice!"
+	text "Отлично! Давай"
+	line "бросим кубики!"
 	done
 
 _Route8Gambler1EndBattleText::
-	text "Drat!"
-	line "Came up short!"
+	text "Чёрт!"
+	line "Не повезло!"
 	prompt
 
 _Route8Gambler1AfterBattleText::
-	text "Lady Luck's not"
-	line "with me today!"
+	text "Леди Удача"
+	line "сегодня"
+	cont "не со мной!"
 	done
 
 _Route8SuperNerd2BattleText::
-	text "You need strategy"
-	line "to win at this!"
+	text "Тут нужна"
+	line "стратегия,"
+	cont "для победы!"
 	done
 
 _Route8SuperNerd2EndBattleText::
-	text "It's"
-	line "not logical!"
+	text "Это"
+	line "нелогично!"
 	prompt
 
 _Route8SuperNerd2AfterBattleText::
-	text "Go with GRIMER"
-	line "first<...>and<...>"
-	cont "<...>and<...>then<...>"
+	text "Сперва ГРАЙМЕР<...>"
+	line "а потом<...>"
+	cont "<...>и затем<...>"
 	done
 
 _MukLearnset::
-	text "But if they switch"
-	line "then I should<...>"
-	para "<...>and use"
-	line "MINIMIZE<...>"
-	para "<...>then they'll"
-	line "run out of PP<...>"
-	para "it was so perfect"
-	line "<...>how could I"
-	cont "blah blah blah<...>"
+	text "Но если замена,"
+	line "то надо бы<...>"
+	para "<...>и применить"
+	line "УМЕНЬШЕНИЕ<...>"
+	para "<...>тогда у них"
+	line "кончатся ОД<...>"
+	para "всё было так"
+	line "идеально<...> как я"
+	cont "бла-бла-бла<...>"
 	prompt
 
 _MukLearnset2::
-	text "The @"
+	text "@"
 	text_ram wTrainerName
 	text_start
-	line "revealed their"
-	cont "battle strategy"
-	cont "in detail-"
-	para "Saying it out"
-	line "loud so everyone"
-	cont "here knows it."
-	para "You didn't ask for"
-	line "it, but you heard"
-	cont "a lot about MUK."
+	line "выдал всю свою"
+	cont "тактику боя."
+	para "Вслух, чтобы"
+	line "все вокруг"
+	cont "услышали."
+	para "Ты не просил,"
+	line "но узнал много"
+	cont "нового о МАКЕ."
 	prompt
 
 _Route8CooltrainerF1BattleText::
-	text "I like NIDORAN, so"
-	line "I collect them!"
+	text "Мне нравится"
+	line "НИДОРАН, я их"
+	cont "собираю!"
 	done
 
 _Route8CooltrainerF1EndBattleText::
-	text "Why? Why??"
+	text "Почему? ПОЧЕМУ??"
 	prompt
 
 _Route8CooltrainerF1AfterBattleText::
-	text "When #MON grow"
-	line "up they get ugly!"
-	para "They shouldn't"
-	line "evolve!"
+	text "Когда #МОНы"
+	line "растут, они"
+	cont "дурнеют!"
+	para "Им не нужно"
+	line "эволюционировать!"
 	done
 
 _NidorinaLearnset::
-	text "Hmm? Some of"
-	line "them stay cute?!"
-	para "Should I evolve"
-	line "@"
+	text "Хм? Но некоторые"
+	line "остаются милыми?!"
+	para "Стоит ли мне"
+	line "эволюционировать"
+	cont "@"
 	text_ram_namebuffer
-	text " with"
-	cont "a MOON STONE?"
-	para "I can't decide!"
-	para "Why don't we go"
-	line "on a walk and"
-	cont "talk about it!"
-	para "Tee hee!"
+	text " через"
+	cont "ЛУННЫЙ КАМЕНЬ?"
+	para "Я не решусь!"
+	para "Давай погуляем"
+	line "и поболтаем"
+	cont "об этом!"
+	para "Хи-хи!"
 	prompt
 
 _Route8SuperNerd3BattleText::
-	text "School is fun, but"
-	line "so are #MON."
+	text "В школе весело,"
+	line "но с #МОНами"
+	cont "ещё веселее."
 	done
 
 _Route8SuperNerd3EndBattleText::
-	text "I'll"
-	line "stay with school."
+	text "Я"
+	line "выбераю школу."
 	prompt
 
 _Route8SuperNerd3AfterBattleText::
-	text "We're stuck here"
-	line "because of the"
-	cont "gates at SAFFRON."
+	text "Мы застряли тут"
+	line "из-за закрытых"
+	cont "ворот ШАФРАНА."
 	done
 
 _Route8CooltrainerF2BattleText::
-	text "MEOWTH is so cute,"
-	line "meow, meow, meow!"
+	text "MEOWTH милашка"
+	line "мяу, мяу, мяу!"
 	done
 
 _Route8CooltrainerF2EndBattleText::
-	text "Meow!"
+	text "Мяу!"
 	prompt
 
 _Route8CooltrainerF2AfterBattleText::
-	text "I think EEVEE"
-	line "and FARFETCH'D"
-	cont "are cute too!"
+	text "Я думаю"
+	line "ИВИ и ФАРФЕЧД"
+	cont "тоже очень милые!"
 	done
 
 _LearnsetMeowth::
-	text "But cats are the"
-	line "cutest!"
-	para "They curl up and"
-	line "love to cuddle!"
-	para "Meow meow meow!"
+	text "Но кошки милее"
+	line "всех! Они"
+	para "сворачиваются"
+	line "клубочком!"
+	para "Мяу-мяу-мяу!"
 	prompt
 
 _Route8CooltrainerF3BattleText::
-	text "We must look"
-	line "silly standing"
-	cont "here like this!"
+	text "Мы, должно быть,"
+	line "глупо выглядим,"
+	cont "стоя вот так!"
 	done
 
 _Route8CooltrainerF3EndBattleText::
-	text "Look what"
-	line "you did!"
+	text "Посмотри,"
+	line "что ты сделал!"
 	prompt
 
 _Route8CooltrainerF3AfterBattleText::
-	text "SAFFRON's gate"
-	line "keeper won't let"
-	cont "us through."
-	cont "He's so mean!"
+	text "Охранник ворот"
+	line "ШАФФРАНА нас"
+	cont "не пропускает."
+	cont "Злюка!"
 	done
 
 _Route8Gambler2BattleText::
-	text "I'm a rambling,"
-	line "gambling dude!"
+	text "Я бродяга и"
+	line "азартный парень!"
 	done
 
 _Route8Gambler2EndBattleText::
-	text "Missed"
-	line "the big score!"
+	text "Упустил"
+	line "крупный куш!"
 	prompt
 
 _Route8Gambler2AfterBattleText::
-	text "Gambling and"
-	line "#MON are like"
-	cont "eating peanuts!"
-	cont "Just can't stop!"
+	text "Игры и #МОН"
+	line "как есть семечки!"
+	cont "Не могу"
+	cont "остановиться!"
 	done
 
 _Route8CooltrainerF4BattleText::
-	text "What's a cute,"
-	line "round and fluffy"
-	cont "#MON?"
+	text "Кто тут милый"
+	line "круглый и"
+	cont "пушистый"
+	cont "#МОН?"
 	done
 
 _Route8CooltrainerF4EndBattleText::
-	text "Stop!"
+	text "Хватит!"
 
-	para "Don't be so mean"
-	line "to my CLEFAIRY!"
+	para "Не обижай мою"
+	line "КЛЕФЭЙРИ!"
 	prompt
 
 _Route8CooltrainerF4AfterBattleText::
-	text "CLEFAIRY evolves"
-	line "when it's exposed"
-	cont "to a MOON STONE."
+	text "КЛЕФЭЙРИ"
+	line "эволюционирует"
+	cont "если использовать"
+	cont "ЛУННЫЙ КАМЕНЬ."
 	done
 
 _ClefableLearnset::
-	text "That's how I got"
-	line "my CLEFABLE!"
-	para "I hear @"
+	text "Так я и обрела"
+	line "свою КЛЕФЭЙБЛ!"
+	para "Говорят, @"
 	text_ram_namebuffer
-	text "<LINE>and CLEFABLE came"
-	cont "from outer space!"
-	para "I like to imagine"
-	line "them on a little"
-	cont "flying saucer!"
+	text "<LINE>и КЛЕФЭЙБЛ"
+	cont "прилетели"
+	cont "из космоса!"
+	para "Мне нравится"
+	line "думать о них на"
+	cont "летающей тарелке!"
 	para "@"
 	text_end
 
 _Route8UndergroundSignText::
-	text "UNDERGROUND PATH"
-	line "CELADON CITY -"
-	cont "LAVENDER TOWN"
+	text "ПОДЗЕМНЫЙ ПУТЬ"
+	line "СЕЛАДОН -"
+	cont "ЛАВАНДА"
 	done

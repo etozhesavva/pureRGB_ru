@@ -151,7 +151,7 @@ PrintPrizePrice:
 	jp PrintBCDNumber
 
 .CoinString:
-	db "COIN@"
+	db "МОНЕТА@"
 
 LoadCoinsToSubtract:
 	ld a, [wWhichPrize]

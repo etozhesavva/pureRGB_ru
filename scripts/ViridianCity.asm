@@ -280,7 +280,7 @@ ViridianCityFisherText:
 	text_end
 
 SleeperName:
-	db "SLEEPY GUY@"
+	db "СОНЯ@"
 
 ViridianCityOldManText:
 	text_asm

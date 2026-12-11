@@ -1,43 +1,43 @@
 _VermilionOldRodHouseFishingGuruDoYouLikeToFishText::
-	text "I'm the FISHING"
-	line "GURU's older"
-	cont "brother!@"
+	text "Я старший брат"
+	line "самого ГУРУ"
+	cont "РЫБАЛКИ!@"
 	text_end
 
 _VermilionOldRodHouseISimplyLoveFishing::
-	text "<PARA>I simply Looove"
-	line "fishing!"
+	text "<PARA>Я просто обожаю"
+	line "рыбалку!"
 
-	para "Do you like to"
-	line "fish?"
+	para "А ты любишь"
+	line "рыбачить?"
 	done
 
 _VermilionOldRodHouseFishingGuruTakeThisText::
-	text "Grand! I like"
-	line "your style!"
+	text "Славно! Мне по"
+	line "душе твой настрой"
 
-	para "Take this and"
-	line "fish, young one!<PARA>@"
+	para "Бери это и"
+	line "рыбачь, юнец!<PARA>@"
 	text_end
 
 _VermilionOldRodHouseFishingGuruHowAreTheFishBitingText::
-	text "Hello there,"
+	text "Привет,"
 	line "<PLAYER>!"
 
-	para "How are the fish"
-	line "biting?@"
+	para "Ну как,"
+	line "клюет?@"
 	text_end
 
 _VermilionOldRodHouseGoodRodInfo::
-	text "<PARA>That GOOD ROD I"
-	line "gave you is a"
-	cont "reliable piece!"
+	text "<PARA>Та ХОРОШАЯ"
+	line "УДОЧКА что я дал,"
+	cont "надежная вещь!"
 
-	para "Try using it"
-	line "in lakes or"
-	cont "the ocean."
+	para "Попробуй ее в"
+	line "озерах или"
+	cont "в океане."
 
-	para "It can hook lots"
-	line "of different"
-	cont "#MON!"
+	para "Она поймает"
+	line "много разных"
+	cont "#МОНов!"
 	done

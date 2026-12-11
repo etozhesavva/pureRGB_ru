@@ -1,45 +1,45 @@
 _PokemonTower4FChanneler1BattleText::
-	text "GHOST! No!"
-	line "Kwaaah!"
+	text "ПРИЗРАК! Нет!"
+	line "Ква-а-ах!"
 	done
 
 _PokemonTower4FChanneler1EndBattleText::
-	text "Where"
-	line "is the GHOST?"
+	text "Где же"
+	line "ПРИЗРАК?"
 	prompt
 
 _PokemonTower4FChanneler1AfterBattleText::
-	text "I must have been"
-	line "dreaming<...>"
+	text "Наверное, мне"
+	line "это приснилось<...>"
 	done
 
 _PokemonTower4FChanneler2BattleText::
-	text "Be cursed with"
-	line "me! Kwaaah!"
+	text "Будь проклят со"
+	line "мной! Ква-а-ах!"
 	done
 
 _PokemonTower4FChanneler2EndBattleText::
-	text "What!"
+	text "Что?!"
 	prompt
 
 _PokemonTower4FChanneler2AfterBattleText::
-	text "We can't crack"
-	line "the identity of"
-	cont "the GHOSTs."
+	text "Мы не можем"
+	line "раскрыть личность"
+	cont "этих ПРИЗРАКОВ."
 	done
 
 _PokemonTower4FChanneler3BattleText::
-	text "Huhuhu<...>"
-	line "Beat me not!"
+	text "Хухуху<...>"
+	line "Не бей меня!"
 	done
 
 _PokemonTower4FChanneler3EndBattleText::
-	text "Huh?"
-	line "Who? What?"
+	text "Хм?"
+	line "Кто? Что?"
 	prompt
 
 _PokemonTower4FChanneler3AfterBattleText::
-	text "May the departed"
-	line "souls of #MON"
-	cont "rest in peace<...>"
+	text "Пусть ушедшие"
+	line "души #МОНов"
+	cont "покоятся с миром<...>"
 	done

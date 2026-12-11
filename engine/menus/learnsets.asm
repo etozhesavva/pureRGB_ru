@@ -46,7 +46,7 @@ LoadLearnsetTiles:
 	call PlaceString
 	call FindFirstBlankTile
 	; put 's in this blank tile next to the pokemon's name
-	ld [hl], "'s"
+	ld [hl], " "
 	ret
 
 ShowMonLearnsetMenu:
@@ -91,6 +91,7 @@ ShowMonLearnsetMenu:
 	jr z, .changePage
 	call EnableSpriteUpdates
 .exitLearnset
+	call LoadFontTilePatterns
 	ret
 .changePage
 	ld a, SFX_LEDGE
@@ -127,6 +128,7 @@ ShowMonLearnsetMenu:
 	call EnableSpriteUpdates
 	ld hl, wPokedexDataFlags
 	set 3, [hl]
+	call LoadFontTilePatterns
 	call ShowMoveDataExternal
 	pop af
 	ld [wPokedexNum], a
@@ -326,16 +328,16 @@ ShowLevelUpLearnset:
 	ret
 
 LvText:
-	db "Lv@"
+	db "Ур@"
 
 LevelUpText:
-	db "LevelUp@"
+	db "ЗаУрв.@"
 
 LearnsetText:
-	db "Learnset@"
+	db "ВЫУЧКА@"
 
 TMPlusHMText:
-	db "TM+HM@"
+	db "ТМ+ХМ@"
 
 TMLearnsetListPrint:
 	push hl
@@ -505,28 +507,28 @@ CheckPageLeftRight:
 	ret
 
 WaysToText:
-	db "Ways to@"
+	db "Когда@"
 
 EvolveText:
-	db "Evolve@"
+	db "ЭВО-ИЯ.@"
 
 WithItemText:
-	db "with item:@"
+	db "предметом:@"
 
 TradeText:
-	db "by trading@"
+	db "обменом@"
 
 AtLevelText:
-	db "at Lvl@"
+	db "на урв @"
 
 DoesNotText:
-	db "Does Not @"
+	db "Не @"
 
 NoneText:
-	db "None@"
+	db "Нет@"
 
 IntoLearnsetText:
-	db "into @"
+	db "в @"
 
 
 ShowEvolutions:
@@ -570,7 +572,7 @@ ShowEvolutions:
 	push de
 	call .printEvolveText
 	call FindFirstBlankTile
-	ld [hl], "s"
+	ld [hl], " "
 	inc hl
 	inc hl
 	pop de

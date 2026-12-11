@@ -1,117 +1,113 @@
 _SSAnneCaptainsRoomRubCaptainsBackText::
-	text "CAPTAIN: Ooargh<...>"
-	line "I feel hideous<...>"
-	cont "Urrp! Seasick<...>"
+	text "КАПИТАН: О-о-о<...>"
+	line "Ужасно<...>"
+	cont "Ур-р! Укачало<...>"
 
-	para "<PLAYER> rubbed"
-	line "the CAPTAIN's"
-	cont "back!"
+	para "<PLAYER> потер"
+	line "спину КАПИТАНУ!"
 
-	para "Rub-rub<...>"
-	line "Rub-rub<...>@"
+	para "Трём-трём<...>"
+	line "Трём-трём<...>@"
 	text_end
 
 _SSAnneCaptainsRoomCaptainIFeelMuchBetterText::
-	text "CAPTAIN: Whew!"
-	line "Thank you! I"
-	cont "feel much better!"
+	text "КАПИТАН: Фух!"
+	line "Спасибо! Мне"
+	cont "гораздо лучше!"
 
-	para "You want to see"
-	line "my CUT technique?"
+	para "Хочешь увидеть"
+	line "технику ПОРЕЗа?"
 
-	para "I could show you"
-	line "if I wasn't ill<...>"
+	para "Я бы показал, но"
+	line "я еще слаб<...>"
 
-	para "I know! You can"
-	line "have this!"
+	para "Знаю! Можешь"
+	line "взять это!"
 
-	para "Teach it to your"
-	line "#MON and you"
-	cont "can see it CUT"
-	cont "any time!"
+	para "Обучи #МОНа,"
+	line "и увидишь ПОРЕЗ"
+	cont "в любое время!"
 	prompt
 
 _SSAnneCaptainsRoomCaptainNotSickAnymoreText::
-	text "CAPTAIN: Whew!"
+	text "КАПИТАН: Фух!"
 
-	para "Now that I'm not"
-	line "sick any more, I"
-	cont "guess it's time."
+	para "Раз уж я больше"
+	line "не болею, думаю,"
+	cont "пора отплывать."
 	done
 
 _SSAnneCaptainsRoomCaptainFeelingABitBetter::
-	text "CAPTAIN: What?!"
-	para "You're telling me"
-	line "you beat that"
-	cont "<RIVAL> kid in a"
-	cont "#MON battle?!"
+	text "КАПИТАН: Что?!"
+	para "Ты говоришь, что"
+	line "одолел того"
+	cont "парня <RIVAL>"
+	cont "в бою?!"
 
-	para "He wouldn't leave"
-	line "me alone!"
+	para "Он не давал"
+	line "мне прохода!"
 
-	para "Thanks!"
+	para "Спасибо!"
 
-	para "Now you did me"
-	line "two favors!"
+	para "Ты оказал мне"
+	line "две услуги!"
 
-	para "You know what?"
+	para "Знаешь что?"
 
-	para "I feel great now!"
+	para "Мне уже отлично!"
 
-	para "Check this out!"
+	para "Гляди сюда!"
 	prompt
 
 _SSAnneCaptainCutYourTicket::
-	text "The CAPTAIN used"
-	line "CUT on your"
-	cont "S.S.TICKET!"
-	para "He CUT it to"
-	line "shreds!"
+	text "КАПИТАН применил"
+	line "ПОРЕЗ к твоему"
+	cont "БИЛЕТУ НА ЛАЙНЕР"
+	para "Он ИЗРЕЗАЛ его"
+	line "в клочья!"
 	prompt
 
 _SSAnneWontBeNeedingThatAnymore::
-	text "CAPTAIN: You won't"
-	line "be needing that"
-	cont "ticket anymore!"
-	para "You're always"
-	line "welcome on the"
-	cont "S.S.ANNE!"
-	para "I'll tell my crew"
-	line "not to hassle you!"
+	text "КАПИТАН: Тебе"
+	line "больше не нужен"
+	cont "этот билет!"
+	para "Тебе всегда рады"
+	line "на С.С.АННА!"
+	para "Я велю команде"
+	line "не мешать тебе!"
 	done
 
 _SSAnneCaptainsRoomCaptainHM01NoRoomText::
-	text "Oh no! You have"
-	line "no room for this!"
+	text "О нет! У тебя"
+	line "нет места!"
 	done
 
 _SSAnneCaptainsRoomTrashText::
-	text "Yuck! Shouldn't"
-	line "have looked!"
+	text "Фу! Не стоило"
+	line "туда смотреть!"
 	done
 
 _SSAnneCaptainsRoomSeasickBookText::
-	text "How to Conquer"
-	line "Seasickness<...>"
-	cont "The CAPTAIN's"
-	cont "reading this!"
+	text "Как победить"
+	line "укачивание<...>"
+	cont "КАПИТАН читает"
+	cont "эту книгу!"
 	done
 
 _SSAnneCaptainsRoomCutBookText::
-	text "STUDY SCYTHER:"
-	line "STUDY THE BLADE@"
+	text "ИЗУЧАЙ САЙЗЕРА:"
+	line "ПОЗНАЙ КЛИНОК@"
 	text_end
 
 _SSAnneCaptainsRoomCutBookText2::
-	text "<PARA>Outdoorsmen far"
-	line "out in the wilds"
-	cont "encounter areas"
-	cont "of forests that"
-	cont "were CUT down"
-	cont "inexplicably."
-	para "If you come across"
-	line "such an area,"
-	cont "you have entered"
-	cont "the territory of"
-	cont "a SCYTHER."
+	text "<PARA>Путники в глухих"
+	line "лесах встречают"
+	cont "участки чащи,"
+	cont "СРЕЗАННЫЕ самым"
+	cont "необъяснимым"
+	cont "образом."
+	para "Если встретишь"
+	line "такое место, ты"
+	cont "вошел во владения"
+	cont "САЙЗЕРА."
 	done

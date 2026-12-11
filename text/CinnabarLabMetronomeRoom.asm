@@ -1,74 +1,76 @@
 _CinnabarLabMetronomeRoomScientist1Text::
-	text "Tch-tch-tch!"
-	line "I made a cool <TM>!"
+	text "Щёлк-щёлк-щёлк!"
+	line "Сделал крутую <TM>!"
 
-	para "It can cause all"
-	line "kinds of fun!"
+	para "С ней будет"
+	line "очень весело!"
 	prompt
 
 _CinnabarLabMetronomeRoomScientist1TM35ExplanationText::
-	text "Tch-tch-tch!"
-	line "That's the sound"
-	cont "a KINGLER makes!"
+	text "Щёлк-щёлк-щёлк!"
+	line "Вот так обычно"
+	cont "щёлкает КИНГЛЕР!"
 
-	para "CRABHAMMER is"
-	line "its signature"
-	cont "move!"
+	para "МОЛОТ КРАБА"
+	line "его личный"
+	cont "коронный приём!"
 
-	para "I love that move"
-	line "so much, I made a"
-	cont "<TM> to teach it to"
-	cont "other #MON!"
+	para "Обожаю его, так"
+	line "что создал <TM>,"
+	cont "чтобы обучать"
+	cont "других #МОНов!"
 
-	para "When in doubt:"
-	para "Drop a HAMMER on"
-	line "'em!"
+	para "Если сомневаешься"
+	para "- просто бабахни"
+	line "Молотом!"
 	done
 
 _CinnabarLabMetronomeRoomScientist1TM35NoRoomText::
-	text "Your pack is"
-	line "crammed full!"
+	text "Твой рюкзак"
+	line "забит доверху!"
 	done
 
 _CinnabarLabMetronomeRoomScientist2Text::
-	text "EEVEE can evolve"
-	line "into 1 of 3 kinds"
-	cont "of #MON."
+	text "ИВИ может"
+	line "эволюционировать"
+	cont "в 1 из 3 видов"
+	cont "#МОНов."
 	done
 
 _CinnabarLabMetronomeRoomPCText::
-	text "There's an e-mail"
-	line "message!"
+	text "Тут есть эл."
+	line "письмо!"
 
 	para "<...>"
 
-	para "The 3 legendary"
-	line "bird #MON are"
-	cont "ARTICUNO, ZAPDOS"
-	cont "and MOLTRES."
+	para "3 легендарные"
+	line "птицы-#МОНы"
+	cont "это АРТИКУНО,"
+	cont "ЗАПДОС и МОЛТРЕС"
 
-	para "Their whereabouts"
-	line "are unknown."
+	para "Их локация"
+	line "неизвестна."
 
-	para "We plan to explore"
-	line "the cavern close"
-	cont "to CERULEAN."
+	para "Мы планируем"
+	line "изучить пещеру"
+	cont "близ ЛАЗУРИ."
 
-	para "From: #MON"
-	line "RESEARCH <TEAM>"
+	para "От: <TEAM>"
+	line "исследования"
+	cont "#МОНов"
 
 	para "<...>"
 	done
 
 _CinnabarLabMetronomeRoomAmberPipeText::
-	text "An amber pipe!"
+	text "Янтарная трубка!"
 	done
 
 _CinnabarLabKinglerLearnset::
-	text "I think I'll HAMMER"
-	line "some awesome"
-	cont "@"
+	text "Сейчас я вобью"
+	line "пару крутых"
+	cont "фактов о @"
 	text_ram_namebuffer
-	text " facts"
-	cont "into your skull!"
+	text_start
+	cont "тебе в голову!"
 	prompt

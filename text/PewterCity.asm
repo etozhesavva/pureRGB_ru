@@ -1,116 +1,121 @@
 _PewterCityCooltrainerFText::
-	text "It's rumored that"
-	line "CLEFAIRYs came"
-	cont "from the moon!"
+	text "Ходят слухи, что"
+	line "КЛЕФЭЙРИ пришли"
+	cont "с луны!"
 
-	para "They appeared"
-	line "after MOON STONE"
-	cont "fell on MT.MOON."
+	para "Они появились"
+	line "после того, как"
+	cont "ЛУННЫЙ КАМЕНЬ"
+	cont "упал на ЛУННУЮ"
+	cont "ГОРУ."
 	done
 
 _PewterCityCooltrainerMText::
-	text "There aren't many"
-	line "serious #MON"
-	cont "trainers here!"
+	text "Здесь не много"
+	line "серьёзных трене-"
+	cont "ров #МОНов!"
 
-	para "They're all like"
-	line "BUG CATCHERs,"
-	cont "but PEWTER GYM's"
-	cont "BROCK is totally"
-	cont "into it!"
+	para "Они все как"
+	line "ЛОВЦЫ ЖУКОВ, но"
+	cont "БРОК из ЗАЛА"
+	cont "ПЬЮТЕР СИТИ"
+	cont "совсем другой!"
 	done
 
 _PewterCitySuperNerd1DidYouCheckOutMuseumText::
-	text "Did you check out"
-	line "the MUSEUM?"
+	text "Ты уже был в"
+	line "МУЗЕЕ?"
 	done
 
 _PewterCitySuperNerd1WerentThoseFossilsAmazingText::
-	text "Weren't those"
-	line "fossils from MT."
-	cont "MOON amazing?"
+	text "Разве те окамене-"
+	line "лости с ЛУННОЙ"
+	cont "ГОРЫ не"
+	cont "прекрасны?"
 	done
 
 _PewterCitySuperNerd1YouHaveToGoText::
-	text "Really?"
-	line "You absolutely"
-	cont "have to go!"
+	text "Серьёзно?"
+	line "Тебе обязательно"
+	cont "следует сходить!"
 	done
 
 _PewterCitySuperNerd1ItsRightHereText::
-	text "It's right here!"
-	line "You have to pay"
-	cont "to get in, but"
-	cont "it's worth it!"
-	cont "See you around!"
+	text "Вот и он!"
+	line "Тебе нужно запла-"
+	cont "тить за вход, но"
+	cont "это того стоит!"
+	cont "Увидимся!"
 	done
 
 _PewterCitySuperNerd2DoYouKnowWhatImDoingText::
-	text "Psssst!"
-	line "Do you know what"
-	cont "I'm doing?"
+	text "Пссст!"
+	line "Знаешь, что я"
+	cont "здесь делаю?"
 	done
 
 _PewterCitySuperNerd2ThatsRightText::
-	text "That's right!"
-	line "It's hard work!"
+	text "Вот именно!"
+	line "И это сложно!"
 	done
 
 _PewterCitySuperNerd2ImSprayingRepelText::
-	text "I'm spraying REPEL"
-	line "to keep #MON"
-	cont "out of my garden!"
+	text "Я распыляю РЕПЕ-"
+	line "ЛЕНТ, чтобы отго-"
+	cont "родить свой сад"
+	cont "от #МОНов!"
 	done
 
 _PewterCityYoungsterYoureATrainerFollowMeText::
-	text "You're a trainer"
-	line "right? BROCK's"
-	cont "looking for new"
-	cont "challengers!"
-	cont "Follow me!"
+	text "Ты ведь тренер?"
+	line "БРОК ищет новых"
+	cont "претендентов!"
+	cont "Пойдём со мной!"
 	done
 
 _PewterCityYoungsterGoTakeOnBrockText::
-	text "If you have the"
-	line "right stuff, go"
-	cont "take on BROCK!"
+	text "Как будешь готов,"
+	line "иди и брось вызов"
+	cont "БРОКу!"
 	done
 
 _PewterCityTrainerTipsText::
 	text "<TIPS>"
 
-	para "Any #MON that"
-	line "takes part in"
-	cont "battle, however"
-	cont "short, earns EXP!"
+	para "Любой #МОН,"
+	line "участвующий в"
+	cont "битве, зарабаты-"
+	cont "вает ОПЫТ!"
 	done
 
 _PewterCityPoliceNoticeSignText::
-	text "NOTICE!"
+	text "ВНИМАНИЕ!"
 
-	para "Thieves have been"
-	line "stealing #MON"
-	cont "fossils at MT."
-	cont "MOON! Please call"
-	cont "PEWTER POLICE"
-	cont "with any info!"
+	para "Воры крадут окаме-"
+	line "нелости #МОНов"
+	cont "из ЛУННОЙ ГОРЫ!"
+	cont "Если у вас есть"
+	cont "информация,"
+	cont "звоните в ПОЛИ-"
+	cont "ЦИЮ ПЬЮТЕРА!"
 	done
 
 _PewterCityMuseumSignText::
-	text "PEWTER MUSEUM"
-	line "OF SCIENCE"
+	text "МУЗЕЙ НАУКИ"
+	line "ПЬЮТЕР СИТИ"
 	done
 
 _PewterCityGymSignText::
-	text "PEWTER CITY"
-	line "#MON GYM"
-	cont "LEADER: BROCK"
+	text "ПЬЮТЕР СИТИ"
+	line "ЛИДЕР ЗАЛА"
+	cont "#МОНов: БРОК"
 
-	para "The Rock Solid"
-	line "#MON Trainer!"
+	para "Твёрдый как скала"
+	line "тренер #МОНов!"
 	done
 
 _PewterCitySignText::
-	text "PEWTER CITY"
-	para "A Stone Gray City"
+	text "ПЬЮТЕР СИТИ"
+	line "Каменно-серый"
+	cont "город"
 	done

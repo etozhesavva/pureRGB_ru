@@ -1,15 +1,15 @@
 _CeladonMart2FMiddleAgedManText::
-	text "SUPER REPEL keeps"
-	line "weak #MON at"
-	cont "bay<...>"
+	text "СУПЕР РЕПЕЛЕНТ."
+	line "держит слабых"
+	cont "#МОНов в узде<...>"
 
-	para "Hmm, it's a more"
-	line "powerful REPEL!"
+	para "Хм, это более"
+	line "мощный РЕПЕЛЕНТ!"
 	done
 
 _CeladonMart2FGirlText::
-	text "For long outings,"
-	line "you should buy"
-	cont "REVIVE."
+	text "Для долгих"
+	line "вылазок стоит"
+	cont "купить ОЖИВЛЕНИЕ."
 	done
 

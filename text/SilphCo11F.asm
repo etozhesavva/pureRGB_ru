@@ -1,135 +1,134 @@
 _SilphCo11FSilphPresidentText::
-	text "PRESIDENT: Thank"
-	line "you for saving"
-	cont "SILPH!"
+	text "ПРЕЗИДЕНТ: Спа-"
+	line "сибо за спасение"
+	cont "СИЛЬФ!"
 
-	para "I will never"
-	line "forget you saved"
-	cont "us in our moment"
-	cont "of peril!"
+	para "Я не забуду, как"
+	line "ты выручил нас"
+	cont "в минуту беды!"
 
-	para "I have to thank"
-	line "you in some way!"
+	para "Я должен тебя"
+	line "отблагодарить!"
 
-	para "Because I am rich,"
-	line "I can give you"
-	cont "anything!"
+	para "Так как я богат,"
+	line "я могу дать тебе"
+	cont "всё что угодно!"
 
-	para "Here, maybe this"
-	line "will do!"
+	para "Вот, пожалуй,"
+	line "это подойдет!"
 	prompt
 
 _SilphCo11FSilphPresidentReceivedMasterBallText::
-	text "<PLAYER> got a"
+	text "<PLAYER> получил"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
 
 _SilphCo11FSilphPresidentMasterBallDescriptionText::
-	text "PRESIDENT: You"
-	line "can't buy that"
-	cont "anywhere!"
+	text "ПРЕЗИДЕНТ: Этого"
+	line "нигде не купить!"
 
-	para "It's our secret"
-	line "prototype MASTER"
-	cont "BALL!"
+	para "Это наш тайный"
+	line "прототип МАСТЕР-"
+	cont "БОЛЛА!"
 
-	para "It will catch any"
-	line "#MON without"
-	cont "fail!"
+	para "Он поймает лю-"
+	line "бого #МОНа"
+	cont "без промаха!"
 
-	para "You should be"
-	line "quiet about using"
-	cont "it, though."
+	para "Только не болтай"
+	line "об этом лишнего."
 	done
 
 _SilphCo11FSilphPresidentNoRoomText::
-	text "You have no"
-	line "room for this."
+	text "У тебя нет"
+	line "места для этого."
 	done
 
 _SilphCo11FBeautyText::
-	text "SECRETARY: Thank"
-	line "you for rescuing"
-	cont "all of us!"
+	text "СЕКРЕТАРЬ: Спа-"
+	line "сибо, что спас"
+	cont "всех нас!"
 
-	para "We admire your"
-	line "courage."
+	para "Мы восхищены"
+	line "твоей смелостью."
 	done
 
 _SilphCo11FGiovanniText::
-	text "Ah <PLAYER>!"
-	line "So we meet again!"
+	text "А, <PLAYER>!"
+	line "Мы снова встре-"
+	cont "тились!"
 
-	para "The PRESIDENT and"
-	line "I are discussing"
-	cont "a vital business"
-	cont "proposition."
+	para "Мы с ПРЕЗИДЕНТОМ"
+	line "обсуждаем важное"
+	cont "деловое предло-"
+	cont "жение."
 
-	para "Keep your nose"
-	line "out of grown-up"
-	cont "matters<...>"
+	para "Не суй свой нос"
+	line "во взрослые"
+	cont "дела<...>"
 
-	para "Or, experience a"
-	line "world of pain!"
+	para "Иначе познаешь"
+	line "мир боли!"
 	done
 
 _SilphCo10FGiovanniILostAgainText::
-	text "Arrgh!!"
-	line "I lost again!?"
+	text "Аргх!!"
+	line "Я снова проиграл"
 	prompt
 
 _SilphCo11FGiovanniYouRuinedOurPlansText::
-	text "Blast it all!"
-	line "You ruined our"
-	cont "plans for SILPH!"
+	text "Будь всё прокля-"
+	line "то! Ты сорвал"
+	cont "планы на СИЛЬФ!"
 
-	para "But, <TEAM><ROCKET>"
-	line "will never fall!"
+	para "Но <TEAM><ROCKET>А"
+	line "не падет!"
 
-	para "<PLAYER>! Never"
-	line "forget that all"
-	cont "#MON exist"
-	cont "for <TEAM><ROCKET>!"
+	para "<PLAYER>! Помни,"
+	line "что все #МОНы"
+	cont "существуют ради"
+	cont "<ROCKET>!"
 
-	para "I must go, but I"
-	line "shall return!"
+	para "Я должен уйти,"
+	line "но я еще вернусь"
 	done
 
 _SilphCo11FRocket1BattleText::
-	text "Stop right there!"
-	line "Don't you move!"
+	text "Стой на месте!"
+	line "Не двигайся!"
 	done
 
 _SilphCo11FRocket1EndBattleText::
-	text "Don't<...>"
-	line "Please!"
+	text "Не надо<...>"
+	line "Прошу!"
 	prompt
 
 _SilphCo11FRocket1AfterBattleText::
-	text "So, you want to"
-	line "see my BOSS?"
+	text "Значит, хочешь"
+	line "увидеть БОССА?"
 	done
 
 _SilphCo11FRocket2BattleText::
-	text "Halt! Do you have"
-	line "an appointment"
-	cont "with my BOSS?"
+	text "Стой! У тебя"
+	line "назначена встре-"
+	cont "ча с моим БОССОМ"
 	done
 
 _SilphCo11FRocket2EndBattleText::
-	text "Gaah!"
-	line "Demolished!"
+	text "Га-ах!"
+	line "Разгромлен!"
 	prompt
 
 _SilphCo11FRocket2AfterBattleText::
-	text "Watch your step,"
-	line "my BOSS likes his"
-	cont "#MON tough!"
+	text "Будь осторожен,"
+	line "мой БОСС любит"
+	cont "суровых #МОН!"
 	done
 
 _SilphCo11FPorygonText::
-	text "The monitor has a"
-	line "#MON on it!"
+	text "На мониторе"
+	line "изображен"
+	cont "#МОН!"
 	prompt

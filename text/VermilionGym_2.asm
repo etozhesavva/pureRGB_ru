@@ -1,164 +1,165 @@
 _VermilionGymLTSurgePostBattleAdviceText::
-	text "A little word of"
-	line "advice, kid!"
+	text "Дам тебе совет,"
+	line "малец!"
 
-	para "Electricity is"
-	line "sure powerful!"
+	para "Электричество"
+	line "очень сильно!"
 
-	para "But, it's useless"
-	line "against ground-"
-	cont "type #MON!"
+	para "Но он бессилен"
+	line "против земляных"
+	cont "#МОН!"
 	done
 
 _VermilionGymLTSurgeThunderBadgeInfoText::
-	text "The THUNDERBADGE"
-	line "cranks up your"
-	cont "#MON's SPEED!"
+	text "ЗНАЧОК-МОЛНИЯ"
+	line "повышает"
+	cont "СКОРОСТЬ всех"
+	cont "#МОНов!"
 
-	para "It also lets your"
-	line "#MON FLY any"
-	cont "time, kid!"
+	para "Также #МОНы"
+	line "могу использовать"
+	cont "ПОЛЕТ, в любое"
+	cont "время."
 
-	para "You're special,"
-	line "kid! Take this!"
+	para "Ты особенный,"
+	line "малец! Бери!"
 	done
 
 _TM24ExplanationText::
 	text_start
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "THUNDERBOLT!"
+	text " содержит"
+	line "УДАР МОЛНИИ!"
 
-	para "Teach it to an"
-	line "electric #MON!"
+	para "Обучи ему"
+	line "электро-#МОНа!"
 	done
 
 _VermilionGymLTSurgeTM24NoRoomText::
-	text "Yo kid, make room"
-	line "in your pack!"
+	text "Малец, освободи"
+	line "место в сумке!"
 	done
 
 _VermilionGymLTSurgeReceivedThunderBadgeText::
-	text "Whoa!"
+	text "Ого!"
 
-	para "You're the real"
-	line "deal, kid!"
+	para "Ты крутой боец,"
+	line "малец!"
 
-	para "Fine then, take"
-	line "the THUNDERBADGE!"
+	para "Ладно, держи"
+	line "ЗНАЧОК-МОЛНИЮ!"
 	prompt
 
 _VermilionGymGentlemanBattleText::
-	text "When I was in the"
-	line "Army, LT.SURGE"
-	cont "was my strict CO!"
+	text "В армии ЛТ.СУРЖ"
+	line "был моим строгим"
+	cont "командиром!"
 	done
 
 _VermilionGymGentlemanEndBattleText::
-	text "Stop!"
-	line "You're very good!"
+	text "Стоп!"
+	line "Ты очень хорош!"
 	prompt
 
 _VermilionGymGentlemanAfterBattleText::
-	text "The door won't"
-	line "open?"
+	text "Дверь не"
+	line "открывается?"
 
-	para "LT.SURGE always"
-	line "was cautious!"
+	para "ЛТ.СУРЖ всегда"
+	line "был осторожен!"
 	done
 
 _VermilionGymSuperNerdBattleText::
-	text "I'm a lightweight,"
-	line "but I'm good with"
-	cont "electricity!"
+	text "Я худой, но с"
+	line "электричеством"
+	cont "на ты!"
 	done
 
 _VermilionGymSuperNerdEndBattleText::
-	text "Fried!"
+	text "Поджарен!"
 	prompt
 
 _VermilionGymSuperNerdAfterBattleText::
-	text "OK, I'll talk!"
+	text "Ладно, скажу!"
 
-	para "LT.SURGE said he"
-	line "hid door switches"
-	cont "inside something!"
+	para "ЛТ.СУРЖ спрятал"
+	line "кнопки двери"
+	cont "внутри чего-то!"
 	done
 
 _VermilionGymSailorBattleText::
-	text "This is no place"
-	line "for kids!"
+	text "Здесь не место"
+	line "для детей!"
 	done
 
 _VermilionGymSailorEndBattleText::
-	text "Wow!"
-	line "Surprised me!"
+	text "Ого!"
+	line "Удивил меня!"
 	prompt
 
 _VermilionGymSailorAfterBattleText::
-	text "LT.SURGE set up"
-	line "double locks!"
-	cont "Here's a hint!"
+	text "ЛТ. СУРЖ поста-"
+	line "вил два замка!"
+	cont "Вот подсказка!"
 
-	para "When you open the"
-	line "1st lock, the 2nd"
-	cont "lock is right"
-	cont "next to it!"
+	para "Откроешь 1-й"
+	line "замок и 2-й"
+	cont "будет прямо"
+	cont "рядом с ним!"
 	done
 
 _VermilionGymGymGuideChampInMakingText::
-	text "LT.SURGE has a"
-	line "nickname. People"
-	cont "refer to him as"
-	cont "the Lightning"
-	cont "American!"
+	text "У ЛТ.СУРЖА есть"
+	line "прозвище: Молние-"
+	cont "носный"
+	cont "Американец!"
 
-	para "He's an expert on"
-	line "electric #MON!"
+	para "Он эксперт по"
+	line "электро-"
+	cont "#МОНам!"
 
-	para "Birds and water"
-	line "#MON are at"
-	cont "risk! Beware of"
-	cont "paralysis too!"
+	para "Птицы и водные"
+	line "#МОНы в зоне"
+	cont "риска! Опасайся"
+	cont "паралича!"
 
-	para "LT.SURGE is very"
-	line "cautious!"
+	para "ЛТ.СУРЖ очень"
+	line "осторожен!"
 
-	para "You'll have to"
-	line "break a code to"
-	cont "get to him!"
+	para "Взломай код,"
+	line "чтобы дойти"
+	cont "до него!"
 	done
 
 _VermilionGymGymGuideBeatLTSurgeText::
-	text "Whew! That match"
-	line "was electric!@"
+	text "Уф! Этот матч"
+	line "был наэлектризо-"
+	cont "ван!@"
 	text_end
 
 _VermilionGymGuideApexChipElectricText::
-	text "For electric"
-	line "#MON, an"
-	cont "APEX CHIP will"
-	cont "simulate a vast"
-	cont "grassy steppe"
-	cont "with frequent"
-	cont "storms,lightning"
-	cont "and thunder!"
+	text "Для электро-"
+	line "#МОНов АПЕКС-"
+	cont "ЧИП воссоздаст"
+	cont "широкую степь"
+	cont "с частыми"
+	cont "бурями, громом"
+	cont "и молниями!"
 	prompt
 
 _VermilionGymGentlemanAfterLocksText::
-	text "There you go."
-	para "The gates opened!"
-	line "Good job!"
+	text "Ну вот."
+	para "Ворота открыты!"
+	line "Отлично!"
 	done
 
 _VermilionGymSuperNerdAfterLocksText::
-	text "Hey! You figured"
-	line "it out! Cool!"
+	text "Эй! Ты разгадал"
+	line "загадку! Круто!"
 	done
 
 _VermilionGymSailorAfterLocksText::
-	text "You found the"
-	line "locks?"
-	para "You're sharp!"
+	text "Нашел замки?"
+	para "Ты сообразителен"
 	done

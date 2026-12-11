@@ -1,24 +1,23 @@
 _CeruleanPokecenterSuperNerdText::
-	text "That BILL!"
+	text "Это БИЛЛ!"
 
-	para "I heard that"
-	line "he'll do whatever"
-	cont "it takes to get"
-	cont "rare #MON!"
+	para "Я слышал, он"
+	line "пойдёт на всё,"
+	cont "чтобы достать"
+	cont "редких #МОНов!"
 	done
 
 _CeruleanPokecenterGentlemanText::
-	text "Have you heard"
-	line "about BILL?"
+	text "Слышал о БИЛЛЕ?"
 
-	para "Everyone calls"
-	line "him a #MANIAC!"
+	para "Все зовут его"
+	line "#МАНЬЯКОМ!"
 
-	para "I think people"
-	line "are just jealous"
-	cont "of BILL, though."
+	para "Хотя я думаю,"
+	line "что люди просто"
+	cont "ему завидуют."
 
-	para "Who wouldn't want"
-	line "to boast about"
-	cont "their #MON?"
+	para "Кто бы не хотел"
+	line "похвастаться"
+	cont "своими #МОН?"
 	done

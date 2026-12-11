@@ -1,108 +1,108 @@
 _BillsHouseBillImNotAPokemonText::
-	text "Hiya! I'm a"
-	line "#MON<...>"
-	cont "<...>No I'm not!"
+	text "Привет! Я"
+	line "#МОН<...>"
+	cont "<...>А вот и нет!"
 
-	para "Call me BILL!"
-	line "I'm a true blue"
-	cont "#MANIAC! Hey!"
-	cont "What's with that"
-	cont "skeptical look?"
+	para "Зови меня БИЛЛ!"
+	line "Я настоящий"
+	cont "#МАНЬЯК! Эй!"
+	cont "Что за скепсис"
+	cont "во взгляде?"
 
-	para "I'm not joshing"
-	line "you, I screwed up"
-	cont "an experiment and"
-	cont "got combined with"
-	cont "a #MON!"
+	para "Я не шучу,"
+	line "эксперимент"
+	cont "провалился, и"
+	cont "я слился с"
+	cont "#МОНОМ!"
 
-	para "So, how about it?"
-	line "Help me out here!"
+	para "Ну так что?"
+	line "Выручай меня!"
 	done
 
 _BillsHouseBillUseSeparationSystemText::
-	text "When I'm in the"
-	line "TELEPORTER, go to"
-	cont "my <PC> and run the"
-	cont "Cell Separation"
-	cont "System!"
+	text "Когда я буду в"
+	line "ТЕЛЕПОРТЕ, иди"
+	cont "к <PC> и запусти"
+	cont "Систему"
+	cont "Разделения!"
 	done
 
 _BillsHouseBillNoYouGottaHelpText::
-	text "No!? Come on, you"
-	line "gotta help a guy"
-	cont "in deep trouble!"
+	text "Нет?! Ну же,"
+	line "ты должен"
+	cont "помочь бедняге!"
 
-	para "What do you say,"
-	line "chief? Please?"
-	cont "OK? All right!"
+	para "Что скажешь,"
+	line "шеф? Пожалуйста?"
+	cont "ОК? Договорились!"
 	prompt
 
 _BillsHouseBillThankYouText::
-	text "BILL: Yeehah!"
-	line "Thanks, bud! I"
-	cont "owe you one!"
+	text "БИЛЛ: Ура-а-а!"
+	line "Спасибо, друг!"
+	cont "Я твой должник!"
 
-	para "So, did you come"
-	line "to see my #MON"
-	cont "collection?"
-	cont "You didn't?"
-	cont "That's a bummer."
+	para "Ты пришёл на"
+	line "мою коллекцию"
+	cont "#МОНов"
+	cont "поглазеть? Нет?"
+	cont "Вот досада."
 
-	para "I've got to thank"
-	line "you<...> Oh here,"
-	cont "maybe this'll do."
+	para "Надо тебя"
+	line "отблагодарить<...>"
+	cont "О, вот, держи."
 	prompt
 
 _SSTicketReceivedText::
-	text "<PLAYER> received"
-	line "an @"
+	text "<PLAYER> получает"
+	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
 
 _SSTicketNoRoomText::
-	text "You've got too"
-	line "much stuff, bud!"
+	text "У тебя слишком"
+	line "много вещей!"
 	done
 
 _BillsHouseBillWhyDontYouGoInsteadOfMeText::
-	text "That cruise ship,"
-	line "S.S.ANNE, is in"
-	cont "VERMILION CITY."
-	cont "Its passengers"
-	cont "are all trainers!"
+	text "Тот лайнер,"
+	line "С.С.АННА, в"
+	cont "ВЕРМИЛЛИОН СИТИ."
+	cont "Все пассажиры"
+	cont "там тренеры!"
 
-	para "They invited me"
-	line "to their party,"
-	cont "but I can't stand"
-	cont "fancy do's. Why"
-	cont "don't you go"
-	cont "instead of me?"
+	para "Меня позвали"
+	line "на вечеринку,"
+	cont "но я не терплю"
+	cont "пафос. Сходи"
+	cont "лучше ты"
+	cont "вместо меня!"
 	done
 
 _BillsHouseBillCheckOutMyRarePokemonText::
-	text "BILL: Look, bud,"
-	line "just check out"
-	cont "some of my rare"
-	cont "#MON on my <PC>!"
+	text "БИЛЛ: Слушай,"
+	line "зацени моих"
+	cont "редких #МОНов"
+	cont "на моём <PC>!"
 	done
 
 _BillsHouseGardenInfo::
-	text "BILL: Hey bud!"
-	para "Just finished my"
-	line "new beach garden!"
-	para "Why don't you"
-	line "have a look?"
-	para "It's open to"
-	line "visitors!"
-	para "Just use the"
-	line "doors over there."
+	text "БИЛЛ: Эй, друг!"
+	para "Я закончил свой"
+	line "сад у пляжа!"
+	para "Почему бы тебе"
+	line "не взглянуть?"
+	para "Вход открыт"
+	line "для гостей!"
+	para "Просто иди в"
+	line "те двери."
 	done
 
 _BillsHousePCInfo::
-	text "The screen is"
-	line "listing tons of"
-	cont "info on @"
+	text "На экране куча"
+	line "информации о"
+	cont "@"
 	text_ram_namebuffer
 	text "!"
 	prompt

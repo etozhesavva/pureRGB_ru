@@ -1,228 +1,232 @@
 _CinnabarGymBlainePreBattleText::
-	text "Hah!"
+	text "Ха!"
 
-	para "I am BLAINE! I"
-	line "am the LEADER of"
-	cont "CINNABAR GYM!"
+	para "Я БЛЕЙН! Я"
+	line "ЛИДЕР ЗАЛА"
+	cont "КИНОВАРИ!"
 
-	para "My fiery #MON"
-	line "will incinerate"
-	cont "all challengers!"
+	para "Мои огненные"
+	line "#МОНЫ испепелят"
+	cont "любого врага!"
 
-	para "Hah! You better"
-	line "have BURN HEAL!"
+	para "Ха! Лучше бы у"
+	line "тебя был"
+	cont "АНТИ-ОЖОГ!"
 	done
 
 _CinnabarGymBlaineReceivedVolcanoBadgeText::
-	text "I have"
-	line "burnt out!"
+	text "Я"
+	line "перегорел!"
 
-	para "You have earned"
-	line "the VOLCANOBADGE!@"
+	para "Ты заслужил"
+	line "ЗНАЧОК-ВУЛКАН!@"
 	text_end
 
 _CinnabarGymBlainePostBattleAdviceText::
-	text "FIRE BLAST is the"
-	line "ultimate fire"
-	cont "technique!"
+	text "ОГНЕВЗРЫВ -"
+	line "лучший приём"
+	cont "огненного типа!"
 
-	para "Don't waste it on"
-	line "water #MON!"
+	para "Не трать его на"
+	line "водных #МОНов!"
 	done
 
 _CinnabarGymBlaineMoltres::
-	text "It can't be<...>"
-	para "You caught the"
-	line "flaming bird"
-	cont "#MON, MOLTRES!"
-	para "A MOLTRES saved"
-	line "my life!"
-	para "It guided me out"
-	line "of a mountain"
-	cont "range when I lost"
-	cont "my way!"
+	text "Не может быть<...>"
+	para "Ты поймал"
+	line "пламенную птицу,"
+	cont "МОЛТРЕСА!"
+	para "МОЛТРЕС спас"
+	line "мне жизнь!"
+	para "Он вывел меня"
+	line "из гор, когда я"
+	cont "заблудился!"
 	done
 
 _CinnabarGymBlaineVolcanoBadgeInfoText::
-	text "Hah!"
+	text "Ха!"
 
-	para "The VOLCANOBADGE"
-	line "heightens the"
-	cont "SPECIAL abilities"
-	cont "of your #MON!"
+	para "ЗНАЧОК-ВУЛКАН"
+	line "усиливает ОСОБЫЕ"
+	cont "навыки твоих"
+	cont "#МОНов!"
 
-	para "Here, you can"
-	line "have this too!"
+	para "Вот, возьми"
+	line "ещё и это!"
 	done
 
 _CinnabarGymBlaineTM38ExplanationText::
 	text_start
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "FIRE BLAST!"
+	text " содержит"
+	line "ОГНЕВЗРЫВ!"
 
-	para "Teach it to fire-"
-	line "type #MON!"
+	para "Обучи ему огнен-"
+	line "ных #МОНов!"
 
-	para "CHARMELEON or"
-	line "PONYTA would be"
-	cont "good bets!"
+	para "ЧАРМЕЛЕОН или"
+	line "ПОНИТА отлично"
+	cont "подойдут!"
 	done
 
 _CinnabarGymBlaineTM38NoRoomText::
-	text "Make room for my"
-	line "gift!"
+	text "Освободи место"
+	line "для подарка!"
 	done
 
 _CinnabarGymSuperNerd1BattleText::
-	text "Do you know how"
-	line "hot #MON fire"
-	cont "breath can get?"
+	text "Знаешь, какой"
+	line "жар выдаёт"
+	cont "дыхание огненного"
+	cont "#МОНа?"
 	done
 
 _CinnabarGymSuperNerd1EndBattleText::
-	text "Yow!"
-	line "Hot, hot, hot!"
+	text "Ой!"
+	line "Горячо!"
 	prompt
 
 _CinnabarGymSuperNerd1AfterBattleText::
-	text "Fire, or to be"
-	line "more precise,"
-	cont "combustion<...>"
+	text "Огонь, или если"
+	line "точнее,"
+	cont "горение<...>"
 
-	para "Blah, blah, blah,"
-	line "blah<...>"
+	para "Бла-бла-бла,"
+	line "бла<...>"
 	done
 
 _CinnabarGymBurglar1BattleText::
-	text "I was a thief, but"
-	line "I became straight"
-	cont "as a trainer!"
+	text "Я был вором, но"
+	line "стал честным"
+	cont "тренером!"
 	done
 
 _RocketHideoutB2FRocketEndBattleText::
 _CinnabarGymBurglar1EndBattleText::
-	text "I"
-	line "surrender!"
+	text "Я"
+	line "сдаюсь!"
 	prompt
 
 _CinnabarGymBurglar1AfterBattleText::
-	text "I can't help"
-	line "stealing other"
-	cont "people's #MON!"
+	text "Не могу не"
+	line "красть чужих"
+	cont "#МОНОВ!"
 	done
 
 _CinnabarGymSuperNerd2BattleText::
-	text "You can't win!"
-	line "I have studied"
-	cont "#MON totally!"
+	text "Тебе не везёт!"
+	line "Я досконально"
+	cont "изучил #МОНов!"
 	done
 
 _CinnabarGymSuperNerd2EndBattleText::
-	text "Waah!"
-	line "My studies!"
+	text "О нет!"
+	line "Мои труды!"
 	prompt
 
 _CinnabarGymSuperNerd2AfterBattleText::
-	text "My theories are"
-	line "too complicated"
-	cont "for you!"
+	text "Мои теории"
+	line "слишком сложны"
+	cont "для тебя!"
 	done
 
 _CinnabarGymBurglar2BattleText::
-	text "I just like using"
-	line "fire #MON!"
+	text "Мне просто"
+	line "нравятся огнен-"
+	cont "ные #МОНЫ!"
 	done
 
 _CinnabarGymBurglar2EndBattleText::
-	text "Too hot"
-	line "to handle!"
+	text "Слишком"
+	line "жарко!"
 	prompt
 
 _CinnabarGymBurglar2AfterBattleText::
-	text "I wish there was"
-	line "a thief #MON!"
-	cont "I'd use that!"
+	text "Жаль, что нет"
+	line "#МОНА-вора!"
+	cont "Я бы его взял!"
 	done
 
 _CinnabarGymFirefighter1BattleText::
-	text "I know why BLAINE"
-	line "became a trainer!"
+	text "Я знаю, почему"
+	line "БЛЕЙН стал"
+	cont "тренером!"
 	done
 
 _CinnabarGymFirefighter1EndBattleText::
-	text "Ow!"
+	text "Ай!"
 	prompt
 
 _CinnabarGymFirefighter1AfterBattleText::
-	text "BLAINE was lost"
-	line "in the mountains"
-	cont "when a fiery bird"
-	cont "#MON appeared."
+	text "БЛЕЙН застрял в"
+	line "горах, и тут"
+	cont "явился огненный"
+	cont "#МОН-птица."
 
-	para "Its light enabled"
-	line "BLAINE to find"
-	cont "his way down!"
+	para "Её свет помог"
+	line "БЛЕЙНУ найти"
+	cont "путь назад!"
 	done
 
 _CinnabarGymBurglar3BattleText::
-	text "I've been to many"
-	line "GYMs, but this is"
-	cont "my favorite!"
+	text "Я был во многих"
+	line "ЗАЛАХ, но этот -"
+	cont "мой любимый!"
 	done
 
 _CinnabarGymBurglar3EndBattleText::
-	text "Yowza!"
-	line "Too hot!"
+	text "Ого!"
+	line "Очень жарко!"
 	prompt
 
 _CinnabarGymBurglar3AfterBattleText::
-	text "Us fire #MON"
-	line "fans like PONYTA"
-	cont "and NINETALES!"
+	text "Нам, фанатам, ог-"
+	line "ненных #МОНов"
+	cont "нравятся ПОНИТА"
+	cont "и НАЙНТЕЙЛЗ!"
 	done
 
 _CinnabarGymFirefighter2BattleText::
-	text "Fire is weak"
-	line "against H2O!"
+	text "Огонь бессилен"
+	line "против Н2О!"
 	done
 
 _CinnabarGymFirefighter2EndBattleText::
-	text "Oh!"
-	line "Snuffed out!"
+	text "Ох!"
+	line "Потушили!"
 	prompt
 
 _CinnabarGymFirefighter2AfterBattleText::
-	text "Water beats fire!"
-	line "But, fire melts"
-	cont "ice #MON!"
+	text "Вода бьёт огонь!"
+	line "Но огонь"
+	cont "плавит ледяных"
+	cont "#МОНов!"
 	done
 
 _CinnabarGymGymGuideChampInMakingText::
-	text "The hot-headed"
-	line "BLAINE is a fire"
-	cont "#MON pro!"
+	text "Вспыльчивый"
+	line "БЛЕЙН - профи"
+	cont "по огню!"
 
-	para "Douse his spirits"
-	line "with water!"
+	para "Остуди его пыл"
+	line "водой!"
 
-	para "You better take"
-	line "some BURN HEALs!"
+	para "И захвати пару"
+	line "АНТИ-ОЖОГОВ!"
 	done
 
 _CinnabarGymGymGuideBeatBlaineText::
-	text "<PLAYER>! You beat"
-	line "that fire brand!@"
+	text "<PLAYER>! Ты побил"
+	line "эту зажигалку!@"
 	text_end
 
 _CinnabarGymGuideApexChipFireText::
-	text "An APEX CHIP will"
-	line "swiftly transport"
-	cont "a fire #MON"
-	cont "to a sweltering"
-	cont "volcano caldera,"
-	cont "with flowing lava"
-	cont "and plenty of"
-	cont "excitement!"
-	prompt 
+	text "АПЕКС ЧИП мигом"
+	line "перенесёт твоего"
+	cont "огненного"
+	cont "#МОНа в жерло"
+	cont "вулкана, где"
+	cont "течёт лава"
+	cont "и полно драйва!"
+	prompt

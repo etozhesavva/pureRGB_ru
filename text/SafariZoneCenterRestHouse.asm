@@ -1,11 +1,12 @@
 _SafariZoneCenterRestHouseGirlText::
-	text "SARA: Where did"
-	line "my boy friend,"
-	cont "ERIK, go?"
+	text "САРА: Куда ушел"
+	line "мой парень"
+	cont "ЭРИК?"
 	done
 
 _SafariZoneCenterRestHouseScientistText::
-	text "I'm catching"
-	line "#MON to take"
-	cont "home as gifts!"
+	text "Я ловлю"
+	line "#МОНов и"
+	cont "отправляю домой"
+	cont "как подарки!"
 	done

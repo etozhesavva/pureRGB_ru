@@ -1,22 +1,22 @@
 _Route16Gate1FGuardNoPedestriansAllowedText::
-	text "No pedestrians"
-	line "are allowed on"
-	cont "CYCLING ROAD!"
+	text "Пешеходам вход"
+	line "на ВЕЛОДОРОЖКУ"
+	cont "строго запрещен!"
 	done
 
 _Route16Gate1FGuardCyclingRoadExplanationText::
-	text "CYCLING ROAD is a"
-	line "downhill course"
-	cont "by the sea. It's"
-	cont "a great ride."
+	text "ВЕЛОДОРОЖКА -"
+	line "это спуск вдоль"
+	cont "моря. Отличная"
+	cont "прогулка."
 	done
 
 _Route16Gate1FGuardWaitUpText::
-	text "Excuse me! Wait"
-	line "up please!"
+	text "Простите!"
+	line "Подождите, прошу"
 	done
 
 _Route16Gate1FGamblerText::
-	text "How'd you get in?"
-	line "Good effort!"
+	text "Как ты прошел?"
+	line "Неплохая попытка"
 	done

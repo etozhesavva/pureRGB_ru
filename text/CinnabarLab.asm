@@ -1,29 +1,29 @@
 _CinnabarLabFishingGuruText::
-	text "We study #MON"
-	line "extensively here."
+    text "Изучаем #МОНов"
+    line "Очень детально."
 
-	para "People often bring"
-	line "us rare #MON"
-	cont "for examination."
-	done
+    para "Нам часто несут"
+    line "редких #МОНов"
+    cont "на проверку."
+    done
 
 _CinnabarLabPhotoText::
-	text "A photo of the"
-	line "LAB's founder,"
-	cont "DR.FUJI!"
-	done
+    text "Фото основателя"
+    line "этой ЛАБОРАТОРИИ,"
+    cont "ДОКТОР ФУДЗИ!"
+    done
 
 _CinnabarLabMeetingRoomSignText::
-	text "#MON LAB"
-	line "Meeting Room"
-	done
+    text "ЛАБОРАТОРИЯ"
+    line "Конференц-зал"
+    done
 
 _CinnabarLabRAndDSignText::
-	text "#MON LAB"
-	line "R-and-D Room"
-	done
+    text "ЛАБОРАТОРИЯ"
+    line "Р-и-Д Комната"
+    done
 
 _CinnabarLabTestingRoomSignText::
-	text "#MON LAB"
-	line "Testing Room"
-	done
+    text "ЛАБОРАТОРИЯ"
+    line "Зал проверок"
+    done

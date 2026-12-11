@@ -1,360 +1,359 @@
 _ChampArenaAssistantWelcome::
-	text "Welcome,"
+	text "Приветствую,"
 	line "<PLAYER>!"
 	prompt
 
 _ChampArenaAssistantTrainersWaitingToBattle::
-	text "There are"
-	line "trainers waiting"
-	cont "to battle you."
+	text "Тут есть тренеры,"
+	line "желающие бросить"
+	cont "тебе вызов."
 	prompt
 
 _ChampArenaAssistantWelcome2::
-	text "Still @"
+	text "В очереди ещё @"
 	text_ram w2CharStringBuffer
-	text " in line!"
-	line "Ready to go?"
+	text " !"
+	line "Готов начать?"
 	done
 
 _ChampArenaAssistantWelcome3::
-	text "Just 1 left!"
-	line "Ready to go?"
+	text "Остался всего 1!"
+	line "Готов начать?"
 	done
 
 _ChampArenaAssistantSeeYa::
-	text "Come back soon!"
-	para "Let's not keep"
-	line "the challengers"
-	cont "waiting!"
+	text "Возвращайся!"
+	para "Не заставляй"
+	line "претендентов"
+	cont "долго ждать!"
 	done
 
 _ChampArenaAssistantInviteIn::
-	text "Perfect!"
-	para "Let's invite in"
-	line "another <opponent>!"
-	para "This is so"
-	line "exciting!"
+	text "Отлично!"
+	para "Пригласим"
+	line "следующего"
+	cont "противника!"
+	para "Это так"
+	line "волнующе!"
 	done
 
 _ChampArenaAssistantStartBattle::
-	text "It's another"
-	line "fine day at"
-	cont "INDIGO PLATEAU!"
-	para "Ladies and"
-	line "gentlemen!"
-	para "We have a new"
-	line "challenger for"
-	cont "our reigning"
-	cont "CHAMP!"
+	text "Снова чудесный"
+	line "день на ПЛАТО"
+	cont "ИНДИГО!"
+	para "Дамы и господа!"
+	para "У нас новый"
+	line "претендент для"
+	cont "действующего"
+	cont "ЧЕМПИОНА!"
 	done
 
 _ErikaIntroText::
-	text "The lovely flower"
-	line "maiden, ERIKA!"
+	text "Прекрасная дева"
+	line "цветов, ЭРИКА!"
 	prompt
 
 _ErikaIntroText2::
-	text "ERIKA: Wow! I'm"
-	line "surprised you"
-	cont "ended up such a"
-	cont "strong trainer!"
-	para "I just had to"
-	line "see how my GRASS"
-	cont "#MON stack up!"
+	text "ЭРИКА: Ого! Я"
+	line "поражена, что ты"
+	cont "стал настолько"
+	cont "сильным!"
+	para "Мне просто нужно"
+	line "сравнить силы"
+	cont "моих ТРАВЯНЫХ"
+	cont "#МОНов!"
 	prompt
 
 _ErikaLostText::
-	text "My poor"
-	line "GRASS #MON!"
+	text "Мои бедные"
+	line "ТРАВЯНЫЕ"
+	cont "#МОНЫ!"
 	prompt
 
 _ErikaWonText::
-	text "You"
-	line "underestimated"
-	cont "me!"
+	text "Ты меня"
+	line "недооценил!"
 	prompt
 
 _BlaineIntroText::
-	text "The fiery"
-	line "quipster, BLAINE!"
+	text "Огненный"
+	line "шутник, БЛЕЙН!"
 	prompt
 
 _BlaineIntroText2::
-	text "BLAINE: Hah!"
-	para "You're something"
-	line "else, my boy!"
-	para "Ain't no joke"
-	line "you made it this"
-	cont "far!"
-	para "How's the air"
-	line "up there on the"
-	cont "CHAMP throne?"
+	text "БЛЕЙН: Ха!"
+	para "А ты непрост,"
+	line "мой мальчик!"
+	para "Не шутка - зайти"
+	line "так далеко!"
+	para "Как там дышится"
+	line "на троне"
+	cont "ЧЕМПИОНА?"
 	prompt
 
 _BlaineLostText::
-	text "Yowch!"
-	line "You're on fire!"
+	text "Ой-ёй!"
+	line "Ты просто жжёшь!"
 	prompt
 
 _BlaineWonText::
-	text "I burn"
-	line "as hot as a"
-	cont "thousand suns!"
+	text "Я сияю жарче,"
+	line "тысячи солнц!"
 	prompt
 
 _SurgeIntroText::
-	text "The lightning"
-	line "Lieutenant SURGE!"
+	text "Молниеносный"
+	line "Лейтенант СУРЖ!"
 	prompt
 
 _SurgeIntroText2::
-	text "LT.SURGE: Been"
-	line "a while, kid!"
-	para "Or should I say,"
-	line "CHAMP!"
-	para "You've got more"
-	line "guts than I"
-	cont "thought!"
-	para "But I was going"
-	line "easy on you back"
-	cont "in VERMILION!"
+	text "ЛТ.СУРЖ: Давно"
+	line "не виделись"
+	cont "парнишка!"
+	para "Или мне называть"
+	line "тебя ЧЕМПИОН?"
+	para "У тебя больше"
+	line "смелости, чем я"
+	cont "думал!"
+	para "Но в ВЕРМИЛИОНЕ"
+	line "я поддавался!"
 	prompt
 
 _SurgeLostText::
-	text "That's"
-	line "what I like to"
-	cont "see!"
+	text "Вот это я"
+	line "понимаю!"
 	prompt
 
 _SurgeWonText::
-	text "You"
-	line "let me down, kid!"
+	text "Ты"
+	line "разочаровал"
+	cont "меня, малыш!"
 	prompt
 
 _SabrinaIntroText::
-	text "The stunning"
-	line "oracle, SABRINA!"
+	text "Потрясающий"
+	line "оракул, САБРИНА!"
 	prompt
 
 _SabrinaIntroText2::
-	text "SABRINA: After"
-	line "our battle in"
-	cont "SAFFRON, it was"
-	cont "only natural you"
-	cont "reached such a"
-	cont "pinnacle."
-	para "Suffering defeat"
-	line "by your hands has"
-	cont "made me desire to"
-	cont "battle you again."
-	para "Oh, please. Don't"
-	line "be like that."
-	para "I know what"
-	line "you're about to"
-	cont "say, and I can't"
-	cont "say I'm surprised."
+	text "САБРИНА: После"
+	line "нашей битвы в"
+	cont "ШАФРАНЕ было"
+	cont "ясно, что ты"
+	cont "достигнешь вершин."
+	para "Поражение от"
+	line "твоих рук зажгло"
+	cont "во мне желание"
+	cont "сразиться снова."
+	para "Ой, прошу."
+	line "Не надо так."
+	para "Я знаю, что ты"
+	line "собираешься"
+	cont "сказать, и я не"
+	cont "удивлена."
 	prompt
 
 _SabrinaLostText::
-	text "I have"
-	line "to see your"
-	cont "battles to truly"
-	cont "believe them!"
-	para "Astounding!"
+	text "Я должна видеть"
+	line "твои битвы,"
+	cont "чтобы поверить!"
+	para "Изумительно!"
 	prompt
 
 _SabrinaWonText::
-	text "That's<...>"
-	line "disappointing."
+	text "Это<...>"
+	line "разочаровывает."
 	prompt
 
 _BrunoIntroText::
-	text "The powerhouse"
-	line "stoic, BRUNO!"
+	text "Стойкий атлет,"
+	line "БРУНО!"
 	prompt
 
 _BrunoIntroText2::
-	text "BRUNO: How's it"
-	line "been going CHAMP?"
-	para "I've been off"
-	line "on a training"
-	cont "escapade in the"
-	cont "great outdoors!"
-	para "Nothing beats"
-	line "meditating with"
-	cont "your #MON"
-	cont "under waterfalls!"
-	para "We've gotten"
-	line "leagues stronger!"
+	text "БРУНО: Как дела,"
+	line "ЧЕМПИОН?"
+	para "Я пропадал на"
+	line "тренировках в"
+	cont "диких краях!"
+	para "Нет ничего лучше"
+	line "медитации под"
+	cont "водопадом со"
+	cont "своими #МОНом!"
+	para "Мы стали в разы"
+	line "сильнее!"
 	prompt
 
 _BrunoLostText::
-	text "Back to"
-	line "the drawing"
-	cont "board!"
+	text "Пора снова"
+	line "за работу!"
 	prompt
 
 _BrunoWonText::
-	text "Hah!"
-	para "Grinded down"
-	line "to nothing!"
+	text "Ха!"
+	para "Растерты в"
+	line "порошок!"
 	prompt
 
 _MistyIntroText::
-	text "The tomboyish"
-	line "mermaid, MISTY!"
+	text "Пацанка-"
+	line "русалка, МИСТИ!"
 	prompt
 
 _MistyIntroText2::
-	text "MISTY: Hey, what's"
-	line "the big idea?"
-	para "I'm not a tomboy"
-	line "at all, lady!"
-	para "I like the mermaid"
-	line "part though!"
+	text "МИСТИ: Эй, что"
+	line "за шутки?"
+	para "Никакая я не"
+	line "пацанка, леди!"
+	para "Хотя часть про"
+	line "русалку мне"
+	cont "нравится!"
 	prompt
 
 _MistyIntroText3::
-	text "Alright kid, I'm"
-	line "here to give you"
-	cont "another taste of"
-	cont "my water #MON."
-	para "Remember to hold"
-	line "your breath!"
+	text "Ладно, малыш, я"
+	line "здесь, чтобы ты"
+	cont "вновь вкусил мощь"
+	cont "водных #МОНов."
+	para "Не забудь"
+	line "задержать"
+	cont "дыхание!"
 	prompt
 
 _MistyLostText::
-	text "Hehe,"
-	line "we both got"
-	cont "totally soaked!"
-	para "Great battle!"
+	text "Хе-хе,"
+	line "мы оба промокли"
+	cont "до нитки!"
+	para "Крутая битва!"
 	prompt
 
 _MistyWonText::
-	text "I think"
-	line "you need a towel!"
+	text "Кажется,"
+	line "тебе нужно"
+	cont "полотенце!"
 	prompt
 
 _LanceIntroText::
-	text "The caped dragon"
-	line "lord, LANCE!"
+	text "Повелитель"
+	line "драконов, ЛАНС!"
 	prompt
 
 _LanceIntroText2::
-	text "LANCE: You're too"
-	line "relaxed to hold"
-	cont "on to that CHAMP"
-	cont "title anymore."
-	para "My dragons and I"
-	line "belong on top!"
-	para "Whether it's you"
-	line "or <RIVAL>,"
-	cont "you can't keep"
-	cont "the title from me"
-	cont "any longer!"
+	text "ЛАНС: Ты слишком"
+	line "расслабился,"
+	cont "тебе не удержать"
+	cont "титул ЧЕМПИОНА."
+	para "Наше место с"
+	line "драконами -"
+	cont "только на самом"
+	cont "верху!"
+	para "Ни ты, ни"
+	line "<RIVAL> не"
+	cont "отнимете у меня"
+	cont "этот титул!"
 	prompt
 
 _LanceLostText::
-	text "You're"
-	line "more dedicated"
-	cont "than I thought!"
+	text "Ты предан делу"
+	line "больше, чем я"
+	cont "думал!"
 	prompt
 
 _LanceWonText::
-	text "Hear"
-	line "that roar?"
-	para "It's the sound"
-	line "of your defeat!"
+	text "Слышишь"
+	line "этот рёв?"
+	para "Это звук"
+	line "твоего поражения!"
 	prompt
 
 _KogaIntroText::
-	text "The cunning"
-	line "shinobi, KOGA!"
+	text "Хитрый синоби,"
+	line "КОГА!"
 	prompt
 
 _KogaIntroText2::
-	text "KOGA: You are"
-	line "full of surprises"
-	cont "child!"
-	para "You've become"
-	line "one of the most"
-	cont "powerful trainers"
-	cont "in the world!"
-	para "But I'll show"
-	line "you what true"
-	cont "discipline looks"
-	cont "like!"
+	text "КОГА: А ты"
+	line "полон сюрпризов,"
+	cont "дитя!"
+	para "Ты стал одним из"
+	line "сильнейших в"
+	cont "этом мире!"
+	para "Но я покажу"
+	line "тебе, что такое"
+	cont "настоящая"
+	cont "дисциплина!"
 	prompt
 
 _KogaLostText::
-	text "It seems"
-	line "you're worthy of"
-	cont "your title!"
+	text "Похоже,"
+	line "ты достоин"
+	cont "своего титула!"
 	prompt
 
 _KogaWonText::
-	text "You need"
-	line "more mental"
-	cont "fortitude."
+	text "Тебе нужно"
+	line "больше силы"
+	cont "духа."
 	prompt
 
 _LoreleiIntroText::
-	text "The queen of"
-	line "ice, LORELEI!"
+	text "Королева льда,"
+	line "ЛОРЕЛЕЙ!"
 	prompt
 
 _LoreleiIntroText2::
-	text "LORELEI: You"
-	line "really thoroughly"
-	cont "thrashed me not"
-	cont "too long ago."
-	para "MISTY really has"
-	line "it out for you."
-	para "She gets jealous"
-	line "of trainers who"
-	cont "can beat me!"
-	para "Well I'm a bit"
-	line "better prepared"
-	cont "now. Let's do it!"
-	para "Everybody better"
-	line "bundle up, it's"
-	cont "about to get very"
-	cont "cold in here!"
+	text "ЛОРЕЛЕЙ: Совсем"
+	line "недавно ты"
+	cont "разбил меня"
+	cont "в пух и прах."
+	para "МИСТИ прямо-таки"
+	line "точит на тебя"
+	cont "зуб."
+	para "Она ревнует к"
+	line "тем, кто может"
+	cont "меня победить!"
+	para "Что ж, теперь я"
+	line "готова получше."
+	cont "Начнём!"
+	para "Советую всем"
+	line "укутаться - "
+	cont "здесь станет"
+	cont "очень холодно!"
 	prompt
 
 _LoreleiLostText::
-	text "You've"
-	line "got a real fire"
-	cont "in your heart!"
-	para "I like that!"
+	text "В твоём"
+	line "сердце горит"
+	cont "настоящий огонь!"
+	para "Мне это по душе!"
 	prompt
 
 _LoreleiWonText::
-	text "My new"
-	line "tactics worked"
-	cont "just as planned!"
+	text "Моя новая"
+	line "тактика сработала"
+	cont "как по нотам!"
 	prompt
 
 _BrockIntroText::
-	text "The perseverant"
-	line "rock pro, BROCK!"
+	text "Стойкий профи"
+	line "камня, БРОК!"
 	prompt
 
 _BrockIntroText2::
-	text "BROCK: You know,"
-	line "I have to take"
-	cont "it easy on new"
-	cont "trainers back in"
-	cont "PEWTER CITY!"
-	para "But it's rare I"
-	line "get to go full"
-	cont "force!"
-	para "I joined BRUNO"
-	line "in training so we"
-	cont "could get strong"
-	cont "enough to really"
-	cont "test your limits!"
-	para "I'll crush you,"
+	text "БРОК: Знаешь, в"
+	line "ПЬЮТЕРЕ мне"
+	cont "приходится быть"
+	cont "помягче с"
+	cont "новичками!"
+	para "Но мне редко"
+	line "выпадает шанс"
+	cont "биться в полную"
+	cont "силу!"
+	para "Я тренировался с"
+	line "БРУНО, чтобы мы"
+	cont "могли испытать"
+	cont "твой предел!"
+	para "Я раздавлю тебя,"
 	line "<PLAYER>!"
 	prompt
 
@@ -364,338 +363,330 @@ _BrockIntroText2::
 	;cont "they fall!"
 
 _BrockLostText::
-	text "I got"
-	line "rocked!"
+	text "Меня"
+	line "раскатали!"
 	prompt
 
 _BrockWonText::
-	text "Guess"
-	line "I just rocked"
-	cont "your world!"
+	text "Похоже,"
+	line "я устроил тебе"
+	cont "камнепад!"
 	prompt
 
 _AgathaIntroText::
-	text "The stern ghost"
-	line "tamer, AGATHA!"
+	text "Суровый медиум,"
+	line "АГАТА!"
 	prompt
 
 _AgathaIntroText2::
-	text "AGATHA: It must"
-	line "have been hard to"
-	cont "come up with that"
-	cont "intro while not"
-	cont "calling me an old"
-	cont "bag somehow!"
-	para "I'm impressed,"
-	line "child!"
+	text "АГАТА: Должно"
+	line "быть, было трудно"
+	cont "придумать это,"
+	cont "не назвав меня"
+	cont "старой каргой!"
+	para "Я впечатлена,"
+	line "дитя!"
 	prompt
 
 _AgathaIntroText3::
-	text "As for you CHAMP,"
-	line "I've got a few"
-	cont "lessons to teach."
-	para "You'll learn"
-	line "through battle!"
+	text "Что до тебя,"
+	line "ЧЕМПИОН, у меня"
+	cont "есть пара уроков."
+	para "Ты всё поймёшь"
+	line "в пылу битвы!"
 	prompt
 
 _AgathaLostText::
-	text "You've got"
-	line "some nerve,"
-	cont "child!"
+	text "А ты не"
+	line "из робких,"
+	cont "дитя!"
 	prompt
 
 _AgathaWonText::
-	text "You've"
-	line "been slacking"
-	cont "on your training,"
-	cont "just like OAK!"
+	text "Ты совсем"
+	line "забросил учёбу,"
+	cont "прямо как ОУК!"
 	prompt
 
 _GymGuideIntroText::
-	text "How unexpected!"
-	para "The GYM GUIDE"
-	line "wants to battle"
-	cont "the CHAMP?"
+	text "Как неожиданно!"
+	para "ГИД ПО ЗАЛАМ"
+	line "хочет сразиться"
+	cont "с ЧЕМПИОНОМ?"
 	prompt
 
 _GymGuideIntroText2::
-	text "GYM GUIDE: Yo!"
-	line "Champ!"
-	para "I noticed lots"
-	line "of battling was"
-	cont "going down over"
-	cont "here and thought"
-	cont "to take a look!"
-	para "Let's see how my"
-	line "#MON fare"
-	cont "against yours!"
+	text "ГИД: Йо!"
+	line "Чемпион!"
+	para "Я заметил, что"
+	line "тут намечается"
+	cont "жаркая битва, и"
+	cont "решил заглянуть!"
+	para "Посмотрим, как"
+	line "мои #МОНы"
+	cont "справятся!"
 	prompt
 
 _ChampArenaGymGuideSonText::
-	text "<TM> KID: I'm here"
-	line "too!"
-	para "Our #MON team"
-	line "learned lots of"
-	cont "great <TM>s!"
-	para "Okay dad, I'll"
-	line "help strategize"
-	cont "in the battle!"
+	text "<TM>-ПАРНИШКА: Я"
+	line "тоже здесь!"
+	para "Наши #МОНы"
+	line "выучили кучу"
+	cont "крутых <TM>ов!"
+	para "Окей, пап, я"
+	line "помогу тебе с"
+	cont "тактикой!"
 	prompt
 
 _GymGuideLostText::
-	text "Guess"
-	line "even with all"
-	cont "those <TM>s we"
-	cont "couldn't win!"
+	text "Похоже, даже"
+	line "с ворохом <TM>ов"
+	cont "нам не победить!"
 	prompt
 
 _GymGuideWonText::
-	text "You"
-	line "picked great"
-	cont "<TM>s, son!"
+	text "Ты выбрал"
+	line "отличные <TM>ы,"
+	cont "сынок!"
 	prompt
 
 _RivalIntroText::
-	text "The former CHAMP,"
+	text "Бывший ЧЕМПИОН,"
 	line "<RIVAL>!"
 	prompt
 
 _RivalIntroText2::
-	text "<RIVAL>: You"
-	line "made a fool of"
-	cont "me last time."
-	para "I've trained and"
-	line "reflected, and"
-	cont "now I'm here to"
-	cont "take you down"
-	cont "once and for all!"
-	para "I'll always be"
-	line "a step ahead!"
+	text "<RIVAL>: Ты"
+	line "выставил меня"
+	cont "дураком в тот"
+	cont "раз."
+	para "Я тренировался и"
+	line "сделал выводы,"
+	cont "чтобы покончить"
+	cont "с тобой!"
+	para "Я всегда буду"
+	line "на шаг впереди!"
 	prompt
 
 _RivalLostText::
-	text "Tch."
-	line "I'll be back."
-	para "Just you wait."
+	text "Тьфу."
+	line "Я ещё вернусь."
+	para "Только жди."
 	prompt
 
 _RivalWonText::
-	text "Get"
-	line "wrecked!"
-	para "Feel it,"
-	line "<PLAYER>!"
+	text "Получай!"
+	para "Знай своё"
+	line "место, <PLAYER>!"
 	prompt
 
 _ChampArenaAssistantMusic::
-	text "Play which music"
-	line "in battle?"
+	text "Какую музыку"
+	line "включить?"
 	prompt
 
 _ChampArenaAssistantBattleCommence::
-	text "Let the battle"
-	line "commence!"
+	text "Да начнётся"
+	line "битва!"
 	done
 
 _HowDoYouRespond::
-	text "How do you"
-	line "respond?"
+	text "Каков будет"
+	line "твой ответ?"
 	prompt
 
 _ChampArenaAssistantDefeatedText::
 	text_ram wTrainerName
-	text " has"
-	line "been defeated by"
-	cont "<PLAYER>!!"
+	text_start
+	line "терпит поражение"
+	cont "от <PLAYER>!!"
 	prompt
 
 _ChampArenaAssistantStillOpponentsLeft::
-	text "More <opponent>s"
-	line "are waiting to"
-	cont "battle you!"
+	text "Ещё больше"
+	line "тренеров ждут"
+	cont "битвы с тобой!"
 	prompt
 
 _ChampArenaAssistantDefeatedAllTrainers::
-	text "Wow! <PLAYER>"
-	line "has defeated all"
-	cont "challengers!"
-	para "Congratulations!@"
+	text "Вау! <PLAYER>"
+	line "одолел всех"
+	cont "претендентов!"
+	para "Поздравляю!@"
 	text_end
 
 _ChampArenaAssistantCallInChallengers::
-	text "If you want, you"
-	line "can call previous"
-	cont "challengers back."
+	text "Если хочешь,"
+	line "можешь вызвать"
+	cont "бывших соперников"
+	cont "назад."
 	prompt
 
 _ChampArenaAssistantCallInChallengers2::
-	text "Call someone in?"
+	text "Позвать кого-то?"
 	prompt
 
 _ChampArenaAssistantStillOpponentsLeft2::
-	text "Still @"
+	text "Осталось ещё @"
 	text_ram w2CharStringBuffer
-	text " left!"
-	line "Keep going?"
+	text "!"
+	line "Продолжаем?"
 	prompt
 
 _ChampArenaAssistantStillOpponentsLeft3::
-	text "Just 1 left!"
-	line "Keep going?"
+	text "Остался всего 1!"
+	line "Продолжаем?"
 	prompt
 
 _ChampArenaAssistantBattlePositions::
-	text "Alright,"
-	line "trainers!"
-	para "Take battle"
-	line "positions!"
+	text "Итак, тренеры!"
+	line "Занять боевые"
+	cont "позиции!"
 	prompt
 
 _ChampArenaMomCheersPlayerOn::
-	text "MOM: Go <PLAYER>!"
-	line "I love you!"
+	text "МАМА: Вперёд,"
+	line "<PLAYER>! Мамочка"
+	cont "любит тебя!"
 	prompt
 
 _ChampArenaDadCheersPlayerOn::
-	text "DAD: Go <PLAYER>!"
-	line "Make us proud!"
+	text "ПАПА: Вперёд,"
+	line "<PLAYER>! Заставь"
+	cont "нас гордиться!"
 	prompt
 
 _ChampArenaErikaBeforeLeaves::
 	text_ram wTrainerName
-	text ": Ah, that"
-	line "was refreshing!"
-	para "Time to go tend"
-	line "to my garden."
+	text ": Ах, это"
+	line "освежает!"
+	para "Пора идти ухажи-"
+	line "вать за садом."
 	done
 
 _ChampArenaBlaineBeforeLeaves::
 	text_ram wTrainerName
-	text ": When you"
-	line "turn up the heat,"
-	para "no one can handle"
-	line "your moves, kid!"
-	para "I think I'll go"
-	line "jump in a lake!"
+	text ": Твой огонь"
+	line "не унять,"
+	para "никто не сладит"
+	line "с тобой, малой!"
+	para "Пойду, окунусь"
+	line "в озеро!"
 	done
 
 _ChampArenaSurgeBeforeLeaves::
 	text_ram wTrainerName
-	text ": Huh."
-	line "You really won!"
-	para "Guess I owe the"
-	line "CHIEF 500 pushups!"
+	text ": Ха."
+	line "Ты реально крут!"
+	para "С меня 500"
+	line "отжиманий ШЕФУ!"
 	done
 
 _ChampArenaSabrinaBeforeLeaves::
 	text_ram wTrainerName
-	text ": I'm"
-	line "already scrying"
-	cont "for a glimpse of"
-	cont "our next battle."
-	para "I'm looking"
-	line "forward to it!"
+	text ": Я уже"
+	line "вижу проблески"
+	cont "будущей битвы."
+	para "Буду ждать"
+	line "с нетерпением!"
 	done
 
 _ChampArenaBrunoBeforeLeaves::
 	text_ram wTrainerName
-	text ": I'm out!"
-	para "Back under that"
-	line "waterfall I go!"
+	text ": Я ухожу!"
+	para "Назад к своим"
+	line "водопадам!"
 	done
 
 _ChampArenaMistyBeforeLeaves::
 	text_ram wTrainerName
-	text ": Now you"
-	line "know why I wear"
-	cont "a bathing suit."
-	para "You look goofy"
-	line "with your hat"
-	cont "and backpack"
-	cont "drenched through."
+	text ": Теперь ты"
+	line "понял, зачем мне"
+	cont "купальник."
+	para "Вид у тебя"
+	line "смешной в этой"
+	cont "мокрой шляпе."
 	done
 
 _ChampArenaLanceBeforeLeaves::
 	text_ram wTrainerName
-	text ": Still not"
-	line "enough it seems!"
-	para "Excellent battle!"
+	text ": Похоже,"
+	line "этого мало!"
+	para "Отличная битва!"
 	done
 
 _ChampArenaKogaBeforeLeaves::
 	text_ram wTrainerName
-	text ": Your team"
-	line "is quite hardy."
-	para "To survive such"
-	line "a battle is no"
-	cont "mean feat."
+	text ": Твоя команда"
+	line "очень стойкая."
+	para "Выжить в такой"
+	line "битве - подвиг."
 	done
 
 _ChampArenaLoreleiBeforeLeaves::
 	text_ram wTrainerName
-	text ": You look"
-	line "pale, <PLAYER>."
-	para "A bit of ICE HEAL"
-	line "spray helps warm"
-	cont "up after battle."
-	para "I prefer hot"
-	line "chocolate though!"
+	text ": <PLAYER>, ты"
+	line "совсем бледный."
+	para "АНТИ-ЛЁД"
+	line "согреет тебя"
+	cont "после боя."
+	para "Но я предпочту"
+	line "горячий какао!"
 	done
 
 _ChampArenaBrockBeforeLeaves::
 	text_ram wTrainerName
-	text ": I'm too"
-	line "hardheaded."
-	para "Gotta go refine"
-	line "my strategy."
-	para "But first, to the"
-	line "#CENTER nurse!"
+	text ": Я слишком"
+	line "упрямый."
+	para "Пойду сменю"
+	line "свою тактику."
+	para "Но сперва - в"
+	line "#ЦЕНТР к медсест-"
+	cont "ре заскочу."
 	done
 
 _ChampArenaAgathaBeforeLeaves::
 	text_ram wTrainerName
-	text ": Respect"
-	line "your elders,"
-	cont "child!"
-	para "Never go easy on"
-	line "them in battle!"
-	para "But it seems you"
-	line "knew that already!"
+	text ": Уважай"
+	line "старших, дитя!"
+	para "И никогда не"
+	line "поддавайся им!"
+	para "Впрочем, ты это"
+	line "и так знаешь!"
 	done
 
 _ChampArenaGymGuideBeforeLeaves::
 	text_ram wTrainerName
-	text ": Weird!"
-	para "I thought we only"
-	line "had 5 #MON!"
-	para "Where'd that last"
-	line "one come from?!"
-	para "<TM> KID: That was"
-	line "spooky!"
+	text ": Странно!"
+	para "Я думал, у нас"
+	line "5 #МОНов!"
+	para "Откуда взялся"
+	line "последний?!"
+	para "<TM>-ПАРНИШКА: Это"
+	line "было жутко!"
 	done
 
 _ChampArenaRivalBeforeLeaves::
-	text "<RIVAL>: Feh!"
-	line "Don't get cocky."
+	text "<RIVAL>: Пф!"
+	line "Не зазнавайся."
 	done
 
 _IndigoPlateauArenaAssistantOnlyEliteFourAllowed::
-	text "Sorry!"
-	para "Only the CHAMP"
-	line "and ELITE FOUR"
-	cont "are allowed past"
-	cont "this point."
-	para "If you'd like to"
-	line "challenge them,"
-	para "head to the other"
-	line "stairway."
+	text "Простите!"
+	para "Сюда пускают"
+	line "лишь ЧЕМПИОНА и"
+	cont "ЭЛИТНУЮ ЧЕТВЁРКУ."
+	para "Чтобы бросить"
+	line "им вызов,"
+	para "иди к другой"
+	line "лестнице."
 	done
 
 _IndigoPlateauArenaAssistantChampAttained::
-	text "Oh my gosh!"
-	para "There you are,"
-	line "CHAMP!"
-	para "We've been looking"
-	line "for you!"
-	para "Follow me into"
-	line "the CHAMP arena!"
+	text "Боже мой!"
+	para "Вот ты где,"
+	line "ЧЕМПИОН!"
+	para "Мы тебя искали!"
+	para "Иди за мной на"
+	line "АРЕНУ ЧЕМПИОНА!"
 	done

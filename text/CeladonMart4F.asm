@@ -1,26 +1,26 @@
 _CeladonMart4FSuperNerdText::
-	text "I'm getting a"
-	line "# DOLL for my"
-	cont "girl friend!"
+	text "Я покупаю"
+	line "# КУКЛУ"
+	cont "для подруги!"
 	done
 
 _CeladonMart4FYoungsterText::
-	text "I heard something"
-	line "useful."
+	text "Я слышал"
+	line "кое-что полезное."
 
-	para "You can run from"
-	line "wild #MON by"
-	cont "distracting them"
-	cont "with a # DOLL!"
+	para "От диких #МОНов"
+	line "можно сбежать,"
+	cont "отвлекая их"
+	cont "# КУКЛОЙ!"
 	done
 
 _CeladonMart4FCurrentFloorSignText::
-	text "Express yourself"
-	line "with gifts!"
+	text "Дари подарки"
+	line "от всей души!"
 
-	para "4F: WISEMAN GIFTS"
+	para "4Э: ПОДАРКИ"
 
-	para "Evolution Special!"
-	line "Element STONEs on"
-	cont "sale now!"
+	para "Акция Эволюции!"
+	line "СТИХИЙНЫЕ КАМНИ"
+	cont "уже в продаже!"
 	done

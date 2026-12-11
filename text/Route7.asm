@@ -1,47 +1,46 @@
 _Route7UndergroundPathSignText::
-	text "UNDERGROUND PATH"
-	line "CELADON CITY -"
-	cont "LAVENDER TOWN"
+	text "ПОДЗЕМНЫЙ ПУТЬ"
+	line "СЕЛАДОН -"
+	cont "ЛАВАНДА"
 	done
 
 _Route7BattleText1::
-	text "I'm the oldest"
-	line "gambler alive!"
+	text "Я старейший"
+	line "игрок на свете!"
 	done
 
 _Route7EndBattleText1::
-	text "You"
-	line "don't believe me?"
+	text "Ты"
+	line "мне не веришь?"
 	prompt
 
 _Route7AfterBattleText1::
-	text "Don't listen to"
-	line "what the other"
-	cont "guy says to you."
-	para "I was a GAMBLER"
-	line "when he was in"
-	cont "diapers!"
+	text "Ты не слушай,"
+	line "что тебе болтает"
+	cont "тот тип."
+	para "Я был ИГРОКОМ,"
+	line "когда он ещё"
+	cont "ходил в пелёнки!"
 	done
 
 _Route7BattleText2::
-	text "I invented"
-	line "gambling when I"
-	cont "was young!"
+	text "Я изобрёл"
+	line "азартные игры"
+	cont "еще в молодости!"
 	done
 
 _Route7EndBattleText2::
-	text "Listen"
-	line "to me!"
+	text "Послушай"
+	line "меня!"
 	prompt
 
 _Route7AfterBattleText2::
-	text "Don't believe"
-	line "what the other"
-	cont "guy says to you."
-	para "CELADON CITY"
-	line "wouldn't be the"
-	cont "same without my"
-	cont "gambling!"
-	para "I lost more money"
-	line "than anyone else!"
+	text "Не верь тому,"
+	line "что говорит"
+	cont "тот парень."
+	para "СЕЛАДОН не был"
+	line "бы прежним без"
+	cont "моих ставок!"
+	para "Я проиграл тут"
+	line "больше всех!"
 	done	

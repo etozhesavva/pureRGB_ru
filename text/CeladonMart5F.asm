@@ -1,25 +1,25 @@
 _CeladonMart5FGentlemanText::
-	text "#MON ability"
-	line "enhancers can be"
-	cont "bought only here."
+	text "Усилители для"
+	line "#МОНов можно"
+	cont "купить только"
+	cont "здесь."
 
-	para "Use CALCIUM to"
-	line "increase SPECIAL"
-	cont "abilities."
+	para "КАЛЬЦИЙ повысит"
+	line "ОСОБЫЕ"
+	cont "способности."
 
-	para "Use CARBOS to"
-	line "increase SPEED."
+	para "УГЛЕВОДЫ увеличат"
+	line "СКОРОСТЬ."
 	done
 
 _CeladonMart5FSailorText::
-	text "I'm here for"
-	line "#MON ability"
-	cont "enhancers."
+	text "Я здесь за"
+	line "усилителями"
+	cont "для #МОНов."
 
-	para "PROTEIN increases"
-	line "ATTACK power."
+	para "ПРОТЕИН повысит"
+	line "силу АТАКИ."
 
-	para "IRON increases"
-	line "DEFENSE!"
+	para "ЖЕЛЕЗО повысит"
+	line "ЗАЩИТУ!"
 	done
-

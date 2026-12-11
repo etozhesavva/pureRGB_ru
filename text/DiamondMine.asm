@@ -1,209 +1,211 @@
 _DiamondMineProspectorText::
-	text "Hey kid!"
-	para "There's gold in"
-	line "these hills!"
-	para "Or even better,"
-	line "diamonds!"
-	para "Want to help"
-	line "find some?"
+	text "Эй, малец!"
+	para "В этих холмах"
+	line "полно золота!"
+	para "Или даже лучше"
+	line "- алмазов!"
+	para "Хочешь помочь"
+	line "мне их найти?"
 	done
 
 _DiamondMineProspectorHelp::
-	text "I like the cut"
-	line "of your jib!"
-	para "The ZUBAT around"
-	line "here are getting"
-	cont "a bit ridiculous!"
-	para "I have to wear"
-	line "earplugs to drown"
-	cont "out their ear-"
-	cont "piercing cries!"
-	para "I want to spend"
-	line "my time digging,"
-	para "not swatting at"
-	line "ZUBATs!"
-	para "I need exactly"
-	line "10 REPELs!"
+	text "Мне нравится"
+	line "твой настрой!"
+	para "Здешние ЗУБАТЫ"
+	line "уже просто"
+	cont "невыносимы!"
+	para "Пришлось надеть"
+	line "беруши, чтобы"
+	cont "заглушить их"
+	cont "жуткий писк!"
+	para "Я хочу копать,"
+	line "а не отбиваться"
+	cont "от ЗУБАТОВ!"
+	para "Мне нужно ровно"
+	line "10 РЕПЕЛЛЕНТОВ!"
 	done
 
 _DiamondProspectorRepels::
-	text "Did you pick up"
-	line "10 REPELs yet?"
+	text "Ты уже достал"
+	line "10 РЕПЕЛЛЕНТОВ?"
 	done
 
 _DiamondProspectorGiveRepels::
-	text "Give 10 REPELs?"
+	text "Отдать 10?"
+	line "РЕПЕЛЛЕНТОВ?"
 	done
 
 _DiamondProspectorUseRepels::
-	text "Great, let's spray"
-	line "REPEL everywhere!"
+	text "Супер, распылим"
+	line "их тут повсюду!"
 	prompt
 
 _DiamondMineProspectorHelp2::
-	text "The ZUBAT have"
-	line "gone away!"
-	para "Perfect!"
-	para "On to the"
-	line "next thing."
-	para "My boombox ran"
-	line "out of batteries!"
-	para "How about you"
-	line "give it a zap"
-	cont "with an ELECTRIC"
-	cont "#MON to start"
-	cont "it up again?"
-	para "Or a #MON with"
-	line "THUNDER WAVE."
-	para "I need my fave"
-	line "digging music!"
+	text "Ура, все ЗУБАТЫ"
+	line "разлетелись!"
+	para "Идеально!"
+	para "Теперь другое."
+	para "В моем плеере"
+	line "сели батарейки!"
+	para "Может, бахнешь"
+	line "электричеством"
+	cont "от ЭЛЕКТРО-"
+	cont "#МОН, чтобы"
+	cont "запустить его?"
+	para "Или примени"
+	line "ГРОМО-ВОЛНУ."
+	para "Мне нужна моя"
+	line "музыка для"
+	cont "раскопок!"
 	done
 
 _DiamondMineProspectorHelp3::
-	text "That's my jam!"
-	line "Oh yeah!"
-	para "Now we're cooking!"
-	para "Let's do this!"
+	text "О да, это"
+	line "хит!"
+	para "Вот теперь"
+	line "дело пойдет!"
+	para "Поднажмем!"
 	prompt
 
 _DiamondMineProspectorRagh::
-	text "RAAAAAAAGH!!!"
+	text "РА-А-А-А-АГХ!!!"
 	done
 
 _DiamondMineProspectorHelp4::
-	text "We're hitting"
-	line "bedrock!"
-	para "I need a #MON"
-	line "that can smash"
-	cont "hard stone!"
-	para "Do you have an"
-	line "ONIX?"
+	text "Мы уперлись"
+	line "в скалу!"
+	para "Мне нужен #МОН"
+	line "способный"
+	cont "крошить гранит!"
+	para "У тебя есть"
+	line "ОНИКС?"
 	done
 
 _DiamondMineBoomboxInitial::
-	text "It's a portable"
-	line "boombox!"
-	para "It doesn't seem"
-	line "to turn on."
+	text "Это переносной"
+	line "магнитофон."
+	para "Похоже, он"
+	line "не включается."
 	done
 
 _DiamondMineBoomboxZap::
-	text "Zap it with"
-	line "electricity?"
+	text "Ударить током?"
 	done
 
 _DiamondMineBoomboxZapProc::
 	text_ram_namebuffer
-	text " zapped"
-	line "the boombox!"
+	text " ударил"
+	line "током плеер!"
 	done
 
 _DiamondMineBoomboxZapProc2::
 	text_ram_namebuffer
-	text " zapped"
-	line "the boombox with"
-	cont "THUNDER WAVE!"
+	text " выдал"
+	line "ГРОМО-ВОЛНУ"
+	cont "в магнитофон!"
 	done
 
 _DiamondMineBoomboxFunctional::
-	text "The boombox is"
-	line "playing a rather"
-	cont "bombastic tune."
+	text "Магнитофон"
+	line "громко играет"
+	cont "бодрый мотив."
 	done
 
 _DiamondMinePickedOnix::
-	text "Okay @"
+	text "Отлично, @"
 	text_ram_namebuffer
 	text ","
-	line "now the real hard"
-	cont "work begins!"
+	line "теперь начнется"
+	cont "тяжелый труд!"
 	prompt
 
 _DiamondMineDownHere::
-	text "Hey, kid!"
-	line "Climb down!"
-	para "You won't believe"
-	line "your eyes!"
+	text "Эй, малец!"
+	line "Спускайся!"
+	para "Ты не поверишь"
+	line "своим глазам!"
 	done
 
 _DiamondMineWeeksOfWork::
-	text "<PLAYER>, the"
-	line "prospector, and"
-	cont "@"
+	text "<PLAYER>, шахтер"
+	line "и @"
 	text_ram_namebuffer
-	text " spent"
-	cont "weeks digging"
-	cont "through the hard"
-	cont "bedrock."
-	para "Soon only"
+	text_start
+	cont "неделями рыли"
+	cont "твердую породу."
+	para "Вскоре только"
 	line "@"
 	text_ram_namebuffer
-	text " could"
-	cont "make progress."
-	para "Until<...>"
+	text_start
+	cont "мог продвигаться"
+	cont "вперед."
+	para "Пока вдруг<...>"
 	prompt
 
 _DiamondMineFinished::
-	text "Diamonds!!"
-	line "Everywhere!!"
-	para "It's all thanks"
-	line "to @"
+	text "Алмазы!!"
+	line "Они повсюду!!"
+	para "И все благодаря"
+	line "@"
 	text_ram_namebuffer
 	text "!"
-	para "Looks like"
-	line "its rocky body"
-	cont "got harder from"
-	cont "all that digging!"
-	para "It's as hard as"
-	line "diamond now!"
+	para "Похоже, его"
+	line "каменное тело"
+	cont "закалилось от"
+	cont "этой работы!"
+	para "Теперь оно"
+	line "твердое как"
+	cont "алмаз!"
 	done
 
 _DiamondMineFinished2::
 	text_start
 	para "@"
 	text_ram_namebuffer
-	text " has"
-	line "been powered up!"
+	text " стал"
+	line "гораздо сильнее!"
 	done
 
 _DiamondMineFinished3::
 	text_start
-	para "Its base HP"
-	line "increased! 55→80"
-	para "Its base ATTACK"
-	line "increased! 25→85"
-	para "It'll also take"
-	line "less damage from"
-	cont "WATER, ICE, and"
-	cont "GRASS attacks!"
+	para "Его ОЗ"
+	line "Выросли! 55→80"
+	para "Его АТАКА"
+	line "выросла! 25→85"
+	para "Он также получает"
+	line "меньше урона"
+	cont "от ВОДНЫХ,"
+	cont "ЛЕДЯНЫХ и"
+	cont "ТРАВЯНЫХ атак!"
 	done
 
 _DiamondMineEndText::
-	text "Whoo boy, kid!"
-	para "These diamonds"
-	line "will take a while"
-	cont "to cart out!"
-	para "I was down on my"
-	line "luck and you"
-	cont "helped me out!"
-	para "Come say hi at"
-	line "my house in"
-	cont "CELADON CITY"
-	cont "sometime!"
+	text "Ух, ну и ну!"
+	para "На вывоз этих"
+	line "алмазов уйдет"
+	cont "куча времени!"
+	para "Мне не везло,"
+	line "но ты выручил"
+	cont "меня!"
+	para "Заходи в гости"
+	line "в мой дом в"
+	cont "СЕЛАДОНЕ"
+	cont "как-нибудь!"
 	done
 
 _DiamondMineMoreOnix::
-	text "Or did you want"
-	line "me to train with"
-	cont "another ONIX?"
+	text "Или ты хочешь,"
+	line "чтобы я обучил"
+	cont "другого ОНИКСА?"
 	done
 
 _DiamondMineMoreOnix2::
-	text "I'd love to!"
-	line "Here we go!"
+	text "С радостью!"
+	line "Погнали!"
 	prompt
 
 _DiamondMineOnixTrainDone::
-	text "That was some"
-	line "intense digging!"
+	text "Это были очень"
+	line "напряженные"
+	cont "раскопки!"
 	done

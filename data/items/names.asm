@@ -88,55 +88,55 @@ ItemNameJumpTable::
 	assert_table_length NUM_ITEMS
 
 MASTERBALLName:
-	db "MASTER BALL@"
+	db "МАСТЕР БОЛЛ@"
 ULTRABALLName:
-	db "ULTRA BALL@"
+	db "УЛЬТРА БОЛЛ@"
 GREATBALLName:
-	db "GREAT BALL@"
+	db "ГРЕЙТ БОЛЛ@"
 POKEBALLName:
-	db "POKé BALL@"
+	db "ПОКЕ БОЛЛ@"
 HYPERBALLName:
-	db "HYPER BALL@"
+	db "ГИПЕР БОЛЛ@"
 BICYCLEName:
-	db "BICYCLE@"
+	db "ВЕЛОСИПЕД@"
 SURFBOARDName:
 	db "?????@" ; SURFBOARD
 SAFARIBALLName:
-	db "SAFARI BALL@"
+	db "САФАРИ БОЛЛ@"
 POKEDEXName:
-	db "POKéDEX@"
+	db "ПОКЕДЕКС@"
 MOONSTONEName:
-	db "MOON STONE@"
+	db "ЛУННЫЙ КАМЕНЬ@"
 ANTIDOTEName:
-	db "ANTIDOTE@"
+	db "АНТИДОТ@"
 BURNHEALName:
-	db "BURN HEAL@"
+	db "АНТИ-ОЖОГ@"
 ICEHEALName:
-	db "ICE HEAL@"
+	db "АНТИ-ЛЁД@"
 AWAKENINGName:
-	db "AWAKENING@"
+	db "НАШАТЫРЬ@"
 PARLYZHEALName:
-	db "PARLYZ HEAL@"
+	db "АНТИ-ПАРАЛИЧ@"
 FULLRESTOREName:
-	db "FULL RESTORE@"
+	db "МАКС ЖИЗНЬ@"
 MAXPOTIONName:
-	db "MAX POTION@"
+	db "МАКС ЗЕЛЬЕ@"
 HYPERPOTIONName:
-	db "HYPER POTION@"
+	db "ГИПЕР ЗЕЛЬЕ@"
 SUPERPOTIONName:
-	db "SUPER POTION@"
+	db "СУПЕР ЗЕЛЬЕ@"
 POTIONName:
-	db "POTION@"
+	db "ЗЕЛЬЕ@"
 BAITName:
-	db "BAIT@"
+	db "НАЖИВКА@"
 ROCKName:
-	db "ROCK@"
+	db "КАМЕНЬ@"
 OLDCOINName:
-	db "OLD COIN@"
+	db "СТАРАЯ МОНЕТА@"
 TOPSECRETKEYName:
-	db "TOPSECRETKEY@"
+	db "С.ТАЙНЫЙ КЛЮЧ@"
 CAMERAName:
-	db "CAMERA@"
+	db "КАМЕРА@"
 UNUSED4Name:
 	db "UNUSED4@"
 UNUSED5Name:
@@ -144,112 +144,112 @@ UNUSED5Name:
 UNUSED6Name:
 	db "UNUSED6@"
 ESCAPEROPEName:
-	db "ESCAPE ROPE@"
+	db "ВЕРЕВКА@"
 REPELName:
-	db "REPEL@"
+	db "РЕПЕЛЕНТ@"
 OLDAMBERName:
-	db "OLD AMBER@"
+	db "СТАРЫЙ ЯНТАРЬ@"
 FIRESTONEName:
-	db "FIRE STONE@"
+	db "КАМЕНЬ ОГНЯ@"
 THUNDERSTONEName:
-	db "THUNDERSTONE@"
+	db "КАМЕНЬ ГРОМОВ@"
 WATERSTONEName:
-	db "WATER STONE@"
+	db "КАМЕНЬ ВОДЫ@"
 HPUPName:
-	db "HP UP@"
+	db "ОЗ +@"
 PROTEINName:
-	db "PROTEIN@"
+	db "ПРОТЕИН@"
 IRONName:
-	db "IRON@"
+	db "ЖЕЛЕЗО@"
 CARBOSName:
-	db "CARBOS@"
+	db "УГЛЕВОДЫ@"
 CALCIUMName:
-	db "CALCIUM@"
+	db "КАЛЬЦИЙ@"
 RARECANDYName:
-	db "RARE CANDY@"
+	db "КОНФЕТА@"
 DOMEFOSSILName:
-	db "DOME FOSSIL@"
+	db "КАМЕНЬ ПАНЦИРЬ@"
 HELIXFOSSILName:
-	db "HELIX FOSSIL@"
+	db "КАМЕНЬ СПИРАЛЬ@"
 SECRETKEYName:
-	db "SECRET KEY@"
+	db "ТАЙНЫЙ КЛЮЧ@"
 POCKETABRAName:
-	db "POCKET ABRA@"
+	db "КАРМАННЫЙ АБРА@"
 BIKEVOUCHERName:
-	db "BIKE VOUCHER@"
+	db "КУПОН НА ВЕЛИК@"
 XACCURACYName:
-	db "X ACCURACY@"
+	db "ИКС-ТОЧНОСТЬ@"
 LEAFSTONEName:
-	db "LEAF STONE@"
+	db "КАМЕНЬ ЛИСТА@"
 CARDKEYName:
-	db "CARD KEY@"
+	db "КЛЮЧ-КАРТА@"
 NUGGETName:
-	db "NUGGET@"
+	db "САМОРОДОК@"
 APEXCHIPName:
-	db "APEX CHIP@"
+	db "АПЕКС ЧИП@"
 POKEDOLLName:
-	db "POKé DOLL@"
+	db "ПОКЕ КУКЛА@"
 FULLHEALName:
-	db "FULL HEAL@"
+	db "ОЗДОРОВЛЕНИЕ@"
 REVIVEName:
-	db "REVIVE@"
+	db "ОЖИВЛЕНИЕ@"
 MAXREVIVEName:
-	db "MAX REVIVE@"
+	db "МАКС ОЖИВЛЕНИЕ@"
 GUARDSPECName:
-	db "GUARD SPEC.@"
+	db "СПЕЦ ЗАЩИТА@"
 SUPERREPELName:
-	db "SUPER REPEL@"
+	db "СУПЕР РЕПЕЛЕНТ@"
 MAXREPELName:
-	db "MAX REPEL@"
+	db "МАКС РЕПЕЛЕНТ@"
 DIREHITName:
-	db "DIRE HIT@"
+	db "ТОЧНЫЙ УДАР@"
 COINName:
-	db "COIN@"
+	db "МОНЕТА@"
 FRESHWATERName:
-	db "FRESH WATER@"
+	db "СВЕЖАЯ ВОДА@"
 SODAPOPName:
-	db "SODA POP@"
+	db "СОДОВАЯ@"
 LEMONADEName:
-	db "LEMONADE@"
+	db "ЛИМОНАД@"
 SSTICKETName:
-	db "S.S.TICKET@"
+	db "С.С.БИЛЕТ@"
 GOLDTEETHName:
-	db "GOLD TEETH@"
+	db "ЗОЛОТОЙ ЗУБ@"
 XATTACKName:
-	db "X ATTACK@"
+	db "ИКС-АТАКА@"
 XDEFENDName:
-	db "X DEFEND@"
+	db "ИКС-ЗАЩИТА@"
 XSPEEDName:
-	db "X SPEED@"
+	db "ИКС-СКОРОСТЬ@"
 XSPECIALName:
-	db "X SPECIAL@"
+	db "ИКС-ОСОБЫЙ@"
 LOSTWALLETName:
-	db "LOST WALLET@"
+	db "БУМАЖНИК@"
 OAKSPARCELName:
-	db "OAK's PARCEL@"
+	db "ПОСЫЛКА ОУКА@"
 ITEMFINDERName:
-	db "ITEMFINDER@"
+	db "ВЕЩЕИСКАТЕЛЬ@"
 SILPHSCOPEName:
-	db "SILPH SCOPE@"
+	db "СИЛЬФ СКОП@"
 POKEFLUTEName:
-	db "POKé FLUTE@"
+	db "ПОКЕ ФЛЕЙТА@"
 LIFTKEYName:
-	db "LIFT KEY@"
+	db "КЛЮЧ ЛИФТА@"
 BOOSTERCHIPName:
-	db "BOOSTER CHIP@"
+	db "БУСТЕР ЧИП@"
 OLDRODName:
-	db "OLD ROD@"
+	db "СТАР. УДОЧКА@"
 GOODRODName:
-	db "GOOD ROD@"
+	db "ХОРОШАЯ УДОЧКА@"
 SUPERRODName:
-	db "SUPER ROD@"
+	db "СУПЕР УДОЧКА@"
 PPUPName:
-	db "PP UP@"
+	db "ОД +@"
 ETHERName:
-	db "ETHER@"
+	db "ЭФИР@"
 MAXETHERName:
-	db "MAX ETHER@"
+	db "МАКС ЭФИР@"
 ELIXERName:
-	db "ELIXER@"
+	db "ЭЛИКСИР@"
 MAXELIXERName:
-	db "MAX ELIXER@"
+	db "МАКС ЭЛИКСИР@"

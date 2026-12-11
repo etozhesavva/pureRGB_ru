@@ -84,14 +84,14 @@ DrawOptions2Menu:
 	jp PrintSGBYellowOptionNumbers
 
 Options2Text:
-	db   "OPTIONS 2"
-	next " COLOR: OG SGB  Y "
-	next " ALT PKMN COLORS:"
-	next "    OFF    ON"
-	next " MUSIC:     OG OG+"
-	next " AUDIO PAN: OFF ON"
-	next " BIKE SONG: ON OFF"
-	next " GBC FADE:  OFF ON@"
+	db   "НАСТРОЙКИ 2"
+	next " ЦВЕТ:  СТ СГБ  Ж "
+	next " АЛЬТ ПКМН ЦВЕТА:"
+	next "    НЕТ    ДА"
+	next " МУЗЫКА:    СТ СТ+"
+	next " СТЕРЕО:    НЕТ ДА"
+	next " ВЕЛО МУЗ:  ДА НЕТ"
+	next " ГБЦ ЗАТУХ: НЕТ ДА@"
 
 OptionsPage2AorSelectButton:
 	ld a, [hJoy5]

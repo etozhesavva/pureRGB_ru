@@ -1,22 +1,24 @@
 _FuchsiaMartMiddleAgedManText::
-	text "Do you have a"
-	line "SAFARI ZONE flag?"
+	text "У вас есть флаг"
+	line "САФАРИ-ЗОНЫ?"
 
-	para "What about cards"
-	line "or calendars?"
+	para "А как насчет"
+	line "карт или"
+	cont "календарей?"
 	done
 
 _FuchsiaMartCooltrainerFText::
-	text "Did you try X"
-	line "SPEED? It speeds"
-	cont "up a #MON in"
-	cont "battle!"
+	text "Ты пробовал"
+	line "ИКС-СКОРОСТЬ?"
+	cont "Она ускоряет"
+	cont "#МОНа в бою!"
 	done
 
 _FuchsiaMartTMKidFlavor::
-	text "<PARA>I hear someone"
-	line "donated a"
-	cont "prehistoric"
-	cont "#MON to the"
-	cont "zoo here! Cool!@"
+	text "<PARA>Я слышал, кто-"
+	line "то подарил"
+	cont "древнего"
+	cont "#МОНа"
+	cont "местному"
+	cont "зоопарку! Круто!@"
 	text_end

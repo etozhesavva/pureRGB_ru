@@ -1,62 +1,65 @@
 _SilphCo5FRockerEndBattleText::
-	text "Oh"
-	line "goodness!"
+	text "О"
+	line "боже мой!"
 	prompt
 
 _SilphCo5FRockerAfterBattleText::
-	text "You're only on 5F."
-	line "It's a long way"
-	cont "to my BOSS!"
+	text "Ты только на 5Э."
+	line "До моего БОССА"
+	cont "еще далеко!"
 	done
 
 _SilphCo5FRocket2BattleText::
-	text "Show <TEAM><ROCKET>"
-	line "a little respect!"
+	text "Прояви немного"
+	line "уважения к"
+	cont "<TEAM><ROCKET>А!"
 	done
 
 _SilphCo5FRocket2EndBattleText::
-	text "Cough<...>"
-	line "Cough<...>"
+	text "Кхе<...>"
+	line "Кхе<...>"
 	prompt
 
 _SilphCo5FRocket2AfterBattleText::
-	text "Which reminds me."
+	text "Кстати о птичках."
 
-	para "KOFFING evolves"
-	line "into WEEZING!"
+	para "КОФФИНГ растет"
+	line "в ВИЗИНГА!"
 	done
 
 _SilphCo5FPokemonReport1Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "Это ОТЧЕТ"
+	line "о #МОНах!"
 
-	para "#MON LAB"
-	line "created PORYGON,"
-	cont "the first virtual"
-	cont "reality #MON."
+	para "ЛАБ. #МОНов"
+	line "создала ПОРИГОНА"
+	cont "Первого #МОНа"
+	cont "виртуальной"
+	cont "реальности!"
 	done
 
 _SilphCo5FPokemonReport2Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "Это ОТЧЕТ"
+	line "о #МОНах!"
 
-	para "Over 160 #MON"
-	line "techniques have"
-	cont "been confirmed."
+	para "Подтверждено"
+	line "более 160 приемов"
+	cont "#МОНов."
 	done
 
 _SilphCo5FPokemonReport3Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "Это ОТЧЕТ"
+	line "о #МОНах!"
 
-	para "4 #MON evolve"
-	line "by trading."
+	para "4 #МОНа"
+	line "растут при"
+	cont "обмене."
 
-	para "They are:"
-	line "GRAVELER, HAUNTER"
-	cont "MACHOKE, KADABRA."
+	para "Это: ГРАВЕЛЕР,"
+	line "ХАНТЕР, МАЧОУК"
+	cont "и КАДАБРА."
 
-	para "They can all also"
-	line "evolve normally"
-	cont "at level 37!"
+	para "Все они также"
+	line "растут сами на"
+	cont "37-м уровне!"
 	done

@@ -1,226 +1,226 @@
 _VermilionFitnessClubClerkText::
-	text "This is VERMILION"
-	line "FITNESS CLUB!"
-	para "Let's get that"
-	line "butt moving!"
+	text "Это ФИТНЕС-КЛУБ"
+	line "ВЕРМИЛИОНА!"
+	para "Пора размять"
+	line "задницу!"
 	prompt
 
 _VermilionFitnessClubClerkIntroText::
-	text "Caught a new"
-	line "#MON?"
-	para "Does it need some"
-	line "light exercise?"
-	para "This is the place!"
-	para "We've got special"
-	line "training weights"
-	cont "for #MON under"
-	cont "level 20!"
-	para "They'll gain"
-	line "triple EXP!"
+	text "Поймал нового"
+	line "#МОН?"
+	para "Нужна легкая"
+	line "тренировка?"
+	para "Тогда тебе сюда!"
+	para "Имеются гантели"
+	line "для #МОНов"
+	cont "ниже 20 уровня!"
+	para "Они получат"
+	line "тройной ОПЫТ!"
 	prompt
 
 _VermilionFitnessClubClerkBattleText::
-	text "Are your #MON"
-	line "ready to sweat?"
+	text "Твои #МОНы"
+	line "готовы попотеть?"
 	done
 
 _VermilionFitnessClubClerkBattleStartText::
-	text "All set!"
-	line "Get in there!"
+	text "Всё готово!"
+	line "Выходи на ринг!"
 	done
 
 _VermilionFitnessClubSign::
-	text "VERMILION FITNESS"
-	line "CLUB"
-	para "We specialize in"
-	line "light exercise"
-	cont "for your #MON!"
-	para "Battle pokemon up"
-	line "to level 20 with"
-	cont "triple EXP gain!"
-	para "#MON over level"
-	line "20 get zero EXP."
+	text "ФИТНЕС-КЛУБ"
+	line "ВЕРМИЛИОНА"
+	para "Легкие нагрузки"
+	line "для ваших"
+	cont "#МОНов!"
+	para "Битвы #МОНов"
+	line "до 20 уровня за"
+	cont "тройной ОПЫТ!"
+	para "#МОНs выше"
+	line "20 ур ОПЫТ"
+	cont "не получают."
 	done
 
 _FitnessClubClerkSelectLevelText::
-	text "Choose <opponent>'s"
-	line "#MON level."
+	text "Выбери уровень"
+	line "#МОНа <opponent>."
 	done
 
 _FitnessClubClerkSelectMonAmountText::
-	text "How many #MON"
-	line "should they have?"
+	text "Сколько"
+	line "#МОН у него"
+	cont "будет?"
 	done
 
 _FitnessClubLevel::
-	text "Please have a"
-	line "#MON under"
-	cont "level @"
+	text "Поставь #МОНа"
+	line "ниже @"
 	text_decimal wLevelLimit, 1, 2
-	text " at your"
-	cont "team's start."
+	text " ур."
+	cont "в начало отряда."
 	done
 
 _FitnessClubBattleAgain::
-	text "Battle again? We'll"
-	line "heal your #MON."
+	text "Снова в бой? Мы"
+	line "вас подлечим."
 	done
 
 _FitnessClubChangeSettings::
-	text "Same settings?"
+	text "Те же настройки?"
 	done
 
 _FitnessClubAllLevelLimit::
-	text "Your #MON are"
-	line "all above lvl @"
+	text "Все #МОНы"
+	line "выше @"
 	text_decimal wLevelLimit, 1, 2
-	text "!<PARA>@"
+	text " ур.!<PARA>@"
 	text_end
 
 _FitnessClubDone::
-	text "See ya next time."
+	text "До встречи!"
 	done
 
 _VermilionFitnessClubMuscular1::
-	text "ROARGH!"
-	para "Fifteen, sixteen!"
-	para "Come on kid, add"
-	line "more weights!"
+	text "Р-Р-РА!"
+	para "Пятнадцать,"
+	line "шестнадцать!"
+	para "Давай, парень,"
+	line "накинь еще вес!"
 	done
 
 _VermilionFitnessClubMuscular2::
-	text "The babes love"
-	line "this place!"
-	para "I think the one"
-	line "over there is"
-	cont "staring!"
+	text "Девушки обожают"
+	line "это место!"
+	para "Вон та, кажется,"
+	line "смотрит на меня!"
 	done
 
 _VermilionFitnessClubGirl2::
-	text "Here to work out?"
-	para "Smooth move!"
-	para "Girls love guys"
-	line "with muscles!"
+	text "Пришел качаться?"
+	para "Умный ход!"
+	para "Девушки любят"
+	line "парней с мышцами"
 	done
 
 _VermilionFitnessClubGirl1::
-	text "Cycling is great"
-	line "for toning your"
-	cont "legs!"
-	para "Hop on an"
-	line "exercise bike!"
-	para "Get that heart"
-	line "pumping!"
-	para "Ba-dump!"
-	line "Ba-dump!"
+	text "Велосипед отлично"
+	line "укрепляет ноги!"
+	para "Садись на"
+	line "велотренажер!"
+	para "Разгони свое"
+	line "сердце!"
+	para "Тук-тук!"
+	line "Тук-тук!"
 	done
 
 _VermilionFitnessClubFitnessGirlOpponentIntro1::
-	text "Hey! Don't stare!"
-	para "Give me a high"
-	line "energy battle!"
+	text "Эй! Не глазей!"
+	para "Покажи мне"
+	line "бодрый бой!"
 	done
 
 _VermilionFitnessClubFitnessGirlOpponentIntro2::
-	text "Fight on!"
-	line "Fight on!"
-	para "Gooooo #MON!"
+	text "Вперед!"
+	line "Вперед!"
+	para "Давай, #МОН!"
 	done
 
 _VermilionFitnessClubFitnessGirlOpponentIntro3::
-	text "I can do the"
-	line "splits! See?"
-	para "Impressed?"
+	text "Я умею садиться"
+	line "на шпагат! Видел"
+	para "Впечатляет?"
 	done
 
 _VermilionFitnessClubFitnessGirlOpponentIntro4::
-	text "I'm a cheerleader!"
-	line "Total girl power!"
+	text "Я чирлидерша!"
+	line "Девичья сила!"
 	done
 
 _VermilionFitnessClubSprinterOpponentIntro1::
-	text "I just got new"
-	line "running spikes!"
+	text "У меня новые"
+	line "шиповки для бега"
 	done
 
 _VermilionFitnessClubSprinterOpponentIntro2::
-	text "SPEED and POWER"
-	line "solve many things!"
+	text "СКОРОСТЬ и СИЛА"
+	line "решают многое!"
 	done
 
 _VermilionFitnessClubSprinterOpponentIntro3::
-	text "A workout, then"
-	line "a battle! Perfect!"
+	text "Тренировка, а"
+	line "потом бой! Супер"
 	done
 
 _VermilionFitnessClubSprinterOpponentIntro4::
-	text "Let me just zoom"
-	line "into this battle!"
+	text "Я вихрем ворвусь"
+	line "в эту битву!"
 	done
 
 _VermilionFitnessClubSailorOpponentIntro1::
-	text "Ya little"
-	line "landlubber!"
-	para "Have at you!"
+	text "Ах ты сухопутный"
+	line "салага!"
+	para "Защищайся!"
 	done
 
 _VermilionFitnessClubSailorOpponentIntro2::
-	text "Buffin' up in the"
-	line "salty sea air!"
-	para "Nothin' better!"
+	text "Качаться на"
+	line "морском воздухе!"
+	para "Нет ничего лучше"
 	done
 
 _VermilionFitnessClubSailorOpponentIntro3::
-	text "We's gots shrimps"
-	line "in here now?!"
-	para "Who'da thunk it!"
+	text "Сюда теперь и"
+	line "мальков пускают?"
+	para "Кто бы подумал!"
 	done
 
 _VermilionFitnessClubSailorOpponentIntro4::
-	text "Drop and give me"
-	line "50!"
+	text "Упал и отжался"
+	line "50 раз!"
 	done
 
 _VermilionFitnessClubBeautyOpponentIntro1::
-	text "This'll be my"
-	line "cardio for today!"
+	text "Это будет мое"
+	line "кардио на сегодня"
 	done
 
 _VermilionFitnessClubBeautyOpponentIntro2::
-	text "Huh? I wanted to"
-	line "fight a hunky guy!"
+	text "А? Я хотела бой"
+	line "с качком!"
 	done
 
 _VermilionFitnessClubBeautyOpponentIntro3::
-	text "I'm off to suntan"
-	line "after this!"
+	text "После боя я"
+	line "пойду загорать!"
 	done
 
 _VermilionFitnessClubBeautyOpponentIntro4::
-	text "This is my #MON"
-	line "battling dress!"
-	para "How's it look?"
+	text "Это мое платье"
+	line "для битв"
+	cont "#МОНов!"
+	para "Как смотрится?"
 	done
 
 _VermilionFitnessClubExerciseBikes::
-	text "Exercise bikes!"
+	text "Велотренажеры!"
 	done
 
 _VermilionFitnessClubDumbbells::
-	text "Lots of dumbbells"
-	line "and weights!"
+	text "Много гантелей"
+	line "и гирь!"
 	done
 
 _VermilionFitnessClubJanitorText::
-	text "Hello! The FITNESS"
-	line "CLUB is closed!"
-	para "Everyone is off"
-	line "partying on the"
-	cont "S.S.ANNE!"
-	para "Oh, me? Haha,"
-	line "I'm the janitor!"
-	para "Once the party's"
-	line "done, we'll be"
-	cont "open again!"
-	para "Come back then!"
+	text "Привет! ФИТНЕС-"
+	line "КЛУБ закрыт!"
+	para "Все ушли на"
+	line "вечеринку на"
+	cont "С.С.АННА!"
+	para "О, я? Ха-ха,"
+	line "я уборщик!"
+	para "Когда праздник"
+	line "кончится, мы"
+	cont "снова откроемся!"
+	para "Заходи позже!"
 	done

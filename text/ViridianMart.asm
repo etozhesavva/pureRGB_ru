@@ -1,79 +1,80 @@
 _ViridianMartClerkSayHiToOakText::
-	text "Okay! Say hi to"
-	line "PROF.OAK for me!"
+	text "Окей! Передай"
+	line "ПРОФ.ОУКу от меня"
+	cont "привет!"
 	done
 
 _ViridianMartClerkYouCameFromPalletTownText::
-	text "Hey! You came from"
-	line "PALLET TOWN?"
+	text "Хэй! Ты же пришёл"
+	line "из ПАЛИТРЫ?"
 	done
 
 _ViridianMartClerkParcelQuestText::
-	text "You know PROF."
-	line "OAK, right?"
+	text "Ты ведь знаешь"
+	line "ПРОФ.ОУКа?"
 
-	para "His order came in."
-	line "Will you take it"
-	cont "to him?"
+	para "Его заказ пришёл."
+	line "Сможешь отнести"
+	cont "его?"
 
-	para "<PLAYER> got"
-	line "OAK's PARCEL!@"
+	para "<PLAYER> получил"
+	line "ПОСЫЛКУ ОУКА!@"
 	text_end
 
 _ViridianMartYoungsterText::
-	text "This shop sells"
-	line "many ANTIDOTEs."
+	text "В этом магазине"
+	line "много АНТИДОТов."
 	done
 
 _ViridianMartCooltrainerMText::
-	text "No! POTIONs are"
-	line "all sold out."
+	text "Нет! Все ЗЕЛЬЯ"
+	line "распроданы."
 	done
 
 _ViridianMartTMKid::
-	text "Yo! Can you"
-	line "believe they don't"
-	cont "sell <TM>s?" 
+	text "Йо! Не поверишь,"
+	line "но тут не продают"
+	cont "<TM>ы!" 
 
-	para "How are trainers"
-	line "supposed to get"
-	cont "by without any"
-	cont "quality moves on"
-	cont "their #MON?"
+	para "Как тренера"
+	line "должны обходиться"
+	cont "без качественных"
+	cont "навыков для своих"
+	cont "#МОНов?"
 	done
 
 _TMKidStockingUp::
-	text "I'm all out of"
-	line "stock right now."
+	text "У меня тут всё"
+	line "распродано."
 
-	para "Just checking"
-	line "if competition"
-	cont "has caught up"
-	cont "with the times!"
+	para "Просто проверяю"
+	line "поспевают ли"
+	cont "конкуренты!"
 
-	para "Not yet!"
+
+	para "Пока нет!"
 	
-	para "Look for me in"
-	line "another MART,"
-	cont "I should have"
-	cont "plenty of <TM>s!" 
+	para "Ищи меня в"
+	line "другом МАРТе,"
+	cont "У меня будет"
+	cont "куча <TM>ов!" 
 	done
 
 _TMKidBigStockIndigo::
-	text "Back here again"
-	line "are you?"
+	text "Ты опять"
+	line "вернулся?"
 
-	para "I'm all out of"
-	line "copied <TM>s!"
+	para "У меня тут больше"
+	line "нет копий <TM>ов!"
 
-	para "Listen. Look"
-	line "for me at"
-	cont "INDIGO PLATEAU."
+	para "Слушай. Ищи"
+	line "меня на"
+	cont "ПЛАТО ИНДИГО."
 
-	para "I'm putting"
-	line "together the best"
-	cont "stock of <TM>s yet!"
+	para "Я собираю вместе"
+	line "лучшую коллекцию"
+	cont "<TM>ов всех времен!"
 
-	para "I'll be waiting!"
-	line "Catch you later!"
+	para "Буду ждать!"
+	line "Увидимся!"
 	done

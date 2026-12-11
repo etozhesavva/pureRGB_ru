@@ -82,14 +82,14 @@ FrontSpriteOptionsSetCursorPositionActions:
 	dw SetCursorPositionFromFrontSpriteOptions
 
 FrontSpriteOptionsText:
-	db   "SPRITES→FRONT 1"
-	next " BULBASAUR:  RB RG"
-	next " SQUIRTLE:   RB RG"
-	next " BLASTOISE:  RB RG"
-	next " BUTTERFREE: RB RG"
-	next " PIDGEOTTO:  RB RG"
-	next " PIDGEOT:    RB RG"
-	next " RATICATE:   RB RG@"
+	db   "СПРАЙТЫ→ЛИЦО 1"
+	next " БУЛЬБАЗАВР: КС КЗ"
+	next " СКВИРТЛ:    КС КЗ"
+	next " БЛАСТОЙЗ:   КС КЗ"
+	next " БАТТЕРФРИ:  КС КЗ"
+	next " ПИДЖОТТО:   КС КЗ"
+	next " ПИДЖОТ:     КС КЗ"
+	next " РАТИКЕЙТ:   КС КЗ@"
 
 DrawChildMenuDigit:
 	add NUMBER_CHAR_OFFSET

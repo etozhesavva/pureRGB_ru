@@ -155,10 +155,10 @@ VendingMachineText1:
 	text_end
 
 DrinkText:
-	db   "FRESH WATER"
-	next "SODA POP"
-	next "LEMONADE"
-	next "CANCEL@"
+	db   "ВОДА"
+	next "ГАЗИРОВКА"
+	next "ЛИМОНАД"
+	next "НАЗАД@"
 
 DrinkPriceText:
 	db   "¥200"
@@ -167,10 +167,10 @@ DrinkPriceText:
 	next "@"
 
 DrinkText2:
-	db   "SODA POP"
-	next "LEMONADE"
-	next "RARE CANDY"
-	next "CANCEL@"
+	db   "ГАЗИРОВКА"
+	next "ЛИМОНАД"
+	next "КОНФЕТА"
+	next "НАЗАД@"
 
 DrinkPriceText2:
 	db " ¥300"

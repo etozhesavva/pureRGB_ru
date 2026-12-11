@@ -1,159 +1,157 @@
 _ViridianForestYoungster1Text::
-	text "I came here with"
-	line "some friends!"
+	text "Я пришёл сюда с"
+	line "друзьями!"
 
-	para "They're out for"
-	line "#MON fights!"
+	para "Они хотят битв"
+	line "#МОНов!"
 	done
 
 _ViridianForestYoungster2BattleText::
-	text "Hey! You have"
-	line "#MON! Come on!"
-	cont "Let's battle'em!"
+	text "ЭЙ! У тебя есть"
+	line "#МОН! Ну-же!"
+	cont "Давай сразимся!"
 	done
 
 _ViridianForestYoungster2EndBattleText::
-	text "No!"
-	line "CATERPIE can't"
-	cont "cut it!"
+	text "Нет!"
+	line "КАТЕРПАЙ не может"
+	cont "так сдаться!"
 	prompt
 
 _ViridianForestYoungster2AfterBattleText::
-	text "Ssh! You'll scare"
-	line "the bugs away!"
+	text "Тсс! Ты вспугнёшь"
+	line "жуков!"
 	done
 
 _ViridianForestYoungster3BattleText::
-	text "Yo! You can't jam"
-	line "out if you're a"
-	cont "#MON trainer!"
+	text "Йоу! Ты не можешь"
+	line "слиться, если ты"
+	cont "тренер #МОНов!"
 	done
 
 _ViridianForestYoungster3EndBattleText::
-	text "Huh?"
-	line "I ran out of"
-	cont "#MON!"
+	text "А?"
+	line "У меня кончились"
+	cont "#МОНы!"
 	prompt
 
 _ViridianForestYoungster3AfterBattleText::
-	text "Darn! I'm going"
-	line "to catch some"
-	cont "stronger ones!"
+	text "Блин! Нужно"
+	line "поймать кого-"
+	cont "нибудь сильнее!"
 	done
 
 _ViridianForestYoungster4BattleText::
-	text "Hey, wait up!"
-	line "What's the hurry?"
+	text "Эй, подожди!"
+	line "Куда спешишь?"
 	done
 
 _ViridianForestYoungster4EndBattleText::
-	text "I"
-	line "give! You're good"
-	cont "at this!"
+	text "Я сдаюсь!"
+	line "А ты в этом"
+	cont "хорош!"
 	prompt
 
 _ViridianForestYoungster4AfterBattleText::
-	text "Sometimes, you"
-	line "can find stuff on"
-	cont "the ground!"
+	text "Иногда ты"
+	line "можешь найти"
+	cont "всякое на земле!"
 
-	para "I'm looking for"
-	line "the stuff I"
-	cont "dropped!"
+	para "Я ищу вещи"
+	line "которые"
+	cont "уронил!"
 	done
 
 _ViridianForestBattleTextPikaGirl::
-	text "Hi, do you have a"
-	line "PIKACHU?"
+	text "Привет, у тебя"
+	line "есть ПИКАЧУ?"
 	done
 
 _ViridianForestEndBattleTextPikaGirl::
-	text "Oh no,"
-	line "really?"
+	text "Ну нет,"
+	line "серьёзно?"
 	prompt
 
 _ViridianForestAfterBattleTextPikaGirl::
-	text "I've heard there"
-	line "are wild PIKACHU"
-	cont "here!"
-	para "Have you seen"
-	line "any?"
+	text "Я слышала здесь"
+	line "есть дикие"
+	cont "ПИКАЧУ!"
+	para "Уже видел"
+	line "их?"
 	done
 
 _ViridianForestBattleTextSamurai::
-	text "I'm gonna be the"
-	line "best. You just"
-	cont "can't beat me!"
+	text "Я буду лучшим."
+	line "Тебе со мной"
+	cont "не справиться!"
 	done
 
 _ViridianForestEndBattleTextSamurai::
-	text "After"
-	line "all I did<...>"
+	text "После"
+	line "всего<...>"
 	prompt
 
 _ViridianForestAfterBattleTextSamurai::
-	text "A METAPOD is cool"
-	line "because its"
-	cont "attack is its"
-	cont "defense!"
+	text "МЕТАПОД крутой"
+	line "потому что его"
+	cont "атака это"
+	cont "его защита!"
 	done
 
 _ViridianForestYoungster5Text::
-	text "I ran out of #"
-	line "BALLs to catch"
-	cont "#MON with!"
+	text "У меня кончились"
+	line "#БОЛЛы!"
 
-	para "You should carry"
-	line "extras!"
+	para "Тебе советую тоже"
+	line "брать прозапас!"
 	done
 
 _ViridianForestTrainerTips1Text::
 	text "<TIPS>"
 
-	para "If you want to"
-	line "avoid battles,"
-	cont "stay away from"
-	cont "grassy areas!"
+	para "Если хочешь"
+	line "избежать битвы,"
+	cont "держись дальше"
+	cont "от травы!"
 	done
 
 _ViridianForestUseAntidoteSignText::
-	text "For poison, use"
-	line "ANTIDOTE! Get it"
-	cont "at #MON MARTs!"
+	text "Против яда нужен"
+	line "АНТИДОТ! Купи его"
+	cont "в #МАРТе!"
 	done
 
 _ViridianForestTrainerTips2Text::
 	text "<TIPS>"
 
-	para "Contact PROF.OAK"
-	line "via <PC> to get"
-	cont "your #DEX"
-	cont "evaluated!"
+	para "Свяжись с ОУКом"
+	line "через <PC> чтобы"
+	cont "оценить свой"
+	cont "#ДЕКС!"
 	done
 
 _ViridianForestTrainerTips3Text::
 	text "<TIPS>"
 
-	para "No stealing of"
-	line "#MON from"
-	cont "other trainers!"
-	cont "Catch only wild"
-	cont "#MON!"
+	para "Не воруй чужих"
+	line "#МОНов!"
+	cont "Лови только диких"
+	cont "#МОНов!"
 	done
 
 _ViridianForestTrainerTips4Text::
 	text "<TIPS>"
 
-	para "Weaken #MON"
-	line "before attempting"
-	cont "capture!"
+	para "Ослабь #МОНа"
+	line "прежде чем"
+	cont "ловить!"
 
-	para "When healthy,"
-	line "they may escape!"
+	para "Здоровые"
+	line "могут вырваться!"
 	done
 
 _ViridianForestLeavingSignText::
-	text "LEAVING"
-	line "VIRIDIAN FOREST"
-	cont "PEWTER CITY AHEAD"
+	text "ВЫХОД ИЗ"
+	line "ЛЕС ВИРИДИАН"
+	cont "ДАЛЕЕ ПЬЮТЕР СИТИ"
 	done

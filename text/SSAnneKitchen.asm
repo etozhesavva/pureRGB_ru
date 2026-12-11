@@ -1,84 +1,85 @@
 _SSAnneKitchenCook1Text::
-	text "You, mon petit!"
-	line "We're busy here!"
-	cont "Out of the way!"
+	text "Эй, мон пети!"
+	line "Мы тут заняты!"
+	cont "Уйди с дороги!"
 	done
 
 _SSAnneKitchenCook2Text::
-	text "I saw an odd ball"
-	line "in the trash."
+	text "Я видел странный"
+	line "шар в мусорке."
 	done
 
 _SSAnneKitchenCook3Text::
-	text "I'm so busy I'm"
-	line "getting dizzy!"
+	text "Столько дел, что"
+	line "голова кругом!"
 	done
 
 _SSAnneKitchenCook4Text::
-	text "Hum-de-hum-de-"
-	line "ho<...>"
+	text "Тру-ля-ля-ля-"
+	line "ля<...>"
 
-	para "I peel spuds"
-	line "every day!"
-	cont "Hum-hum<...>"
+	para "Я чищу картошку"
+	line "каждый день!"
+	cont "Тру-ля<...>"
 	done
 
 _SSAnneKitchenCook5Text::
-	text "Did you hear about"
-	line "SNORLAX?"
+	text "Ты слышал про"
+	line "СНОРЛАКСА?"
 
-	para "All it does is"
-	line "eat and sleep!"
+	para "Он только ест"
+	line "и спит!"
 	done
 
 _SSAnneKitchenCook6Text::
-	text "Snivel<...>Sniff<...>"
+	text "Хлюп<...> Шмыг<...>"
 
-	para "I only get to"
-	line "peel onions<...>"
-	cont "Snivel<...>"
+	para "Мне достается"
+	line "лишь чистка лука"
+	cont "Хлюп<...>"
 	done
 
 _SSAnneKitchenCook7MainCourseIsText::
-	text "Er-hem! Indeed I"
-	line "am le CHEF!"
+	text "Кхм! Да, именно"
+	line "я здесь ШЕФ!"
 
-	para "Le main course is:"
+	para "Главное блюдо:"
 	prompt
 
 SSAnneKitchenCook7SalmonDuSaladText::
-	text "Salmon du Salad!"
+	text "Салат с лососем!"
 
-	para "Les guests may"
-	line "gripe it's fish"
-	cont "again, however!"
+	para "Хотя гости могут"
+	line "ворчать, что"
+	cont "опять рыба!"
 	done
 
 SSAnneKitchenCook7EelsAuBarbecueText::
-	text "Eels au Barbecue!"
+	text "Угри барбекю!"
 
-	para "Les guests will"
-	line "mutiny, I fear."
+	para "Боюсь, гости"
+	line "поднимут бунт."
 	done
 
 SSAnneKitchenCook7PrimeBeefSteakText::
-	text "Prime Beef Steak!"
+	text "Отборный стейк!"
 
-	para "But, have I enough"
-	line "fillets du beef?"
+	para "Но хватит ли у"
+	line "меня филе говя-"
+	cont "дины?"
 	done
 
 _SSAnneKitchenWaiter::
-	text "Would you like"
-	line "something to eat?"
+	text "Желаете чего-"
+	line "нибудь поесть?"
 	done
 
 _SSAnneKitchenWaiterHaveSeat::
-	text "Then have a seat"
-	line "right here."
+	text "Тогда присядьте"
+	line "прямо здесь."
 	done
 
 _SSAnneKitchenWaiterComingRightUp::
-	text "Great choice!"
-	line "Coming right up!"
+	text "Отличный выбор!"
+	line "Сейчас подадим!"
 	done

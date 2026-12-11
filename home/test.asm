@@ -6,5 +6,5 @@ PrintDebugMsg::
 	ret
 
 TestText:
-	text "Debug"
+	text "Дебаг"
 	prompt

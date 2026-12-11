@@ -1,31 +1,32 @@
 _VictoryRoad1FCooltrainerFBattleText::
-	text "I wonder if you"
-	line "are good enough"
-	cont "for me!"
+	text "Интересно, хорош"
+	line "ли ты для боя"
+	cont "со мной!"
 	done
 
 _VictoryRoad1FCooltrainerFEndBattleText::
-	text "I"
-	line "lost out!"
+	text "Я"
+	line "проиграла!"
 	prompt
 
 _VictoryRoad1FCooltrainerFAfterBattleText::
-	text "I never wanted to"
-	line "lose to anybody!"
+	text "Я никогда не"
+	line "хотела никому"
+	cont "проигрывать!"
 	done
 
 _VictoryRoad1FCooltrainerMBattleText::
-	text "I can see you're"
-	line "good! Let me see"
-	cont "exactly how good!"
+	text "Вижу, ты силен!"
+	line "Проверим, на-"
+	cont "сколько именно!"
 	done
 
 _VictoryRoad1FCooltrainerMEndBattleText::
-	text "I"
-	line "had a chance<...>"
+	text "У меня"
+	line "был шанс<...>"
 	prompt
 
 _VictoryRoad1FCooltrainerMAfterBattleText::
-	text "I concede, you're"
-	line "better than me!"
+	text "Признаю, ты"
+	line "сильнее меня!"
 	done

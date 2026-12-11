@@ -1,23 +1,22 @@
 _ViridianNicknameHouseBaldingGuyText::
-	text "Coming up with"
-	line "nicknames is fun,"
-	cont "but hard."
+	text "Придумывать"
+	line "никнеймы весело,"
+	cont "но сложно."
 
-	para "Simple names are"
-	line "the easiest to"
-	cont "remember."
+	para "Простые имена"
+	line "легче запомнить."
 	done
 
 _ViridianNicknameHouseLittleGirlText::
-	text "My Daddy loves"
-	line "#MON too."
+	text "Мой папочка тоже"
+	line "любит #МОНов!"
 	done
 
 _ViridianNicknameHouseSpearowText::
-	text "SPEARY: Tetweet!"
+	text "СПИРИ: Титвит!"
 	done
 
 _ViridianNicknameHouseSpearySignText::
-	text "SPEAROW"
-	line "Name: SPEARY"
+	text "СПЕРОУ"
+	line "Имя: СПИРИ"
 	done

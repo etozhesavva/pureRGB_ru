@@ -1,42 +1,42 @@
 _CeladonSoftboiledGuysHousePaperText::
-	text "GRAMPS's MOVE"
-	line "TUTOR SERVICES"
+	text "УСЛУГИ ДЕДА ПО"
+	line "ОБУЧЕНИЮ ПРИЕМАМ"
 	prompt
 
 _MoveTutorInfoText::
-	text "For only ¥@"
+	text "Всего за ¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
 	text ","
-	line "learn any of:"
+	line "выучи любой из:"
 	prompt
 
 _CeladonSoftboiledGuysHousePaper2Text::
-	text "Learn classic"
-	line "<PK><MN> moves today!"
+	text "Выучи классику"
+	line "приемов <PK><MN>!"
 	done
 
 _CeladonSoftboiledGuysHouseEggStatueText::
-	text "A marble statue"
-	line "of an egg!"
-	para "“A true friend"
-	line "thinks you're a"
-	cont "good egg,"
-	para "even if they know"
-	line "you are slightly"
-	cont "cracked.”"
+	text "Мраморная статуя"
+	line "яйца!"
+	para "“Верный друг"
+	line "ценит тебя,"
+	para "даже зная, что"
+	line "ты с трещинкой”."
 	done
 
 _CeladonSoftboiledGuysHouseBookcaseText::
-	text "CHANSEY's OVOIDAL"
-	line "EGGVENTURE"
-	para "A true story about"
-	line "a CHANSEY saving"
-	cont "lives, one egg"
-	cont "at a time.@"
+	text "ОВАЛЬНОЕ ЯЙЦЕ-"
+	line "ПРИКЛЮЧЕНИЕ ЧЕНСИ"
+	para "Правдивая повесть"
+	line "о том, как ЧЕНСИ"
+	cont "спасает жизни"
+	cont "одним яйцом.@"
 	text_end
+
 _CeladonSoftboiledGuysHouseBookcase2Text::
-	text "<PARA>CHANSEY uses"
-	line "EGG BOMB to get a"
-	cont "trapped man out"
-	cont "of a damaged car!"
+	text "<PARA>ЧЕНСИ применяет"
+	line "ЯЙЦО-БОМБУ, что-"
+	cont "бы вызволить"
+	cont "человека из"
+	cont "разбитого авто!"
 	done

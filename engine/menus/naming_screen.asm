@@ -503,12 +503,12 @@ PrintNamingText:
 	jpfar CustomPokeballRename
 
 YourTextString:
-	db "YOUR @"
+	db "ТВОЁ ИМЯ?@"
 
 RivalsTextString:
-	db "RIVAL's @"
+	db "ИМЯ?@"
 
 NicknameTextString:
-	db "NICK"
+	db "ИМЯ?@"
 NameTextString:
-	db "NAME?@"
+	db "НИКНЕЙМ?@"

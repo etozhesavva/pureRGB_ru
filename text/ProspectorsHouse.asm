@@ -1,107 +1,114 @@
 _ProspectorsHousePaperText1::
-	text "It's a note."
-	para "Gone digging on"
-	line "ROUTE 8!"
+	text "Это записка."
+	para "Ушел копать на"
+	line "ПУТЬ 8!"
 	done
 
 _ProspectorsHouseBoomboxText1::
-	text "Shouldn't touch it"
-	line "without asking!"
+	text "Не стоит трогать"
+	line "без спроса!"
 	done
 
 _ProspectorsHouseBoomboxText2::
-	text "<PLAYER> switched"
-	line "the boombox @"
+	text "<PLAYER> перевёл"
+	line "тумблер плеера"
+	cont "на @"
 	text_end
 
 _ProspectorsHouseBoomboxOn::
-	text "ON."
+	text "ВКЛ"
 	done
 
 _ProspectorsHouseBoomboxOff::
-	text "OFF."
+	text "ВЫКЛ"
 	done
 
 _ProspectorsHousePaperText2::
-	text "A topographical"
-	line "TOWN MAP with"
-	cont "many lines marked"
-	cont "between cities."
-	para "TUNNEL MAP is"
-	line "written on it."
+	text "Топографическая"
+	line "КАРТА с"
+	cont "линиями между"
+	cont "ними."
+	para "На ней написано:"
+	line "КАРТА ТОННЕЛЕЙ."
 	done
 
 _ProspectorsHouseProspectorText1::
-	text "Look who it is!"
-	line "Thanks again kid!"
-	para "You really helped"
-	line "me dig deep for"
-	cont "those diamonds!"
+	text "Глядите-ка кто!"
+	line "Еще раз спасибо!"
+	para "Ты здорово помог"
+	line "мне откопать"
+	cont "те алмазы!"
 	done
 
 _ProspectorsHouseProspectorText2::
-	text "I see you can"
-	line "FLY between towns"
-	cont "now!"
-	para "Believe it or"
-	line "not, you can DIG"
-	cont "between them too!"
-	para "We've got a great"
-	line "tunnel system"
-	cont "below the region!"
-	para "CELADON's tunnel"
-	line "starts in my"
-	cont "house! Hahaha!"
-	para "Let me teach you"
-	line "how to dig down"
-	cont "to the tunnels."
+	text "Вижу, ты теперь"
+	line "можешь ЛЕТАТЬ"
+	cont "между городами!"
+	para "Хочешь верь,"
+	line "хочешь нет, но"
+	cont "ты можешь и"
+	cont "ПОДКАПЫВАТЬ"
+	cont "туда же!"
+	para "У нас под землей"
+	line "целая система"
+	cont "тоннелей!"
+	para "Ход из СЕЛАДОНА"
+	line "начинается прямо"
+	cont "у меня! Ха-ха!"
+	para "Давай я научу"
+	line "тебя спускаться"
+	cont "в эти тоннели."
 	prompt
 
 _ProspectorsHouseProspectorText3::
-	text "Have a look at"
-	line "this map!"
+	text "Взгляни-ка на"
+	line "эту карту!"
 	prompt
 
 _ProspectorsHouseProspectorText4::
-	text "<PLAYER> learned"
-	line "how to DIG"
-	cont "between towns!"
+	text "<PLAYER> обучился"
+	line "ПОДКАПЫВАТЬ"
+	cont "проходы между"
+	cont "городами!"
 	done
 
 _ProspectorsHouseBookcase1Text::
-	text "UNDERGROUND"
-	line "#MON HABITATS@"
+	text "ПОДЗЕМНЫЕ СРЕДЫ"
+	line "ОБИТАНИЯ"
+	cont "#МОНов@"
 	text_end
 
 _ProspectorsHouseBookcase1Text2::
-	text "<PARA>Often DIGLETT"
-	line "live in tunnels"
-	cont "left by burrowing"
-	cont "ONIX."
-	para "DIGLETT tends to"
-	line "burrow in search"
-	cont "of tree roots to"
-	cont "nibble on."
+	text "<PARA>Часто ДИГЛЕТТЫ"
+	line "живут в норах,"
+	cont "оставленных"
+	cont "роющим ОНИКСОМ."
+	para "ДИГЛЕТТ обычно"
+	line "роет ходы в"
+	cont "поисках корней,"
+	cont "для питания."
 	done
 
 _ProspectorsHouseBookcase2Text::
-	text "A large chunk"
-	line "of gold NUGGET!"
+	text "Огромный кусок"
+	line "золотого"
+	cont "САМОРОДКА!"
 	done
 
 _ProspectorsHouseBookcase3Text::
-	text "IGNEOUS ROCKS OF"
-	line "CINNABAR VOLCANO@"
+	text "ГОРНЫЕ ПОРОДЫ"
+	line "ВУЛКАНА КИНОВАРЬ@"
 	text_end
 
 _ProspectorsHouseBookcase3Text2::
-	text "<PARA>Obsidian:"
-	line "A black glass"
-	cont "formed by rapidly"
-	cont "cooled lava."
-	para "Rarely, deposits"
-	line "can also be found"
-	cont "near where male"
-	cont "MAGMAR fought for"
-	cont "dominance."
+	text "<PARA>Обсидиан:"
+	line "Черное стекло,"
+	cont "рожденное при"
+	cont "быстром остыва-"
+	cont "нии лавы."
+	para "Редкие залежи"
+	line "можно найти там,"
+	cont "где самцы"
+	cont "МАГМАР дрались"
+	cont "за первенство."
 	done

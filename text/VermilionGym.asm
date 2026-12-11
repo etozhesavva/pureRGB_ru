@@ -1,62 +1,59 @@
 _VermilionGymLTSurgePreBattleText::
-	text "Hey, kid! What do"
-	line "you think you're"
-	cont "doing here?"
+	text "Эй, малец! Что"
+	line "ты здесь забыл?"
 
-	para "You won't live"
-	line "long in combat!"
-	cont "That's for sure!"
+	para "В бою ты долго"
+	line "не протянешь!"
+	cont "Это точно!"
 
-	para "I tell you kid,"
-	line "electric #MON"
-	cont "saved me during"
-	cont "the war!"
+	para "Скажу тебе так,"
+	line "электро-#МОНы"
+	cont "спасли меня на"
+	cont "войне!"
 
-	para "They zapped my"
-	line "enemies into"
-	cont "paralysis!"
+	para "Они парализовали"
+	line "всех моих врагов"
 
-	para "The same as I'll"
-	line "do to you!"
+	para "То же я сделаю"
+	line "и с тобой!"
 	done
 
 _VermilionGymGarbageNearSurgeText::
-	text "An empty can is"
-	line "in the trash."
-	para "ARMY FIELD RATION"
-	line "CHEDDAR CHEESE"
-	cont "is written on it."
+	text "В мусорке лежит"
+	line "пустая банка."
+	para "Надпись гласит:"
+	line "АРМЕЙСКИЙ ПАЕК"
+	cont "СЫР ЧЕДДЕР."
 	done
 
 _VermilionGymBookshelfText::
-	text "A bunch of books"
-	line "on military"
-	cont "topics."
-	para "A HISTORY OF"
-	line "SERVICE #MON,"
-	para "RECONNAISSANCE"
-	line "SPEAROW STYLE,"
-	para "THE DANGER OF"
-	line "DITTO SPIES<...>"
+	text "Стопка книг на"
+	line "военную тему."
+	para "ИСТОРИЯ СЛУЖБЫ"
+	line "#МОН,"
+	para "РАЗВЕДКА В СТИЛЕ"
+	line "СПИРОУ,"
+	para "ОПАСНОСТЬ ДИТТО-"
+	line "ШПИОНОВ<...>"
 	done
 
 _VermilionGymGentlemanAfterBattleGymDefeatedText::
-	text "War ain't pretty,"
-	line "kid!"
-	para "Some say it's the"
-	line "fifth season!"
+	text "Война - дело"
+	line "некрасивое, юнец"
+	para "Говорят, это"
+	line "пятый сезон!"
 	done
 
 _VermilionGymSuperNerdAfterBattleGymDefeatedText::
-	text "I'm going to"
-	line "boot camp soon!"
-	para "Joining the army!"
+	text "Скоро я отправ-"
+	line "люсь в учебку!"
+	para "Иду в армию!"
 	done
 
 _VermilionGymSailorAfterBattleGymDefeatedText::
-	text "LT.SURGE won't be"
-	line "pleased about his"
-	cont "loss!"
-	para "Sorry, sir!"
-	line "We blew it!"
+	text "ЛТ.СУРЖ не об-"
+	line "радуется своему"
+	cont "поражению!"
+	para "Виноват, сэр!"
+	line "Мы подвели вас!"
 	done

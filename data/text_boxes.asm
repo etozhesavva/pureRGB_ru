@@ -39,15 +39,15 @@ TextBoxTextAndCoordTable:
 	text_box_text AMOUNT_LEFT_BOX_TEMPLATE,          7,  0, 19,  2, ColorChangesText,        8,  0
 
 BuySellQuitText:
-	db   "BUY"
-	next "SELL"
-	next "QUIT@"
+	db   "КУПИТЬ"
+	next "ПРОДАТЬ"
+	next "ВЫЙТИ@"
 
 	db "@" ; unused
 
 UseTossText:
-	db   "USE"
-	next "TOSS@"
+	db   "ИСП."
+	next "БРОС@"
 
 JapaneseSaveMessageText:
 	db   "きろく"
@@ -58,10 +58,10 @@ JapaneseSpeedOptionsText:
 	next "おそい@"
 
 MoneyText:
-	db "MONEY@"
+	db "ДЕНЬГИ@"
 
 ColorChangesText:
-	db "COLOR SWAPS@"
+	db "СМЕНА ЦВЕТА@"
 
 JapaneseMochimonoText:
 	db "もちもの@"
@@ -71,17 +71,17 @@ JapaneseMainMenuText:
 	next "さいしょから@"
 
 BattleMenuText:
-	db   "FIGHT <PK><MN>"
-	next "ITEM  RUN@"
+	db   "БОЙ   <PK><MN>"
+	next "ВЕЩЬ  БЕГ@"
 
 SafariZoneBattleMenuText:
-	db   "BALL×       BAIT"
-	next "THROW ROCK  RUN@"
+	db   "БОЛЛ×       ПРИМ"
+	next "КИН.КАМЕНЬ  БЕГ@"
 
 SwitchStatsCancelText:
-	db   "SWITCH"
-	next "STATS"
-	next "CANCEL@"
+	db   "ЗАМЕНА"
+	next "СТАТЫ"
+	next "ОТМЕНА@"
 
 JapaneseAhText:
 	db "アッ！@"

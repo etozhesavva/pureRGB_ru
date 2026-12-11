@@ -1,248 +1,245 @@
 _SchoolB1FLeftTeacherInit::
-	text "We have a visitor"
-	line "in class-wot wot!"
-	prompt
+	text "В нашем классе"
+    line "гость!"
+    prompt
 
 _SchoolB1FLeftTeacherNoParcel::
-	text "Is that so?"
-	para "You're from"
-	line "PALLET TOWN?"
-	para "I heard they were"
-	line "looking for a lad"
-	cont "from PALLET TOWN"
-	cont "at the #MART!"
-	para "Have a look"
-	line "over there!"
-	prompt
+	text "Неужели?"
+    para "Так ты роддом из"
+    line "ПАЛИТРЫ ТАУН?"
+    para "До меня дошли"
+    line "слухи, что в"
+    cont "#МАРТе искали"
+    cont "юношу оттуда!"
+    para "Тебе стоит"
+    line "проверить!"
+    prompt
 
 _SchoolB1FLeftTeacherNoPokedex::
-	text "Blimey! A PARCEL!"
-	para "Is it for me?"
-	para "No? Deliver it,"
-	line "my boy!"
-	prompt
+	text "Ого! ПОСЫЛКА!"
+    para "Это мне? Нет?"
+    para "Ну, тогда иди и"
+    line "вручи ее, парень."
+    prompt
 
 _SchoolB1FLeftTeacherLater::
-	text "Come talk to me"
-	line "later on-wot wot!"
-	done
+	text "Заглядывай ко мне"
+    line "ещё как-нибудь!"
+    done
 
 _SchoolB1FLeftTeacherFirst::
-	text "Welcome to my"
-	line "class for #MON"
-	cont "moves-wot wot!"
-	para "I'm quite chuffed"
-	line "at the moment!"
-	para "I created a"
-	line "way to record"
-	cont "info about loads"
-	cont "of #MON moves"
-	cont "digitally!"
-	para "Brilliant stuff!"
-	para "I call it the"
-	line "MOVEDEX!"
-	para "Proper useful!"
-	para "Want one?"
-	done
+	text "Заходи на мой"
+    line "урок о приемах"
+    cont "#МОНов! Я"
+    para "сейчас просто вне"
+    line "себя от радости!"
+    para "Я изобрёл способ"
+    line "записывать инфо-"
+    cont "рмацию о куче"
+    cont "# приёмов в"
+    cont "цифре! Блестящая"
+    para "штуковина! Я"
+    para "назвал её КОДЕКС!"
+    line "Очень полезная"
+    para "вещь! Хочешь себе"
+    para "такую?"
+    done
 
 _SchoolB1FLeftTeacherNo::
-	text "Don't be cheeky-"
-	line "wot wot!"
-	para "Let's not faff"
-	line "about!"
-	para "Come talk to me"
-	line "again if you've"
-	cont "an interest!"
-	done
+	text "Не умничай тут!"
+    line "Хватит"
+    para "валять дурака!"
+    line "Возвращайся,"
+    para "если проявишь"
+    line "интерес к делу!"
+    done
 
 _SchoolB1FLeftTeacherYes::
-	text "Capital!"
-	para "Tell you what"
-	line "good chap:"
-	para "Have a gander"
-	line "about the school-"
-	cont "learn some new"
-	cont "bits and bobs."
-	para "I'll give you"
-	line "a bit of a quiz"
-	cont "to see what you"
-	cont "learned after!"
-	para "A perfect score"
-	line "nets you the"
-	cont "MOVEDEX!"
-	para "Off you go!"
-	line "Wot wot!"
-	done
+	text "Превосходно!"
+    para "Сделаем так, друг"
+    line "Осмотрись в школе"
+    para "почитай плакаты"
+    line "и всё такое. А"
+    cont "потом я тебя"
+    cont "поспрашиваю."
+    para "Сдашь тест на"
+    line "отлично я выдам"
+    cont "тебе КОДЕКС!"
+    cont "Давай, действуй!"
+    done
 
 _SchoolB1FLeftTeacherReadyStart::
-	text "Here we are!"
-	para "How goes it?"
-	para "Ready for the"
-	line "quiz?"
-	done
+	text "А вот и ты! Ну"
+    para "что, как дела?"
+    para "Готов пройти мой"
+    line "тест?"
+    done
 
 _SchoolB1FLeftTeacherReadyNo::
-	text "Take your time."
-	done
+	text "Не торопись."
+    done
 
 _SchoolB1FLeftTeacherReadyYes::
-	text "Righto!"
-	para "Let the quiz"
-	line "commence!"
-	prompt
+	text "Ну, погнали!"
+    para "Да начнется"
+    line "викторина!"
+    prompt
 
 _SchoolB1FLeftTeacherQuizQuestion1::
-	text "Question 1:"
-	para "Which move TYPE"
-	line "is great against"
-	cont "WATER #MON?"
-	prompt
+	text "Вопрос 1:"
+    para "Какой ТИП лучше"
+    line "всего бьёт"
+    cont "#МОНа ВОДЫ?"
+    prompt
 
 _SchoolB1FLeftTeacherQuizQuestion2::
-	text "Question 2:"
-	para "Which move always"
-	line "goes first?"
-	prompt
+	text "Вопрос 2:"
+    para "Какая атака"
+    line "всегда наносит"
+	cont "удар первой?"
+    prompt
 
 _SchoolB1FLeftTeacherQuizQuickAttack::
-	text "Ah, QUICK ATTACK."
-	para "Quite the"
-	line "bog-standard move"
-	cont "shall we say?"
-	para "Terribly useful"
-	line "though. Wot-wot!"
-	prompt
+	text "О, БЫСТРЫЫЙ УДАР."
+    para "Скажем прямо,"
+    line "приём довольно"
+    cont "заурядный, а?"
+    para "Однако невероятно"
+    line "полезный. Хе-хе"
+    prompt
 
 _SchoolB1FLeftTeacherQuizQuestion3::
-	text "Question 3:"
-	para "Which status cuts"
-	line "the ATTACK stat?"
-	prompt
+	text "Вопрос 3:"
+    para "Какое состояние"
+    line "режет Стат АТАКИ?"
+    prompt
 
 _SchoolB1FLeftTeacherQuizQuestion4::
-	text "Question 4:"
-	para "Which move has"
-	line "properties of"
-	cont "multiple TYPEs?"
-	prompt
+	text "Вопрос 4:"
+    para "Какая атака соче-"
+    line "тает в себе черты"
+    cont "разных ТИПов?"
+    prompt
 
 _SchoolB1FLeftTeacherQuizQuestion5::
-	text "Question 5:"
-	para "Which move gets"
-	line "bonus damage when"
-	cont "used by SQUIRTLE?"
-	prompt
+	text "Вопрос 5:"
+    para "За какой приём"
+    line "СКВИРТЛ получает"
+    cont "бонус к урону?"
+    prompt
 
 _SchoolB1FLeftTeacherQuizCorrect::
-	text "That's correct!"
-	line "Brilliant work!"
-	prompt
+	text "Совершенно верно!"
+    line "Блестящая работа!"
+    prompt
 
 _SchoolB1FLeftTeacherQuizWrong::
-	text "I'm afraid you've"
-	line "got this one"
-	cont "wrong-wot wot!"
-	para "Fiddlesticks!"
-	para "Try again after"
-	line "learning more!"
-	done
+	text "Боюсь, здесь ты"
+    line "ошибся, хе-хе"
+    cont "Вот досада!"
+    para "Попробуй ещё раз,"
+    para "когда получше всё"
+    line "вызубришь!"
+    done
 
 _SchoolB1FLeftTeacherQuizFinish::
-	text "That's the lot!"
-	para "You've done it!"
-	para "You answered all"
-	line "5 questions!"
-	para "The MOVEDEX is"
-	line "yours!"
-	prompt
+	text "Вот и всё! Ты"
+    para "сделал это!"
+    para "Ответил на все 5"
+    line "вопросов! КОДЕКС"
+    para "по праву твой!"
+    prompt
 
 _ReceivedMovedexText::
-	text "<PLAYER> received"
-	line "the MOVEDEX!"
-	done
+	text "<PLAYER> получает"
+    line "КОДЕКС!"
+    done
 
 
 _SchoolB1FLeftTeacherQuizFinalInfo::
-	text "Every time you"
-	line "see a #MON use"
-	cont "a new move, it'll"
-	cont "show up in the"
-	cont "MOVEDEX-wot wot!"
-	para "Just open up your"
-	line "#DEX and press"
-	cont "START!"
-	done
+	text "Каждый раз, когда"
+    line "увидишь, как"
+    cont "#МОН применяет"
+    cont "новый приём, он"
+    cont "тут же появится"
+    para "в КОДЕКСЕ!"
+    line "Открой свой"
+    cont "#ДЕКС и"
+	cont "жми СТАРТ"
+    done
 
 _SchoolB1FLeftTeacherEnd::
-	text "That's it then!"
-	para "On a #MON"
-	line "adventure was it?"
-	para "Off to VIRIDIAN"
-	line "FOREST I presume?"
-	para "Head north out"
-	line "of the city!"
-	para "Good luck!"
-	line "Wot wot!"
-	done
+	text "Ну, вот и всё!"
+    para "Отправляешься в"
+    line "приключение с?"
+    para "#МОНами, верно?"
+    line "Полагаю, держишь"
+    para "путь в ЛЕС"
+    line "ВИРИДИАН? Выходи"
+    para "из города на"
+    line "север! Удачи!"
+    done
 
 
 
 _SchoolB1FLeftBookcaseA::
-	text "HAUNTED SITES"
-	line "OF THE WORLD@"
-	text_end
+	text "ПРИЗРАЧНЫЕ МЕСТА"
+    line "МИРА@"
+    text_end
 _FlippedToARandomPage::
-	text "<PARA>Flipped to a"
-	line "random page<...>@"
-	text_end
+	text "<PARA> Страница"
+    line "случайная<...>@"
+    text_end
 _SchoolB1FLeftBookcaseA2::
-	text "<PARA>UNEXPLAINED"
-	line "PHENOMENA"
-	para "Many trainers"
-	line "have reported"
-	cont "strange eerie"
-	cont "hallucinations"
-	cont "along the eastern"
-	cont "coast of CINNABAR"
-	cont "ISLAND."
-	done
+	text "<PARA>НЕОБЪЯСНИМЫЕ"
+    line "ЯВЛЕНИЯ"
+    para "Многие тренеры"
+    line "сообщали о"
+    cont "странных и жутких"
+    cont "галлюцинациях"
+    cont "вдоль восточного"
+    cont "побережья ОСТРОВА"
+    cont "КИНОВАРЬ."
+    done
 
 _SchoolB1FLeftBookcaseB::
-	text "TWO YEARS WITH"
-	line "THE CLEFAIRY@"
+	text "ДВА ГОДА СРЕДИ"
+    line "КЛЕФЭЙРИ@"
 	text_end
 _SchoolB1FLeftBookcaseB2::
-	text "<PARA>On day 234,"
-	line "I witnessed many"
-	cont "CLEFAIRY dancing"
-	cont "around a giant"
-	cont "glimmering stone."
-	done
+	text "<PARA>День 234-й."
+    line "Я стал свидетелем"
+    cont "того, как группа"
+    cont "КЛЕФЭЙРИ водили"
+    cont "хоровод вокруг"
+	cont "огромного камня."
+    done
 
 _SchoolB1FRightBookcaseA::
-	text "THE BIG BOOK"
-	line "OF RATTATA@"
-	text_end
+	text "БОЛЬШАЯ КНИГА О"
+    line "РАТТАТА@"
+    text_end
 _SchoolB1FRightBookcaseA2::
-	text "<PARA>RATTATA often"
-	line "sneak into"
-	cont "homes to pilfer"
-	cont "food, warm"
-	cont "fabric, or even"
-	cont "chewable wood!"
-	done
+	text "<PARA>РАТТАТА часто"
+    line "проникают в дома,"
+    cont "чтобы стащить еду"
+    cont "тёплую ткань и"
+    cont "даже погрызть"
+    cont "древесину!"
+    done
 
 _SchoolB1FRightBookcaseB::
-	text "ALL-NATURAL"
-	line "LAWN TRIMMING@"
-	text_end
+	text "ЭКО-СТРИЖКА"
+    line "ТРАВЫ@"
+    text_end
 _SchoolB1FRightBookcaseB2::
-	text "<PARA>There's no need"
-	line "for tools!"
-	para "Simply teach a"
-	line "#MON the move"
-	cont "CUT and let it"
-	cont "hack away!"
-	para "Watch that tall"
-	line "grass disappear!"
-	done
+	text "<PARA>Забудьте об"
+    line "инструментах!"
+    para "Просто обучите"
+    line "своего #МОНа"
+    cont "приёму ПОРЕЗ,"
+    cont "и пусть он"
+    para "принимается за"
+    line "дело. Трава"
+	cont "мигом проавдёт!"
+    done

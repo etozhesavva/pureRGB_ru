@@ -1,12 +1,13 @@
 _LavenderPokecenterGentlemanText::
-	text "<TEAM><ROCKET> will"
-	line "do anything for"
-	cont "the sake of gold!"
+	text "<TEAM><ROCKET>А"
+	line "пойдет на всё"
+	cont "ради наживы!"
 	done
 
 _LavenderPokecenterLittleGirlText::
-	text "I saw CUBONE's"
-	line "mother die trying"
-	cont "to escape from"
-	cont "<TEAM><ROCKET>!"
+	text "Я видела, как"
+	line "мама КЬЮБОНА"
+	cont "умерла, пытаясь"
+	cont "сбежать от"
+	cont "<ROCKET>!"
 	done

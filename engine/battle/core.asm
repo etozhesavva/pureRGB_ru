@@ -3171,7 +3171,7 @@ DisabledText:
 	db "disabled!@"
 
 TypeText:
-	db "TYPE@"
+	db "ТИП@"
 
 SelectEnemyMove:
 	ld a, [wLinkState]

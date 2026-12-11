@@ -1,200 +1,206 @@
 _MtMoonB2FDomeFossilYouWantText::
-	text "You want the"
-	line "DOME FOSSIL?"
+	text "Хочешь взять"
+	line "КАМЕНЬ ПАНЦИРЬ?"
 	done
 
 _MtMoonB2FHelixFossilYouWantText::
-	text "You want the"
-	line "HELIX FOSSIL?"
+	text "Хочешь взять"
+	line "КАМЕНЬ СПИРАЛЬ?"
 	done
 
 _MtMoonB2FReceivedFossilText::
-	text "<PLAYER> got the"
+	text "<PLAYER> получил"
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
 	text_end
 
 _MtMoonB2FYouHaveNoRoomText::
-	text "Look, you've got"
-	line "no room for this.@"
+	text "Слушай, у тебя"
+	line "нет места в сумке@"
 	text_end
 
 _MtMoonB2FSuperNerdTheyreBothMineText::
-	text "Hey, stop!"
+	text "Эй, стой!"
 
-	para "I found these"
-	line "fossils! They're"
-	cont "both mine!"
+	para "Я нашел эти"
+	line "окаменелости!"
+	cont "Они обе мои!"
 	done
 
 _MtMoonB2FSuperNerdOkIllShareText::
-	text "OK!"
-	line "I'll share!"
+	text "ЛАДНО!"
+	line "Я поделюсь!"
 	prompt
 
 _MtMoonB2fSuperNerdEachTakeOneText::
-	text "We'll each take"
-	line "one!"
-	cont "No being greedy!"
+	text "Возьмем каждый"
+	line "по одной!"
+	cont "Без жадности!"
 	done
 
 _MtMoonB2FSuperNerdTheresAPokemonLabText::
-	text "Far away, on"
-	line "CINNABAR ISLAND,"
-	cont "there's a #MON"
-	cont "LAB."
+	text "Далеко, на"
+	line "ОСТРОВЕ КИНОВАРЬ"
+	cont "есть ЛАБОРАТОРИЯ"
+	cont "#МОНов."
 
-	para "They do research"
-	line "on regenerating"
-	cont "fossils."
+	para "Там изучают"
+	line "воскрешение"
+	cont "окаменелостей."
 	prompt
 
 _MtMoon3TextSuperNerdGiveFossil::
-	text "I plan on taking"
-	line "my fossil there!"
+	text "Я хочу отнести"
+	line "свою окаменелость"
+	cont "туда!"
 
-	para "Tell you what:"
+	para "Вот что скажу:"
 
-	para "If you give me"
-	line "your fossil too,"
-	cont "I can bring it"
-	cont "to the lab and"
-	cont "see if it can be"
-	cont "regenerated!"
+	para "Если отдашь мне"
+	line "и свою, я"
+	cont "отнесу её в лабу"
+	cont "и проверю, можно"
+	cont "ли оживить её!"
 
-	para "How about it?@"
+	para "Ну, как тебе?@"
 	text_end
 
 _MtMoon3TextSuperNerdNoFossil::
-	text "Looks like you"
-	line "don't have your"
-	cont "fossil in your"
-	cont "bag. Go get it!"
-	done	
+	text "Похоже, у тебя"
+	line "нет окаменелости"
+	cont "в сумке. Иди и"
+	cont "возьми её!"
+	done
 
 _MtMoon3TextSuperNerdGaveHelix::
-	text "<PLAYER> gave the"
-	line "HELIX FOSSIL to"
-	cont "the SUPER NERD!"
+	text "<PLAYER> отдал"
+	line "КАМЕНЬ СПИРАЛЬ"
+	cont "СУПЕР-ГИКУ!"
 	done
 
 _MtMoon3TextSuperNerdGaveDome::
-	text "<PLAYER> gave the"
-	line "DOME FOSSIL to"
-	cont "the SUPER NERD!"
+	text "<PLAYER> отдал"
+	line "КАМЕНЬ ПАНЦИРЬ"
+	cont "СУПЕР-ГИКУ!"
 	done
 
 _MtMoon3TextSuperNerdGaveFossil::
-	text "Great! I'll try"
-	line "reviving both"
-	cont "fossils."
+	text "Супер! Попробую"
+	line "оживить обе"
+	cont "окаменелости."
 	prompt
 
 _MtMoon3TextSuperNerdKeptFossil::
-	text "No worries!"
-	para "It's your fossil"
-	line "after all."
+	text "Без проблем!"
+	para "В конце концов,"
+	line "это твоя"
+	cont "окаменелость."
 	done
 
 _MtMoon3TextSuperNerdGaveFossilEnd::
-	text "Meet me in"
-	line "SAFFRON CITY."
+	text "Встретимся в"
+	line "ШАФРАН СИТИ."
 	
-	para "I'll tell you"
-	line "the results!"
+	para "Я расскажу тебе"
+	line "о результатах!"
 	done
 
 _MtMoon3TextSuperNerdLookingForMoreFossils::
-	text "Hey! I'm looking"
-	line "for more fossils."
+	text "Эй! Я ищу еще"
+	line "окаменелости."
 
-	para "Haven't found any"
-	line "yet! Oh well."
+	para "Пока ничего не"
+	line "нашел! Ну да"
+	cont "ладно."
 
-	para "I live for the"
-	line "hunt!"
+	para "Я живу ради"
+	line "этой охоты!"
 	done
 
 _MtMoonB2FSuperNerdThenThisIsMineText::
-	text "All right. Then"
-	line "this is mine!@"
+	text "Хорошо. Тогда"
+	line "эта моя!@"
 	text_end
 
 _MtMoonB2FRocket1BattleText::
-	text "<TEAM><ROCKET> will"
-	line "find the fossils,"
-	cont "revive and sell"
-	cont "them for cash!"
+	text "<TEAM><ROCKET>А"
+	line "найдет реликты,"
+	cont "оживит и продаст"
+	cont "за наличные!"
 	done
 
 _MtMoonB2FRocket1EndBattleText::
-	text "Urgh!"
-	line "Now I'm mad!"
+	text "Ургх!"
+	line "Теперь я зол!"
 	prompt
 
 _MtMoonB2FRocket1AfterBattleText::
-	text "You made me mad!"
-	line "<TEAM><ROCKET> will"
-	cont "blacklist you!"
+	text "Ты меня разозлил"
+	line "<TEAM><ROCKET>А"
+	cont "внесет тебя в"
+	cont "черный список!"
 	done
 
 _MtMoonB2FRocket2BattleText::
-	text "We, <TEAM><ROCKET>,"
-	line "are #MON"
-	cont "gangsters!"
+	text "Мы, <TEAM><ROCKET>А,"
+	line "настоящие"
+	cont "гангстеры"
+	cont "#МОН!"
 	done
 
 _MtMoonB2FRocket2EndBattleText::
-	text "I blew"
-	line "it!"
+	text "Я всё"
+	line "провалил!"
 	prompt
 
 _MtMoonB2FRocket2AfterBattleText::
-	text "Darn it all! My"
-	line "associates won't"
-	cont "stand for this!"
+	text "Черт возьми! Мои"
+	line "товарищи этого"
+	cont "так не оставят!"
 	done
 
 _MtMoonB2FRocket3BattleText::
-	text "We're pulling a"
-	line "big job here!"
-	cont "Get lost, kid!"
+	text "Мы проворачиваем"
+	line "крупное дело!"
+	cont "Проваливай, сопляк"
 	done
 
 _MtMoonB2FRocket3EndBattleText::
-	text "So, you"
-	line "are good."
+	text "Значит, ты"
+	line "неплох..."
 	prompt
 
 _MtMoonB2FRocket3AfterBattleText::
-	text "If you find a"
-	line "fossil, give it"
-	cont "to me and scram!"
+	text "Если найдешь"
+	line "окаменелость,"
+	cont "отдай мне"
+	cont "и вали!"
 	done
 
 _MtMoonB2FRocket4BattleText::
-	text "Little kids"
-	line "should leave"
-	cont "grown-ups alone!"
+	text "Мелким детям"
+	line "не стоит мешать"
+	cont "взрослым дядям!"
 	done
 
 _MtMoonB2FRocket4EndBattleText::
-	text "I'm"
-	line "steamed!"
+	text "Я в"
+	line "ярости!"
 	prompt
 
 _MtMoonB2FRocket4AfterBattleText::
-	text "#MON lived"
-	line "here long before"
-	cont "people came."
+	text "#МОНы жили"
+	line "здесь задолго до"
+	cont "прихода людей."
 	done
 
 _MtMoonB2fRocket4AfterBattleLearnsetText::
-	text "So kid, how'd you"
-	line "like my @"
+	text "Ну как, малец,"
+	line "понравился мой"
+	cont "@"
 	text_ram_namebuffer
 	text "?"
-	para "Pretty scary, huh?"
+	para "Жутковатый, да?"
 	para "@"
 	text_end

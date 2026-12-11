@@ -1,45 +1,45 @@
 _PokemonTower3FChanneler1BattleText::
-	text "Urrg<...>Awaa<...>"
-	line "Huhu<...>graa<...>"
+	text "Уррг<...>Аваа<...>"
+	line "Хуху<...>граа<...>"
 	done
 
 _PokemonTower3FChanneler1EndBattleText::
-	text "Hwa!"
-	line "I'm saved!"
+	text "Хва!"
+	line "Я спасена!"
 	prompt
 
 _PokemonTower3FChanneler1AfterBattleText::
-	text "The GHOSTs can be"
-	line "identified by the"
-	cont "SILPH SCOPE."
+	text "ПРИЗРАКОВ можно"
+	line "распознать через"
+	cont "СИЛЬФ СКОП."
 	done
 
 _PokemonTower3FChanneler2BattleText::
-	text "Kekeke<...>."
-	line "Kwaaah!"
+	text "Кекеке<...>."
+	line "Ква-а-ах!"
 	done
 
 _PokemonTower3FChanneler2EndBattleText::
-	text "Hmm?"
-	line "What am I doing?"
+	text "Хм?"
+	line "Что я делаю?"
 	prompt
 
 _PokemonTower3FChanneler2AfterBattleText::
-	text "Sorry! I was"
-	line "possessed!"
+	text "Прости! В меня"
+	line "вселился дух!"
 	done
 
 _PokemonTower3FChanneler3BattleText::
-	text "Be gone!"
-	line "Evil spirit!"
+	text "Изыди!"
+	line "Злой дух!"
 	done
 
 _PokemonTower3FChanneler3EndBattleText::
-	text "Whew!"
-	line "The spirit left!"
+	text "Уф!"
+	line "Дух покинул меня"
 	prompt
 
 _PokemonTower3FChanneler3AfterBattleText::
-	text "My friends were"
-	line "possessed too!"
+	text "Мои подруги тоже"
+	line "были одержимы!"
 	done

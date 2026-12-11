@@ -1,38 +1,42 @@
 _LoreleisRoomLoreleiBeforeBattleText::
-	text "Welcome to"
-	line "#MON LEAGUE!"
+	text "Добро пожаловать"
+	line "в ЛИГУ #МОН!"
 
-	para "I am LORELEI of"
-	line "the ELITE FOUR!"
+	para "Я ЛОРЕЛЕЙ из"
+	line "ЭЛИТНОЙ ЧЕТВЕРКИ"
 
-	para "No one can best"
-	line "me when it comes"
-	cont "to icy #MON!"
+	para "Никто не превзо-"
+	line "йдет меня, если"
+	cont "дело касается"
+	cont "ледяных"
+	cont "#МОНов!"
 
-	para "Freezing moves"
-	line "are powerful!"
+	para "Замораживающие"
+	line "приемы сильны!"
 
-	para "Your #MON will"
-	line "be at my mercy"
-	cont "when they are"
-	cont "frozen solid!"
+	para "Твои #МОНы"
+	line "будут в моей"
+	cont "власти,"
+	cont "замерзнув до"
+	cont "самых костей!"
 
-	para "Hahaha!"
-	line "Are you ready?"
+	para "Ха-ха-ха!"
+	line "Ты готов?"
 	done
 
 _LoreleisRoomLoreleiEndBattleText::
-	text "How"
-	line "dare you!"
+	text "Как ты"
+	line "смеешь!"
 	prompt
 
 _LoreleisRoomLoreleiAfterBattleText::
-	text "You're better"
-	line "than I thought!"
-	cont "Go on ahead!"
+	text "Ты куда лучше,"
+	line "чем я думала!"
+	cont "Иди вперед!"
 
-	para "You only got a"
-	line "taste of #MON"
-	cont "LEAGUE power!"
+	para "Но ты ощутил"
+	line "лишь малую долю"
+	cont "мощи ЛИГИ"
+	cont "#МОНОВ!"
 	done
 

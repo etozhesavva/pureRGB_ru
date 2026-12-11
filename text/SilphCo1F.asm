@@ -1,92 +1,87 @@
 _SilphCo1FLinkReceptionistText::
-	text "Welcome!"
+	text "Добро пожаловать"
 
-	para "The PRESIDENT is"
-	line "in the boardroom"
-	cont "on 11F!"
+	para "ПРЕЗИДЕНТ в зале"
+	line "совещаний на 11Э"
 	done
 
 _SilphCo1FBattleText1::
-	text "Trying to escape?"
-	para "<TEAM><ROCKET> is"
-	line "going down!"
+	text "Пытаешься сбе-"
+	line "жать? <ROCKET>АМ"
+	cont "пришел конец!"
 	done
 
 _SilphCo1FEndBattleText1::
-	text "Oh,"
-	line "you're not a"
+	text "О,"
+	line "так ты не из"
 	cont "<ROCKET>?"
 	prompt
 
 _SilphCo1FAfterBattleText1::
-	text "The police force"
-	line "is cleaning up"
-	cont "the streets."
-	para "We're here to"
-	line "clean out the"
-	cont "<ROCKET>s in their"
-	cont "stead."
-	para "But I guess our"
-	line "job is already"
-	cont "done!"
+	text "Полиция сейчас"
+	line "зачищает улицы."
+	para "Мы пришли выбить"
+	line "<ROCKET> вместо"
+	cont "них."
+	para "Но, похоже, наша"
+	line "работа уже"
+	cont "выполнена!"
 	done
 
 _SilphCo1FBattleText2::
-	text "Looks like you"
-	line "did our job for"
-	cont "us!"
-	para "Now I need"
-	line "something to do!"
+	text "Похоже, ты"
+	line "сделал нашу"
+	cont "работу за нас!"
+	para "Теперь мне нужно"
+	line "чем-то заняться!"
 	done
 
 _SilphCo1FEndBattleText2::
-	text "So"
-	line "crazy!"
+	text "Вот"
+	line "безумие!"
 	prompt
 
 _SilphCo1FAfterBattleText2::
-	text "Did you take"
-	line "down <TEAM><ROCKET>"
-	cont "here all on your"
-	cont "own?!"
+	text "Ты одолел здесь"
+	line "<ROCKET>"
+	cont "в одиночку?!"
 	done
 
 _SilphCo1FBattleText3::
-	text "Hold it right"
-	line "there!"
+	text "Стой прямо"
+	line "там!"
 	done
 
 _SilphCo1FEndBattleText3::
-	text "Wait,"
-	line "you're not one of"
-	cont "them?"
+	text "Погоди,"
+	line "так ты не один"
+	cont "из них?"
 	prompt
 
 _SilphCo1FAfterBattleText3::
-	text "I was ready to"
-	line "kick some <ROCKET>"
-	cont "behind in battle!"
+	text "Я уже был готов"
+	line "задать трепку"
+	cont "<ROCKET>АМ в бою!"
 	done
 
 _SilphCo1FBattleText4::
-	text "Who are you?"
+	text "Ты кто такой?"
 	done
 
 _SilphCo1FEndBattleText4::
-	text "H-"
-	line "hmm?!"
+	text "Х-"
+	line "хм?!"
 	prompt
 
 _SilphCo1FAfterBattleText4::
-	text "You'd better"
-	line "get out of here."
-	para "Some crazy <ROCKET>"
-	line "on FIREFIGHTER"
-	cont "#MON battles"
-	cont "are about to"
-	cont "happen."
-	para "Wait a minute<...>"
-	para "All the <ROCKET>s"
-	line "left?!"
-	para "It can't be<...>"
+	text "Тебе лучше"
+	line "уйти отсюда."
+	para "Скоро начнутся"
+	line "жаркие битвы"
+	cont "#МОН ПОЖАРНЫХ"
+	cont "против <ROCKET>."
+	para "Минуточку<...>"
+	para "Все <ROCKET>Ы уже"
+	line "сбежали?!"
+	para "Быть не может<...>"
 	done

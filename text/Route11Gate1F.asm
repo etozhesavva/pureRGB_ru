@@ -1,14 +1,14 @@
 _Route11Gate1FGuardText::
-	text "When you catch"
-	line "lots of #MON,"
-	cont "isn't it hard to"
-	cont "think up names?"
+	text "Когда ловишь"
+	line "много #МОНов,"
+	cont "сложно придумать"
+	cont "им имена, да?"
 
-	para "In LAVENDER TOWN,"
-	line "there's a man who"
-	cont "rates #MON"
-	cont "nicknames."
+	para "В ЛАВАНДЕ"
+	line "есть старик,"
+	cont "что оценивает"
+	cont "имена #МОНов."
 
-	para "He'll help you"
-	line "rename them too!"
+	para "Он и переимено-"
+	line "вать поможет!"
 	done

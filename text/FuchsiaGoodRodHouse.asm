@@ -1,75 +1,77 @@
 _FuchsiaGuruIntro::
-	text "I'm the FISHING"
-	line "GURU's second"
-	cont "cousin!"
+	text "Я троюродный брат"
+	line "самого ГУРУ"
+	cont "РЫБАЛКИ!"
 	prompt
 
 _LastTwoGurusTextQuestion::
-	text "I simply Looove"
-	line "fishing!"
+	text "Просто обожа-аю"
+	line "рыбалку!"
 
-	para "Do you like to"
-	line "fish?"
+	para "А ты любишь"
+	line "рыбачить?"
 	done
 
 _LastTwoGurusTextYes::
-	text "Grand! I like"
-	line "your style!"
+	text "Грандиозно! Мне"
+	line "близок твой"
+	cont "настрой!"
 
-	para "Take this and"
-	line "fish, young one!"
+	para "Держи это и"
+	line "рыбачь, малец!"
 	prompt
 
 _LastTwoGurusTextAlreadyHaveSuperRod::
-	text "What!? Someone"
-	line "already gave you"
-	cont "a SUPER ROD?!"
+	text "Что?! Кто-то"
+	line "уже выдал тебе"
+	cont "СУПЕР-УДОЧКУ?!"
 
-	para "That's my job!"
+	para "Это моя работа!"
 
-	para "What to do<...>"
+	para "Что же делать<...>"
 
-	para "Hmm, maybe this"
-	line "will be useful"
-	cont "to you instead?"
+	para "Хм, может, это"
+	line "будет полезнее"
+	cont "взамен?"
 	prompt
 
 _LastTwoGurusTextNo::
-	text "Oh<...> That's so"
-	line "disappointing<...>"
+	text "Оу<...> Как же это"
+	line "разочаровывает<...>"
 	done
 
 _LastTwoGurusTextBagFull::
-	text "Oh no!"
+	text "О нет!"
 
-	para "You have no room"
-	line "for my gift!"
+	para "У тебя нет места"
+	line "для моего подарка"
 	done
 
 _FuchsiaGuruEnd::
-	text "Fishing-It's a"
-	line "man's romance!"
+	text "Рыбалка-это"
+	line "романтика"
+	cont "настоящих мужчин!"
 
-	para "With a beautiful"
-	line "SUPER ROD at your"
-	cont "side, you can"
-	cont "catch just about"
-	cont "anything!"
+	para "С прекрасной"
+	line "СУПЕР-УДОЧКОЙ"
+	cont "под рукой ты"
+	cont "сможешь поймать"
+	cont "всё что угодно!"
 
-	para "I feel like"
-	line "hitting the docks"
-	cont "just talking"
-	cont "about it!"
+	para "Аж захотелось"
+	line "на пристань от"
+	cont "одних только"
+	cont "этих разговоров!"
 
-	para "Get out there"
-	line "and fish!"
+	para "А ну бегом"
+	line "рыбачить!"
 	done
 	
 _FuchsiaGoodRodHouseGarbageText::
-	text "There's a crumpled"
-	line "up ad in here."
-	para "Build your own"
-	line "fishing pond!"
-	para "Learn everything"
-	line "step-by-step!"
+	text "Тут скомканное"
+	line "объявление."
+	para "Построй свой"
+	line "рыбный пруд!"
+	para "Обучение всему"
+	line "шаг за шагом!"
 	done

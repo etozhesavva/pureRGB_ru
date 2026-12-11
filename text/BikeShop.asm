@@ -1,138 +1,139 @@
 _BikeShopClerkWelcomeText::
-	text "Hi! Welcome to"
-	line "our BIKE SHOP."
+	text "Добро пожаловать"
+	line "в ВЕЛО МАГАЗИН."
 
-	para "Have we got just"
-	line "the BIKE for you!"
+	para "У нас есть для"
+	line "вас ВЕЛОСИПЕД!"
 	prompt
 
 _BikeShopClerkDoYouLikeItText::
-	text "It's a cool BIKE!"
-	line "Do you want it?"
+	text "Крутой ВЕЛИК!"
+	line "Хочешь его?"
 	done
 
 _BikeShopCantAffordText::
-	text "Sorry! You can't"
-	line "afford it!"
+	text "Прости! Тебе"
+	line "не по карману!"
 	prompt
 
 _BikeShopClerkOhThatsAVoucherText::
-	text "Oh, that's<...>"
+	text "О, это же<...>"
 
-	para "A BIKE VOUCHER!"
+	para "КУПОН НА ВЕЛИК!"
 
-	para "OK! Here you go!"
+	para "ОК! Вот, держи!"
 	prompt
 
 _BikeShopExchangedVoucherText::
-	text "<PLAYER> exchanged"
-	line "the BIKE VOUCHER"
-	cont "for a BICYCLE.@"
+	text "<PLAYER> обменял"
+	line "свой КУПОН"
+	cont "на ВЕЛОСИПЕД.@"
 	text_end
 
 _BikeShopComeAgainText::
-	text "Come back again"
-	line "some time!"
+	text "Заходи к нам"
+	line "ещё как-нибудь!"
 	done
 
 _BikeShopClerkHowDoYouLikeYourBicycleText::
-	text "How do you like"
-	line "your new BICYCLE?"
+	text "Как тебе твой"
+	line "новый ВЕЛИК?"
 
-	para "You can take it"
-	line "on CYCLING ROAD"
-	cont "and in caves!"
+	para "Бери его в"
+	line "пещеры и на"
+	cont "ВЕЛОДОРОГУ!"
 	done
 
 _CeruleanGymMistyTM11NoRoomText::
 _BikeShopBagFullText::
-	text "You better make"
-	line "room for this!"
+	text "У тебя нет места!"
 	done
 
 _BikeShopMiddleAgedWomanText::
-	text "A plain city BIKE"
-	line "is good enough"
-	cont "for me!"
+	text "Обычный велик"
+	line "мне вполне"
+	cont "подойдёт!"
 
-	para "You can't put a"
-	line "shopping basket"
-	cont "on an MTB!"
+	para "На горный же"
+	line "не повесишь"
+	cont "корзинку!"
 	done
 
 _BikeShopYoungsterTheseBikesAreExpensiveText::
-	text "These BIKEs are"
-	line "cool, but they're"
-	cont "way expensive!"
+	text "ВЕЛИКИ крутые,"
+	line "но они дико"
+	cont "дорогие!"
 	done
 
 _BikeShopYoungsterCoolBikeText::
-	text "Wow. Your BIKE is"
-	line "really cool!"
+	text "Вау. Твой ВЕЛИК"
+	line "реально крутой!"
 	done
 
 _BikeShopBasketBikeText::
-	text "This BIKE has a"
-	line "basket attached."
-	para "Very practical!"
+	text "У этого ВЕЛИКА"
+	line "есть корзинка."
+	para "Очень удобно!"
 	done
 
 _BikeShopToolboxText::
-	text "A toolbox for"
-	line "repairing BIKEs!"
-	para "Tire patches,"
-	line "a pump, hex keys,"
-	cont "tools galore!"
+	text "Ящик с набором"
+	line "инструментов!"
+	para "Латки, насос,"
+	line "ключи<...> Тут"
+	cont "есть всё!"
 	done
 
 _BikeShopSignRightText::
-	text "WELCOME TO"
-	line "MIRACLE CYCLE!"
+	text "ДОБРО ПОЖАЛОВАТЬ"
+	line "В ЧУДО-ВЕЛО!"
 	done
 
 
 _BikeShopSignLeftText::
-	text "MIRACLE CYCLE"
-	para "The trendsetter of"
-	line "the bicycle boom!"
+	text "ЧУДО-ВЕЛО"
+	para "Задаём тренды"
+	line "в вело мире!"
 	done
 
 _BikeShopStatsText::
-	text "Graphs and data"
-	line "comparing many"
-	cont "different BIKEs!"
-	para "Number of gears,"
-	line "shock absorption,"
-	cont "reliability<...>"
+	text "Графики и"
+	line "сравнение"
+	cont "разных моделей!"
+	para "Число передач,"
+	line "амортизация,"
+	cont "надёжность<...>"
 	done
 
 _BikeShopArcade1Text::
-	text "Whoa!"
-	para "It's EXCITEBIKE!"
-	para "This game's a"
-	line "classic!"
-	para "It's one of Dad's"
-	line "favorites!"
-	para "There's an arcade"
-	line "version?!"
-	para "And it has two-"
-	line "player mode too!"
+	text "Ого!"
+	para "Это КРУТОБАЙК!"
+	para "Классическая"
+	line "игра!"
+	para "Любимая игра"
+	line "папы!"
+	para "Есть даже"
+	line "аркадная версия?!"
+	para "И режим на"
+	line "двоих игроков!"
 	done
 
 _BikeShopArcade2Text::
-	text "A freestyle BMX"
-	line "arcade game!"
-	para "Wow, the biker"
-	line "did a backflip!"
+	text "Игра про фристайл"
+	line "на БЭ-ЭМ-ИКС!"
+
+	para "Ого, гонщик"
+	line "сделал сальто"
+	cont "назад!"
 	done
 
 _BikeShopArcade3Text::
-	text "An 8-bit arcade"
-	line "game starring a"
-	cont "paper delivery"
-	cont "boy on a bicycle!"
-	para "Hah!"
-	para "He threw a"
-	line "newspaper through"
-	cont "someone's window!"
+	text "8-битка про"
+	line "разносчика"
+	cont "газет на"
+	cont "велосипеде!"
+	para "Ха!"
+	para "Он зашвырнул"
+	line "газету прямо"
+	cont "в чьё-то окно!"
 	done

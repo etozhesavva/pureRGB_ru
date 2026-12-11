@@ -1,176 +1,181 @@
 _Route11Gambler1BattleText::
-	text "Win, lose or draw!"
+	text "Победа или крах!"
 	done
 
 _Route11Gambler1EndBattleText::
-	text "Atcha!"
-	line "Didn't go my way!"
+	text "Ай!"
+	line "Не по-моему!"
 	prompt
 
 _Route11Gambler1AfterBattleText::
-	text "#MON is life!"
-	line "And to live is to"
-	cont "gamble!"
+	text "#МОН - жизнь!"
+	line "А жить значит"
+	cont "рисковать!"
 	done
 
 _Route11Gambler2BattleText::
-	text "Competition! I"
-	line "can't get enough!"
+	text "Борьба!"
+	line "Мне мало!"
 	done
-
+	
 _Route11Gambler2EndBattleText::
-	text "I had"
-	line "a chance!"
+	text "У меня"
+	line "был шанс!"
 	prompt
 
 _Route11Gambler2AfterBattleText::
-	text "You can't be a"
-	line "coward in the"
-	cont "world of #MON!"
+	text "Нельзя трусить"
+	line "в мире #МОН!"
 	done
 
 _LearnsetBellsprout::
-	text "You've got to be"
-	line "flexible, like my"
+	text "Нужно быть"
+	line "гибким, как мой"
 	cont "@"
 	text_ram_namebuffer
 	text "!"
-	para "Move, sway, and"
-	line "adapt!"
+	para "Двигайся и"
+	line "приспосабливайся"
 	prompt
 
 _Route11Youngster1BattleText::
-	text "Let's go, but"
-	line "don't cheat!"
+	text "Погнали, но"
+	line "чур без жульства"
 	done
 
 _Route11Youngster1EndBattleText::
-	text "Huh?"
-	line "That's not right!"
+	text "Нечестно!"
 	prompt
 
 _Route11Youngster1AfterBattleText::
-	text "I did my best! I"
-	line "have no regrets!"
+	text "Я выложился!"
+	line "Не о чем"
+	cont "сожалеть!"
 	done
 
 _Route11SuperNerd1BattleText::
-	text "Careful!"
-	line "I'm laying down"
-	cont "some cables!"
+	text "Осторожно!"
+	line "Я тут кабели"
+	cont "прокладываю!"
 	done
 
 _Route11SuperNerd1EndBattleText::
-	text "That"
-	line "was electric!"
+	text "Это"
+	line "было мощно!"
 	prompt
 
 _Route11SuperNerd1AfterBattleText::
-	text "Spread the word"
-	line "to save energy!"
+	text "Энергию"
+	line "надо беречь!"
 	done
 
 _LearnsetMagneton::
 	text "@"
 	text_ram_namebuffer
-	text " gather"
-	line "in places that"
-	cont "overuse energy."
-	para "They can cause"
-	line "big blackouts!"
+	text " так и"
+	line "липнут к местам"
+	cont "излишней траты"
+	cont "энергии."
+	para "Они вызывают"
+	line "замыкания!"
 	para "@"
 	text_end
 
-
 _Route11Youngster2BattleText::
-	text "I just became a"
-	line "trainer! But, I"
-	cont "think I can win!"
+	text "Я только стал"
+	line "тренером! Но"
+	cont "я выиграю!"
 	done
 
 _Route11Youngster2EndBattleText::
-	text "My"
-	line "#MON couldn't!"
+	text "Мои"
+	line "#МОНы"
+	cont "не смогли!"
 	prompt
 
 _Route11Youngster2AfterBattleText5::
-	text "What do you want?"
-	line "Leave me alone!"
+	text "Что тебе нужно?"
+	line "Оставь меня!"
 	done
 
 _Route11Gambler3BattleText::
-	text "Fwahaha! I have"
-	line "never lost!"
+	text "Ха!"
+	line "Я ни разу не"
+	cont "проигрывал!"
 	done
 
 _Route11Gambler3EndBattleText::
-	text "My"
-	line "first loss!"
+	text "Моё"
+	line "первое фиаско!"
 	prompt
 
 _Route11Gambler3AfterBattleText::
-	text "Luck of the draw!"
-	line "Just luck!"
+	text "Просто удача!"
 	done
 
 _Route11Gambler4BattleText::
-	text "I have never won"
-	line "before<...>"
+	text "Я никогда ещё"
+	line "не побеждал<...>"
 	done
 
 _Route11Gambler4EndBattleText::
-	text "I saw"
-	line "this coming<...>"
+	text "Я так"
+	line "и думал<...>"
 	prompt
 
 _Route11Gambler4AfterBattleText::
-	text "It's just luck."
-	line "Luck of the draw."
+	text "Это всё удача."
+	line "Обычное везение."
 	done
 
 _Route11Youngster3BattleText::
-	text "I'm the best in"
-	line "my class!"
+	text "Я лучший"
+	line "в своём классе!"
 	done
 
 _Route11Youngster3EndBattleText::
-	text "Darn!"
-	line "I need to make my"
-	cont "#MON stronger!"
+	text "Чёрт!"
+	line "Надо сделать"
+	cont "#МОНов"
+	cont "сильнее!"
 	prompt
 
 _Route11Youngster3AfterBattleText::
-	text "There's a fat"
-	line "#MON that"
-	cont "comes down from"
-	cont "the mountains."
+	text "Тут есть один"
+	line "толстый #МОН"
+	cont "что спускается"
+	cont "с гор."
 
-	para "It's strong if"
-	line "you can get it."
+	para "Он силён, если"
+	line "поймаешь его."
 	done
 
 _LearnsetStaryu::
-	text "But I've already"
-	line "got this @"
+	text "Но у меня"
+	line "уже есть этот"
+	cont "@"
 	text_ram_namebuffer
 	text "!"
-	para "It has such a"
-	line "peculiar shape."
-	para "Reminds me of"
-	line "outer space!"
+	para "У него такая"
+	line "странная форма."
+	para "Напоминает мне"
+	line "о космосе!"
 	para "@"
 	text_end
 
 _Route11SuperNerd2BattleText::
-	text "Watch out for"
-	line "live wires!"
+	text "Берегись"
+	line "оголённых"
+	cont "проводов!"
 	done
 
 _LearnsetVulpixLuckyNumber::
-	text "Six is my lucky"
-	line "number!"
-	para "That's why I"
-	line "raised a @"
+	text "Шесть моё"
+	line "счастливое"
+	cont "число!"
+	para "Поэтому я"
+	line "и вырастил"
+	cont "@"
 	text_ram_namebuffer
 	text "!"
 	prompt

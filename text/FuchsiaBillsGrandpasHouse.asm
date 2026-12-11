@@ -1,27 +1,29 @@
 _FuchsiaBillsGrandpasHouseMiddleAgedWomanText::
-	text "SAFARI ZONE's"
-	line "WARDEN is old,"
-	cont "but still active!"
+	text "СМОТРИТЕЛЬ в"
+	line "САФАРИ стар"
+	cont "но еще активен!"
 
-	para "All his teeth are"
-	line "false, though."
+	para "Хотя все его"
+	line "зубы вставные."
 	done
 
 _FuchsiaBillsGrandpasHouseBillsGrandpaText::
-	text "Hmm? You've met"
-	line "BILL?"
+	text "Хм? Ты видел"
+	line "БИЛЛА?"
 
-	para "He's my grandson!"
+	para "Он мой внук!"
 
-	para "He always liked"
-	line "collecting things"
-	cont "even as a child!"
+	para "Он с самого"
+	line "детства обожал"
+	cont "коллекциониро-"
+	cont "вать вещи!"
 	done
 
 _FuchsiaBillsGrandpasHouseYoungsterText::
-	text "BILL files his"
-	line "own #MON data"
-	cont "on his <PC>!"
+	text "БИЛЛ хранит"
+	line "данные о своих"
+	cont "#МОНах на <PC>!"
 
-	para "Did he show you?"
+	para "Он тебе их"
+	line "показывал?"
 	done

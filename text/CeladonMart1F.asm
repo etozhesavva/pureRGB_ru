@@ -1,266 +1,277 @@
 _CeladonMart1FReceptionistText::
-	text "Hello! Welcome to"
-	line "CELADON DEPT."
-	cont "STORE."
+	text "Привет! Рады"
+	line "видеть тебя в"
+	cont "УНИВЕРМАГЕ."
 
-	para "The board on the"
-	line "right describes"
-	cont "the store layout."
+	para "Справа висит"
+	line "схема этажей"
+	cont "нашего здания."
 	done
 
 _CeladonMart1FCurrentFloorSignText::
-	text "1F: SERVICE"
-	line "    COUNTER"
+	text "1Э: СТОЙКА"
+	line "    ИНФОРМАЦИИ"
 	done
 
 _CeladonMart2FCurrentFloorSignText::
-	text "Top Grade Items"
-	line "for Trainers!"
+	text "Лучшие товары"
+	line "для тренеров!"
 	prompt
 
 _CeladonMart2FDirectorySignText::
-	text "2F: <TRAINER>'S"
-	line "    MARKET"
+	text "2Э: ТОВАРЫ"
+	line "    <TRAINER>"
 	done
 
 _CeladonMart3FCurrentFloorSignText::
-	text "3F: TV GAME SHOP"
+	text "3Э: МАГАЗИН ИГР"
 	done
 
 _CeladonMart4FDirectorySignText::
-	text "4F: WISEMAN GIFTS"
+	text "4Э: ПОДАРКИ"
 	prompt
 
 _CeladonMart5FCurrentFloorSignText::
-	text "5F: DRUG STORE"
+	text "5Э: АПТЕКА"
 	done
 
 _CeladonMartRoofCurrentFloorSignText::
-	text "ROOFTOP SQUARE:"
-	line "VENDING MACHINES"
+	text "КРЫША: АВТОМАТЫ"
+	line "С НАПИТКАМИ"
 	done
 
 _CeladonMartUsePhoneText::
-	text "Use the payphone?"
-	line "It costs ¥25."
+	text "Позвонить?"
+	line "Стоит ¥25."
 	done
 
 _GenericForgetItText::
 _CeladonMartUsePhoneTextNo::
-	text "Forget it!"
+	text "Забудь об этом!"
 	done
 
 _CeladonMartCallWhoText::
-	text "Call who?"
+	text "Кому звоним?"
 	done
 
 _CeladonMartCallStartText::
-	text "Here we go!"
-	line "Dialing<...>"
+	text "Так-так<...>"
+	line "Набираю номер<...>"
 	done
 
 _CeladonMartUsePhoneCallEnd::
-	text "Click!"
+	text "Щёлк!"
 	done
 
 _CeladonMartCallMomText::
-	text "MOM: <PLAYER>?!"
-	para "Is that you??"
-	para "I miss"
-	line "you so much!"
-	para "How are you"
-	line "feeling?"
+	text "МАМА: <PLAYER>?!"
+	para "Это ты??"
+	para "Я так сильно"
+	line "по тебе скучаю!"
+	para "Как ты себя"
+	line "чувствуешь?"
 	prompt
 
 _CeladonMartCallMomGreatText::
-	text "Of course you"
-	line "are!"
-	para "You always were"
-	line "determined."
-	para "My son is doing"
-	line "well on his big"
-	cont "#MON journey."
-	para "Stay safe and"
-	line "have fun!"
+	text "Кто бы сомне-"
+	line "вался!"
+	para "Ты всегда был"
+	line "целеустремлён."
+	para "Мой сын делает"
+	line "успехи в своём"
+	cont "путешествии."
+	para "Береги себя и"
+	line "не скучай!"
 	prompt
 
 _CeladonMartCallMomBoredText::
-	text "Getting bored of"
-	line "battling?"
-	para "Well, you're in"
-	line "CELADON CITY<...>"
-	para "I heard they have"
-	line "some sort of GAME"
-	cont "CORNER there."
-	para "I know you love"
-	line "games!"
-	para "You'd probably"
-	line "have fun there."
+	text "Надоело"
+	line "сражаться?"
+	para "Ну, раз ты в"
+	line "CЕЛАДОНЕ..."
+	para "Слышала, там"
+	line "есть какой-то"
+	cont "ИГРОВОЙ ЗАЛ."
+	para "Я знаю, ты"
+	line "любишь игры!"
+	para "Тебе там точно"
+	line "понравится."
 	prompt
 
 _CeladonMartCallMomGoodIdeaText::
-	text "Perfect!"
-	para "Remember to save"
-	line "around half the"
-	cont "money you earn."
-	para "It's just a good"
-	line "rule to live by!"
-	para "Another one is"
-	line "to wear fresh"
-	cont "underwear daily."
-	para "You'd best follow"
-	line "that one too!"
+	text "Отлично!"
+	para "Не забывай"
+	line "откладывать"
+	cont "половину денег."
+	para "Это полезное"
+	line "правило в жизни!"
+	para "И ещё - всегда"
+	line "надевай чистое"
+	cont "бельё каждый"
+	cont "день."
+	para "Ему тоже лучше"
+	line "следовать!"
 	prompt
 
 _CeladonMartCallMomGamblingText::
-	text "What??"
-	para "My son, gambling?"
-	para "Bad idea!"
-	para "Guess you'll have"
-	line "to go somewhere"
-	cont "else!"
-	para "How about"
-	line "CYCLING ROAD?"
-	para "I remember when"
-	line "DAD taught you to"
-	cont "ride a bike!"
-	para "You were so cute!"
-	para "You kept falling"
-	line "over but kept on"
-	cont "trying anyway!"
-	para "So tenacious!"
+	text "Что??"
+	para "Мой сын - и"
+	line "азартные игры?"
+	para "Плохая идея!"
+	para "Тебе стоит по-"
+	line "йти куда-нибудь"
+	cont "ещё!"
+	para "Как насчёт"
+	line "ВЕЛОДОРОГИ?"
+	para "Помню, как ПАПА"
+	line "учил тебя там"
+	cont "кататься!"
+	para "Ты был таким"
+	line "милашкой!"
+	para "Ты всё время"
+	line "падал, но не"
+	cont "сдавался!"
+	para "Такой упрямый!"
 	prompt
 
 _CeladonMartCallMomHomesickText::
-	text "You poor thing!"
-	para "You miss your"
-	line "MOM, I knew it!"
-	para "Come by PALLET"
-	line "TOWN any time!"
-	para "I'll make you"
-	line "some food."
+	text "Бедненький!"
+	para "Ты соскучился"
+	line "по МАМЕ, я так"
+	cont "и знала!"
+	para "Заходи в ПАЛЛЕТ"
+	line "в любое время!"
+	para "Я приготовлю"
+	line "тебе поесть."
 	para "@"
 	; fall through
 _WhatWouldYouLikeText::
-	text "What would you"
-	line "like?"
+	text "Чего бы тебе"
+	line "хотелось?"
 	prompt
 
 _CeladonMartCallMomRiceBallsText::
-	text "Got it!"
-	para "I'll make you"
-	line "some rice balls"
-	cont "as a nice snack."
-	para "Some with"
-	line "tuna inside, and"
-	cont "some with boiled"
-	cont "eggs inside!"
-	para "I know you love"
-	line "those."
-	para "Come get them!"
+	text "Поняла!"
+	para "Я сделаю тебе"
+	line "рисовые шарики"
+	cont "на перекус."
+	para "Часть с тунцом,"
+	line "а остальные -"
+	cont "с варёным яйцом"
+	cont "внутри!"
+	para "Я знаю, ты их"
+	line "обожаешь."
+	para "Заходи!"
 	prompt
 
 _CeladonMartCallMomJellyDonutsText::
-	text "Alright, jelly"
-	line "donuts it is!"
-	para "Just as a treat"
-	line "though!"
-	para "You mustn't have"
-	line "too much sugar."
-	para "You always had"
-	line "a sweet tooth!"
-	para "Come get them!"
+	text "Ладно, будут"
+	line "пончики с"
+	cont "джемом!"
+	para "Но только как"
+	line "угощение!"
+	para "Тебе нельзя"
+	line "много сахара."
+	para "Ты всегда был"
+	line "сладкоежкой!"
+	para "Заходи!"
 	prompt
 
 _CeladonMartCallMomBrisketText::
-	text "Some of DAD's"
-	line "slow-cooked"
-	cont "brisket?"
-	para "Great idea!"
+	text "Папину любимую"
+	line "грудинку"
+	cont "медленного"
+	cont "приготовления?"
+	para "Отличная идея!"
 	prompt
 
 _CeladonMartCallMomBrisketText2::
-	text "He's not here"
-	line "right now, but"
-	cont "I'll use the"
-	cont "recipe he wrote"
-	cont "down."
+	text "Его сейчас нет,"
+	line "здесь, но я всё"
+	cont "сделаю по его"
+	cont "рецепту."
 	prompt
 
 _CeladonMartDadBrisketText::
-	text "Honey! <PLAYER>"
-	line "wants brisket"
-	cont "for dinner!"
-	para "Okay, he's on it."
-	line "Sounds good!"
+	text "Дорогой! Наш"
+	line "<PLAYER> хочет"
+	cont "грудинку!"
+	para "Хорошо, он за"
+	line "неё возьмётся."
+	cont "Договорились!"
 	prompt
 
 _CeladonMartCallMomBrisketText3::
-	text "I wouldn't mind"
-	line "having some"
-	cont "either."
-	para "Come and get it!"
+	text "Я бы и сама"
+	line "от такой не"
+	cont "отказалась."
+	para "Приходи и"
+	line "угощайся!"
 	prompt
 
 _CeladonMartCallMomLasagnaText::
-	text "Oh, you just love"
-	line "your MOM's home"
-	cont "cooked lasagna!"
-	para "I'll put in extra"
-	line "cheese, just how"
-	cont "you like it!"
-	para "A growing boy"
-	line "has to eat well!"
-	para "A hearty meal"
-	line "will be waiting"
-	cont "for you at home!"
+	text "О, ты просто"
+	line "обожаешь мою"
+	cont "домашнюю лазанью!"
+	para "Я положу побольше"
+	line "сыра, всё как"
+	cont "ты любишь!"
+	para "Растущему"
+	line "организму нужно"
+	cont "хорошо питаться!"
+	para "Сытный ужин"
+	line "будет ждать"
+	cont "тебя дома!"
 	prompt
 
 _CeladonMartCallMomGoodbyeText::
-	text "Goodbye <PLAYER>!"
-	line "Love you!"
+	text "Пока, <PLAYER>!"
+	line "Люблю тебя!"
 	prompt
 	
 _CeladonMartCallMomGoodbyeSweetSon::
-	text "Oh, my son is so"
-	line "sweet. Bye bye!"
+	text "Ох, мой сын"
+	line "такой милый."
+	cont "Пока-пока!"
 	prompt
 
 _CeladonMartCallMomGoodbyeComplete::
-	text "Bye bye!"
+	text "Пока-пока!"
 	prompt
 
 _CeladonMartCallDadText::
-	text "DAD: Who is it?"
+	text "ПАПА: Кто это?"
 	para "<PLAYER>?"
-	para "You left without"
-	line "even saying bye"
-	cont "to your old man!"
-	para "Haha, I know you"
-	line "were eager to go"
-	cont "catch #MON."
-	para "I heard you chose"
-	line "@"
+	para "Ты ушёл, даже"
+	line "не попрощавшись"
+	cont "со стариком!"
+	para "Ха-ха, я знаю,"
+	line "тебе не терпе-"
+	cont "лось ловить"
+	cont "#МОНОВ."
+	para "Я слышал, ты"
+	line "выбрал"
+	cont "@"
 	text_ram_namebuffer
 	text "!"
 	prompt
 
 _CeladonMartCallDadText2::
-	text "So you have @"
+	text "У тебя уже @"
 	text_ram w2CharStringBuffer
 	text " "
-	line "badges<...>"
-	para "I'm impressed!"
-	para "You're doing"
-	line "very well!"
-	para "Keep at it!"
-	para "I'm at home right"
-	line "now, why don't"
-	cont "you come say hi?"
-	para "We can play some"
-	line "KIRBY SUPER STAR"
-	cont "on the SNES."
-	para "I'll be waiting!"
-	line "Bye now!"
+	line "значков<...>"
+	para "Я впечатлён!"
+	para "Ты делаешь"
+	line "большие успехи!"
+	para "Так держать!"
+	para "Я сейчас дома,"
+	line "почему бы тебе"
+	cont "не заглянуть?"
+	para "Мы можем вместе"
+	line "сыграть в КИРБИ"
+	cont "на СНЕС."
+	para "Буду ждать!"
+	line "Ну, пока!"
 	prompt
 

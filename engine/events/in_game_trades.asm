@@ -284,16 +284,16 @@ GetInGameTradeTrainerName:
 	ret
 
 InGameTrade_TrainerStrings:
-	db "BOBO@@@@@@@"
-	db "GABE@@@@@@@"
-	db "CROCKET@@@@"
-	db "DRGREEN@@@@"
-	db "MIMI@@@@@@@"
-	db "SHEEN@@@@@@"
-	db "EDMUND@@@@@"
-	db "MIKE@@@@@@@"
-	db "GRACIE@@@@@"
-	db "LILIAN@@@@@"
+	db "БОБО@@@@@@@"
+	db "ГЕЙБ@@@@@@@"
+	db "КРОКЕТ@@@@@"
+	db "ДР.ГРИН@@@@"
+	db "МИМИ@@@@@@@"
+	db "ШИН@@@@@@@@"
+	db "ЭДМУНД@@@@@"
+	db "МАЙК@@@@@@@"
+	db "ГРЕЙСИ@@@@@"
+	db "ЛИЛИАН@@@@@"
 
 
 InGameTradeTextPointers:

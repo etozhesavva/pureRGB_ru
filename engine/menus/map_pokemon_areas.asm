@@ -485,17 +485,17 @@ TownMapCoordsToOAMCoords2:
 
 
 MonsNestText:
-	db "'s NEST@"
+	db " ГНЕЗДО@"
 
 AreaUnknownText:
-	db " AREA UNKNOWN@"
+	db " ЗОНА НЕИЗВЕСТНА@"
 
 AnyWaterText:
-	db "Any Water@"
+	db "Любая вода@"
 
 FreshWaterText:
-	db "Any Fresh Water@"
+	db "Пресная вода@"
 
 SaltWaterText:
-	db "Any Salt Water@"
+	db "Солёная вода@"
 

@@ -1,63 +1,66 @@
 _VictoryRoad3FCooltrainerM1BattleText::
-	text "I heard rumors of"
-	line "a child prodigy!"
+	text "Я слышал слухи"
+	line "о вундеркинде!"
 	done
 
 _VictoryRoad3FCooltrainerM1EndBattleText::
-	text "The"
-	line "rumors were true!"
+	text "Эти"
+	line "слухи правдивы!"
 	prompt
 
 _VictoryRoad3FCooltrainerM1AfterBattleText::
-	text "You beat GIOVANNI"
-	line "of <TEAM><ROCKET>?"
+	text "Ты одолел ДЖОВАН-"
+	line "НИ из"
+	cont "<TEAM><ROCKET>А?"
 	done
 
 _VictoryRoad3FCooltrainerF1BattleText::
-	text "I'll show you just"
-	line "how good you are!"
+	text "Я покажу, чего"
+	line "ты стоишь!"
 	done
 
 _VictoryRoad3FCooltrainerF1EndBattleText::
-	text "I'm"
-	line "furious!"
+	text "Я в"
+	line "ярости!"
 	prompt
 
 _VictoryRoad3FCooltrainerF1AfterBattleText::
-	text "You showed me just"
-	line "how good I was!"
+	text "Ты показал, чего"
+	line "стою я сама!"
 	done
 
 _VictoryRoad3FCooltrainerM2BattleText::
-	text "Only the chosen"
-	line "can pass here!"
+	text "Лишь избранные"
+	line "пройдут здесь!"
 	done
 
 _VictoryRoad3FCooltrainerM2EndBattleText::
-	text "I"
-	line "don't believe it!"
+	text "Я не"
+	line "верю в это!"
 	prompt
 
 _VictoryRoad3FCooltrainerM2AfterBattleText::
-	text "All trainers here"
-	line "are headed to the"
-	cont "#MON LEAGUE!"
-	cont "Be careful!"
+	text "Все тренеры тут"
+	line "идут в ЛИГУ"
+	cont "#МОН!"
+	cont "Будь осторожен!"
 	done
 
 _VictoryRoad3FCooltrainerF2BattleText::
-	text "Trainers live to"
-	line "seek stronger"
-	cont "<opponent>s!"
+	text "Тренеры живут"
+	line "ради поиска"
+	cont "сильных"
+	cont "<opponent>!ов"
 	done
 
 _VictoryRoad3FCooltrainerF2EndBattleText::
-	text "Oh!"
-	line "So strong!"
+	text "Ох!"
+	line "Так силён!"
 	prompt
 
 _VictoryRoad3FCooltrainerF2AfterBattleText::
-	text "By fighting tough"
-	line "battles, you get"
-	cont "stronger!"
+	text "Побеждая в"
+	line "тяжелых боях, ты"
+	cont "становишься"
+	cont "сильнее!"
 	done

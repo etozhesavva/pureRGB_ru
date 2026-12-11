@@ -1,31 +1,34 @@
 _SaffronMartSuperNerdText::
-	text "MAX REPEL lasts"
-	line "longer than SUPER"
-	cont "REPEL for keeping"
-	cont "weaker #MON"
-	cont "away!"
+	text "МАКС РЕПЕЛЛЕНТ"
+	line "действует дольше"
+	cont "СУПЕР РЕПЕЛЛЕНТА"
+	cont "отпугивая слабых"
+	cont "#МОНов!"
 	done
 
 _SaffronMartCooltrainerFText::
-	text "REVIVE is costly,"
-	line "but it revives"
-	cont "fainted #MON!"
+	text "ОЖИВЛЕНИЕ стоит"
+	line "дорого, но оно"
+	cont "поднимает павших"
+	cont "#МОНов"
+	cont "на ноги!"
 	done
 
 _SaffronMartTMKidFlavor::
-	text "<PARA>My dad snuck"
-	line "into SAFFRON GYM"
-	cont "when <TEAM><ROCKET>"
-	cont "wasn't looking!"
+	text "<PARA>Мой папа прокрал-"
+	line "ся в ЗАЛ ШАФРАНА"
+	cont "пока <TEAM>"
+	cont "<ROCKET>А"
+	cont "не смотрела!"
 
-	para "I'm selling <TM>s"
-	line "to <TEAM><ROCKET>"
-	cont "actually."
+	para "Вообще-то я"
+	line "продаю <TM> самой"
+	cont "<TEAM><ROCKET>А."
 
-	para "Except they're"
-	line "blanks, and only"
-	cont "teach SPLASH!"
+	para "Только они пус-"
+	line "тые и учат лишь"
+	cont "БАРАХТАНЬЕ!"
 
-	para "Take that," 
-	line "thieves!@"
+	para "Получайте," 
+	line "воришки!@"
 	text_end

@@ -528,9 +528,9 @@ CeruleanBallDesignerClipboard2Text:
 	jr .loopMenu
 
 WorkbenchInfoText:
-	db   "Basic Info"
-	next "Changing"
-	next "Customizing@"
+	db   "Инфо"
+	next "Изменить"
+	next "Кастомиз.@"
 
 ;;;; keep these 3 text references in the same order with nothing in between
 WorkbenchInfoBasic::
@@ -941,9 +941,9 @@ CeruleanBallDesignerSwitchBallMenu:
 	text_far _ChangeIntoWarning
 	text_end
 .chooseNewBall
-	db "Choose a BALL!@"
+	db "Выберите БОЛЛ!@"
 .customBallOptionText
-	db "CUSTOM BALL@"
+	db "СВОЙ БОЛЛ@"
 
 BallItemsToCheck:
 	db POKE_BALL
@@ -1102,22 +1102,22 @@ BallDesignerGamblerReaction::
 	text_end
 
 InitialCustomBallNames::
-	db "FOREST@" 
-	db "DRENCH@" 
-	db "BLAZE@"  
-	db "CUTE@"   
-	db "BOLT@"   
-	db "TRI@"   
-	db "BOULDER@"
-	db "SUBZERO@"
-	db "MIND@"   
-	db "TORNADO@"
-	db "VENOM@"  
-	db "SPOOKY@" 
-	db "CLEAVE@" 
-	db "ANGEL@"  
-	db "BOMB@"   
-	db "PRISM@"  
+	db "ЛЕСНОЙ@" 
+	db "ВОДНЫЙ@" 
+	db "ПЛАМЯ@"  
+	db "МИЛЫЙ@"   
+	db "МОЛНИЯ@"   
+	db "ТРИО@"   
+	db "ВАЛУН@"
+	db "МОРОЗ@"
+	db "РАЗУМ@"   
+	db "ТОРНАДО@"
+	db "ОТРАВА@"  
+	db "УЖАС@" 
+	db "РАЗРЕЗ@" 
+	db "АНГЕЛ@"  
+	db "БОМБА@"   
+	db "ПРИЗМА@"  
 
 ; c = which nybble
 ; d = which property to look for

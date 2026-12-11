@@ -1,64 +1,67 @@
 _CeladonGymErikaPreBattleText::
-	text "Hello. Lovely"
-	line "weather isn't it?"
-	cont "It's so pleasant."
+	text "Привет дорогуша."
+	line "Чудная погода,"
+	cont "не находитe?"
 
-	para "<...>Oh dear<...>"
-	line "I must have dozed"
-	cont "off. Welcome."
+	para "<...>Ох, боже<...>"
+	line "Я, должно быть,"
+	cont "задремала. Добро"
+	cont "пожаловать."
 
-	para "My name is ERIKA."
-	line "I am the LEADER"
-	cont "of CELADON GYM."
+	para "Меня зовут ЭРИКА."
+	line "Я ЛИДЕР ЗАЛА"
+	cont "СЕЛАДОНА."
 
-	para "I teach the art of"
-	line "flower arranging."
-	cont "My #MON are of"
-	cont "the grass-type."
+	para "Я преподаю"
+	line "искусство икебаны."
+	cont "Мои #МОНы -"
+	cont "травяного типа."
 
-	para "Oh, I'm sorry, I"
-	line "had no idea that"
-	cont "you wished to"
-	cont "challenge me."
+	para "Ой, простите, я"
+	line "и не знала,"
+	cont "что вы пришли мне"
+	cont "бросить вызов."
 
-	para "Very well, but I"
-	line "shall not lose."
+	para "Что ж, хорошо,"
+	line "но я не проиграю."
 	done
 
 _CeladonGymErikaReceivedRainbowBadgeText::
-	text "Oh!"
-	line "I concede defeat."
+	text "О! Я"
+	line "признаю поражение"
 
-	para "You are remarkably"
-	line "strong."
+	para "Вы удивительно"
+	line "сильны."
 
-	para "I must confer you"
-	line "the RAINBOWBADGE."
+	para "Я должна вручить"
+	line "вам ЗНАЧОК-РАДУГА"
 	prompt
 
 _CeladonGymErikaPostBattleAdviceText::
-	text "You are cataloging"
-	line "#MON? I must"
-	cont "say I'm impressed."
+	text "Вы каталогизируете"
+	line "#МОНов? Должна"
+	cont "сказать, я"
+	cont "впечатлена!"
 
 	para "I would never"
-	line "collect #MON"
+	line "collect #МОН"
 	cont "if they were"
 	cont "unattractive."
 	done
 
 _CeladonGymRainbowBadgeInfoText::
-	text "The RAINBOWBADGE"
-	line "will make #MON"
-	cont "up to L50 obey."
+	text "ЗНАЧОК-РАДУГА"
+	line "заставит #МОНов"
+	cont "до ур. 50"
+	cont "слушаться."
 
-	para "It also allows"
-	line "#MON to use"
-	cont "STRENGTH in and"
-	cont "out of battle."
+	para "Он также позволит"
+	line "использовать СИЛУ"
+	cont "в бою и вне его."
 
-	para "Please also take"
-	line "this with you."
+	para "Пожалуйста,"
+	line "возьмите и это"
+	cont "с собой."
 	done
 
 _TM21ExplanationText::
@@ -66,158 +69,158 @@ _TM21ExplanationText::
 
 	para "@"
 	text_ram_stringbuffer
-	text " contains"
-	line "RAZOR LEAF."
+	text " содержит"
+	line "ОСТРЫЙ ЛИСТ."
 
-	para "It's a powerful"
-	line "GRASS attack that"
-	cont "lands critical"
-	cont "hits very often!"
+	para "Это мощная"
+	line "ТРАВЯНАЯ атака,"
+	cont "которая часто"
+	cont "бьёт критически!"
 	done
 
 _CeladonGymTM21NoRoomText::
-	text "You should make"
-	line "room for this."
+	text "Вам стоит"
+	line "освободить место."
 	done
 
 _CeladonGymBattleText2::
-	text "Hey!"
+	text "Эй!"
 
-	para "You are not"
-	line "allowed in here!"
+	para "Тебе сюда"
+	line "нельзя!"
 	done
 
 _CeladonGymEndBattleText2::
-	text "You're"
-	line "too rough!"
+	text "Ты слишком"
+	line "грубый!"
 	prompt
 
 _CeladonGymAfterBattleText2::
-	text "Bleaah!"
-	line "I hope ERIKA"
-	cont "wipes you out!"
+	text "Бе-е-е!"
+	line "Надеюсь, ЭРИКА"
+	cont "тебя размажет!"
 	done
 
 _CeladonGymAfterBattleText2GymDefeated::
-	text "Whoa!?"
-	line "You beat ERIKA?!"
-	para "You're cooler than"
-	line "I thought!"
+	text "Ого!?"
+	line "Ты побил ЭРИКУ?!"
+	para "Ты круче, чем я"
+	line "думала!"
 	done
 
 _CeladonGymBattleText3::
-	text "I was getting"
-	line "bored."
+	text "Мне как раз"
+	line "было скучно."
 	done
 
 _CeladonGymEndBattleText3::
-	text "My"
-	line "makeup!"
+	text "Мой"
+	line "макияж!"
 	prompt
 
 _CeladonGymAfterBattleText3::
-	text "Grass-type #MON"
-	line "are tough against"
-	cont "the water-type!"
+	text "Травяные #МОНы"
+	line "сильны против"
+	cont "водного типа!"
 
-	para "They also have an"
-	line "edge on rock and"
-	cont "ground #MON!"
+	para "Также у них"
+	line "преимущество над"
+	cont "камнем и землёй!"
 	done
 
 _CeladonGymBattleText4::
-	text "Aren't you the"
-	line "peeping Tom?"
+	text "Ты что,"
+	line "вуайерист?"
 	done
 
 _CeladonGymEndBattleText4::
-	text "I'm"
-	line "in shock!"
+	text "Я в"
+	line "шоке!"
 	prompt
 
 _CeladonGymAfterBattleText4::
-	text "Oh, you weren't"
-	line "peeping? We get a"
-	cont "lot of gawkers!"
+	text "О, ты не следил?"
+	line "Тут вечно ходят"
+	cont "всякие зеваки!"
 	done
 
 _CeladonGymBattleText5::
-	text "Look at my grass"
-	line "#MON!"
+	text "Взгляни на моих"
+	line "травяных #МОНов!"
 
-	para "They're so easy"
-	line "to raise!"
+	para "Их так легко"
+	line "растить!"
 	done
 
 _RocketHideoutB4FRocket3EndBattleText::
 _CeladonGymEndBattleText5::
-	text "No!"
+	text "Нет!"
 	prompt
 
 _CeladonGymAfterBattleText5::
-	text "We love grass-"
-	line "type #MON at"
-	cont "our GYM!"
+	text "В нашем ЗАЛЕ мы"
+	line "любим травяных"
+	cont "#МОНов!"
 
-	para "We also use them"
-	line "for making flower"
-	cont "arrangements!"
+	para "А ещё мы с ними"
+	line "составляем"
+	cont "икебаны!"
 	done
 
 _CeladonGymBattleText6::
-	text "Don't bring any"
-	line "bugs or fire"
-	cont "#MON in here!"
+	text "Не приноси сюда"
+	line "жуков или огнен-"
+	cont "ных #МОНов!"
 	done
 
 _CeladonGymEndBattleText6::
-	text "Oh!"
-	line "You!"
+	text "Ох!"
+	line "Ну ты и!"
 	prompt
 
 _CeladonGymAfterBattleText6::
-	text "Our LEADER, ERIKA,"
-	line "might be quiet,"
-	cont "but she's also"
-	cont "very skilled!"
+	text "Наш ЛИДЕР ЭРИКА"
+	line "тихая, но она"
+	cont "очень умелый"
+	cont "боец!"
 	done
 
 _CeladonGymBattleText7::
-	text "Pleased to meet"
-	line "you. My hobby is"
-	cont "#MON training."
+	text "Рада знакомству."
+	line "Моё хобби - тре-"
+	cont "нировка #МОНов."
 	done
 
 _CeladonGymEndBattleText7::
-	text "Oh!"
-	line "Splendid!"
+	text "О!"
+	line "Блестяще!"
 	prompt
 
 _CeladonGymAfterBattleText7::
-	text "I have a blind"
-	line "date coming up."
-	cont "I have to learn"
-	cont "to be polite."
+	text "У меня скоро"
+	line "свидание вслепую."
+	cont "Надо научиться"
+	cont "вежливости."
 	done
 
 _CeladonGymBattleText8::
-	text "Welcome to"
-	line "CELADON GYM!"
+	text "Добро пожаловать"
+	line "в ЗАЛ СЕЛАДОНА!"
 
-	para "You better not"
-	line "underestimate"
-	cont "girl power!"
+	para "Не стоит недо-"
+	line "оценивать девичью"
+	cont "силу!"
 	done
 
 _CeladonGymEndBattleText8::
-	text "Oh!"
-	line "Beaten!"
+	text "О!"
+	line "Разбита!"
 	prompt
 
 _CeladonGymAfterBattleText8::
-	text "I didn't bring my"
-	line "best #MON!"
+	text "Я взяла не самых"
+	line "лучших #МОНов!"
 
-	para "Wait 'til next"
-	line "time!"
+	para "Погоди до"
+	line "следующего раза!"
 	done

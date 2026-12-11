@@ -1,205 +1,206 @@
 _Route17Biker1BattleText::
-	text "There's no money"
-	line "in fighting kids!"
+	text "На драке с"
+	line "детьми много не"
+	cont "заработаешь!"
 	done
 
 _Route17Biker1EndBattleText::
-	text "Burned"
-	line "out!"
+	text "Выгорел!"
 	prompt
 
 _Route17Biker1AfterBattleText::
-	text "Good stuff is"
-	line "lying around on"
-	cont "CYCLING ROAD!"
+	text "На ВЕЛОДОРОЖКЕ"
+	line "валяется много"
+	cont "хороших вещей!"
 	done
 
 _Route17Biker2BattleText::
-	text "What do you want,"
-	line "kiddo?"
+	text "Что тебе нужно,"
+	line "приятель?"
 	done
 
 _Route17Biker2EndBattleText::
-	text "Whoo!"
+	text "Ого-го!"
 	prompt
 
 _Route17Biker2AfterBattleText::
-	text "I could belly-"
-	line "bump you outta"
-	cont "here!"
+	text "Я могу вытолк-"
+	line "нуть тебя отсюда"
+	cont "одним животом!"
 	done
 
 _Route17Biker3BattleText::
-	text "You heading to"
-	line "FUCHSIA?"
+	text "Держишь путь"
+	line "в ФУКСИЮ?"
 	done
 
 _Route17Biker3EndBattleText::
-	text "Crash and"
-	line "burn!"
+	text "Разбился"
+	line "и сгорел!"
 	prompt
 
 _Route17Biker3AfterBattleText::
-	text "I love racing"
-	line "downhill!"
+	text "Обожаю гонять"
+	line "вниз по склону!"
 	done
 
 _Route17Biker4BattleText::
-	text "We're BIKERs!"
-	line "Highway stars!"
+	text "Мы БАЙКЕРЫ!"
+	line "Звезды шоссе!"
 	done
 
 _Route17Biker4EndBattleText::
-	text "Smoked!"
+	text "Продул!"
 	prompt
 
 _Route17Biker4AfterBattleText::
-	text "Are you looking"
-	line "for adventure?"
+	text "Ищешь"
+	line "приключений?"
 	done
 
 _Route17Biker5BattleText::
-	text "Let ELECTRODE"
-	line "electrify you!"
+	text "Пусть ЭЛЕКТРОД"
+	line "ударит тебя током"
 	done
 
 _Route17Biker5EndBattleText::
-	text "Grounded"
-	line "out!"
+	text "Заземлен!"
 	prompt
 
 _Route17Biker5AfterBattleText::
-	text "Got my ELECTRODE"
-	line "at the abandoned"
-	cont "POWER PLANT."
+	text "Поймал ЭЛЕКТРОДА"
+	line "на заброшенной"
+	cont "ЭЛЕКТРОСТАНЦИИ."
 	done
 
 _LearnsetElectrode::
-	text "It wasn't easy"
-	line "to catch one"
-	cont "before it used"
-	cont "EXPLOSION."
-	para "I had to use a"
-	line "HYPER BALL!"
+	text "Нелегко было"
+	line "поймать его до"
+	cont "того, как он"
+	cont "применит ВЗРЫВ."
+	para "Пришлось бросать"
+	line "ГИПЕР-БОЛЛ!"
 	para "@"
 	text_end
 
 _Route17Biker6BattleText::
-	text "My #MON won't"
-	line "evolve! Why?"
+	text "Мой #МОН не"
+	line "растет! Почему?"
 	done
 
 _Route17Biker6EndBattleText::
-	text "Why,"
-	line "you!"
+	text "Ну ты"
+	line "даешь!"
 	prompt
 
 _Route17Biker6AfterBattleText::
-	text "Maybe some #MON"
-	line "need element"
-	cont "STONEs to evolve."
+	text "Наверное? особым"
+	line "#МОНам нужны"
+	cont "КАМНИ стихий."
 	done
 
 _Route17Biker7BattleText::
-	text "I need a little"
-	line "exercise!"
+	text "Мне нужно"
+	line "размяться!"
 	done
 
 _Route17Biker7EndBattleText::
-	text "Whew!"
-	line "Good workout!"
+	text "Фух! Хорошая"
+	line "тренировка!"
 	prompt
 
 _Route17Biker7AfterBattleText::
-	text "I'm sure I lost"
-	line "weight there!"
+	text "Уверенно"
+	line "скинул пару"
+	cont "кило!"
 	done
 
 _Route17Biker8BattleText::
-	text "Be a rebel!"
+	text "Будь бунтарем!"
 	done
 
 _Route17Biker8EndBattleText::
-	text "Aaaargh!"
+	text "Ааргх!"
 	prompt
 
 _Route17Biker8AfterBattleText::
-	text "Be ready to fight"
-	line "for your beliefs!"
+	text "Сражайся за свои"
+	line "убеждения!"
 	done
 
 _Route17Biker9BattleText::
-	text "Nice BIKE!"
-	line "How's it handle?"
+	text "Классный ВЕЛИК!"
+	line "Как рулится?"
 	done
 
 _Route17Biker9EndBattleText::
-	text "Shoot!"
+	text "Черт!"
 	prompt
 
 _Route17Biker9AfterBattleText::
-	text "The slope makes"
-	line "it hard to steer!"
+	text "На склоне"
+	line "тяжело"
+	cont "управлять!"
 	done
 
 _Route17Biker10BattleText::
-	text "Get lost kid!"
-	line "I'm bushed!"
+	text "Отстань, малец!"
+	line "Я вымотался!"
 	done
 
 _Route17Biker10EndBattleText::
-	text "Are you"
-	line "satisfied?"
+	text "Теперь ты"
+	line "доволен?"
 	prompt
 
 _Route17Biker10AfterBattleText::
-	text "I need to catch"
-	line "a few Zs!"
+	text "Нужно бы"
+	line "вздремнуть!"
 	done
 
 _Route17NoticeSign1Text::
-	text "It's a notice!"
+	text "Объявление!"
 
-	para "Watch out for"
-	line "discarded items!"
+	para "Остерегайтесь"
+	line "брошенных вещей!"
 	done
 
 _Route17TrainerTips1Text::
 	text "<TIPS>"
 
-	para "All #MON are"
-	line "unique."
+	para "Все #МОНы"
+	line "уникальны."
 
-	para "Even #MON of"
-	line "the same type and"
-	cont "level grow at"
-	cont "different rates."
+	para "Даже #МОНы"
+	line "одного типа и"
+	cont "уровня растут с"
+	cont "разной скоростью"
 	done
 
 _Route17TrainerTips2Text::
 	text "<TIPS>"
 
-	para "Press the A or B"
-	line "Button to stay in"
-	cont "place while on a"
-	cont "slope."
+	para "НАЖМИТЕ А или В"
+	line "чтобы остано-"
+	cont "виться на"
+	cont "склоне."
 	done
 
 _Route17SignText::
-	text "ROUTE 17"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "ПУТЬ 17"
+	line "СЕЛАДОН СИТИ -"
+	cont "ФУКСИЯ СИТИ"
 	done
 
 _Route17NoticeSign2Text::
-	text "It's a notice!"
+	text "Объявление!"
 
-	para "Don't throw the"
-	line "game, throw #"
-	cont "BALLs instead!"
+	para "Не бросай игру,"
+	line "бросай лучше"
+	cont "#-БОЛЛЫ!"
 	done
 
 _Route17CyclingRoadEndsSignText::
-	text "CYCLING ROAD"
-	line "Slope ends here!"
+	text "ВЕЛОДОРОЖКА"
+	line "Спуск окончен!"
 	done

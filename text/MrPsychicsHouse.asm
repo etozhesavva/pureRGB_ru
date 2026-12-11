@@ -1,54 +1,53 @@
 _MrPsychicsHouseMrPsychicYouWantedThisText::
-	text "<...>Wait! Don't"
-	line "say a word!"
+	text "<...>Стой! Ни"
+	line "слова больше!"
 
-	para "You wanted this!"
+	para "Ты хотел это!"
 	prompt
 
 _MrPsychicsHouseMrPsychicTM29ExplanationText::
-	text "<TM>29 is PSYCHIC!"
+	text "<TM>29 - ПСИХОКИНЕЗ"
 	
-	para "It uses powerful"
-	line "psychic waves to"
-	cont "inflict damage!"
+	para "Он бьет врага"
+	line "мощными пси-"
+	cont "волнами!"
 
-	para "It has a chance to"
-	line "lower the target's"
-	cont "SPECIAL stat."
+	para "Есть шанс"
+	line "понизить ОСОБЫЙ"
+	cont "параметр цели."
 	done
 
 _MrPsychicsHouseMrPsychicTM29NoRoomText::
-	text "Where do you plan"
-	line "to put this?"
+	text "Куда ты собрался"
+	line "это положить?"
 	done
 
 _MrPsychicsHouseBookText::
-	text "THE KADABRA BOOK"
-	line "OF PSYCHIC THEORY@"
+	text "КНИГА КАДАБРЫ"
+	line "О ПСИ-ТЕОРИИ@"
 	text_end
 
 _MrPsychicsHouseBookText2::
-	text "<PARA>KADABRA's powerful"
-	line "PSYCHIC presence"
-	cont "causes strange"
-	cont "shadows on TVs"
-	cont "and computer"
-	cont "monitors."
-	para "If you see one"
-	line "of these shadows,"
-	cont "it's considered"
-	cont "very bad luck."
+	text "<PARA>Сильное ПСИ-"
+	line "присутствие"
+	cont "КАДАБРЫ дает"
+	cont "странные тени"
+	cont "на экранах ТВ"
+	cont "и мониторов."
+	para "Увидеть такую"
+	line "тень - очень"
+	cont "дурная примета."
 	done
 
 _MrPsychicsHouseIKnowWhatYouWantText::
-	text "I know what you"
-	line "want!"
-	para "But first do this"
-	line "for me:"
-	para "Go rough up the"
-	line "trainers in the"
-	cont "FIGHTING DOJO!"
-	para "It's on the north"
-	line "side of town."
+	text "Я знаю, чего"
+	line "ты хочешь!"
+	para "Но сперва сделай"
+	line "кое-что для меня"
+	para "Ступай проучи"
+	line "тренеров в"
+	cont "БОЕВОМ ДОДЗЁ!"
+	para "Оно в северной"
+	line "части города."
 	done
 

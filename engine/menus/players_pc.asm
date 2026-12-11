@@ -423,11 +423,11 @@ WorldOptions:
 
 
 PlayersPCMenuEntries:
-	db   "WITHDRAW ITEM"
-	next "DEPOSIT ITEM"
-	next "TOSS ITEM"
-	next "WORLD OPTIONS"
-	next "LOG OFF@"
+	db   "ВЗЯТЬ ВЕЩЬ"
+	next "ВНЕСТИ ВЕЩЬ"
+	next "ВЫБРОСИТЬ"
+	next "ОПЦИИ МИРА"
+	next "ОТКЛЮЧИТЬСЯ@"
 
 TurnedOnPC2Text:
 	text_far _TurnedOnPC2Text

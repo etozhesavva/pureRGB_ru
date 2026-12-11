@@ -241,127 +241,127 @@ ChampArenaMusicSelectMenu::
 
 MoveDexQuestion1::
 	dw FourOptionMenu
-	db   "FLYING"
-	next "NORMAL"
-	next "GRASS"
-	next "ICE@"
+	db   "ПОЛЁТ"
+	next "ОБЫЧНЫЙ"
+	next "ТРАВА"
+	next "ЛЁД@"
 
 MoveDexQuestion2::
 	dw FourOptionMenu
-	db   "AGILITY"
-	next "QUICK ATTACK"
-	next "WHIRLWIND"
-	next "PIN MISSILE@"
+	db   "ПРОВОРНОСТЬ"
+	next "БЛИЦ-АТАКА"
+	next "ВИХРЬ"
+	next "ИГЛОМЁТ@"
 
 MoveDexQuestion3::
 	dw FourOptionMenu
-	db   "BURN"
-	next "PARALYZE"
-	next "POISON"
-	next "FREEZE@"
+	db   "ОЖОГ"
+	next "ПАРАЛИЧ"
+	next "ОТРАВЛЕНИЕ"
+	next "ЗАМОРОЗКА@"
 
 MoveDexQuestion4::
 	dw FourOptionMenu
-	db   "DOUBLE KICK"
-	next "TRI ATTACK"
-	next "TWINEEDLE"
-	next "DOUBLESLAP@"
+	db   "ДВА ПИНКА"
+	next "ТРИО-АТАКА"
+	next "ДВА ЖАЛА"
+	next "ПОЩЁЧИНА@"
 
 MoveDexQuestion5::
 	dw FourOptionMenu
-	db   "TACKLE"
-	next "GROWL"
-	next "TAIL WHIP"
-	next "WATER GUN@"
+	db   "ТОЛЧОК"
+	next "РЫЧАНИЕ"
+	next "ОТВЛЕЧЕНИЕ"
+	next "ВОДОМЁТ@"
 
 StatTextList::
 	dw FiveOptionMenu
-	db "HP"
-	next "ATTACK"
-	next "DEFENSE"
-	next "SPEED"
-	next "SPECIAL@"
+	db "ОЗ"
+	next "АТАКА"
+	next "ЗАЩИТА"
+	next "СКОРОСТЬ"
+	next "ОСОБЫЙ@"
 	
 YesNoHide::
 	dw ThreeOptionMenuSmall
-	db "YES"
-	next "NO"
-	next "HIDE@"
+	db "ДА"
+	next "НЕТ"
+	next "НАЗАД@"
 
 YesNoHideTM::
 	dw ThreeOptionMenuSmallLower
-	db "YES"
-	next "NO"
-	next "HIDE@"
+	db "ДА"
+	next "НЕТ"
+	next "НАЗАД@"
 
 YesNoSmall::
 	dw TwoOptionSmallMenu
-	db "YES"
-	next "NO@"
+	db "ДА"
+	next "НЕТ@"
 
 CeladonMartPhoneList::
 	dw ThreeOptionMenu
-	db "HOME"
-	next "PROF.OAK"
+	db "ДОМ"
+	next "ПРОФ.ОУК"
 	next "<RIVAL>@"
 
 CeladonMartCallMomQuestion1::
 	dw ThreeOptionMenu
-	db "Great!"
-	next "Bored"
-	next "Homesick@"
+	db "Супер!"
+	next "Устал"
+	next "Скучаю@"
 	
 CeladonMartCallMomQuestion2::
 	dw TwoOptionMenu
-	db "Good idea!"
-	next "It's gambling!@"
+	db "Хорошая идея!"
+	next "Это лудка!@"
 
 CeladonMartCallMomQuestion3::
 	dw FourOptionMenu
-	db "Rice Balls"
-	next "Jelly Donuts"
-	next "Brisket"
-	next "Lasagna@"
+	db "Рисовые шарики"
+	next "Пончики"
+	next "Грудинка"
+	next "Лазанья@"
 	
 CeladonMartCallMomQuestion4::
 	dw ThreeOptionMenu
-	db "See ya!"
-	next "Sayonara!"
-	next "Love you!@"
+	db "Увидимся!"
+	next "Сайонара!"
+	next "Люблю!@"
 	
 CeladonMartCallOakQuestion1::
 	dw TwoOptionMenu
-	db "It evolved!"
-	next "I love it!@"
+	db "Он эволюционировал!"
+	next "Я люблю его!@"
 
 CeladonMartCallOakQuestion2::
 	dw TwoOptionMenu
-	db "How's the lab?"
-	next "How's DAISY?@"
+	db "Как там лаба?"
+	next "Как ДЭЙЗИ?@"
 
 BillsGardenBlueThanks::
 	dw TwoOptionMenu
-	db "Thank you!"
-	next "You wish.@"
+	db "Спасибо!"
+	next "Мечтать не вредно@"
 
 TreeDeleterOptions::
 	dw FourOptionMenuBig
-	db "ROUTE 2"
-	next "CERULEAN CITY"
-	next "ROUTE 9"
-	next "FUCHSIA CITY@"
+	db "ПУТЬ 2"
+	next "ЛАЗУРЬ СИТИ"
+	next "ПУТЬ 9"
+	next "ФУКСИЯ СИТИ@"
 
 SafariTypeOptions::
 	dw ThreeOptionMenu
-	db "CLASSIC"
-	next "RANGER HUNT"
-	next "FREE ROAM@"
+	db "КЛАССИКА"
+	next "НАЙДИ РЙЭНДЖЕРА"
+	next "СВОБОДА@"
 
 ClassicText:
-	db "CLASSIC@"
+	db "КЛАССИКА@"
 
 TitleText:
-	db "TITLE@"
+	db "ТИТРЫ@"
 
 ChampArenaMusicSelectErika::
 	dw ChampArenaMusicSelectMenu
@@ -413,10 +413,10 @@ ChampArenaMusicSelectGymGuide::
 
 ChampArenaMusicSelectBlue::
 	dw FourOptionMenu
-	db "CLASSIC"
-	next "COOL"
-	next "FRIENDLY"
-	next "TITLE@"
+	db "КЛАССИКА"
+	next "КРУТО"
+	next "ДРУЖЕЛЮБНО"
+	next "ТИТРЫ@"
 
 GetChampArenaMusicNameIntoWRAM:
 	ld a, [wNamedObjectIndex]
@@ -455,44 +455,44 @@ GetChampArenaMusicName:
 	jr .loop
 
 ChampArenaMusicTextData::
-	li "FRIENDLY"
-	li "CUTE"
-	li "MACHO"
-	li "JAZZY"
-	li "COOL"
-	li "ROCKIN"
-	li "ANTHEMIC"
-	li "GENIUS"
-	li "SERIOUS"
-	li "INSPIRING"
-	li "TENSE"
+	li "ДРУЖЕЛЮБНО"
+	li "МИЛО"
+	li "МАЧО"
+	li "ДЖАЗОВО"
+	li "КРУТО"
+	li "РОК-Н-РОЛЛ"
+	li "ГИМН"
+	li "ГЕНИАЛЬНО"
+	li "СЕРЬЁЗНО"
+	li "ВДОХНОВЛЯЮЩЕ"
+	li "НАПРЯЖЁННО"
 	db -1
 
 ConversionMenu::
 	dw TwoOptionMenu
-	db "ATTACK"
-	next "DEFENSE@"
+	db "АТАКА"
+	next "ЗАЩИТА@"
 
 SSAnneFoodMenu::
 	dw FourOptionMenu
-	db "Barbecue Eel"
-	next "Prime Steak"
-	next "Salmon Salad"
-	next "Cherry Pie@"
+	db "Угорь барбекю"
+	next "Стейк"
+	next "Салам с сёмгой"
+	next "Вишнёвый пирог@"
 
 RocketPasswordMenu::
 	dw FourOptionMenu
 	db "<ROCKET>"
-	next "B<ROCKET>"
-	next "SP<ROCKET>"
-	next "DENNIS@"
+	next "Ж<ROCKET>"
+	next "С<ROCKET>"
+	next "ДЕНИС@"
 
 SaveFileUpdaterMenu::
 	dw TwoOptionMenu
-	db "Before v2.6.0"
-	next "Original Game@"
+	db "До v2.6.0"
+	next "Ориг. Игра@"
 
 ScytherPinsirMenu::
 	dw TwoOptionMenu
-	db "SCYTHER"
-	next "PINSIR@"
+	db "САЙЗЕР"
+	next "ПИНСИР@"

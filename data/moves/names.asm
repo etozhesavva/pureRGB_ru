@@ -168,333 +168,333 @@ MoveNameJumpTable::
 	assert_table_length NUM_ATTACKS
 
 POUNDName:
-	db "POUND@"
+	db "УДАР@"
 KARATECHOPName:
-	db "KARATE CHOP@"
+	db "УДАР КАРАТЕ@"
 DOUBLESLAPName:
-	db "DOUBLESLAP@"
+	db "ПОЩЁЧИНА@"
 COMETPUNCHName:
-	db "COMET PUNCH@"
+	db "УДАР КОМЕТЫ@"
 MEGAPUNCHName:
-	db "MEGA PUNCH@"
+	db "МЕГА КУЛАК@"
 PAYDAYName:
-	db "PAY DAY@"
+	db "РАСПЛАТА@"
 FIREPUNCHName:
-	db "FIRE PUNCH@"
+	db "КУЛАК ОГНЯ@"
 ICEPUNCHName:
-	db "ICE PUNCH@"
+	db "КУЛАК ЛЬДА@"
 THUNDERPUNCHName:
-	db "THUNDERPUNCH@"
+	db "КУЛАК ГРОМА@"
 SCRATCHName:
-	db "SCRATCH@"
+	db "ЦАПАНИЕ@"
 VICEGRIPName:
-	db "VICEGRIP@"
+	db "ТИСКИ@"
 GUILLOTINEName:
-	db "GUILLOTINE@"
+	db "ГИЛЬОТИНА@"
 RAZORWINDName:
-	db "ROOST@" ; changed from RAZOR WIND
+	db "НАСЕСТ@" ; changed from RAZOR WIND
 SWORDSDANCEName:
-	db "SWORDS DANCE@"
+	db "ТАНЕЦ МЕЧЕЙ@"
 CUTName:
-	db "CUT@"
+	db "ПОРЕЗ@"
 GUSTName:
-	db "GUST@"
+	db "ПОРЫВ ВЕТРА@"
 WINGATTACKName:
-	db "WING ATTACK@"
+	db "УДАР КРЫЛОМ@"
 WHIRLWINDName:
-	db "WHIRLWIND@"
+	db "ВИХРЬ@"
 FLYName:
-	db "FLY@"
+	db "ПОЛЁТ@"
 BINDName:
-	db "BIND@"
+	db "СВЯЗЫВАНИЕ@"
 SLAMName:
-	db "FILTHY SLAM@" ; changed from SLAM
+	db "ШВЫРЯНИЕ@" ; changed from SLAM
 VINEWHIPName:
-	db "VINE WHIP@"
+	db "ПЛЕТЬ-ЛИАНА@"
 STOMPName:
-	db "STOMP@"
+	db "ТОПТАНИЕ@"
 DOUBLEKICKName:
-	db "DOUBLE KICK@"
+	db "ДВА ПИНКА@"
 MEGAKICKName:
-	db "MEGA KICK@"
+	db "МЕГА ПИНОК@"
 JUMPKICKName:
-	db "JUMP KICK@"
+	db "НАСКОК@"
 ROLLINGKICKName:
-	db "ROLLING KICK@"
+	db "ПЕРЕКАТ@"
 SANDATTACKName:
-	db "SAND-ATTACK@"
+	db "ПЫЛЕМЁТ@"
 HEADBUTTName:
-	db "HEADBUTT@"
+	db "ТАРАН ЛБОМ@"
 HORNATTACKName:
-	db "HORN ATTACK@"
+	db "АТАКА РОГОМ@"
 FURYATTACKName:
-	db "FURY ATTACK@"
+	db "ГРАД УКОЛОВ@"
 HORNDRILLName:
-	db "HORN DRILL@"
+	db "РОГ-БУР@"
 TACKLEName:
-	db "TACKLE@"
+	db "ТОЛЧОК@"
 BODYSLAMName:
-	db "BODY SLAM@"
+	db "ПРЕСС@"
 WRAPName:
-	db "WRAP@"
+	db "ОБХВАТ@"
 TAKEDOWNName:
-	db "HEAT RUSH@" ; changed from TAKE DOWN
+	db "ЖАР@" ; changed from TAKE DOWN
 THRASHName:
-	db "THRASH@"
+	db "МОЛОТЬБА@"
 DOUBLEEDGEName:
-	db "DOUBLE-EDGE@"
+	db "КРАШ-ТЕСТ@"
 TAILWHIPName:
-	db "TAIL WHIP@"
+	db "ОТВЛЕЧЕНИЕ@"
 POISONSTINGName:
-	db "POISON STING@"
+	db "ЖАЛО С ЯДОМ@"
 TWINEEDLEName:
-	db "TWINEEDLE@"
+	db "ДВА ЖАЛА@"
 PINMISSILEName:
-	db "PIN MISSILE@"
+	db "ИГЛОМЁТ@"
 LEERName:
-	db "LEER@"
+	db "ПРИЩУР@"
 BITEName:
-	db "BITE@"
+	db "УКУС@"
 GROWLName:
-	db "GROWL@"
+	db "РЫЧАНИЕ@"
 ROARName:
-	db "ROAR@"
+	db "РЁВ@"
 SINGName:
-	db "SING@"
+	db "ПЕНИЕ@"
 SUPERSONICName:
-	db "SUPERSONIC@"
+	db "УЛЬТРАЗВУК@"
 SONICBOOMName:
-	db "SONICBOOM@"
+	db "СВЕРХЗВУК@"
 DISABLEName:
-	db "DISABLE@"
+	db "ОТКЛЮЧЕНИЕ@"
 ACIDName:
-	db "ACID@"
+	db "КИСЛОТА@"
 EMBERName:
-	db "EMBER@"
+	db "ИСКРЫ@"
 FLAMETHROWERName:
-	db "FLAMETHROWER@"
+	db "ОГНЕМЁТ@"
 MISTName:
-	db "MIST@"
+	db "МГЛА@"
 WATERGUNName:
-	db "WATER GUN@"
+	db "ВОДОМЁТ@"
 HYDROPUMPName:
-	db "HYDRO PUMP@"
+	db "ГИДРО ПОМПА@"
 SURFName:
-	db "SURF@"
+	db "СЁРФ@"
 ICEBEAMName:
-	db "ICE BEAM@"
+	db "ЛЕДЯНОЙ ЛУЧ@"
 BLIZZARDName:
-	db "BLIZZARD@"
+	db "МЕТЕЛЬ@"
 PSYBEAMName:
-	db "PSYBEAM@"
+	db "ПСИХОЛУЧ@"
 BUBBLEBEAMName:
-	db "BUBBLEBEAM@"
+	db "ЛУЧ ПУЗЫРЕЙ@"
 AURORABEAMName:
-	db "AURORA BEAM@"
+	db "ЛУЧ АВРОРЫ@"
 HYPERBEAMName:
-	db "HYPER BEAM@"
+	db "ГИПЕР ЛУЧ@"
 PECKName:
-	db "PECK@"
+	db "КЛЕВАНИЕ@"
 DRILLPECKName:
-	db "DRILL PECK@"
+	db "КЛЮВ-СВЕРЛО@"
 SUBMISSIONName:
-	db "SUBMISSION@"
+	db "РЕСТЛИНГ@"
 LOWKICKName:
-	db "LOW KICK@"
+	db "ПОДСЕЧКА@"
 COUNTERName:
-	db "DRAIN PUNCH@" ; changed from COUNTER
+	db "УДАР ОТТОК@" ; changed from COUNTER
 SEISMICTOSSName:
-	db "SEISMIC TOSS@"
+	db "СЕЙСМО-УДАР@"
 STRENGTHName:
-	db "STRENGTH@"
+	db "СИЛА@"
 ABSORBName:
-	db "ABSORB@"
+	db "ВПИТЫВАНИЕ@"
 MEGADRAINName:
-	db "MEGA DRAIN@"
+	db "МЕГА ОТТОК@"
 LEECHSEEDName:
-	db "LEECH SEED@"
+	db "СЕМЯ-ПИЯВКА@"
 GROWTHName:
-	db "GROWTH@"
+	db "РОСТ@"
 RAZORLEAFName:
-	db "RAZOR LEAF@"
+	db "ОСТРЫЙ ЛИСТ@"
 SOLARBEAMName:
-	db "SOLARBEAM@"
+	db "СВЕТОЗАЛП@"
 POISONPOWDERName:
-	db "POISONPOWDER@"
+	db "ПЫЛЬЦА ЯДА@"
 STUNSPOREName:
-	db "STUN SPORE@"
+	db "СПОРА ШОКА@"
 SLEEPPOWDERName:
-	db "SLEEP POWDER@"
+	db "ПЫЛЬЦА СНА@"
 PETALDANCEName:
-	db "PETAL DANCE@"
+	db "ЛИСТОПАД@"
 STRINGSHOTName:
-	db "STRING SHOT@"
+	db "НИТЕХВАТ@"
 DRAGONRAGEName:
-	db "DRAGON RAGE@"
+	db "ПЫЛ ДРАКОНА@"
 FIRESPINName:
-	db "FIRE SPIN@"
+	db "КОЛЬЦО ОГНЯ@"
 THUNDERSHOCKName:
-	db "THUNDERSHOCK@"
+	db "ЭЛЕКТРОШОК@"
 THUNDERBOLTName:
-	db "THUNDERBOLT@"
+	db "УДАР МОЛНИИ@"
 THUNDERWAVEName:
-	db "THUNDER WAVE@"
+	db "ГРОМО-ВОЛНА@"
 THUNDERName:
-	db "THUNDER@"
+	db "ГРОМ@"
 ROCKTHROWName:
-	db "ROCK THROW@"
+	db "УДАР КАМНЕМ@"
 EARTHQUAKEName:
-	db "EARTHQUAKE@"
+	db "ЗЕМЛЕТРЯС@"
 FISSUREName:
-	db "FISSURE@"
+	db "РАСЩЕЛИНА@"
 DIGName:
-	db "DIG@"
+	db "ПОДКОП@"
 TOXICName:
-	db "TOXIC@"
+	db "ТОКСИН@"
 CONFUSIONName:
-	db "CONFUSION@"
+	db "СМЯТЕНИЕ@"
 PSYCHICName:
-	db "PSYCHIC@"
+	db "ПСИХОКИНЕЗ@"
 HYPNOSISName:
-	db "HYPNOSIS@"
+	db "ГИПНОЗ@"
 MEDITATEName:
-	db "MEDITATE@"
+	db "МЕДИТАЦИЯ@"
 AGILITYName:
-	db "AGILITY@"
+	db "ПРОВОРНОСТЬ@"
 QUICKATTACKName:
-	db "QUICK ATTACK@"
+	db "БЛИЦ-АТАКА@"
 RAGEName:
-	db "RAGE@"
+	db "ЯРОСТЬ@"
 TELEPORTName:
-	db "TELEPORT@"
+	db "ТЕЛЕПОРТ@"
 NIGHTSHADEName:
-	db "NIGHT SHADE@"
+	db "НОЧНАЯ ТЕНЬ@"
 MIMICName:
-	db "MIMIC@"
+	db "ПОДРАЖАНИЕ@"
 SCREECHName:
-	db "SCREECH@"
+	db "СКРЕЖЕТ@"
 DOUBLETEAMName:
-	db "DOUBLE TEAM@"
+	db "РАЗДВОЕНИЕ@"
 RECOVERName:
-	db "RECOVER@"
+	db "РЕГЕНЕРАЦИЯ@"
 HARDENName:
-	db "HARDEN@"
+	db "ЗАТВЕРДЕНИЕ@"
 MINIMIZEName:
-	db "MINIMIZE@"
+	db "УМЕНЬШЕНИЕ@"
 SMOKESCREENName:
-	db "SMOKESCREEN@"
+	db "ОБЛАКО ДЫМА@"
 CONFUSERAYName:
-	db "CONFUSE RAY@"
+	db "ЛУЧ-ПОМЕХА@"
 WITHDRAWName:
-	db "WITHDRAW@"
+	db "ОТВОД@"
 DEFENSECURLName:
-	db "DEFENSE CURL@"
+	db "ЗАЩИТА@"
 BARRIERName:
-	db "BARRIER@"
+	db "БАРЬЕР@"
 LIGHTSCREENName:
-	db "LIGHT SCREEN@"
+	db "ЭКРАН СВЕТА@"
 HAZEName:
-	db "HAZE@"
+	db "ДЫМКА@"
 REFLECTName:
-	db "REFLECT@"
+	db "ОТРАЖЕНИЕ@"
 FOCUSENERGYName:
-	db "FOCUS ENERGY@"
+	db "ФОКУСИРОВКА@"
 BIDEName:
-	db "BIDE@"
+	db "ВЫЖИДАНИЕ@"
 METRONOMEName:
-	db "METRONOME@"
+	db "МЕТРОНОМ@"
 MIRRORMOVEName:
-	db "MIRROR MOVE@"
+	db "ЗЕРКАЛО@"
 SELFDESTRUCTName:
-	db "SELFDESTRUCT@"
+	db "САМОПОДРЫВ@"
 EGGBOMBName:
-	db "EGG BOMB@"
+	db "ЯЙЦО-БОМБА@"
 LICKName:
-	db "LICK@"
+	db "ЛИЗАНИЕ@"
 SMOGName:
-	db "SMOG@"
+	db "СМОГ@"
 SLUDGEName:
-	db "SLUDGE@"
+	db "СЛИЗЬ@"
 BONECLUBName:
-	db "BONE CLUB@"
+	db "УДАР КОСТЬЮ@"
 FIREBLASTName:
-	db "FIRE BLAST@"
+	db "ОГНЕВЗРЫВ@"
 WATERFALLName:
-	db "WATERFALL@"
+	db "ВОДОПАД@"
 CLAMPName:
-	db "CLAMP@"
+	db "ЗАЖИМ@"
 SWIFTName:
-	db "SWIFT@"
+	db "ЗВЕЗДОПАД@"
 SKULLBASHName:
-	db "SKULL BASH@"
+	db "ЧЕРЕПОЛОМ@"
 SPIKECANNONName:
-	db "SPIKE CANNON@"
+	db "ПУШКА ШИПОВ@"
 CONSTRICTName:
-	db "SIPHON SNAG@" ; changed from CONSTRICT
+	db "ВЫКАЧИВАНИЕ@" ; changed from CONSTRICT
 AMNESIAName:
-	db "AMNESIA@"
+	db "АМНЕЗИЯ@"
 KINESISName:
-	db "FIREWALL@" ; changed from KINESIS
+	db "СТЕНА ОГНЯ@" ; changed from KINESIS
 SOFTBOILEDName:
-	db "SOFTBOILED@"
+	db "ПЕРЕКУС@"
 HIJUMPKICKName:
-	db "HI JUMP KICK@"
+	db "ПИНОК-ПОЛЁТ@"
 GLAREName:
-	db "GLARE@"
+	db "ВЗОР@"
 DREAMEATERName:
-	db "DREAM EATER@"
+	db "КРАЖА СНА@"
 POISONGASName:
-	db "POISON GAS@"
+	db "ОБЛАКО ЯДА@"
 BARRAGEName:
-	db "BARRAGE@"
+	db "ЗАКИДЫВАНИЕ@"
 LEECHLIFEName:
-	db "LEECH LIFE@"
+	db "КРОВОСОС@"
 LOVELYKISSName:
-	db "LOVELY KISS@"
+	db "НЕЖНЫЙ ЧМОК@"
 SKYATTACKName:
-	db "SKY ATTACK@"
+	db "ПИКЕ-АТАКА@"
 TRANSFORMName:
-	db "TRANSFORM@"
+	db "МЕТАМОРФОЗА@"
 BUBBLEName:
-	db "BUBBLE@"
+	db "ПУЗЫРИ@"
 DIZZYPUNCHName:
-	db "DIZZY PUNCH@"
+	db "ПЬЯНЫЙ УДАР@"
 SPOREName:
-	db "SPORE@"
+	db "СПОРЫ@"
 FLASHName:
-	db "FLASH@"
+	db "ВСПЫШКА@"
 PSYWAVEName:
-	db "PSYWAVE@"
+	db "ПСИ-ВОЛНА@"
 SPLASHName:
-	db "SPLASH@"
+	db "БАРАХТАНЬЕ@"
 ACIDARMORName:
-	db "ACID ARMOR@"
+	db "ЕДКАЯ БРОНЯ@"
 CRABHAMMERName:
-	db "CRABHAMMER@"
+	db "МОЛОТ КРАБА@"
 EXPLOSIONName:
-	db "EXPLOSION@"
+	db "ВЗРЫВ@"
 FURYSWIPESName:
-	db "DUST CLAW@" ; changed from FURY SWIPES
+	db "КОГОТЬ ПЫЛИ@" ; changed from FURY SWIPES
 BONEMERANGName:
-	db "BONEMERANG@"
+	db "КОСТЕРАНГ@"
 RESTName:
-	db "REST@"
+	db "ОТДЫХ@"
 ROCKSLIDEName:
-	db "ROCK SLIDE@"
+	db "КАМНЕПАД@"
 HYPERFANGName:
-	db "HYPER FANG@"
+	db "ГИПЕР КЛЫК@"
 SHARPENName:
-	db "SHARPEN@"
+	db "ОСТРОТА@"
 CONVERSIONName:
-	db "CONVERSION@"
+	db "АДАПТАЦИЯ@"
 TRIATTACKName:
-	db "TRI ATTACK@"
+	db "ТРИО-АТАКА@"
 SUPERFANGName:
-	db "SUPER FANG@"
+	db "СУПЕР КЛЫК@"
 SLASHName:
-	db "SLASH@"
+	db "РАССЕЧЕНИЕ@"
 SUBSTITUTEName:
-	db "SUBSTITUTE@"
+	db "ПОДМЕНА@"
 STRUGGLEName:
-	db "STRUGGLE@"
+	db "УСИЛИЕ@"
 

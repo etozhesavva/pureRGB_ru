@@ -1,39 +1,39 @@
 _PewterMartYoungsterText::
-	text "A shady, old man"
-	line "got me to buy"
-	cont "this really weird"
-	cont "fish #MON!"
+	text "Подозрительный"
+	line "старик вынудил"
+	cont "меня купить эту"
+	cont "странную рыбу!"
 
-	para "It's totally weak"
-	line "and it cost ¥500!"
+	para "Она очень слабая"
+	line "и стоит 500!"
 	done
 
 _PewterMartSuperNerdText::
-	text "Good things can"
-	line "happen if you"
-	cont "raise #MON"
-	cont "diligently, even"
-	cont "the weak ones!"
+	text "Хорошие вещи"
+	line "случаются, если"
+	cont "усердно растить"
+	cont "#МОНов, даже"
+	cont "слабых!"
 	done
 
 _PewterMartTMKid::
-	text "Yo! There aren't"
-	line "any <TM>s here"
-	cont "either! Why are"
-	cont "MARTs so lame?"
+	text "Йо! Да тут тоже"
+	line "нет <TM>ов!"
+	cont "Почему все МАРТы"
+	cont "такие жалкие?"
 
-	para "I have to do"
-	line "something about"
-	cont "this. I hope they"
-	cont "don't mind having"
-	cont "some competition!"
+	para "С этим нужно"
+	line "что-то делать. Я"
+	cont "надеюсь они не"
+	cont "против"
+	cont "конкуренции!"
 
-	para "When me and dad"
-	line "hit the next city,"
-	cont "my plan starts<...>"
+	para "Как доберёмся с"
+	line "папой до другого"
+	cont "города я начну<...>"
 
-	para "I'll need a cool"
-	line "name too! Let's"
-	cont "see<...>the <TM> Kid?"
-	cont "No<...>not that<...>"
+	para "И крутое имя при-"
+	line "думаю! Как насчёт"
+	cont "<...>Парнишка <TM>щик?"
+	cont "Не<...>не то<...>"
 	done

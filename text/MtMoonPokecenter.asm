@@ -1,55 +1,56 @@
 _MtMoonPokecenterYoungsterText::
-	text "I've 6 # BALLs"
-	line "set in my belt."
+	text "На моем поясе"
+	line "6 #-БОЛЛОВ."
 
-	para "At most, you can"
-	line "carry 6 #MON."
+	para "Максимум можно"
+	line "носить"
+	cont "6 #МОНов."
 	done
 
 _MtMoonPokecenterGentlemanText::
-	text "<TEAM><ROCKET>"
-	line "attacks CERULEAN"
-	cont "citizens<...>"
+	text "<TEAM><ROCKET>А"
+	line "нападает на"
+	cont "жителей ЛАЗУРИ"
 
-	para "<TEAM><ROCKET> is"
-	line "always in the"
-	cont "news!"
+	para "<TEAM><ROCKET>А"
+	line "вечно в сводках"
+	cont "новостей!"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanIGotADealText::
-	text "MAN: Hello, there!"
-	line "Have I got a deal"
-	cont "just for you!"
+	text "МУЖЧИНА: Привет!"
+	line "У меня есть"
+	cont "сделка для тебя!"
 
-	para "I'll let you have"
-	line "a swell MAGIKARP"
-	cont "for just ¥500!"
-	cont "What do you say?"
+	para "Отдам тебе"
+	line "чудного МАДЖИ-"
+	cont "КАРПА за ¥500!"
+	cont "Что скажешь?"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoText::
-	text "No? I'm only"
-	line "doing this as a"
-	cont "favor to you!"
+	text "Нет? Я ведь"
+	line "делаю это только"
+	cont "ради тебя!"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoMoneyText::
-	text "You'll need more"
-	line "money than that!"
+	text "Тебе понадобится"
+	line "больше денег!"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoRefundsText::
-	text "MAN: Well, I don't"
-	line "give refunds!"
+	text "МУЖЧИНА: Ну, я"
+	line "деньги не верну!"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanArentYouGladText::
-	text "WHAT?"
-	para "It evolved into"
-	line "GYARADOS?!"
-	para "Aren't you glad"
-	line "you bought it?"
-	para "I've heard many"
-	line "legends about"
-	cont "that #MON!"
+	text "ЧТО?"
+	para "Он развился в"
+	line "ГИРАДОСА?!"
+	para "Разве ты не рад,"
+	line "что купил его?"
+	para "Я слышал много"
+	line "легенд об этом"
+	cont "#МОНе!"
 	prompt

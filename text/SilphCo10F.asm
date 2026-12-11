@@ -1,42 +1,42 @@
 _SilphCo10FSilphWorkerFImScaredText::
-	text "Waaaaa!"
-	para "I'm scared!"
+	text "А-а-а-а!"
+	para "Мне страшно!"
 	done
 
 _SilphCo10FSilphWorkerFQuietAboutMyCryingText::
-	text "Please keep quiet"
-	line "about my crying!"
+	text "Никому не говори"
+	line "что я плакала!"
 	done
 
 _SilphCo10FRocketBattleText::
-	text "Welcome to the"
-	line "10F! So good of"
-	cont "you to join me!"
+	text "Добро пожаловать"
+	line "на 10Э! Рад, что"
+	cont "ты заглянул!"
 	done
 
 _SilphCo10FRocketEndBattleText::
-	text "I'm"
-	line "stunned!"
+	text "Я"
+	line "ошеломлен!"
 	prompt
 
 _SilphCo10FRocketAfterBattleText::
-	text "Nice try, but the"
-	line "boardroom is up"
-	cont "one more floor!"
+	text "Неплохо, но зал"
+	line "совещаний этажом"
+	cont "выше!"
 	done
 
 _SilphCo10FScientistBattleText::
-	text "Enough of your"
-	line "silly games!"
+	text "Хватит с нас"
+	line "твоих глупых игр"
 	done
 
 _SilphCo10FScientistEndBattleText::
-	text "No"
-	line "continues left!"
+	text "Попыток"
+	line "не осталось!"
 	prompt
 
 _SilphCo10FScientistAfterBattleText::
-	text "Are you satisfied"
-	line "with beating me?"
-	cont "Then go on home!"
+	text "Доволен победой"
+	line "надо мной? Тогда"
+	cont "ступай домой!"
 	done

@@ -1,19 +1,17 @@
 _VermilionPokecenterFishingGuruText::
-	text "Even if they are"
-	line "the same level,"
-	cont "#MON can have"
-	cont "very different"
-	cont "abilities."
+	text "Даже на одном"
+	line "уровне у"
+	cont "#МОНов"
+	cont "разные силы."
 
-	para "A #MON raised"
-	line "by a trainer is"
-	cont "stronger than one"
-	cont "in the wild."
+	para "Выращенный тре-"
+	line "нером #МОН"
+	cont "сильнее дикого."
 	done
 
 _VermilionPokecenterSailorText::
-	text "My #MON was"
-	line "poisoned! It"
-	cont "fainted while we"
-	cont "were walking!"
+	text "Мой #МОН был"
+	line "отравлен! Он"
+	cont "упал без сил"
+	cont "прямо на ходу!"
 	done

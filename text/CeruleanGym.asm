@@ -1,138 +1,140 @@
 _CeruleanGymMistyPreBattleText::
-	text "Hi, you're a new"
-	line "face!"
+	text "О, я тебя раньше"
+	line "не видела!"
 
-	para "Trainers who want"
-	line "to turn pro have"
-	cont "to have a policy"
-	cont "about #MON!"
+	para "Тренер, идущий в"
+	line "профи, должен"
+	cont "иметь подход к"
+	cont "#МОНАМ!"
 
-	para "What is your"
-	line "approach when you"
-	cont "catch #MON?"
+	para "Каков твой метод"
+	line "при ловле"
+	cont "#МОНОВ?"
 
-	para "My policy is an"
-	line "all-out offensive"
-	cont "with water-type"
-	cont "#MON!"
+	para "Мой метод - это"
+	line "мощная атака"
+	cont "водным типом"
+	cont "#МОНов!"
 	done
 
 _CeruleanGymMistyTM11ExplanationText::
-	text "<TM>11 teaches"
-	line "BUBBLEBEAM!"
+	text "<TM>11 обучает"
+	line "ЛУЧ ПУЗЫРЕЙ!"
 
-	para "Use it on an"
-	line "aquatic #MON!"
+	para "Используй его на"
+	line "водных #МОНах!"
 	done
 
 _CeruleanGymMistyCascadeBadgeInfoText::
-	text "The CASCADEBADGE"
-	line "makes all #MON"
-	cont "up to L30 obey!"
+	text "ЗНАЧОК-КАСКАД"
+	line "заставит #МОНов"
+	cont "до ур. 30 слушать"
+	cont "тебя!"
 
-	para "That includes"
-	line "even outsiders!"
+	para "Даже тех, кого"
+	line "ты выменял!"
 
-	para "There's more, you"
-	line "can now use CUT"
-	cont "any time!"
+	para "И теперь ты мо-"
+	line "жешь использовать"
+	cont "ПОРЕЗ в любой"
+	cont "момент!"
 
-	para "You can CUT down"
-	line "small bushes to"
-	cont "open new paths!"
+	para "Это откроет тебе"
+	line "новые пути!"
 
-	para "You can also have"
-	line "my favorite <TM>!"
+	para "Также возьми"
+	line "мою любимую <TM>!"
 	done
 
 _CeruleanGymMistyReceivedCascadeBadgeText::
-	text "Wow!"
-	line "You're too much!"
+	text "Ого!"
+	line "Ты слишком крут!"
 
-	para "All right!"
+	para "Ну что же!"
 
-	para "You can have the"
-	line "CASCADEBADGE to"
-	cont "show you beat me!@"
+	para "Вот тебе"
+	line "ЗНАЧОК-КАСКАД"
+	cont "в знак победы!@"
 	text_end
 
 _CeruleanGymBattleText1::
-	text "I'm more than good"
-	line "enough for you!"
+	text "Я тебе не"
+	line "по зубам!"
 
-	para "MISTY can wait!"
+	para "МИСТИ может"
+	line "подождать!"
 	done
 
 _CeruleanGymEndBattleText1::
-	text "You"
-	line "overwhelmed me!"
+	text "Ты"
+	line "раздавил меня!"
 	prompt
 
 _CeruleanGymAfterBattleText1::
-	text "You have to face"
-	line "other trainers to"
-	cont "find out how good"
-	cont "you really are."
+	text "Нужно биться с"
+	line "другими, чтобы"
+	cont "понять, на что"
+	cont "ты способен."
 	done
 
 _CeruleanGymBattleText2::
-	text "Splash!"
+	text "Плюх!"
 
-	para "I'm first up!"
-	line "Let's do it!"
+	para "Я первая!"
+	line "Приступим!"
 	done
 
 _CeruleanGymEndBattleText2::
-	text "That"
-	line "can't be!"
+	text "Этого"
+	line "не может быть!"
 	prompt
 
 _CeruleanGymAfterBattleText2::
-	text "MISTY is going to"
-	line "keep improving!"
+	text "МИСТИ будет и"
+	line "дальше расти!"
 
-	para "She won't lose to"
-	line "someone like you!"
+	para "Она не проиграет"
+	line "такому, как ты!"
 	done
 
 _GymGuideChampInMakingText::
-	text "Yo! Champ in"
-	line "making!<PARA>@"
+	text "Йо! Будущий"
+	line "чемпион!<PARA>@"
 	text_end
 
 _CeruleanGymGymGuideChampInMakingText::
-	text "Here's my advice!"
+	text "Вот мой совет!"
 
-	para "The LEADER, MISTY,"
-	line "is a pro who uses"
-	cont "water #MON!"
+	para "МИСТИ - профи по"
+	line "водным #МОНАМ!"
 
-	para "You can drain all"
-	line "their water with"
-	cont "plant #MON!"
+	para "Ты можешь осушить"
+	line "их травяными"
+	cont "#МОНАМИ!"
 
-	para "Or, zap them with"
-	line "electricity!"
+	para "Или поджарить их"
+	line "электричеством!"
 	done
 
 _CeruleanGymGymGuideBeatMistyText::
-	text "You beat MISTY!"
-	line "What'd I tell ya?"
+	text "Ты побил МИСТИ!"
+	line "Что я говорил?"
 
-	para "You and me kid,"
-	line "we make a pretty"
-	cont "darn good team!@"
+	para "Мы с тобой,"
+	line "малый, просто"
+	cont "отличная команда!@"
 	text_end
 
 _GymGuideMoreApexChipText::
-	text "I've got two more"
-	line "APEX CHIPs, here!"
+	text "Вот, у меня есть"
+	line "ещё два"
+	cont "АПЕКС-ЧИПА!"
 	prompt
 
 _CeruleanGymGuideApexChipWaterText::
-	text "For water #MON,"
-	line "an APEX CHIP will"
-	cont "evoke a beautiful"
-	cont "ocean or river"
-	cont "biome."
+	text "Для водных"
+	line "#МОНов АПЕКС-ЧИП"
+	cont "создаст прекрас-"
+	cont "ный биом океана"
+	cont "или реки."
 	prompt

@@ -1,146 +1,150 @@
 _ChampionsRoomRivalIntroText::
-	text "<RIVAL>: Hey!"
+	text "<RIVAL>: Эй!"
 
-	para "I was looking"
-	line "forward to seeing"
-	cont "you, <PLAYER>!"
+	para "Я ждал нашей"
+	line "встречи,"
+	cont "<PLAYER>!"
 
-	para "My rival should"
-	line "be strong to keep"
-	cont "me sharp!"
+	para "Мой соперник"
+	line "должен быть"
+	cont "сильным, чтобы я"
+	cont "не расслаблялся!"
 
-	para "While working on"
-	line "#DEX, I looked"
-	cont "all over for"
-	cont "powerful #MON!"
+	para "Пока я вел"
+	line "#ДЕКС, я везде"
+	cont "искал мощных"
+	cont "#МОНОВ!"
 
-	para "Not only that, I"
-	line "assembled teams"
-	cont "that would beat"
-	cont "any #MON type!"
+	para "Более того, я"
+	line "собрал команды,"
+	cont "что побьют любой"
+	cont "тип #МОНов!"
 
-	para "And now!"
+	para "И теперь!"
 
-	para "I'm the #MON"
-	line "LEAGUE champion!"
+	para "Я - чемпион"
+	line "ЛИГИ #МОНов!"
 
-	para "<PLAYER>! Do you"
-	line "know what that"
-	cont "means?"
+	para "<PLAYER>! Ты хоть"
+	line "понимаешь, что"
+	cont "это значит?"
 
-	para "I'll tell you!"
+	para "Я тебе скажу!"
 
-	para "I am the most"
-	line "powerful trainer"
-	cont "in the world!"
+	para "Я - самый сильный"
+	line "тренер в мире!"
 	done
 
 _RivalDefeatedText::
-	text "NO!"
-	line "That can't be!"
-	cont "You beat my best!"
+	text "НЕТ!"
+	line "Быть не может!"
+	cont "Ты побил лучших!"
 
-	para "After all that"
-	line "work to become"
-	cont "LEAGUE champ?"
+	para "После всех трудов"
+	line "чтобы стать"
+	cont "чемпионом ЛИГИ?"
 
-	para "My reign is over"
-	line "already?"
-	cont "It's not fair!"
+	para "Моё правление"
+	line "уже окончено? Это"
+	cont "несправедливо!"
 	prompt
 
 _RivalVictoryText::
-	text "Hahaha!"
-	line "I won, I won!"
+	text "Ха-ха-ха!"
+	line "Я выиграл!"
 
-	para "I'm too good for"
-	line "you, <PLAYER>!"
+	para "Я слишком крут"
+	line "для тебя,"
+	cont "<PLAYER>!"
 
-	para "You did well to"
-	line "even reach me,"
-	cont "<RIVAL>, the"
-	cont "#MON genius!"
+	para "Ты молодец, что"
+	line "вообще дошёл до"
+	cont "меня, гения"
+	cont "#МОНОВ!"
 
-	para "Nice try, loser!"
-	line "Hahaha!"
+	para "Хорошая попытка,"
+	line "лузер! Ха-ха!"
 	prompt
 
 _ChampionsRoomRivalAfterBattleText::
-	text "Why?"
-	line "Why did I lose?"
+	text "Почему?"
+	line "Почему я"
+	cont "проиграл?"
 
-	para "I never made any"
-	line "mistakes raising"
-	cont "my #MON<...>"
+	para "Я не совершил ни"
+	line "единой ошибки,"
+	cont "растя #МОНов<...>"
 
-	para "Darn it! You're"
-	line "the new #MON"
-	cont "LEAGUE champion!"
+	para "Чёрт! Ты - новый"
+	line "чемпион ЛИГИ"
+	cont "#МОНОВ!"
 
-	para "Although I don't"
-	line "like to admit it."
+	para "Хоть мне и не"
+	line "хочется это"
+	cont "признавать."
 	done
 
 _ChampionsRoomOakText::
-	text "OAK: <PLAYER>!"
+	text "ОУК: <PLAYER>!"
 	done
 
 _ChampionsRoomOakCongratulatesPlayerText::
-	text "OAK: So, you won!"
-	line "Congratulations!"
-	cont "You're the new"
-	cont "#MON LEAGUE"
-	cont "champion!"
+	text "ОУК: Ты победил!"
+	line "Поздравляю!"
+	cont "Ты новый чемпион"
+	cont "ЛИГИ #МОНОВ!"
 
-	para "You've grown up so"
-	line "much since you"
-	cont "first left with"
+	para "Ты так вырос с"
+	line "тех пор, как"
+	cont "впервые ушёл с"
 	cont "@"
 	text_ram_namebuffer
 	text "!"
 
-	para "<PLAYER>, you have"
-	line "come of age!"
+	para "<PLAYER>, ты стал"
+	line "настоящим"
+	cont "мужчиной!"
 	done
 
 _ChampionsRoomOakDisappointedWithRivalText::
-	text "OAK: <RIVAL>! I'm"
-	line "disappointed!"
+	text "ОУК: <RIVAL>!"
+	line "Я разочарован!"
 
-	para "I came when I"
-	line "heard you beat"
-	cont "the ELITE FOUR!"
+	para "Я пришёл, как"
+	line "только узнал,"
+	cont "что ты побил"
+	cont "ЭЛИТНУЮ ЧЕТВЁРКУ!"
 
-	para "But, when I got"
-	line "here, you had"
-	cont "already lost!"
+	para "Но когда я дошёл,"
+	line "ты уже успел"
+	cont "проиграть!"
 
-	para "<RIVAL>! Do you"
-	line "understand why"
-	cont "you lost?"
+	para "<RIVAL>! Ты понял"
+	line "почему ты"
+	cont "проиграл?"
 
-	para "You have forgotten"
-	line "to treat your"
-	cont "#MON with"
-	cont "trust and love!"
+	para "Ты забыл, что к"
+	line "#МОНАМ нужно"
+	cont "относиться с"
+	cont "любовью!"
 
-	para "Without them, you"
-	line "will never become"
-	cont "a champ again!"
+	para "Без этого тебе"
+	line "больше никогда"
+	cont "не стать чемпионом!"
 	done
 
 _ChampionsRoomOakComeWithMeText::
-	text "OAK: <PLAYER>!"
+	text "ОУК: <PLAYER>!"
 
-	para "You understand"
-	line "that your victory"
-	cont "was not just your"
-	cont "own doing!"
+	para "Ты понимаешь,"
+	line "что эта победа"
+	cont "не только твоя"
+	cont "заслуга!"
 
-	para "The bond you share"
-	line "with your #MON"
-	cont "is marvelous!"
+	para "Связь между тобой"
+	line "и твоими #МОН"
+	cont "просто чудесна!"
 
 	para "<PLAYER>!"
-	line "Come with me!"
+	line "Иди за мной!"
 	done
