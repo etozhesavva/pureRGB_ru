@@ -4,10 +4,10 @@ _DexCompletionText::
 
 	para "@"
 	text_decimal hDexRatingNumMonsSeen, 1, 3
-	text " #МОНов видел"
+	text " увидел"
 	line "@"
 	text_decimal hDexRatingNumMonsOwned, 1, 3
-	text " #МОНов поймал"
+	text " поймал"
 
 	para "ПРОФ.ОУК"
 	line "Рейтинг:"

@@ -1899,8 +1899,8 @@ _SaveFileUpdateCompleteText::
 
 _SaveFileUpdateWarpText::
 	text "Если перенестись"
-	line "в ПАЛИТРА ТАУН, то"
-	cont "багов от смены"
+	line "в ПАЛИТРА ТАУН,"
+	cont "то багов от смены"
 	cont "версий станет"
 	cont "меньше. Перенес-"
 	para "тись в ПАЛИТРУ?"
