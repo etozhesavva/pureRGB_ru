@@ -347,8 +347,8 @@ BillsHouseActivatePCScript:
 	text_far_end _BillsHousePCInfo
 
 BillsMonListText:
-	db   "EEVEE"
-	next "FLAREON"
-	next "JOLTEON"
-	next "VAPOREON"
-	next "CANCEL@"
+	db   "ИВИ"
+	next "ФЛАРЕОН"
+	next "ДЖОЛТЕОН"
+	next "ВЭЙПОРЕОН"
+	next "ОТМЕНА@"

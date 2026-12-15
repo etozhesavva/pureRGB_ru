@@ -103,5 +103,5 @@ PewterPokecenterBenchGuyText:
 	text_far_end _PewterPokecenterBenchGuyText
 
 BenchGuyName:
-	db "BENCH GUY@"
+	db "ЗАВСЕГДАТАЙ@"
 

@@ -76,10 +76,10 @@ LinkCableHelpText2:
 	text_far_end _LinkCableHelpText2
 
 HowToLinkText:
-	db   "HOW TO LINK"
-	next "COLOSSEUM"
-	next "TRADE CENTER"
-	next "STOP READING@"
+	db   "О СВЯЗИ"
+	next "КОЛЛИЗЕЙ"
+	next "ЦЕНТР ОБМЕНА"
+	next "НАЗАД@"
 
 LinkCableInfoTexts:
 LinkCableInfoText1:
