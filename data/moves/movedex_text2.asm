@@ -80,4 +80,3 @@ _StruggleDexEntry::
 	next "Does heavy recoil"
 	next "to the user"
 	dex
-
