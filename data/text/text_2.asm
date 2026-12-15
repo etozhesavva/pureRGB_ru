@@ -129,15 +129,19 @@ _DexRatingText::
 	text "Рейтинг #ДЕКС<COLON>"
 	done
 
-_GymStatueText::
+_GymSignGenericCallText::
+	db "@"
+_GymSignGenericText::
 	text_ram_stringbuffer
 	text_start
 	line "ЛИДЕР ЗАЛА:"
 	cont "@"
 	text_ram_namebuffer
-	text_start
+	text_end
 
-	para "ПОБЕДИТЕЛИ:@"
+_GymStatueText::
+	text_call _GymSignGenericCallText	
+	text "<PARA>ПОБЕДИТЕЛИ:@"
 	text_end
 
 _GymStatueRival::
@@ -149,7 +153,7 @@ _GymStatueRivalPlayer::
 	cont "<PLAYER>"
 	done
 
-_ViridianCityPokecenterGuyText::
+_ViridianPokecenterBenchGuyText::
 	text "#ЦЕНТР"
 	line "лечит уставших,"
 	cont "раненых или"
@@ -157,7 +161,7 @@ _ViridianCityPokecenterGuyText::
 	cont "#МОНов!"
 	done
 
-_PewterCityPokecenterGuyText::
+_PewterPokecenterBenchGuyText::
 	text "Оох!"
 
 	para "Когда ДЖИГЛИПАФФ"
@@ -168,7 +172,7 @@ _PewterCityPokecenterGuyText::
 	line "Хрр<...>"
 	done
 
-_CeruleanPokecenterGuyText::
+_CeruleanPokecenterBenchGuyText::
 	text "У БИЛЛа много"
 	line "#МОНов!"
 
@@ -176,7 +180,7 @@ _CeruleanPokecenterGuyText::
 	line "коллекционирует!"
 	done
 
-_LavenderPokecenterGuyText::
+_LavenderPokecenterBenchGuyText::
 	text "КЬЮБОНы носят"
 	line "черепа, да?"
 
@@ -191,20 +195,15 @@ _MtMoonPokecenterBenchGuyText::
 	cont "их в <PC>!"
 	done
 
-_RockTunnelPokecenterGuyText::
+_RockTunnelPokecenterBenchGuyText::
 	text "Я слышал, что"
 	line "в ЛАВАНДА ТАУНе"
 	cont "обитают ПРИЗРАКи!"
 	done
 
-_UnusedBenchGuyText1::
-	text "Как же хочется"
-	line "поймать #МОНа."
-	done
-
-_UnusedBenchGuyText2::
-	text "Как же я устал от"
-	line "этого солнца<...>"
+_SafariZoneTiredGuyText::
+	text "Я устал от всего"
+	line "этого веселья<...>"
 	done
 
 ;_UnusedBenchGuyText3::
@@ -213,7 +212,7 @@ _UnusedBenchGuyText2::
 ;	cont "SAFARI ZONE."
 ;	done
 
-_VermilionPokecenterGuyText::
+_VermilionPokecenterBenchGuyText::
 	text "Это правда, что"
 	line "чем выше уровень"
 	cont "#МОНа, тем он"
@@ -229,13 +228,13 @@ _VermilionPokecenterGuyText::
 	cont "#МОНов."
 	done
 
-_CeladonCityPokecenterGuyText::
+_CeladonPokecenterBenchGuyText::
 	text "Был бы у меня ВЕ-"
 	line "ЛОСИПЕД я б пошёл"
 	cont "на ВЕЛО ДОРОГУ!"
 	done
 
-_FuchsiaCityPokecenterGuyText::
+_FuchsiaPokecenterBenchGuyText::
 	text "Если ты изучаешь"
 	line "#МОНов, посети"
 	cont "САФАРИ."
@@ -244,7 +243,7 @@ _FuchsiaCityPokecenterGuyText::
 	line "редких #МОНов."
 	done
 
-_CinnabarPokecenterGuyText::
+_CinnabarPokecenterBenchGuyText::
 	text "Даже после отмены"
 	line "эволюции #МОН"
 	cont "может выучить"
@@ -269,7 +268,7 @@ _SaffronCityPokecenterGuyText2::
 	cont "Это прекрасно!"
 	done
 
-_CeladonCityHotelText::
+_CeladonHotelBenchGuyText::
 	text "Сестра взяла меня"
 	line "с собой в отпуск!"
 	done
@@ -312,10 +311,11 @@ _GameOverText::
 _RangerHuntSuccessText::
 	text "ГГ: <PLAYER>"
 	line "победил всех"
-	cont "5 РЭЙНДЖЕРов!!"
-
-	para "Поздравляем!"
-	done
+	cont "5-ых РЭЙНДЖЕРов!!"
+    para "@"
+	text_far _GenericCongratulationsText
+	sound_get_item_2
+	text_end
 
 _CinnabarGymQuizStartText::
 	text "#МОН Quiz!"
@@ -499,16 +499,15 @@ _TurnPageText::
 	done
 
 _ViridianSchoolNotebookText5::
-	text "ДЕВОЧКА: Эй! Не"
-	line "смотри на мои"
-	cont "записи!@"
+	text "ДЕВОЧКА" ; fall through
+_ViridianSchoolHeyDontLookAtNotes::
+	db ": Эй! Не"
+	line "читай дневник!@"
 	text_end
 
 _ViridianSchoolNotebookTextGus::
-	text "ГУС: Эй! не"
-	line "смотри на мои"
-	cont "записи!@"
-	text_end
+	text "ГУС@"
+	text_jump _ViridianSchoolHeyDontLookAtNotes
 
 _ViridianSchoolNotebookText1::
 	text "Взглянем на"
@@ -587,11 +586,6 @@ _FightingDojoText::
 	text "БОЕВОЕ ДОДЗЁ"
 	done
 
-_IndigoPlateauHQText::
-	text "ПЛАТО ИНДИГО"
-	line "ЛИГА #МОНов"
-	done
-
 _RedBedroomSNESText::
 	text "<PLAYER> играет"
 	line "в СУПЕР НИНТЕНДО!"
@@ -603,20 +597,14 @@ _Route15UpstairsBinocularsText::
 	para "Большая сияющая"
 	line "птица летит в"
 	cont "сторону моря."
-	done
+	prompt
 
-_AerodactylFossilText::
-	text "Окаменелый"
-	line "АЭРОДАКТИЛ"
-	line "Примитивный и"
-	cont "редкий #МОН."
-	done
-
-_KabutopsFossilText::
-	text "Окаменелый"
-	line "КАБУТОПС"
-	line "Примитивный и"
-	cont "редкий #МОН."
+_AerodactylKabutopsFossilText::
+	text "@"
+	text_ram wNameBuffer
+	text " Окаменелость"
+	line "Древний и редкий"
+	cont "#МОН."
 	done
 
 _LinkCableHelpText1::
@@ -733,26 +721,36 @@ _VermilionGymTrashText::
 
 _VermilionGymTrashSuccessText1::
 	text "Эй! Под мусором"
-	line "есть рычаг!"
-	cont "Дёрну-ка!"
+	line "есть кнопка!@"
+	text_jump _VermilionGymTurnItOn
 
-	para "Первый электро-"
-	line "замок открылся!@"
-	text_end
+_VermilionGymTurnItOn::
+	cont "Нажми на нее!"
+	done
+
+_VermilionGym1stElectricLock::
+	text "1-й@"
+	text_jump _VermilionTheElectricLockOpened
+
+_VermilionGym2ndElectricLock::
+	text "2-й@"
+	text_jump _VermilionTheElectricLockOpened
+
+_VermilionTheElectricLockOpened::
+	db " электрозамок"
+	line "открылся!"
+	done
 
 _VermilionGymTrashSuccessText2::
 	text "Эй! Под мусором"
-	line "ещё один рычаг!"
-	cont "Дёрну-ка!"
-	prompt
+	line "есть еще одна"
+	cont "кнопка!@"
+	text_jump _VermilionGymTurnItOn
 
 _VermilionGymTrashSuccessText3::
-	text "Второй электро-"
-	line "замок открылся!"
-
-	para "Механическая дверь"
-	line "открылась!@"
-	text_end
+	text "Автоматическая"
+	line "дверь открылась!"
+	done
 
 ;_VermilionGymTrashFailText::
 ;	text "Nope! There's"
@@ -786,20 +784,15 @@ _FoundHiddenCoinsText::
 	text "<PLAYER> нашёл"
 	line "@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " монеты!@"
-	text_end
-
-_FoundHiddenCoins2Text::
-	text "<PLAYER> нашёл"
-	line "@"
-	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " монеты!@"
+	text " монет!@"
+	sound_get_item_2
 	text_end
 
 _DroppedHiddenCoinsText::
 	text_start
-	para "Упс! Несколько"
-	line "монет упало!"
+
+	para "Упс! Уронил"
+	line "немного ммонет!"
 	done
 
 _IndigoPlateauStatuesText1::
@@ -1095,17 +1088,17 @@ _MoveIsDisabledText::
 	text " отключена!"
 	prompt
 
-_MonName1Text::
+_ActorNameText::
 	text "<USER>@"
 	text_end
 
-_UsedText::
+_UsedMoveText::
 	text_start
 	line "исп. @"
 	text_end
 
-_InsteadText::
-	text "однако,"
+_UsedInsteadText::
+	text "вместо этого,"
 	cont "@"
 	text_end
 
@@ -1188,10 +1181,10 @@ _SubstituteBrokeText::
 	line "<TARGET>!"
 	prompt
 
-_BuildingRageText::
-	text "Ярость <USER>"
-	line "накапливается!"
-	prompt
+;_BuildingRageText::
+;	text "<USER>'s"
+;	line "RAGE is building!"
+;	prompt
 
 _MirrorMoveFailedText::
 	text "ОТРАЖЕНИЕ"
@@ -1231,6 +1224,7 @@ _GrewLevelText::
 	line "до уровня @"
 	text_decimal wCurEnemyLevel, 1, 3
 	text "!@"
+	sound_level_up
 	text_end
 
 _WildMonAppearedText::
@@ -1368,8 +1362,17 @@ _PartyMenuNormalText::
 	done
 
 _PartyMenuItemUseText::
-	text "На каком #МОНе"
-	line "использовать вещь?"
+	text "К какому <PK><MN>"
+	line "применить@"
+	text_ram_namebuffer
+	text "?"
+	done
+
+_PartyMenuItemUseFullText::
+	text "К какому #МОН"
+	line "применить@"
+	text_ram_namebuffer
+	text "?"
 	done
 
 _PartyMenuBattleText::
@@ -1447,6 +1450,8 @@ _RareCandyText::
 	line "до уровня @"
 	text_decimal wCurEnemyLevel, 1, 3
 	text "!@"
+	sound_get_item_1 ; probably supposed to play SFX_LEVEL_UP but the wrong music bank is loaded
+	text_promptbutton
 	text_end
 
 _TurnedOnPC1Text::
@@ -1455,20 +1460,18 @@ _TurnedOnPC1Text::
 	prompt
 
 _AccessedBillsPCText::
-	text "Вход в <PC>"
-	line "БИЛЛа."
-
-	para "Вход в систему"
-	line "склада #МОНов."
+	text "Выполнен вход"
+	line "в <PC> БИЛЛА."
+	; fall through
+_AccessedMonStorageSystemText::
+	para "Открыта система"
+	line "хранения #МОН."
 	prompt
 
 _AccessedSomeonesPCText::
-	text "Вход в чей-то"
-	line "<PC>."
-
-	para "Вход в систему"
-	line "склада #МОНов."
-	prompt
+	text "Выполнен вход"
+	line "в чей-то <PC>.@"
+	text_jump _AccessedMonStorageSystemText
 
 _AccessedMyPCText::
 	text "Вход в мой <PC>."
@@ -1572,15 +1575,11 @@ _WhatText::
 	text "Что?"
 	done
 
-_ViewModeText::
-	text "Режим просмотра"
-	line "БОКСов."
-	done
-
-_DepositWhichMonText::
-	text "Положить какого"
-	line "#МОНа?"
-	done
+; PureRGBnote: unused text
+;_DepositWhichMonText::
+;	text "Deposit which?"
+;	line "#MON?"
+;	done
 
 _MonWasStoredText::
 	text_ram_stringbuffer
@@ -1623,10 +1622,11 @@ _CantTakeMonText::
 	line "#МОНа."
 	prompt
 
-_ReleaseWhichMonText::
-	text "Какого #МОНа"
-	line "отпустить?"
-	done
+; PureRGBnote: CHANGED: now unused text
+;_ReleaseWhichMonText::
+;	text "Release which"
+;	line "#MON?"
+;	done
 
 _OnceReleasedText::
 	text "Если отпустить,"
@@ -1653,6 +1653,7 @@ _PressStartToReleaseText::
 _RequireCoinCaseText::
 	text "Необходим ЧЕХОЛ"
 	line "ДЛЯ МОНЕТ!@"
+	text_waitbutton
 	text_end
 
 _ExchangeCoinsForPrizesText::
@@ -1670,8 +1671,9 @@ _HereYouGoText::
 	text_end
 
 _GoodChoice::
-	text "Хороший выбор!"
-	done
+	text "Хороший выбор!@"
+	text_waitbutton
+	text_end
 
 _SoYouWantPrizeText::
 	text "Так, ты хочешь"
@@ -1681,17 +1683,21 @@ _SoYouWantPrizeText::
 	done
 
 _SorryNeedMoreCoinsText::
-	text "Извини, нужно"
+	text "Увы, тебе нужно"
 	line "больше монет.@"
+	text_waitbutton
 	text_end
 
 _OopsYouDontHaveEnoughRoomText::
-	text "Упс! У тебя не"
-	line "хватает места!@"
+	text "Ой! У тебя"
+	line "недостаточно"
+	cont "места.@"
+	text_waitbutton
 	text_end
 
 _OhFineThenText::
-	text "Оу, тогда ладно.@"
+	text "Ох, ну ладно.@"
+	text_waitbutton
 	text_end
 
 _GetDexRatedText::
@@ -1700,8 +1706,9 @@ _GetDexRatedText::
 	done
 
 _ClosedOaksPCText::
-	text "Закрыто соединение"
-	line "с ПК ПРОФ.ОУКа.@"
+	text "Связь с <PC>"
+	line "ОУКА прервана.@"
+	text_waitbutton
 	text_end
 
 _AccessedOaksPCText::
@@ -1819,14 +1826,15 @@ _WillBeTradedText::
 ;	text " ERROR."
 ;	done
 
-_ContCharText::
-	text "<_CONT>@"
-	text_end
-
 _CantDepositSSTicketText::
 	text "Тебе понадобится"
 	line "этот билет чтобы"
 	cont "быть на С.С.АННА!"
+	prompt
+
+_CantDepositBikeText::
+	text "You're riding it!"
+	line "Can't deposit now!"
 	prompt
 
 _SpiritAppearedNextLine::
@@ -1897,3 +1905,8 @@ _SaveFileUpdateWarpText::
 	cont "меньше. Перенес-"
 	para "тись в ПАЛИТРУ?"
 	done
+
+_MimicNoPointText::
+	text "No point in"
+	line "mimicking MIMIC!"
+	prompt

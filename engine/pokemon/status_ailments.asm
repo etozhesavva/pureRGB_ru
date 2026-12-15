@@ -10,37 +10,17 @@ PrintStatusAilment::
 	jr nz, .par
 	and SLP_MASK
 	ret z
-	ld a, "С"
-	ld [hli], a
-	ld a, "О"
-	ld [hli], a
-	ld [hl], "Н"
+	ld_hli_a_string "СОН"
 	ret
 .psn
-	ld a, "О"
-	ld [hli], a
-	ld a, "Т"
-	ld [hli], a
-	ld [hl], "Р"
+	ld_hli_a_string "ОТР"
 	ret
 .brn
-	ld a, "О"
-	ld [hli], a
-	ld a, "Ж"
-	ld [hli], a
-	ld [hl], "Г"
+	ld_hli_a_string "ОЖГ"
 	ret
 .frz
-	ld a, "З"
-	ld [hli], a
-	ld a, "М"
-	ld [hli], a
-	ld [hl], "Р"
+	ld_hli_a_string "ЗМР"
 	ret
 .par
-	ld a, "П"
-	ld [hli], a
-	ld a, "А"
-	ld [hli], a
-	ld [hl], "Р"
+	ld_hli_a_string "ПАР"
 	ret

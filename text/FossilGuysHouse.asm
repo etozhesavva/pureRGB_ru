@@ -168,6 +168,7 @@ _FossilGuyGoToCinnabarText::
 
 	para "Я не смогу"
 	line "попасть в ЛАБУ"
+	cont "КИНОВАРИ"
 	cont "пока не починю."
 
 	para "Тебе придется"

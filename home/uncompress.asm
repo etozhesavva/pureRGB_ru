@@ -5,17 +5,29 @@
 
 ; bankswitches and runs _UncompressSpriteData
 ; bank is given in a, sprite input stream is pointed to in wSpriteInputPtr
+; PureRGBNote: CHANGED: In battle on GBC we will set 2x CPU mode during uncompress as it speeds it up quite a bit. 
+; Otherwise battle runs at 1x CPU speed to keep animations correct.
 UncompressSpriteData::
 	ld b, a
 	ldh a, [hLoadedROMBank]
 	push af
 	ld a, b
 	call SetCurBank
-	ld a, SRAM_ENABLE
-	ld [MBC1SRamEnable], a
+	ld a, [wIsInBattle]
+	and a
+	jr z, .notBattle
+	callfar GBCSetCPU2xSpeed
+.notBattle
+	ld a, RAMG_SRAM_ENABLE
+	ld [rRAMG], a
 	xor a
-	ld [MBC1SRamBank], a
+	ld [rRAMB], a
 	call _UncompressSpriteData
+	ld a, [wIsInBattle]
+	and a
+	jr z, .notBattle2
+	callfar GBCSetCPU1xSpeed
+.notBattle2
 	pop af
 	jp SetCurBank
 
@@ -25,8 +37,8 @@ _UncompressSpriteData::
 	lb bc, HIGH(2 * SPRITEBUFFERSIZE), LOW(2 * SPRITEBUFFERSIZE)
 	xor a
 	call FillMemory           ; clear sprite buffer 1 and 2
-	ld a, $1
-	ld [wSpriteInputBitCounter], a
+	ld a, %10000000 ; PureRGBnote: CHANGED: only the marker bit, so the first ReadNextInputBit loads a byte
+	ld [wSpriteInputCurByte], a
 	ld a, $3
 	ld [wSpriteOutputBitOffset], a
 	xor a
@@ -239,20 +251,27 @@ WriteSpriteBitsToBuffer::
 	ret
 
 ; reads next bit from input stream and returns it in a
+; returns the next input bit in a (0 or 1), with the z flag set if it's 0
+;;;;;;;;;; PureRGBnote: OPTIMIZED: wSpriteInputCurByte holds the bits that haven't been read yet, followed by a single
+;;;;;;;;;; marker bit. So no separate bit counter is needed: when shifting out a bit leaves 0, only the marker was left
+;;;;;;;;;; and the next input byte is loaded.
 ReadNextInputBit::
-	ld a, [wSpriteInputBitCounter]
-	dec a
-	jr nz, .curByteHasMoreBitsToRead
-	call ReadNextInputByte
-	ld [wSpriteInputCurByte], a
-	ld a, $8
-.curByteHasMoreBitsToRead
-	ld [wSpriteInputBitCounter], a
 	ld a, [wSpriteInputCurByte]
-	rlca
+	add a ; carry = next bit
+	jr z, .nextByte
 	ld [wSpriteInputCurByte], a
-	and $1
+	sbc a ; a = $ff if the bit is 1, 0 otherwise
+	and 1
 	ret
+.nextByte
+	call ReadNextInputByte
+	scf
+	adc a ; carry = top bit of the new byte, marker bit shifted in at the bottom
+	ld [wSpriteInputCurByte], a
+	sbc a
+	and 1
+	ret
+;;;;;;;;;;
 
 ; reads next byte from input stream and returns it in a
 ReadNextInputByte::
@@ -458,7 +477,7 @@ DecodeNybble1TableFlipped::
 	dn $e, $6
 	dn $2, $a
 
-; combines the two loaded chunks with xor (the chunk loaded second is the destination). The source chunk is differeintial decoded beforehand.
+; combines the two loaded chunks with xor (the chunk loaded second is the destination). The source chunk is differential decoded beforehand.
 XorSpriteChunks::
 	xor a
 	ld [wSpriteCurPosX], a
@@ -556,7 +575,7 @@ ResetSpriteBufferPointers::
 NybbleReverseTable::
 	db $0, $8, $4, $c, $2, $a, $6, $e, $1, $9, $5, $d, $3, $b, $7, $f
 
-; combines the two loaded chunks with xor (the chunk loaded second is the destination). Both chunks are differeintial decoded beforehand.
+; combines the two loaded chunks with xor (the chunk loaded second is the destination). Both chunks are differential decoded beforehand.
 UnpackSpriteMode2::
 	call ResetSpriteBufferPointers
 	ld a, [wSpriteFlipped]

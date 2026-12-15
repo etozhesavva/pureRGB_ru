@@ -1,4 +1,4 @@
-PromptUserToPlaySlots:
+PromptUserToPlaySlots::
 	call SaveScreenTilesToBuffer2
 	ld a, BANK(DisplayTextIDInit)
 	ASSERT BANK(DisplayTextIDInit) == 1 << BIT_NO_AUTO_TEXT_BOX
@@ -16,26 +16,24 @@ PromptUserToPlaySlots:
 	xor a
 	ld [hli], a
 	ld [hl], SMILE_BUBBLE
-	predef EmotionBubble
+	callfar EmotionBubble
 	call GBPalWhiteOutWithDelay3
 	call LoadSlotMachineTiles
 	call LoadFontTilePatterns
-	ld b, SET_PAL_SLOTS
+	ld d, SET_PAL_SLOTS
 	call RunPaletteCommand
 	call GBPalNormal
 	ld a, $e4
 	ldh [rOBP0], a
 	call UpdateGBCPal_OBP0 ; shinpokerednote: gbcnote: gbc color code from yellow 
-	ld hl, wStatusFlags5
-	set BIT_NO_TEXT_DELAY, [hl]
+	call DisableTextDelay
 	xor a
 	ld [wSlotMachineAllowMatchesCounter], a
 	ld hl, wStoppingWhichSlotMachineWheel
 	ld bc, $14
 	call FillMemory
 	call MainSlotMachineLoop
-	ld hl, wStatusFlags5
-	res BIT_NO_TEXT_DELAY, [hl]
+	call EnableTextDelay
 	xor a
 	ld [wSlotMachineAllowMatchesCounter], a
 	call GBPalWhiteOutWithDelay3
@@ -52,8 +50,7 @@ PromptUserToPlaySlots:
 	jp CloseTextDisplay
 
 PlaySlotMachineText:
-	text_far _PlaySlotMachineText
-	text_end
+	text_far_end _PlaySlotMachineText
 
 MainSlotMachineLoop:
 	call SlotMachine_PrintCreditCoins
@@ -66,7 +63,7 @@ MainSlotMachineLoop:
 	rst _PrintText
 	call SaveScreenTilesToBuffer1
 .loop
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	ld [wMenuWatchedKeys], a
 	ld a, 2
 	ld [wMaxMenuItem], a
@@ -85,7 +82,7 @@ MainSlotMachineLoop:
 	ld de, CoinMultiplierSlotMachineText
 	call PlaceString
 	call HandleMenuInput
-	and B_BUTTON
+	and PAD_B
 	jp nz, LoadScreenTilesFromBuffer1
 	ld a, [wCurrentMenuItem]
 	n_sub_a 3
@@ -148,24 +145,19 @@ CoinMultiplierSlotMachineText:
 	next "×1@"
 
 OutOfCoinsSlotMachineText:
-	text_far _OutOfCoinsSlotMachineText
-	text_end
+	text_far_end _OutOfCoinsSlotMachineText
 
 BetHowManySlotMachineText:
-	text_far _BetHowManySlotMachineText
-	text_end
+	text_far_end _BetHowManySlotMachineText
 
 StartSlotMachineText:
-	text_far _StartSlotMachineText
-	text_end
+	text_far_end _StartSlotMachineText
 
 NotEnoughCoinsSlotMachineText:
-	text_far _NotEnoughCoinsSlotMachineText
-	text_end
+	text_far_end _NotEnoughCoinsSlotMachineText
 
 OneMoreGoSlotMachineText:
-	text_far _OneMoreGoSlotMachineText
-	text_end
+	text_far_end _OneMoreGoSlotMachineText
 
 SlotMachine_SetFlags:
 	ld hl, wSlotMachineFlags
@@ -205,7 +197,7 @@ SlotMachine_SpinWheels:
 	call SlotMachine_AnimWheel2
 	call SlotMachine_AnimWheel3
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	dec c
 	jr nz, .loop1
@@ -221,7 +213,7 @@ SlotMachine_SpinWheels:
 	xor $1
 	inc a
 	ld c, a
-	rst _DelayFrames
+	rst DelayFrames
 	jr .loop2
 
 ; Note that the wheels can only stop when a symbol is centred in the wheel
@@ -440,7 +432,7 @@ SlotMachine_CheckForMatches:
 	ld h, [hl]
 	ld l, a
 	ld de, wStringBuffer
-	ld bc, 4
+	ld bc, 4 ; every SlotReward*Text is at most 4 bytes
 	rst _CopyData
 	pop hl
 	call hl_caller
@@ -450,7 +442,7 @@ SlotMachine_CheckForMatches:
 	ldh [rBGP], a
 	call UpdateGBCPal_BGP ; shinpokerednote: gbcnote: gbc color code from yellow 
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	dec b
 	jr nz, .flashScreenLoop
 	ld hl, wPayoutCoins
@@ -481,8 +473,7 @@ SymbolLinedUpSlotMachineText:
 	ret
 
 LinedUpText:
-	text_far _LinedUpText
-	text_end
+	text_far_end _LinedUpText
 
 SlotRewardPointers:
 	dw SlotReward300Func
@@ -515,8 +506,7 @@ SlotReward15Text:
 ;;;;;;;;;;
 
 NotThisTimeText:
-	text_far _NotThisTimeText
-	text_end
+	text_far_end _NotThisTimeText
 
 ; compares the slot machine tiles at bc, de, and hl
 SlotMachine_CheckForMatch:
@@ -629,7 +619,7 @@ SlotMachine_PrintWinningSymbol:
 	inc a
 	ld [hl], a
 	hlcoord 18, 16
-	ld [hl], "▼"
+	ld [hl], '▼'
 	ret
 
 SlotMachine_SubtractBetFromPlayerCoins:
@@ -722,7 +712,7 @@ SlotMachine_PayCoinsToPlayer:
 	jr z, .skip2
 	srl c ; c = 4 (make the the coins transfer faster if the symbol wasn't cherries)
 .skip2
-	rst _DelayFrames
+	rst DelayFrames
 	jr .loop
 
 SlotMachine_PutOutLitBalls:
@@ -841,7 +831,7 @@ SlotMachine_HandleInputWhileWheelsSpin:
 	rst _DelayFrame
 	call JoypadLowSensitivity
 	ldh a, [hJoy5]
-	and A_BUTTON
+	and PAD_A
 	ret z
 	ld hl, wStoppingWhichSlotMachineWheel
 	ld a, [hl]

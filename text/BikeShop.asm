@@ -28,6 +28,7 @@ _BikeShopExchangedVoucherText::
 	text "<PLAYER> обменял"
 	line "свой КУПОН"
 	cont "на ВЕЛОСИПЕД.@"
+	sound_get_key_item
 	text_end
 
 _BikeShopComeAgainText::

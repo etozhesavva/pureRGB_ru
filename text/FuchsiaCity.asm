@@ -59,65 +59,47 @@ _FuchsiaCitySafariZoneSignText::
 	done
 
 _FuchsiaCityGymSignText::
-	text "ГОРОД ФУКСИЯ"
-	line "ЗАЛ #МОНов"
-	cont "ЛИДЕР: КОГА"
-
-	para "Ядовитый"
-	line "мастер-ниндзя"
+	text "Ядовитый"
+	line "Мастер Ниндзя"
 	done
 
-_FuchsiaCityChanseySignText::
-	text "Имя: ЧЕНСИ"
+_GenericFuchsiaZooNameText::
+	text "Имя: @"
+	text_ram_namebuffer
+	text "<PROMPT>"
+	text_end
 
-	para "Поймать её -"
-	line "чистая удача."
+_FuchsiaCityChanseySignText::
+	text "Поймать его -"
+	line "дело случая."
 	prompt
 
 _FuchsiaCityVoltorbSignText::
-	text "Имя: ВОЛЬТОРБ"
-
-	para "Вылитый"
-	line "#-БОЛЛ."
+	text "Точная копия"
+	line "#-БОЛЛА."
 	prompt
 
 _FuchsiaCityKangaskhanSignText::
-	text "Имя: КАНГАСХАН"
-
-	para "Материнский"
-	line "#МОН, растят"
-	cont "детеныша в сумке"
-	cont "на животе."
+	text "Мать-#МОН"
+	line "Растит детеныша"
+	cont "в сумке на"
+	cont "своем животе."
 	prompt
 
 _FuchsiaCitySlowpokeSignText::
-	text "Имя: СЛОУПОК"
-
-	para "Дружелюбный и"
+	text "Дружелюбный и"
 	line "очень медленный."
 	prompt
 
 _FuchsiaCityLaprasSignText::
-	text "Имя: ЛАПРАС"
-
-	para "Также известен"
-	line "как король морей"
+	text "Также известен"
+	line "как царь морей."
 	prompt
 
-_FuchsiaCityFossilSignOmanyteText::
-	text "Имя: ОМАНИТ"
-
-	para "Этот #МОН был"
-	line "воскрешен из"
-	cont "окаменелостей."
-	prompt
-
-_FuchsiaCityFossilSignKabutoText::
-	text "Имя: КАБУТО"
-
-	para "Этот #МОН был"
-	line "воскрешен из"
-	cont "окаменелостей."
+_FuchsiaCityFossilSignText::
+	text "#МОН, которого"
+	line "воскресили из"
+	cont "окаменелости."
 	prompt
 
 _FuchsiaCityFossilSignUndeterminedText::

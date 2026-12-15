@@ -102,12 +102,12 @@ _ApexChipPutOnPokeballText::
 	rst _PlaySound
 	call WaitForSoundToFinish
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, SFX_TRADE_MACHINE
 	rst _PlaySound
 	call WaitForSoundToFinish
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	rst TextScriptEnd
 
 _ApexChipDVsMaxedText::
@@ -203,8 +203,8 @@ _ItemfinderFoundNothingText::
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "ОД какой техники"
-	line "повысить?"
+	text "Какому приему"
+	line "поднять макс. ОД?"
 	done
 
 _RestorePPWhichTechniqueText::
@@ -214,9 +214,9 @@ _RestorePPWhichTechniqueText::
 
 _PPMaxedOutText::
 	text_ram_stringbuffer
-	text " ОД"
-	line "уже на"
-	cont "максимуме."
+	text_start
+	line "уже имеет"
+	cont "максимум ОД."
 	prompt
 
 _PPIncreasedText::

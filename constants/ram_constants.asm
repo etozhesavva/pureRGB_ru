@@ -63,6 +63,7 @@ DEF BIT_NO_PREVIOUS_MAP EQU 7
 
 ; wCurrentBoxNum
 DEF BIT_HAS_CHANGED_BOXES EQU 7
+DEF BOX_NUM_MASK EQU %01111111
 
 ; wObtainedBadges
 	const_def
@@ -118,10 +119,10 @@ DEF BIT_HAS_CHANGED_BOXES EQU 7
 	const BIT_UNKNOWN_5_1             ; 1
 	const BIT_UNKNOWN_5_2             ; 2
 	const_skip                        ; 3 ; unused
-	const BIT_UNKNOWN_5_4             ; 4
+	const_skip                        ; 4 ; unused but used to be BIT_UNKNOWN_5_4
 	const BIT_DISABLE_JOYPAD          ; 5
 	const BIT_NO_TEXT_DELAY           ; 6
-	const BIT_SCRIPTED_MOVEMENT_STATE ; 7 ; TODO: check if it's set when scripting NPC movement but not player
+	const BIT_SCRIPTED_MOVEMENT_STATE ; 7 
 
 ; wStatusFlags6
 	const_def
@@ -251,3 +252,6 @@ DEF PALETTES_YELLOW2    EQU  %01000011
 	const ITEM_DUPLICATION_ACTIVE
 
 ;;;;;;;;;;
+
+; rLCDC
+DEF LCDC_DEFAULT EQU LCDC_ON | LCDC_WIN_9C00 | LCDC_WIN_ON | LCDC_BLOCK21 | LCDC_BG_9800 | LCDC_OBJ_8 | LCDC_OBJ_ON | LCDC_BG_ON

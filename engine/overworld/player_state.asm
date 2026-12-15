@@ -65,7 +65,6 @@ CheckForceBikeOrSurf::
 	set BIT_ALWAYS_ON_BIKE, [hl]
 	ld a, BIKING
 	ld [wWalkBikeSurfState], a
-	ld [wWalkBikeSurfStateCopy], a
 	jp ForceBikeOrSurf
 .incorrectMap
 	inc hl
@@ -75,7 +74,6 @@ CheckForceBikeOrSurf::
 .forceSurfing
 	ld a, SURFING
 	ld [wWalkBikeSurfState], a
-	ld [wWalkBikeSurfStateCopy], a
 	jp ForceBikeOrSurf
 
 INCLUDE "data/maps/force_bike_surf.asm"
@@ -250,7 +248,7 @@ PrintSafariZoneSteps::
 	cp 10
 	jr nc, .tenOrMore
 	hlcoord 5, 3
-	ld [hl], " "
+	ld [hl], ' '
 .tenOrMore
 	hlcoord 6, 3
 	ld de, wNumSafariBalls
@@ -282,9 +280,6 @@ RangersLeftText:
 
 RangersLeftText2:
 	db "Ост.: @"
-
-GetTileAndCoordsInFrontOfPlayer:
-	call GetPredefRegisters
 
 _GetTileAndCoordsInFrontOfPlayer::
 	ld a, [wYCoord]
@@ -378,7 +373,7 @@ GetTileTwoStepsInFrontOfPlayer:
 	ld [wTileInFrontOfPlayer], a
 	ret
 
-CheckForCollisionWhenPushingBoulder:
+CheckForCollisionWhenPushingBoulder::
 	call GetTileTwoStepsInFrontOfPlayer
 ;;;;;;;;;; PureRGBnote: CHANGED: unified code for checking if a tile is passable
 	push bc

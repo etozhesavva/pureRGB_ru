@@ -40,4 +40,5 @@ _Route15GateUpstairsRemoveBoosterText::
 _Route15GateUpstairsDoneText::
 	text "Готово! Вот"
 	line "БУСТЕР ЧИП!@"
+	sound_get_item_1
 	text_end

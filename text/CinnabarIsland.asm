@@ -27,11 +27,7 @@ _CinnabarIslandPokemonLabSignText::
 	done
 
 _CinnabarIslandGymSignText::
-	text "КИНОВАРЬ"
-	line "ЗАЛ #МОНОВ"
-	cont "ЛИДЕР: БЛЕЙН"
-
-	para "Вспыльчивый"
+	text "Вспыльчивый"
 	line "мастер викторин!"
 	done
 

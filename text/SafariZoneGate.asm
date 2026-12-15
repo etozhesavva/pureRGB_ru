@@ -42,6 +42,7 @@ _SafariZoneEntranceSafariBallsReceived::
 
 	para "<PLAYER> получил"
 	line "30 САФАРИ-БОЛЛОВ@"
+	sound_get_item_1
 	text_end
 
 _SafariZoneRangerHunt::

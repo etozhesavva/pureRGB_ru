@@ -7,9 +7,9 @@ _JumpMoveEffect:
 	ldh a, [hWhoseTurn]
 	and a
 	ld a, [wPlayerMoveEffect]
-	jr z, .next1
+	jr z, .next
 	ld a, [wEnemyMoveEffect]
-.next1
+.next
 	dec a ; subtract 1, there is no special effect for 00
 	add a ; x2, 16bit pointers
 	ld hl, MoveEffectPointerTable
@@ -111,16 +111,14 @@ PoisonEffect:
 	ret nz
 .didntAffect
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	jp PrintDidntAffectText
 
 PoisonedText:
-	text_far _PoisonedText
-	text_end
+	text_far_end _PoisonedText
 
 BadlyPoisonedText:
-	text_far _BadlyPoisonedText
-	text_end
+	text_far_end _BadlyPoisonedText
 
 DrainHPEffect:
 	jpfar DrainHPEffect_
@@ -181,7 +179,7 @@ FreezeBurnParalyzeEffect:
 	jr z, .burn1
 	cp FREEZE_SIDE_EFFECT1
 	jr z, .freeze1
-; .paralyze1
+; paralyze1
 	ld a, 1 << PAR
 	ld [wEnemyMonStatus], a
 	call QuarterSpeedDueToParalysis ; quarter speed of affected mon
@@ -246,7 +244,7 @@ FreezeBurnParalyzeEffect:
 	jr z, .burn2
 	cp FREEZE_SIDE_EFFECT1
 	jr z, .freeze2
-; .paralyze2
+; paralyze2
 	ld a, 1 << PAR
 	ld [wBattleMonStatus], a
 	call QuarterSpeedDueToParalysis
@@ -276,16 +274,13 @@ PrintMayNotAttackText:
 	jr PrintFrozenText.printDone
 
 FrozenText:
-	text_far _FrozenText
-	text_end
+	text_far_end _FrozenText
 
 BurnedText:
-	text_far _BurnedText
-	text_end
+	text_far_end _BurnedText
 
 ParalyzedMayNotAttackText:
-	text_far _ParalyzedMayNotAttackText
-	text_end
+	text_far_end _ParalyzedMayNotAttackText
 
 CheckDefrost:
 ; any fire-type move that has a chance inflict burn (all but Fire Spin) will defrost a frozen target
@@ -301,7 +296,7 @@ CheckDefrost:
 	ld [wEnemyMonStatus], a ; set opponent status to 00 ["defrost" a frozen monster]
 	ld hl, wEnemyMon1Status
 	ld a, [wEnemyMonPartyPos]
-	ld bc, wEnemyMon2 - wEnemyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	jr .common
 .opponent
 	ld a, [wEnemyMoveType] ; same as above with addresses swapped
@@ -310,7 +305,7 @@ CheckDefrost:
 	ld [wBattleMonStatus], a
 	ld hl, wPartyMon1Status
 	ld a, [wPlayerMonNumber]
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 .common
 	call AddNTimes
 	xor a
@@ -322,8 +317,7 @@ CheckDefrost:
 
 
 FireDefrostedText:
-	text_far _FireDefrostedText
-	text_end
+	text_far_end _FireDefrostedText
 
 ; PureRGBnote: ADDED: increases attack, special, and speed as a move effect. Used with Meditate.
 AttackSpecialSpeedUpEffect:
@@ -629,7 +623,7 @@ UpdateStatDone:
 .playerTurn
 ;;;;;;;;;; PureRGBnote: ADDED: certain stat modifiers don't need to do the animation here
 	CheckFlag FLAG_SKIP_STAT_ANIMATION
-	jr nz, .skipAnimation
+	jr nz, .applyBadgeBoostsAndStatusPenalties
 ;;;;;;;;;;
 	ld a, [de]
 	cp MINIMIZE
@@ -646,7 +640,6 @@ UpdateStatDone:
 	pop de
 .notMinimize
 	call PlayCurrentMoveAnimation
-.skipAnimation
 	ld a, [de]
 	cp MINIMIZE
 	jr nz, .applyBadgeBoostsAndStatusPenalties
@@ -734,8 +727,7 @@ GreatlyRoseText:
 	text_far _GreatlyRoseText
 ; fallthrough
 RoseText:
-	text_far _RoseText
-	text_end
+	text_far_end _RoseText
 
 StatModifierDownEffect:
 	ld hl, wEnemyMonStatMods
@@ -810,7 +802,7 @@ StatModifierDownEffect:
 	ld a, [de]
 	cp ATTACK_DOWN2_EFFECT - $16 ; $24
 	jr c, .ok
-	cp EVASION_DOWN2_EFFECT + $5 ; $44
+	cp ATTACK_DOWN_SIDE_EFFECT ; move side effects, stat mod decrease is always 1
 	jr nc, .ok
 	dec b ; stat down 2 effects only (dec mod again)
 	jr nz, .ok
@@ -899,7 +891,7 @@ UpdateLoweredStatDone:
 	CheckFlag FLAG_SKIP_STAT_ANIMATION
 	jr nz, .ApplyBadgeBoostsAndStatusPenalties
 	ld a, [de]
-	cp $44
+	cp ATTACK_DOWN_SIDE_EFFECT ; for all side effects, move animation has already played, skip it
 	call c, PlayCurrentMoveAnimation2
 .ApplyBadgeBoostsAndStatusPenalties
 	ldh a, [hWhoseTurn]
@@ -941,7 +933,7 @@ CantLowerAnymore:
 
 MoveMissed:
 	ld a, [de]
-	cp $44
+	cp ATTACK_DOWN_SIDE_EFFECT
 	ret nc
 	jp ConditionalPrintButItFailed
 
@@ -968,12 +960,11 @@ GreatlyFellText:
 	text_far _GreatlyFellText
 ; fallthrough
 FellText:
-	text_far _FellText
-	text_end
+	text_far_end _FellText
 
 PrintStatText:
 	ld hl, StatModTextStrings
-	ld c, "@"
+	ld c, '@'
 .findStatName_outer
 	dec b
 	jr z, .foundStatName
@@ -984,7 +975,7 @@ PrintStatText:
 	jr .findStatName_inner
 .foundStatName
 	ld de, wStringBuffer
-	ld bc, $a
+	ld bc, STAT_NAME_LENGTH
 	jp CopyData
 
 INCLUDE "data/battle/stat_mod_names.asm"
@@ -1237,12 +1228,10 @@ ChargeMoveEffectText:
 ;	text_end
 
 FlewUpHighText:
-	text_far _FlewUpHighText
-	text_end
+	text_far_end _FlewUpHighText
 
 DugAHoleText:
-	text_far _DugAHoleText
-	text_end
+	text_far_end _DugAHoleText
 
 TrappingEffect:
 ;;;;;;;;;; PureRGBnote: FIXED: trapping state won't be set if the pokemon is immune to the attack
@@ -1356,8 +1345,7 @@ ConfusionSideEffectSuccess:
 	ret
 
 BecameConfusedText:
-	text_far _BecameConfusedText
-	text_end
+	text_far_end _BecameConfusedText
 
 ConfusionEffectFailed:
 	cp CONFUSION_BIG_SIDE_EFFECT
@@ -1365,7 +1353,7 @@ ConfusionEffectFailed:
 	cp CONFUSION_SIDE_EFFECT
 	ret z
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	jp ConditionalPrintButItFailed
 
 FirewallEffect:
@@ -1417,11 +1405,29 @@ ConversionEffect:
 
 MimicEffect:
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	call MoveHitTest
 	ld a, [wMoveMissed]
 	and a
 	jp nz, MimicMissed
+;;;;;;; PureRGBnote: FIXED: check if opponent ONLY has Mimic in their moves. If so we will make the user's MIMIC fail. Avoids looping MIMIC.
+	ldh a, [hWhoseTurn]
+	and a
+	ld hl, wBattleMonMoves
+	jr nz, .gotTurn1
+	ld hl, wEnemyMonMoves
+.gotTurn1
+	ld b, NUM_MOVES
+.loopCheckMovesOtherThanMimic
+	ld a, [hli]
+	dec b
+	jp z, MimicMissed ; opponent has no moves other than MIMIC, make MIMIC fail.
+	cp MIMIC
+	jr z, .loopCheckMovesOtherThanMimic
+	cp NO_MOVE
+	jr z, .loopCheckMovesOtherThanMimic
+	; otherwise continue
+;;;;;;;
 	ldh a, [hWhoseTurn]
 	and a
 	ld hl, wBattleMonMoves
@@ -1434,7 +1440,7 @@ MimicEffect:
 	ld a, [wEnemyBattleStatus1]
 .enemyTurn
 	bit INVULNERABLE, a
-	jr nz, MimicMissed
+	jp nz, MimicMissed
 .getRandomMove
 	push hl
 	call BattleRandom
@@ -1446,6 +1452,9 @@ MimicEffect:
 	pop hl
 	and a
 	jr z, .getRandomMove
+	; if we reached here the opponent has has moves other than MIMIC.
+	cp MIMIC
+	jr z, .getRandomMove ; don't allow MIMIC as the chosen random move.
 	ld d, a
 	ldh a, [hWhoseTurn]
 	and a
@@ -1459,8 +1468,10 @@ MimicEffect:
 	ld a, [wEnemyBattleStatus1]
 	bit INVULNERABLE, a
 	jr nz, MimicMissed
+	call SaveScreenTilesToBuffer1	; shinpokerednote - need to save the tiles in case the opponent switched before mimic
 	ld a, [wCurrentMenuItem]
 	push af
+.loopSelect
 	ld a, $1
 	ld [wMoveMenuType], a
 	call MoveSelectionMenu
@@ -1470,7 +1481,15 @@ MimicEffect:
 	ld c, a
 	ld b, $0
 	add hl, bc
-	ld d, [hl]
+	ld a, [hl]
+	ld d, a
+	cp MIMIC
+	jr nz, .notMimickingMimic ; PureRGBnote: FIXED: Don't allow MIMIC'ing MIMIC via the player's selection menu.
+	; If we reached this part, they have another move that could be copied instead of MIMIC, so we will re-show the mimic menu.
+	ld hl, MimicNoPointText
+	rst _PrintText
+	jr .loopSelect
+.notMimickingMimic
 	pop af
 	ld hl, wBattleMonMoves
 .playerTurn
@@ -1504,14 +1523,17 @@ ExecuteReplacedMove::
 	jp z, CheckIfPlayerNeedsToChargeUp
 	jp CheckIfEnemyNeedsToChargeUp
 ;;;;;;;;;;
+
 MimicMissed:
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	jp PrintButItFailedText_
 
+MimicNoPointText:
+	text_far_end _MimicNoPointText
+
 MimicLearnedMoveText:
-	text_far _MimicLearnedMoveText
-	text_end
+	text_far_end _MimicLearnedMoveText
 
 LeechSeedEffect:
 	jpfar LeechSeedEffect_
@@ -1576,7 +1598,7 @@ DisableEffect:
 	cp LINK_STATE_BATTLING
 	pop hl ; wEnemyMonMoves
 	jr nz, .playerTurnNotLinkBattle
-; .playerTurnLinkBattle
+; player's turn, Link Battle
 	push hl
 	ld hl, wEnemyMonPP
 .enemyTurn
@@ -1625,13 +1647,12 @@ DisableEffect:
 	pop hl
 .moveMissed
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	jp PrintButItFailedText_
 ;;;;;;;;;;
 
 MoveWasDisabledText:
-	text_far _MoveWasDisabledText
-	text_end
+	text_far_end _MoveWasDisabledText
 
 PayDayEffect:
 	jpfar PayDayEffect_
@@ -1711,8 +1732,7 @@ ReflectLightScreenEffect:
 	jpfar ReflectLightScreenEffect_
 
 NothingHappenedText:
-	text_far _NothingHappenedText
-	text_end
+	text_far_end _NothingHappenedText
 
 PrintNoEffectText:
 	ld hl, NoEffectText
@@ -1720,8 +1740,7 @@ PrintNoEffectText:
 	ret
 
 NoEffectText:
-	text_far _NoEffectText
-	text_end
+	text_far_end _NoEffectText
 
 ConditionalPrintButItFailed:
 	ld a, [wMoveDidntMiss]
@@ -1734,8 +1753,7 @@ PrintButItFailedText_::
 	ret
 
 ButItFailedText:
-	text_far _ButItFailedText
-	text_end
+	text_far_end _ButItFailedText
 
 PrintDidntAffectText::
 	ld hl, DidntAffectText
@@ -1743,21 +1761,19 @@ PrintDidntAffectText::
 	ret
 
 DidntAffectText:
-	text_far _DidntAffectText
-	text_end
+	text_far_end _DidntAffectText
 
 IsUnaffectedText:
-	text_far _IsUnaffectedText
-	text_end
+	text_far_end _IsUnaffectedText
 
 CheckTargetSubstitute:
 	push hl
 	ld hl, wEnemyBattleStatus2
 	ldh a, [hWhoseTurn]
 	and a
-	jr z, .next1
+	jr z, .next
 	ld hl, wPlayerBattleStatus2
-.next1
+.next
 	bit HAS_SUBSTITUTE_UP, [hl]
 	pop hl
 	ret
@@ -1779,6 +1795,7 @@ PlayCurrentMoveAnimation2::
 	set 0, [hl]
 	pop hl
 ;;;;;;;;;;
+; fallthrough
 
 PlayBattleAnimation2:
 ; play animation ID at a and animation type 6 or 3
@@ -1811,6 +1828,7 @@ PlayCurrentMoveAnimation:
 	set 0, [hl]
 	pop hl
 ;;;;;;;;;;
+; fallthrough
 
 PlayBattleAnimation:
 ; play animation ID at a and predefined animation type

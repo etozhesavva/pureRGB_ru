@@ -33,6 +33,7 @@ CheckPerTurnSpecialBattleEffect::
 	ld [wEnemyMonStatus], a
 	ld hl, .autoPoisonedEnemy
 	rst _PrintText
+	callfar DrawEnemyHUDAndHPBar
 .dontPoisonIrradiated
 	ld a, 1
 	ldh [hWhoseTurn], a
@@ -48,6 +49,7 @@ CheckPerTurnSpecialBattleEffect::
 	ld hl, .autoPoisoned
 	rst _PrintText
 	callfar ReadPlayerMonCurHPAndStatus
+	callfar DrawPlayerHUDAndHPBar
 .noPoison
 	ld hl, .growsLarger
 	rst _PrintText
@@ -130,20 +132,15 @@ CheckPerTurnSpecialBattleEffect::
 	ldh [hWhoseTurn], a
 	ret
 .volcanoTooHot
-	text_far _VolcanoBattleBurnText
-	text_end
+	text_far_end _VolcanoBattleBurnText
 .autoPoisonedEnemy
-	text_far _PoisonedText
-	text_end
+	text_far_end _PoisonedText
 .autoPoisoned
-	text_far _BadlyPoisonedText
-	text_end
+	text_far_end _BadlyPoisonedText
 .radiationSpreadsText
-	text_far _IrradiatedBattleInitText
-	text_end
+	text_far_end _IrradiatedBattleInitText
 .growsLarger
-	text_far _IrradiatedGrowsLarger
-	text_end
+	text_far_end _IrradiatedGrowsLarger
 
 ; PureRGBnote: ADDED: when battle starts in special battles something can happen, for example moltres in the volcano gets powered up by magma.
 CheckInitSpecialBattleEffect::
@@ -170,6 +167,10 @@ CheckInitSpecialBattleEffect::
 .torched
 	ld hl, .onFire
 	rst _PrintText
+	; the burn text and attack penalty apply to whoever's turn it ISN'T, so make it the player's turn
+	; (otherwise hWhoseTurn could still be the enemy's from the last battle, and the text would use the player's mon's name)
+	xor a
+	ldh [hWhoseTurn], a
 	ld de, wEnemyMonStatus
 	callfar AutoBurnEffect ; burn torched
 	ld a, 1
@@ -186,8 +187,10 @@ CheckInitSpecialBattleEffect::
 	push af
 	ld a, FIRE_PILLAR_ANIM
 	call SpecialBattleEffectDoAnimation
-	ld a, 3 ; make it really hard to catch so you can't just catch the pokemon to proceed
+	ld a, 17 ; make magmar/moltres quite hard to catch so you can't just catch the pokemon easily to proceed
+	; makes sense because this way of catching moltres is earlier
 	ld [wEnemyMonActualCatchRate], a
+.skipHardCatch
 	; max out its special and defense
 	call .maxSpecial
 	ld a, MAX_STAT_LEVEL - 2
@@ -208,14 +211,11 @@ CheckInitSpecialBattleEffect::
 	ld [wEnemyMoveEffect], a
 	jpfar StatModifierUpEffect
 .poweredUp
-	text_far _MagmarBattleInit
-	text_end
+	text_far_end _MagmarBattleInit
 .onFire
-	text_far _TorchedOnFire
-	text_end
+	text_far_end _TorchedOnFire
 .painlessText
-	text_far _PainlessBattleInitText
-	text_end
+	text_far_end _PainlessBattleInitText
 
 ; a = which animation
 SpecialBattleEffectDoAnimation:
@@ -353,17 +353,15 @@ CheckOnSendOutSpecialEffect::
 	SetFlag FLAG_SKIP_STAT_ANIMATION
 	ld a, ATTACK_UP2_EFFECT
 	ld [wPlayerMoveEffect], a
-	jpfar StatModifierUpEffect
+	callfar StatModifierUpEffect
 	ResetFlag FLAG_SKIP_STAT_ANIMATION
 	pop af
 	ldh [hWhoseTurn], a
 	ret
 .cubonePowerUpText
-	text_far _CubonePoweredUp
-	text_end
+	text_far_end _CubonePoweredUp
 .ultimateProtection
-	text_far _CuboneGainedUltimateProtection
-	text_end
+	text_far_end _CuboneGainedUltimateProtection
 
 ;;;;; PureRGBnote: ADDED: in some cases, we don't want to display "Opponent fainted!" after defeating a wild pokemon.
 ;;;;; Such as when fighting static Snorlax, since it doesn't faint, it leaves once losing the fight.

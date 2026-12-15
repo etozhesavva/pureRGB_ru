@@ -20,7 +20,9 @@ _IndigoPlateauLobbyGymGuideText::
 
 _IndigoPlateauGymGuideChampGreeting::
 	text "Йо! Чемпион!!"
-	line "Поздравляю!"
+	line "@!"
+	text_far _GenericCongratulationsText
+	text_start
 
 	para "Я видел огонь в"
 	line "твоих глазах еще"

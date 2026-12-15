@@ -57,7 +57,7 @@ EnterMapAnim::
 	jp RestoreFacingDirectionAndYScreenPos
 .dungeonWarpAnimation
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	call PlayerSpinWhileMovingDown
 	jr .done
 .flyAnimation
@@ -73,7 +73,7 @@ EnterMapAnim::
 	ld de, BirdSprite
 	ld hl, vNPCSprites
 	lb bc, BANK(BirdSprite), $0c
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	call LoadBirdSpriteGraphics
 	ld a, SFX_FLY
 	rst _PlaySound
@@ -101,6 +101,9 @@ PlayerSpinWhileMovingDown:
 
 _LeaveMapAnim::
 	call InitFacingDirectionList
+	ld a, [wStatusFlags6]
+	bit BIT_ESCAPE_WARP, a
+	jr nz, .playerNotStandingOnWarpPadOrHole
 	call IsPlayerStandingOnWarpPadOrHole
 	ld a, b
 	and a
@@ -135,7 +138,7 @@ _LeaveMapAnim::
 	jr nz, .playerNotStandingOnWarpPad
 	ld c, 5 ; added slight delay here to make gbc fade mode play both TELEPORT_EXIT_1 and TELEPORT_ENTER_1 sound effects properly
 .playerNotStandingOnWarpPad
-	rst _DelayFrames
+	rst DelayFrames
 	call GBFadeOutToWhite
 	jp RestoreFacingDirectionAndYScreenPos
 .playerNotStandingOnWarpPadOrHole
@@ -185,7 +188,7 @@ _LeaveMapAnim::
 	ld de, FlyAnimationScreenCoords1
 	callfar DoFlyAnimation
 	ld c, 40
-	rst _DelayFrames
+	rst DelayFrames
 	ld hl, wFlyAnimCounter
 	ld a, 33 ; length of second part in coordinate pairs
 	ld [hli], a ; wFlyAnimCounter
@@ -202,18 +205,18 @@ LeaveMapThroughHoleAnim:
 	ld [wShadowOAMSprite02TileID], a
 	ld a, [wShadowOAMSprite01TileID]
 	ld [wShadowOAMSprite03TileID], a
-	ld a, $a0
+	ld a, SCREEN_HEIGHT_PX + OAM_Y_OFS
 	ld [wShadowOAMSprite00YCoord], a
 	ld [wShadowOAMSprite01YCoord], a
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 ;;;;;;;;;; PureRGBnote: ADDED: sound effect when falling into a hole
 	; play a sound effect of falling in
 	ld de, FallDownHole
 	call PlayNewSoundChannel5
 ;;;;;;;;;;
 	; hide upper half of player's sprite
-	ld a, $a0
+	ld a, SCREEN_HEIGHT_PX + OAM_Y_OFS
 	ld [wShadowOAMSprite02YCoord], a
 	ld [wShadowOAMSprite03YCoord], a
 	call GBFadeOutToWhite
@@ -224,11 +227,11 @@ LoadBirdSpriteGraphics:
 	ld de, BirdSprite
 	ld hl, vNPCSprites
 	lb bc, BANK(BirdSprite), 12
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld de, BirdSprite tile 12 ; moving animation sprite
 	ld hl, vNPCSprites2
 	lb bc, BANK(BirdSprite), 12
-	jp CopyVideoData
+	jp CopyVideoDataHBlank
 
 InitFacingDirectionList:
 	ld a, [wSpritePlayerStateData1ImageIndex] ; (image index is locked to standing images)
@@ -237,7 +240,7 @@ InitFacingDirectionList:
 	ld [wSavedPlayerScreenY], a
 	ld hl, PlayerSpinningFacingOrder
 	ld de, wFacingDirectionList
-	ld bc, 4
+	ld bc, OBJ_SIZE
 	rst _CopyData
 	ld a, [wSpritePlayerStateData1ImageIndex] ; (image index is locked to standing images)
 	ld hl, wFacingDirectionList
@@ -261,7 +264,7 @@ SpinPlayerSprite:
 	push hl
 	ld hl, wFacingDirectionList
 	ld de, wFacingDirectionList - 1
-	ld bc, 4
+	ld bc, OBJ_SIZE
 	rst _CopyData
 	ld a, [wFacingDirectionList - 1]
 	ld [wFacingDirectionList + 3], a
@@ -286,7 +289,7 @@ PlayerSpinInPlace:
 	ld a, [wPlayerSpinInPlaceAnimFrameDelayEndValue]
 	cp c
 	ret z
-	rst _DelayFrames
+	rst DelayFrames
 	jr PlayerSpinInPlace
 
 PlayerSpinWhileMovingUpOrDown:
@@ -302,7 +305,7 @@ PlayerSpinWhileMovingUpOrDown:
 	ret z
 	ld a, [wPlayerSpinWhileMovingUpOrDownAnimFrameDelay]
 	ld c, a
-	rst _DelayFrames
+	rst DelayFrames
 	jr PlayerSpinWhileMovingUpOrDown
 
 RestoreFacingDirectionAndYScreenPos:
@@ -350,13 +353,13 @@ INCLUDE "data/tilesets/warp_pad_hole_tile_ids.asm"
 
 FishingAnim:
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	ld hl, wMovementFlags
 	set BIT_LEDGE_OR_FISHING, [hl] ; reserve the last 4 OAM entries
 	ld de, RedSprite
 	ld hl, vNPCSprites tile $00
 	lb bc, BANK(RedSprite), 12
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld a, $4
 	ld hl, RedFishingTiles
 	call LoadAnimSpriteGfx
@@ -366,7 +369,7 @@ FishingAnim:
 	ld hl, FishingRodOAM
 	add hl, bc
 	ld de, wShadowOAMSprite39
-	ld bc, $4
+	ld bc, OBJ_SIZE
 	rst _CopyData
 ;;;;;;;;;; PureRGBnote: CHANGED: fishing animation wait time is randomized instead of hardcoded 100 frames.
 	call Random
@@ -374,7 +377,7 @@ FishingAnim:
 	add 20 ; minimum of 20 frames after starting to result, so minimum frames fishing = 20 and max = 147
 	ld c, a
 ;;;;;;;;;;
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, [wRodResponse]
 	and a
 	ld hl, NoNibbleText
@@ -401,7 +404,7 @@ FishingAnim:
 	ld a, [wSpritePlayerStateData1ImageIndex] ; (image index is locked to standing images)
 	cp SPRITE_FACING_UP
 	jr nz, .skipHidingFishingRod
-	ld a, $a0
+	ld a, SCREEN_HEIGHT_PX + OAM_Y_OFS
 	ld [wShadowOAMSprite39YCoord], a
 
 .skipHidingFishingRod
@@ -434,23 +437,20 @@ FishingAnim:
 	ret
 
 NoNibbleText:
-	text_far _NoNibbleText
-	text_end
+	text_far_end _NoNibbleText
 
 NothingHereText:
-	text_far _NothingHereText
-	text_end
+	text_far_end _NothingHereText
 
 ItsABiteText:
-	text_far _ItsABiteText
-	text_end
+	text_far_end _ItsABiteText
 
 FishingRodOAM:
 ; specifies how the fishing rod should be drawn on the screen
 	dbsprite  9, 11,  4,  3, $c0, 0         ; down
 	dbsprite  9,  8,  4,  4, $c0, 0         ; up
 	dbsprite  8, 10,  0,  0, $c1, 0         ; left
-	dbsprite 11, 10,  0,  0, $c1, OAM_HFLIP ; right
+	dbsprite 11, 10,  0,  0, $c1, OAM_XFLIP ; right
 
 MACRO fishing_gfx
 	dw \1
@@ -483,6 +483,7 @@ HandleMidJump::
 	ld [wSpritePlayerStateData1YPixels], a
 	ret
 .finishedJump
+	call DisableAllJoypad
 	ld a, [wWalkCounter]
 	and a
 	ret nz
@@ -494,11 +495,8 @@ HandleMidJump::
 	ld [wPlayerJumpingYScreenCoordsIndex], a
 	ld hl, wMovementFlags
 	res BIT_LEDGE_OR_FISHING, [hl]
-	ld hl, wStatusFlags5
-	res BIT_SCRIPTED_MOVEMENT_STATE, [hl]
-	xor a
-	ld [wJoyIgnore], a
-	ret
+	call StopPlayerAutoMoving
+	jp EnableAllJoypad
 
 Ledge60fps:
 	push hl

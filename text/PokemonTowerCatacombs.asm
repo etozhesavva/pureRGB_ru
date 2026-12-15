@@ -245,10 +245,10 @@ _IrradiatedBattleInitText::
 	prompt
 
 _IrradiatedGrowsLarger::
-	text "ОБЛУЧЁННЫЙ дух"
-	line "искажается,"
-	cont "разрастаясь до"
-	cont "диких размеров!"
+	text "ОБЛУЧЁННЫЙ"
+	line "корчится, а его"
+	para "тело причудливо"
+	line "меняет форму!"
 	prompt
 
 _CatacombsCuboneText::

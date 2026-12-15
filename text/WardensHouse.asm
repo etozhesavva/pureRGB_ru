@@ -75,7 +75,9 @@ _WardensHouseWardenHM03AlreadyText::
 	line "СЕКРЕТНЫЙ ДОМ в"
 	cont "САФАРИ-ЗОНЕ?"
 
-	para "Мои поздравления"
+	para "@"
+	text_far _GenericCongratulationsText
+	text_start
 	
 	para "Повеселись"
 	line "с этой ХМ"

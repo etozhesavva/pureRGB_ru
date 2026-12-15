@@ -6,11 +6,11 @@ TryEvolvingMon:
 	ld a, [wWhichPokemon]
 	ld c, a
 	ld b, FLAG_SET
-	call Evolution_FlagAction
+	call FlagAction
 
 ; this is only called after battle
 ; it is supposed to do level up evolutions, though there is a bug that allows item evolutions to occur
-EvolutionAfterBattle:
+EvolutionAfterBattle::
 	ldh a, [hTileAnimations]
 	push af
 	xor a
@@ -51,9 +51,7 @@ Evolution_PartyMonLoop: ; loop over party mons
 	ld c, a
 	ld hl, wCanEvolveFlags
 	ld b, FLAG_TEST
-	call Evolution_FlagAction
-	ld a, c
-	and a ; is the mon's bit set?
+	call FlagAction
 	jp z, Evolution_PartyMonLoop ; if not, go to the next mon
 	ld a, [wEvoOldSpecies]
 	dec a
@@ -145,7 +143,7 @@ Evolution_PartyMonLoop: ; loop over party mons
 	ld hl, IsEvolvingText
 	rst _PrintText
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	xor a
 	ldh [hAutoBGTransferEnabled], a
 	hlcoord 0, 0
@@ -173,14 +171,14 @@ Evolution_PartyMonLoop: ; loop over party mons
 	call PlaySoundWaitForCurrent
 	call WaitForSoundToFinish
 	ld c, 40
-	rst _DelayFrames
+	rst DelayFrames
 	call ClearScreen
 	call RenameEvolvedMon
 	ld a, [wPokedexNum]
 	push af
 	ld a, [wCurSpecies]
 	ld [wPokedexNum], a
-	predef IndexToPokedex
+	call IndexToPokedex
 ;;;;;;;;;; FIXME: ? code that requires BaseStats to be in the same bank as evos_moves
 	ld a, [wPokedexNum]
 	; missingno or mew can't evolve so this is never reached for them and their base stats aren't important here
@@ -201,13 +199,13 @@ Evolution_PartyMonLoop: ; loop over party mons
 	call CalcStats
 	ld a, [wWhichPokemon]
 	ld hl, wPartyMon1
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 	ld e, l
 	ld d, h
 	push hl
 	push bc
-	ld bc, wPartyMon1MaxHP - wPartyMon1
+	ld bc, MON_MAXHP
 	add hl, bc
 	ld a, [hli]
 	ld b, a
@@ -262,11 +260,25 @@ Evolution_PartyMonLoop: ; loop over party mons
 .skipfix_end
 ;;;;;;;;;;
 	pop hl
-	predef SetPartyMonTypes
+;;;;; updates the types of a party mon (pointed to in hl) to the ones of the mon specified in [wPokedexNum]
+;;;; SetPartyMonTypes ; only ever used here, so just paste it in here
+	ld bc, MON_TYPE
+	add hl, bc
+	ld a, [wPokedexNum]
+	ld [wCurSpecies], a
+	push hl
+	call GetMonHeader
+	pop hl
+	ld a, [wMonHType1]
+	ld [hli], a
+	ld a, [wMonHType2]
+	ld [hl], a
+;;;;
+
 	ld a, [wIsInBattle]
 	and a
 	call z, Evolution_ReloadTilesetTilePatterns
-	predef IndexToPokedex
+	call IndexToPokedex
 	ld a, [wPokedexNum]
 	; missingno or mew can't evolve so this is never reached for them and their base stats aren't important here
 	dec a
@@ -274,10 +286,10 @@ Evolution_PartyMonLoop: ; loop over party mons
 	ld b, FLAG_SET
 	ld hl, wPokedexOwned
 	push bc
-	call Evolution_FlagAction
+	call FlagAction
 	pop bc
 	ld hl, wPokedexSeen
-	call Evolution_FlagAction
+	call FlagAction
 	pop de
 	pop hl
 	ld a, [wLoadedMonSpecies]
@@ -332,7 +344,7 @@ RenameEvolvedMon:
 	cp [hl]
 	inc hl
 	ret nz
-	cp "@"
+	cp '@'
 	jr nz, .compareNamesLoop
 	ld a, [wWhichPokemon]
 	ld bc, NAME_LENGTH
@@ -343,7 +355,7 @@ RenameEvolvedMon:
 	call GetMonName
 	pop bc
 	ld hl, wNameBuffer
-	pop de
+	pop de ; pop hl into de
 	jp CopyData
 
 CancelledEvolution:
@@ -355,26 +367,23 @@ CancelledEvolution:
 	jp Evolution_PartyMonLoop
 
 EvolvedText:
-	text_far _EvolvedText
-	text_end
+	text_far_end _EvolvedText
 
 IntoText:
-	text_far _IntoText
-	text_end
+	text_far_end _IntoText
 
 StoppedEvolvingText:
-	text_far _StoppedEvolvingText
-	text_end
+	text_far_end _StoppedEvolvingText
 
 IsEvolvingText:
-	text_far _IsEvolvingText
-	text_end
+	text_far_end _IsEvolvingText
 
 Evolution_ReloadTilesetTilePatterns:
 	ld a, [wLinkState]
 	cp LINK_STATE_TRADING
 	ret z
-	jp ReloadTilesetTilePatterns
+	call ReloadTilesetTilePatterns
+	jpfar LoadExtraTiles ; PureRGBnote: ADDED: in some maps we overwrite tiles for the given map
 
 ; shinpokerednote: FIXED: supports learning multiple moves at the same level
 LearnMoveFromLevelUp: 
@@ -418,7 +427,7 @@ LearnMoveFromLevelUp:
 ; If it is not 0, this function will not work properly.
 	ld hl, wPartyMon1Moves
 	ld a, [wWhichPokemon]
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 .next
 	ld b, NUM_MOVES
@@ -458,7 +467,7 @@ LearnMoveFromLevelUp:
 	ld a, [wCurEnemyLevel]
 	cp b
 	jr c, .done
-	predef IndexToPokedex
+	call IndexToPokedex
 	callfar IsPokemonLearnsetUnlockedDirect
 	jr nz, .done ; already unlocked
 	call AreLearnsetsEnabled
@@ -599,7 +608,7 @@ WriteMonMoves:
 
 ; shift PP as well if learning moves from day care
 	push de
-	ld bc, wPartyMon1PP - (wPartyMon1Moves + 3)
+	ld bc, MON_PP - (MON_MOVES + 3)
 	add hl, bc
 	ld d, h
 	ld e, l
@@ -618,7 +627,7 @@ WriteMonMoves:
 ; write move PP value if learning moves from day care
 	push hl
 	ld a, [hl]
-	ld hl, wPartyMon1PP - wPartyMon1Moves
+	ld hl, MON_PP - MON_MOVES
 	add hl, de
 	push hl
 	dec a
@@ -628,7 +637,7 @@ WriteMonMoves:
 	ld de, wBuffer
 	ld a, BANK(Moves)
 	call FarCopyData
-	ld a, [wBuffer + 5]
+	ld a, [wBuffer + MOVE_PP]
 	pop hl
 	ld [hl], a
 	pop hl
@@ -651,16 +660,10 @@ WriteMonMoves_ShiftMoveData:
 	jr nz, .loop
 	ret
 
-Evolution_FlagAction:
-	predef_jump FlagActionPredef
-
-
 YoureAnExpertText:
-	text_far _YoureAnExpertText
-	text_end
+	text_far_end _YoureAnExpertText
 
 LearnsetUnlockedText:
-	text_far _LearnsetUnlockedText
-	text_end
+	text_far_end _LearnsetUnlockedText
 
 INCLUDE "data/pokemon/evos_moves.asm"

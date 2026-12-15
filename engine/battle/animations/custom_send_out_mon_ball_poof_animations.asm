@@ -48,7 +48,7 @@ AnimationSpecificCustomBallPoof::
 	callfar AnimationResetScreenPalette
 	call BallAnimResetColor
 	ld a, [wIsInBattle]
-	and a
+	and a ; NO_BATTLE
 	ret z
 	jpfar GBCSetCPU1xSpeed
 .doCustomBallAnim
@@ -133,7 +133,7 @@ LoadPokeballTilesAndOAM::
 	ld hl, vSprites tile $31
 	ld de, MoveAnimationTiles0
 	lb bc, BANK(MoveAnimationTiles0), 24
-	call CopyVideoData
+	call CopyVideoDataHBlank
 LoadPokeballOAM:
 	ld hl, wShadowOAMSprite36TileID
 	ld de, PokeballOAMList
@@ -151,9 +151,9 @@ LoadPokeballOAMLoop:
 
 PokeballOAMList:
 	db $33, 0
-	db $33, OAM_HFLIP
+	db $33, OAM_XFLIP
 	db $43, 0
-	db $43, OAM_HFLIP
+	db $43, OAM_XFLIP
 	db -1
 
 LoadBallPoofTile:
@@ -186,7 +186,7 @@ LoadBallPoofTile:
 	ld h, d
 	ld l, e
 	ld d, 0
-	ld e, LEN_2BPP_TILE
+	ld e, TILE_SIZE
 	ld c, a
 	and a
 .loopFindTile
@@ -198,7 +198,7 @@ LoadBallPoofTile:
 .skip
 	ld c, 1
 	ld hl, vSprites tile $35
-	jp CopyVideoData
+	jp CopyVideoDataHBlank
 .blankTile
 	ld de, NothingSprite
 	ld b, BANK(NothingSprite)
@@ -1099,7 +1099,7 @@ HyperBallDropAnim:
 	ld hl, vSprites tile $36
 	ld de, MoveAnimationTiles0 tile 67
 	lb bc, BANK(MoveAnimationTiles0), 1
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	call DropAnimationPhase1
 	call HideAnimationOAMEntries
 	lb de, 90, 36
@@ -1111,13 +1111,13 @@ HyperBallDropAnim:
 	ld [hl], a
 	call GoToNextOAMEntry4
 	ld [hli], a
-	set OAM_X_FLIP, [hl]
+	set B_OAM_XFLIP, [hl]
 	call GoToNextOAMEntry
 	ld [hli], a
-	set OAM_Y_FLIP, [hl]
+	set B_OAM_YFLIP, [hl]
 	call GoToNextOAMEntry
 	ld [hli], a
-	ld [hl], OAM_VFLIP | OAM_HFLIP
+	ld [hl], OAM_YFLIP | OAM_XFLIP
 	ld c, 15
 	call BallPoofDelayFrames
 	jp HideAnimationOAMEntries
@@ -1307,10 +1307,10 @@ BallShakeOAMTiles:
 	db  -1
 
 BallShakeOAMTilesFlipped:
-	db $38, OAM_HFLIP
-	db $37, OAM_HFLIP
-	db $48, OAM_HFLIP
-	db $47, OAM_HFLIP
+	db $38, OAM_XFLIP
+	db $37, OAM_XFLIP
+	db $48, OAM_XFLIP
+	db $47, OAM_XFLIP
 	db -1
 
 RollBallTossAnim:
@@ -1526,7 +1526,7 @@ EmotionBallTossAnim:
 	jr z, .loadEmote
 	ld de, SleepingEmote
 .loadEmote
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, wShadowOAMSprite32TileID
 	ld de, EmoteOAMData
 	call LoadPokeballOAMLoop
@@ -1702,7 +1702,7 @@ DescendBallTossAnim:
 	ld hl, vSprites tile $49
 	ld de, BallAnimTiles tile 10
 	lb bc, BANK(BallAnimTiles), 3
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	lb de, 50, 36
 	call LoadDefaultBallOAMCoords
 	ld hl, wShadowOAMSprite35YCoord
@@ -1803,11 +1803,11 @@ OriginalPoofAnimCommon:
 	ld hl, vSprites tile $4D
 	ld de, MoveAnimationTiles0 tile 32
 	lb bc, BANK(MoveAnimationTiles0), 6
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, vSprites tile $53
 	ld de, MoveAnimationTiles0 tile 48
 	lb bc, BANK(MoveAnimationTiles0), 6
-	call CopyVideoData
+	call CopyVideoDataHBlank
 
 	ld de, FirstFrameTileIDOrder
 	call InitFourTimesFourPoofAnim
@@ -1891,13 +1891,13 @@ LoadCircularAttributes:
 .loop
 	push bc
 	dec c
-	ld a, OAM_VFLIP | OAM_HFLIP
+	ld a, OAM_YFLIP | OAM_XFLIP
 	jr z, .gotAttributes
 	dec c
-	ld a, OAM_VFLIP
+	ld a, OAM_YFLIP
 	jr z, .gotAttributes
 	dec c
-	ld a, OAM_HFLIP
+	ld a, OAM_XFLIP
 	jr z, .gotAttributes
 	xor a
 .gotAttributes
@@ -1930,7 +1930,7 @@ LoadPoofOAM4Times:
 	ret
 
 FirstFrameTileIDOrder:
-	db $50, $56, $55, 0
+	db $50, $56, $55, $DF
 
 FourTimesFourPoofCoords:
 	db 84, 36
@@ -1961,21 +1961,21 @@ ThirdFramePixelDifferentials:
 	db  4, 4
 
 FourthFrameTileIDOrder:
-	db $52, 0, $57, $51
+	db $52, $DF, $57, $51
 
 ExplodePoofAnim:
 	ld hl, vSprites tile $4D
 	ld de, MoveAnimationTiles1 tile 34
 	lb bc, BANK(MoveAnimationTiles1), 4
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, vSprites tile $51
 	ld de, MoveAnimationTiles1 tile 50
 	lb bc, BANK(MoveAnimationTiles1), 4
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, vSprites tile $55
 	ld de, MoveAnimationTiles1 tile 67
 	lb bc, BANK(MoveAnimationTiles1), 1
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld b, 2
 .loop
 	push bc
@@ -1997,7 +1997,7 @@ ExplodePoofAnim:
 	ret
 
 ExplodeFirstFrameTileIDOrder:
-	db 0, $52, 0, 0
+	db $DF, $52, $DF, $DF
 
 ExplodeSecondFrameTileIDOrder:
 	db $4E, $55, $51, $4D
@@ -2354,7 +2354,7 @@ BattleAnim_Sine:
 ;	call WaitForTextScrollButtonPress 
 ;	pop hl
 ;	ldh a, [hJoy5]
-;	bit BIT_B_BUTTON, a
+;	bit B_PAD_B, a
 ;	jr nz, .replay
 ;	inc hl
 ;	inc hl
@@ -2396,7 +2396,7 @@ BattleAnim_Sine:
 ;	pop bc
 ;	pop hl
 ;	ldh a, [hJoy5]
-;	bit BIT_B_BUTTON, a
+;	bit B_PAD_B, a
 ;	jr nz, .replay
 ;	inc c
 ;	ld a, c

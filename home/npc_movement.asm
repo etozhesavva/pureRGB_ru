@@ -7,9 +7,7 @@ IsPlayerCharacterBeingControlledByGame::
 	ld a, [wMovementFlags]
 	bit BIT_EXITING_DOOR, a
 	ret nz
-	ld a, [wStatusFlags5]
-	and 1 << BIT_SCRIPTED_MOVEMENT_STATE
-	ret
+	jp IsPlayerAutoMoving
 
 RunNPCMovementScript::
 	ld hl, wMovementFlags
@@ -55,9 +53,9 @@ IF DEF(_DEBUG)
 	bit BIT_DEBUG_MODE, a
 	ret z
 	ldh a, [hJoyHeld]
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	ret nz
 	ldh a, [hJoyPressed]
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 ENDC
 	ret

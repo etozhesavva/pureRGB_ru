@@ -19,6 +19,24 @@ _OlderFileWillBeErasedText::
 	cont "сохранения. Окей?"
 	done
 
+_SortItems::
+	text "Sort your items?"
+	done
+
+_SortPCItems::
+	text "Sort your PC"
+	line "items?"
+	done
+
+_SortDone::
+	text "All sorted out!"
+	prompt
+
+_SortNotEnough::
+	text "Need at least 2"
+	line "items to sort."
+	prompt
+
 _WhenYouChangeBoxText::
 	text "При смене #МОН"
 	line "БОКСа, данные"
@@ -41,6 +59,11 @@ _ChooseABoxDataWillSaveText::
 	text "Выбери <PKMN> БОКС."
 	line "Игра сохранится.@"
 	text_end
+
+_RenameCurrentBoxText::
+	text "Rename the current"
+	line "BOX?"
+	done
 
 _EvolvedText::
 	text_ram_stringbuffer

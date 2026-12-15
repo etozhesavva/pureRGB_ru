@@ -115,3 +115,9 @@ _MagnetMagnetonText3::
 	line "иммунитет к"
 	cont "ЗЕМЛЯHЫМ атакам"
 	done
+
+_PowerPlantRoofSignText::
+	text "BEWARE OF VOLTAGE"
+	line "HAZARDS FROM ROOF"
+	cont "TRANSFORMERS"
+	done

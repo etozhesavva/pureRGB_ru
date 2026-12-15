@@ -29,6 +29,8 @@ _Route12GuruColor::
 _LastTwoGurusFishingGuideReceived::
 	text "<PLAYER> получил"
 	line "ГИД ПО РЫБАЛКЕ!@"
+	sound_get_item_2
+	text_promptbutton
 	text_end
 
 _LastTwoGurusFishingGuideInfo::

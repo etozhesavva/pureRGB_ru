@@ -1,6 +1,6 @@
 StartMenu_Pokedex::
-	predef ShowPokedexMenu
-	call LoadScreenTilesFromBuffer2 ; restore saved screen
+	callfar ShowPokedexMenu
+	call LoadScreenTilesFromBuffer2
 	call Delay3
 	;call LoadGBPal ; shinpokerednote: gbcnote: moved to redisplaystartmenu for better visual effect
 	call UpdateSprites
@@ -57,15 +57,15 @@ StartMenu_Pokemon::
 	inc hl
 	ld a, b
 	ld [hli], a ; max menu item ID
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	ld [hli], a ; menu watched keys
 	xor a
 	ld [hl], a
 	call HandleMenuInput
 	push af
-	call LoadScreenTilesFromBuffer1 ; restore saved screen
+	call LoadScreenTilesFromBuffer1
 	pop af
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jp nz, .loop
 ; if the B button wasn't pressed
 	ld a, [wMaxMenuItem]
@@ -97,7 +97,7 @@ StartMenu_Pokemon::
 	call ClearSprites
 	xor a ; PLAYER_PARTY_DATA
 	ld [wMonDataLocation], a
-	predef StatusScreenLoop
+	callfar StatusScreenLoop
 	call ReloadMapData
 	jp StartMenu_Pokemon
 .choseOutOfBattleMove
@@ -116,7 +116,7 @@ StartMenu_Pokemon::
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, [wObtainedBadges] ; badges obtained
+	ld a, [wObtainedBadges]
 	jp hl
 .outOfBattleMovePointers
 	dw .cut
@@ -155,7 +155,7 @@ StartMenu_Pokemon::
 .cut
 	bit BIT_CASCADEBADGE, a
 	jp z, .newBadgeRequired
-	predef UsedCut
+	callfar UsedCut
 	ld a, [wActionResultOrTookBattleTurn]
 	and a
 	jp z, .loop
@@ -180,7 +180,7 @@ StartMenu_Pokemon::
 .strength
 	bit BIT_RAINBOWBADGE, a
 	jp z, .newBadgeRequired
-	predef PrintStrengthText
+	callfar PrintStrengthText
 	call GBPalWhiteOutWithDelay3
 	jp .goBackToMap
 .flash
@@ -198,8 +198,7 @@ StartMenu_Pokemon::
 	call GBPalWhiteOutWithDelay3
 	jp .goBackToMap
 .flashLightsAreaText
-	text_far _FlashLightsAreaText
-	text_end
+	text_far_end _FlashLightsAreaText
 .dig
 	callfar DigFromPartyMenu
 	jp c, StartMenu_Pokemon
@@ -227,23 +226,20 @@ StartMenu_Pokemon::
 	set BIT_UNKNOWN_4_1, [hl]
 	res BIT_NO_BATTLES, [hl]
 	ld c, 60
-	rst _DelayFrames
+	rst DelayFrames
 	call GBPalWhiteOutWithDelay3
 	callfar ClearSafariFlags ; PureRGBnote: CHANGED: when teleporting, safari stuff is cleared.
 	jp .goBackToMap
 .warpToLastPokemonCenterText
-	text_far _WarpToLastPokemonCenterText
-	text_end
+	text_far_end _WarpToLastPokemonCenterText
 .cannotUseTeleportNowText
-	text_far _CannotUseTeleportNowText
-	text_end
+	text_far_end _CannotUseTeleportNowText
 .cannotFlyHereText
-	text_far _CannotFlyHereText
-	text_end
+	text_far_end _CannotFlyHereText
 .softboiled
 	ld hl, wPartyMon1MaxHP
 	ld a, [wWhichPokemon]
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 	ld a, [hli]
 	ldh [hDividend], a
@@ -253,7 +249,7 @@ StartMenu_Pokemon::
 	ldh [hDivisor], a
 	ld b, 2 ; number of bytes
 	call Divide
-	ld bc, wPartyMon1HP - wPartyMon1MaxHP
+	ld bc, MON_HP - MON_MAXHP
 	add hl, bc
 	ld a, [hld]
 	ld b, a
@@ -277,8 +273,7 @@ StartMenu_Pokemon::
 	rst _PrintText
 	jp .loop
 .notHealthyEnoughText
-	text_far _NotHealthyEnoughText
-	text_end
+	text_far_end _NotHealthyEnoughText
 .goBackToMap
 	call RestoreScreenTilesAndReloadTilePatterns
 	jp CloseTextDisplay
@@ -288,30 +283,28 @@ StartMenu_Pokemon::
 	rst _PrintText
 	jp .loop
 .newBadgeRequiredText
-	text_far _NewBadgeRequiredText
-	text_end
+	text_far_end _NewBadgeRequiredText
 .alreadyBright
-	text_far _AlreadyBrightText
-	text_end
+	text_far_end _AlreadyBrightText
 
 ; writes a blank tile to all possible menu cursor positions on the party menu
 ErasePartyMenuCursors::
 	hlcoord 0, 1
-	ld bc, 2 * 20 ; menu cursor positions are 2 rows apart
+	ld bc, 2 * SCREEN_WIDTH ; menu cursor positions are 2 rows apart
 	ld a, 6 ; 6 menu cursor positions
 .loop
-	ld [hl], " "
+	ld [hl], ' '
 	add hl, bc
 	dec a
 	jr nz, .loop
 	ret
 
 ItemMenuLoop:
-	call LoadScreenTilesFromBuffer2DisableBGTransfer ; restore saved screen
+	call LoadScreenTilesFromBuffer2DisableBGTransfer
 	call RunDefaultPaletteCommand
 
 StartMenu_Item::
-	ld a, 1
+	ld a, TM_HOVER_TEXT
 	ld [wListMenuHoverTextType], a ; PureRGBnote: ADDED: we want TM names to get printed in this list menu
 	ld a, [wLinkState]
 	dec a ; is the player in the Colosseum or Trade Centre?
@@ -320,6 +313,7 @@ StartMenu_Item::
 	rst _PrintText
 	jr .exitMenu
 .notInCableClubRoom
+	callfar ClearStartMenuPrompt
 	ld bc, wNumBagItems
 	ld hl, wListPointer
 	ld a, c
@@ -337,7 +331,7 @@ StartMenu_Item::
 .exitMenu
 	xor a
 	ld [wListMenuHoverTextType], a ; PureRGBnote: ADDED: done with the item list interaction, so no TM names need to be printed anymore
-	call LoadScreenTilesFromBuffer2 ; restore saved screen
+	call LoadScreenTilesFromBuffer2
 	call LoadTextBoxTilePatterns
 	call UpdateSprites
 	jp RedisplayStartMenu
@@ -354,7 +348,7 @@ StartMenu_Item::
 .noStartButton
 ;;;;;;;;;;
 ; erase menu cursor (blank each tile in front of an item name) 
-	ld a, " "
+	ld a, ' '
 	ldcoord_a 5, 4
 	ldcoord_a 5, 6
 	ldcoord_a 5, 8
@@ -367,7 +361,7 @@ StartMenu_Item::
 	jp z, .useOrTossItem
 	cp POCKET_ABRA
 	jp z, .useOrTossItem ; PureRGBnote: ADDED: Pocket Abra doesn't bring up Use/toss dialog before usage
-.notBicycle1
+; not Bicycle or pocket abra
 	xor a
 	ld [wListMenuHoverTextType], a ; PureRGBnote: ADDED: done with the item list interaction, so no TM names need to be printed anymore
 	ld a, USE_TOSS_MENU_TEMPLATE
@@ -383,13 +377,13 @@ StartMenu_Item::
 	inc hl
 	inc a ; a = 1
 	ld [hli], a ; max menu item ID
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	ld [hli], a ; menu watched keys
 	xor a
 	ld [hl], a ; old menu item id
 	call HandleMenuInput
 	call PlaceUnfilledArrowMenuCursor
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jp nz, ItemMenuLoop
 .useOrTossItem ; if the player made the choice to use or toss the item
 	ld a, [wCurItem]
@@ -401,7 +395,7 @@ StartMenu_Item::
 ;;;;;;;;;; PureRGBnote: ADDED: pocket abra closes the item menu after usage.
 	jr z, .yesBicycle
 	cp POCKET_ABRA
-	jr nz, .notBicycle2
+	jr nz, .notBicycle
 	jr .useItem_closeMenu
 .yesBicycle
 ;;;;;;;;;;
@@ -411,7 +405,7 @@ StartMenu_Item::
 	ld hl, CannotGetOffHereText
 	rst _PrintText
 	jp ItemMenuLoop
-.notBicycle2
+.notBicycle
 	ld a, [wCurrentMenuItem]
 	and a
 	jr nz, .tossItem
@@ -438,7 +432,8 @@ StartMenu_Item::
 	jp z, ItemMenuLoop
 	xor a
 	ld [wListMenuHoverTextType], a ; PureRGBnote: ADDED: done with the item list interaction, so no TM names need to be printed anymore
-	jp CloseStartMenu
+	call LoadTextBoxTilePatterns
+	jp CloseTextDisplay
 .useItem_partyMenu
 	ld a, [wUpdateSpritesEnabled]
 	push af
@@ -499,12 +494,10 @@ ItemMenuRestoreItemIndex:
 	ret
 
 CannotUseItemsHereText:
-	text_far _CannotUseItemsHereText
-	text_end
+	text_far_end _CannotUseItemsHereText
 
 CannotGetOffHereText:
-	text_far _CannotGetOffHereText
-	text_end
+	text_far_end _CannotGetOffHereText
 
 INCLUDE "data/items/use_party.asm"
 
@@ -519,14 +512,14 @@ StartMenu_TrainerInfo::
 	xor a
 	ldh [hTileAnimations], a
 	call DrawTrainerInfo
-	predef DrawBadges ; draw badges
-	ld b, SET_PAL_TRAINER_CARD
+	callfar DrawBadges
+	ld d, SET_PAL_TRAINER_CARD
 	call RunPaletteCommand
 	call GBPalNormal
-	call WaitForTextScrollButtonPress ; wait for button press
+	call WaitForTextScrollButtonPress
 	call GBPalWhiteOut
 	call LoadFontTilePatterns
-	call LoadScreenTilesFromBuffer2 ; restore saved screen
+	call LoadScreenTilesFromBuffer2
 	call RunDefaultPaletteCommand
 	call ReloadMapData
 	;call LoadGBPal ; shinpokerednote: gbcnote: moved to redisplaystartmenu for better visual effect
@@ -535,13 +528,12 @@ StartMenu_TrainerInfo::
 	jp RedisplayStartMenu
 
 ; loads tile patterns and draws everything except for gym leader faces / badges
+; TODO: move into another bank?
 DrawTrainerInfo:
-	ld de, RedPicFront
-	lb bc, BANK(RedPicFront), $01
-	predef DisplayPicCenteredOrUpperRight
+	callfar DisplayPicCenteredOrUpperRight
 	call DisableLCD
 	hlcoord 0, 2
-	ld a, " "
+	ld a, ' '
 	call TrainerInfo_DrawVerticalLine
 	hlcoord 1, 2
 	call TrainerInfo_DrawVerticalLine
@@ -549,7 +541,7 @@ DrawTrainerInfo:
 	ld de, vChars2 tile $00
 	ld bc, $1c tiles
 	rst _CopyData
-	ld hl, TrainerInfoTextBoxTileGraphics ; trainer info text box tile patterns
+	ld hl, TrainerInfoTextBoxTileGraphics
 	ld de, vChars2 tile $77
 	ld bc, 8 tiles
 	push bc
@@ -559,10 +551,10 @@ DrawTrainerInfo:
 	ld bc, $17 tiles
 	call TrainerInfo_FarCopyData
 	pop bc
-	ld hl, BadgeNumbersTileGraphics  ; badge number tile patterns
+	ld hl, BadgeNumbersTileGraphics
 	ld de, vChars1 tile $58
 	call TrainerInfo_FarCopyData
-	ld hl, GymLeaderFaceAndBadgeTileGraphics  ; gym leader face and badge tile patterns
+	ld hl, GymLeaderFaceAndBadgeTileGraphics
 	ld de, vChars2 tile $20
 	ld bc, 8 * 8 tiles
 	ld a, BANK(GymLeaderFaceAndBadgeTileGraphics)
@@ -571,7 +563,7 @@ DrawTrainerInfo:
 	ld de, 13 tiles
 	add hl, de ; hl = colon tile pattern
 	ld de, vChars1 tile $56
-	ld bc, 1 tiles
+	ld bc, TILE_SIZE
 	ld a, BANK(TextBoxGraphics)
 	push bc
 	call FarCopyData2
@@ -615,12 +607,12 @@ DrawTrainerInfo:
 	ld c, 3 | LEADING_ZEROES | LEFT_ALIGN | MONEY_SIGN
 	call PrintBCDNumber
 	hlcoord 7, 6
-	ld de, wPlayTimeHours ; hours
+	ld de, wPlayTimeHours
 	lb bc, LEFT_ALIGN | 2, 5
 	call PrintNumber
 	ld a, $d6 ; colon tile ID
 	ld [hli], a 
-	ld de, wPlayTimeMinutes ; minutes
+	ld de, wPlayTimeMinutes
 	lb bc, LEADING_ZEROES | 1, 2
 	jp PrintNumber
 
@@ -702,8 +694,8 @@ StartMenu_SaveReset::
 	ld a, [wStatusFlags4]
 	bit BIT_LINK_CONNECTED, a
 	jp nz, Init
-	predef SaveSAV ; save the game
-	call LoadScreenTilesFromBuffer2 ; restore saved screen
+	callfar SaveMenu
+	call LoadScreenTilesFromBuffer2
 	jp HoldTextDisplayOpen
 
 StartMenu_Option::
@@ -714,7 +706,7 @@ StartMenu_Option::
 	call ClearScreen
 	call UpdateSprites
 	callfar DisplayOptionMenu
-	call LoadScreenTilesFromBuffer2 ; restore saved screen
+	call LoadScreenTilesFromBuffer2
 	call LoadTextBoxTilePatterns
 	call UpdateSprites
 	jp RedisplayStartMenu
@@ -774,19 +766,19 @@ SwitchPartyMon_ClearGfx:
 	ld bc, SCREEN_WIDTH * 2
 	call AddNTimes
 	ld c, SCREEN_WIDTH * 2
-	ld a, " "
+	ld a, ' '
 .clearMonBGLoop ; clear the mon's row in the party menu
 	ld [hli], a
 	dec c
 	jr nz, .clearMonBGLoop
 	pop af
-	ld hl, wShadowOAM
-	ld bc, $10
+	ld hl, wShadowOAMSprite00YCoord
+	ld bc, OBJ_SIZE * 4
 	call AddNTimes
-	ld de, $4
+	ld de, OBJ_SIZE
 	ld c, e
 .clearMonOAMLoop
-	ld [hl], $a0
+	ld [hl], SCREEN_HEIGHT_PX + OAM_Y_OFS
 	add hl, de
 	dec c
 	jr nz, .clearMonOAMLoop
@@ -846,24 +838,24 @@ SwitchPartyMon_InitVarOrSwapData::
 	ldh a, [hSwapTemp]
 	ld [de], a
 	ld hl, wPartyMons
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	ld a, [wCurrentMenuItem]
 	call AddNTimes
 	push hl
 	ld de, wSwitchPartyMonTempBuffer
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	rst _CopyData
 	ld hl, wPartyMons
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	ld a, [wMenuItemToSwap]
 	call AddNTimes
 	pop de
 	push hl
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	rst _CopyData
 	pop de
 	ld hl, wSwitchPartyMonTempBuffer
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	rst _CopyData
 	ld hl, wPartyMonOT
 	ld a, [wCurrentMenuItem]
@@ -940,6 +932,19 @@ CheckLoadSavedIndex:
 
 ; PureRGBnote: ADDED: when pressing SELECT on the start menu over the SAVE option, we can change boxes whenever we want.
 StartMenu_SelectPressed::
+	ld a, [wCurrentMenuItem]
+	cp 4
+	jr z, .box
+	call SaveScreenTilesToBuffer2
+	callfar SortBagItems
+	call LoadScreenTilesFromBuffer2
+	jp RedisplayStartMenu
+.box
+	ld a, [wLinkState]
+	and a
+	jr nz, .done
+	CheckEvent EVENT_GOT_POKEDEX ; functionality only allowed if we have the pokedex
+	jr z, .done
 	ld a, [wCurrentMenuItem]
 	ld [wBattleAndStartSavedMenuItem], a ; save current menu selection
 	ld a, [wCurMapTextPtr]

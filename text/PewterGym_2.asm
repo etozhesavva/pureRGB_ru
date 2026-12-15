@@ -151,7 +151,8 @@ _PewterGymGuideApexChipText::
 
 _ReceivedApexChipsText::
 	text "<PLAYER> получили"
-	line "2 ЧИПа АПЕКС!@"
+	line "2 АПЕКС ЧИПа!@"
+    sound_get_item_1
 	text_end
 
 _ApexChipExplanationText::
@@ -161,21 +162,21 @@ _ApexChipExplanationText::
     line "особый микрочип,"
     cont "моей разработки."
 	
-	para "Он ставится"
-    line "прямо на #БОЛЛ"
-    cont "#МОНа."
+	para "Ты ставишь его"
+	line "на #-БОЛЛ"
+	cont "своего #МОНа."
 
-	para "Он имитирует"
-    line "естественную"
-    cont "дикую среду"
-    cont "#МОНа прямо"
-    cont "внутри его"
-    cont "#БОЛЛа!"
+	para "Он воссоздает"
+	line "природную среду"
+	cont "#МОНа"
+	cont "прямо внутри его"
+	cont "#-БОЛЛА!"
 
-	para "Так #МОНы"
-    line "будут довольны и"
-    cont "покажут весь"
-    cont "свой потенциал!"
+	para "Это радует"
+	line "#МОНа и"
+    cont "помогает ему"
+	para "раскрыть весь"
+	line "свой потенциал!"
 
 	para "Используй их на"
     line "лучших #МОНах!"
@@ -190,9 +191,10 @@ _ApexChipExplanationText::
     prompt
 
 _AlreadyReceivedApexChipsText::
-	text "Победи ЛИДЕРА"
-    line "в следующем зале"
-    cont "и найди меня -"
-    cont "получишь еще"
-    cont "ЧИПы АПЕКС!"
-    done
+	text "Поговори со мной"
+	line "в следующем ЗАЛЕ!"
+	para "Если победишь"
+	line "ЛИДЕРА ЗАЛА,"
+	para "я дам тебе еще"
+	line "АПЕКС ЧИПОВ!"
+	done

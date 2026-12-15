@@ -55,6 +55,7 @@ _OaksLabReceivedMonText::
 	line "@"
 	text_ram_namebuffer
 	text "!@"
+	sound_get_key_item
 	text_end
 
 _OaksLabLastMonText::
@@ -133,9 +134,9 @@ _OaksLabOak1ReceivedPokeballsText::
 
 _OaksLabGivePokeballsExplanationText::
 	text_start
-	para "Когда дикий"
-	line "#МОН нападает"
-	cont "начинается игра."
+	para "Когда нападает"
+	line "дикий #МОН,"
+	cont "он честная цель."
 
 	para "Кинь в него #"
 	line "БОЛЛ и попробуй"
@@ -249,6 +250,7 @@ _OaksLabRivalReceivedMonText::
 	line "@"
 	text_ram_namebuffer
 	text "!@"
+	sound_get_key_item
 	text_end
 
 _OaksLabRivalIllTakeYouOnText::
@@ -321,6 +323,7 @@ _OaksLabOakGotPokedexText::
 
 	para "<PLAYER> получил"
 	line "#ДЕКС от ОУКа!@"
+	sound_get_key_item
 	text_end
 
 _OaksLabOakThatWasMyDreamText::

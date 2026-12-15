@@ -1,5 +1,7 @@
 _Route24CooltrainerM1YouBeatOurContestText::
-	text "Поздравляю!"
+	text "@"
+	text_far _GenericCongratulationsText
+	text_start
 	line "Ты победил всех"
 	cont "5-ых тренеров!@"
 	text_end

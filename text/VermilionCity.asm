@@ -78,6 +78,7 @@ _VermilionCityMachopText::
 
 _VermilionCityMachopStompingTheLandFlatText::
 	text_start
+
 	para "МАЧОП утаптывает"
 	line "землю вровень."
 	done
@@ -121,11 +122,7 @@ _VermilionCityPokemonFanClubSignText::
 	done
 
 _VermilionCityGymSignText::
-	text "ВЕРМИЛИОН СИТИ"
-	line "ЗАЛ #МОН"
-	cont "ЛИДЕР: ЛТ.СУРЖ"
-
-	para "Молниеносный"
+	text "Молниеносный"
 	line "Американец!"
 	done
 

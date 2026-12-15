@@ -99,11 +99,7 @@ _SaffronCityFightingDojoSignText::
 	done
 
 _SaffronCityGymSignText::
-	text "ШАФРАН СИТИ"
-	line "ЗАЛ #МОНОВ"
-	cont "ЛИДЕР: САБРИНА"
-
-	para "Мастер псионики"
+	text "Мастер псионики"
 	line "#МОНов!"
 	done
 

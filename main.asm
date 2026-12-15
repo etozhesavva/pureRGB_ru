@@ -5,7 +5,7 @@ INCLUDE "engine/events/black_out.asm"
 INCLUDE "engine/battle/safari_zone.asm"
 INCLUDE "engine/movie/title3.asm"
 INCLUDE "engine/pokemon/load_mon_data.asm"
-INCLUDE "data/items/prices.asm"
+INCLUDE "engine/items/get_prices.asm"
 INCLUDE "data/items/names.asm"
 INCLUDE "engine/gfx/sprite_oam.asm"
 INCLUDE "engine/gfx/oam_dma.asm"
@@ -50,28 +50,27 @@ INCLUDE "engine/overworld/player_state.asm"
 INCLUDE "engine/events/poison.asm"
 INCLUDE "engine/overworld/tilesets.asm"
 INCLUDE "engine/overworld/daycare_exp.asm"
-INCLUDE "data/maps/hide_show_data.asm"
+INCLUDE "data/maps/toggleable_objects.asm"
 INCLUDE "engine/overworld/field_move_messages.asm"
 INCLUDE "engine/items/inventory.asm"
 INCLUDE "engine/items/item_effects.asm"
 INCLUDE "engine/overworld/update_map.asm"
 INCLUDE "engine/overworld/cut.asm"
-INCLUDE "engine/overworld/missable_objects.asm"
+INCLUDE "engine/overworld/toggleable_objects.asm"
 INCLUDE "engine/overworld/push_boulder.asm"
 INCLUDE "engine/pokemon/add_mon.asm"
-INCLUDE "engine/flag_action.asm"
 INCLUDE "engine/events/heal_party.asm"
 INCLUDE "engine/math/bcd.asm"
 INCLUDE "engine/movie/oak_speech/init_player_data.asm"
 INCLUDE "engine/items/get_bag_item_quantity.asm"
 INCLUDE "engine/overworld/pathfinding.asm"
 INCLUDE "engine/gfx/hp_bar.asm"
-INCLUDE "engine/events/hidden_objects/bookshelves.asm"
-INCLUDE "engine/events/hidden_objects/indigo_plateau_statues.asm"
-INCLUDE "engine/events/hidden_objects/book_or_sculpture.asm"
-INCLUDE "engine/events/hidden_objects/elevator.asm"
-INCLUDE "engine/events/hidden_objects/town_map.asm"
-INCLUDE "engine/events/hidden_objects/pokemon_stuff.asm"
+INCLUDE "engine/events/hidden_events/bookshelves.asm"
+INCLUDE "engine/events/hidden_events/indigo_plateau_statues.asm"
+INCLUDE "engine/events/hidden_events/book_or_sculpture.asm"
+INCLUDE "engine/events/hidden_events/elevator.asm"
+INCLUDE "engine/events/hidden_events/town_map.asm"
+INCLUDE "engine/events/hidden_events/pokemon_stuff.asm"
 INCLUDE "engine/events/tutor.asm"
 
 
@@ -92,7 +91,6 @@ INCLUDE "engine/items/tms.asm"
 ; INCLUDE "engine/battle/end_of_battle.asm" ; moved to newCode2
 INCLUDE "engine/battle/wild_encounters.asm"
 ; INCLUDE "engine/battle/move_effects/recoil.asm" ; moved to battle engine 9
-INCLUDE "engine/math/random.asm"
 INCLUDE "engine/pokemon/read_tm_learnsets.asm"
 
 
@@ -125,16 +123,10 @@ INCLUDE "engine/movie/oak_speech/clear_save.asm"
 INCLUDE "engine/events/elevator.asm"
 
 
-SECTION "Hidden Objects 1", ROMX
+SECTION "Hidden Events 1", ROMX
 
 INCLUDE "engine/menus/oaks_pc.asm"
-INCLUDE "engine/events/hidden_objects/new_bike.asm"
-INCLUDE "engine/events/hidden_objects/oaks_lab_posters.asm"
-INCLUDE "engine/events/hidden_objects/safari_game.asm"
-INCLUDE "engine/events/hidden_objects/cinnabar_gym_quiz.asm"
-INCLUDE "engine/events/hidden_objects/magazines.asm"
-INCLUDE "engine/events/hidden_objects/bills_house_pc.asm"
-INCLUDE "engine/events/hidden_objects/oaks_lab_email.asm"
+INCLUDE "engine/events/hidden_events/safari_game.asm"
 
 
 ;SECTION "Bill's PC", ROMX ; PureRGBnote: MOVED: bills pc code was moved to movedCode section
@@ -224,9 +216,9 @@ SECTION "Pokédex Rating", ROMX
 INCLUDE "engine/events/pokedex_rating.asm"
 
 
-SECTION "Hidden Objects Core", ROMX
+SECTION "Hidden Events Core", ROMX
 
-INCLUDE "engine/overworld/hidden_objects.asm"
+INCLUDE "engine/overworld/hidden_events.asm"
 
 
 SECTION "Screen Effects", ROMX
@@ -239,12 +231,10 @@ INCLUDE "engine/battle/init_battle_variables.asm"
 INCLUDE "engine/battle/move_effects/paralyze.asm"
 INCLUDE "engine/battle/move_effects/burn.asm" ; PureRGBnote: ADDED: new burn effect code
 
-SECTION "Hidden Objects 2", ROMX
+SECTION "Hidden Events 2", ROMX
 
 INCLUDE "engine/events/card_key.asm"
 INCLUDE "engine/events/prize_menu.asm"
-INCLUDE "engine/events/hidden_objects/school_notebooks.asm"
-INCLUDE "engine/events/hidden_objects/indigo_plateau_hq.asm"
 
 
 SECTION "Battle Engine 9", ROMX
@@ -280,30 +270,18 @@ SECTION "Starter Dex", ROMX
 INCLUDE "engine/events/starter_dex.asm"
 
 
-SECTION "Hidden Objects 3", ROMX
+SECTION "Hidden Events 3", ROMX
 
 INCLUDE "engine/pokemon/set_types.asm"
-INCLUDE "engine/events/hidden_objects/reds_room.asm"
-INCLUDE "engine/events/hidden_objects/route_15_binoculars.asm"
-INCLUDE "engine/events/hidden_objects/museum_fossils.asm"
-INCLUDE "engine/events/hidden_objects/school_blackboard.asm"
-INCLUDE "engine/events/hidden_objects/vermilion_gym_trash.asm"
-; PureRGBnote: ADDED: new hidden objects code files
-INCLUDE "engine/events/hidden_objects/fossil_guys_pc.asm"
-INCLUDE "engine/events/hidden_objects/cerulean_rocket_house.asm"
-INCLUDE "engine/events/hidden_objects/school_house_b1f_bookcases.asm"
-
 
 SECTION "Cinnabar Lab Fossils", ROMX
 
 INCLUDE "engine/events/cinnabar_lab.asm"
 
+SECTION "Hidden Events 4", ROMX
 
-SECTION "Hidden Objects 4", ROMX
-
-INCLUDE "engine/events/hidden_objects/gym_statues.asm"
-INCLUDE "engine/events/hidden_objects/bench_guys.asm"
-INCLUDE "engine/events/hidden_objects/pokecenter_pc.asm"
+INCLUDE "engine/events/hidden_events/gym_statues.asm"
+INCLUDE "engine/events/hidden_events/pokecenter_pc.asm"
 
 
 SECTION "Version Graphics", ROMX
@@ -339,7 +317,6 @@ INCLUDE "engine/menus/league_pc.asm"
 INCLUDE "engine/events/hidden_items.asm"
 ; PureRGBnote: MOVED: moved these from bank 1E
 INCLUDE "engine/overworld/elevator.asm"
-INCLUDE "engine/items/tm_prices.asm"
 INCLUDE "engine/movie/evolution.asm"
 INCLUDE "gfx/fishing.asm"
 INCLUDE "engine/overworld/cut2.asm"
@@ -392,6 +369,11 @@ INCLUDE "engine/events/pokecenter.asm"
 INCLUDE "engine/menus/draw_badges.asm"
 ; moved from battle core
 INCLUDE "engine/battle/move_effects/sleep.asm"
+; moved from home bank
+INCLUDE "engine/menus/load_font.asm"
+INCLUDE "engine/overworld/check_boulder_coords.asm"
+INCLUDE "engine/pokemon/calc_stat.asm"
+INCLUDE "engine/pokemon/draw_hp_bar.asm"
 
 SECTION "Party Sprites", ROMX, BANK[$34]
 ; PureRGBnote: ADDED: new menu sprite icons raw data
@@ -448,7 +430,6 @@ INCLUDE "engine/menus/text_multi_button_prompt.asm"
 INCLUDE "engine/menus/multi_choice_menu.asm"
 INCLUDE "engine/menus/map_pokemon_areas.asm"
 INCLUDE "engine/gfx/save_screen_area_to_buffer3.asm"
-INCLUDE "engine/menus/change_box_menu.asm"
 INCLUDE "engine/overworld/autosurf.asm"
 INCLUDE "audio/remap_armored_mewtwo_cry.asm"
 INCLUDE "engine/pokemon/change_mon_species.asm"
@@ -487,7 +468,16 @@ INCLUDE "engine/battle/move_effects/siphon_snag.asm"
 INCLUDE "engine/menus/map_wild_data.asm"
 INCLUDE "engine/battle/move_effects/screech.asm"
 INCLUDE "engine/menus/preview_front_sprite.asm"
+INCLUDE "engine/menus/change_box_menu.asm"
 
 SECTION "newCode3", ROMX
 
 INCLUDE "engine/movie/title.asm"
+INCLUDE "audio/pause_resume_music.asm"
+INCLUDE "engine/battle/prevent_invalid_encounters.asm"
+INCLUDE "engine/items/sort_items.asm"
+INCLUDE "engine/events/predef_text.asm"
+
+SECTION "Silph Card Key Scripts", ROMX
+
+INCLUDE "engine/events/silph_card_key_scripts.asm"

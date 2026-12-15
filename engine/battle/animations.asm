@@ -27,7 +27,7 @@ DrawFrameBlock:
 	jp z, .flipHorizontalTranslateDown ; SUBANIMTYPE_HFLIP
 	dec a
 	jr z, .flipBaseCoords              ; SUBANIMTYPE_COORDFLIP
-.noTransformation
+; no transformation
 	ld a, [wBaseCoordY]
 	add [hl]
 	ld [de], a ; store Y
@@ -98,13 +98,13 @@ DrawFrameBlock:
 ; toggle horizontal and vertical flip
 	ld a, [hli] ; flags
 	and a
-	ld b, OAM_VFLIP | OAM_HFLIP
+	ld b, OAM_YFLIP | OAM_XFLIP
 	jr z, .storeFlags1
-	cp OAM_HFLIP
-	ld b, OAM_VFLIP
+	cp OAM_XFLIP
+	ld b, OAM_YFLIP
 	jr z, .storeFlags1
-	cp OAM_VFLIP
-	ld b, OAM_HFLIP
+	cp OAM_YFLIP
+	ld b, OAM_XFLIP
 	jr z, .storeFlags1
 	ld b, 0
 .storeFlags1
@@ -141,13 +141,13 @@ DrawFrameBlock:
 	ld [de], a ; store tile ID
 	inc de
 	ld a, [hli]
-	bit OAM_X_FLIP, a
+	bit B_OAM_XFLIP, a
 	jr nz, .disableHorizontalFlip
-.enableHorizontalFlip
-	set OAM_X_FLIP, a
+; enable horizontal flip
+	set B_OAM_XFLIP, a
 	jr .storeFlags2
 .disableHorizontalFlip
-	res OAM_X_FLIP, a
+	res B_OAM_XFLIP, a
 .storeFlags2
 ;;;;;;;;;; shinpokerednote: gbcnote: oam updates from yellow version
 	ld b, a
@@ -162,13 +162,13 @@ DrawFrameBlock:
 	ld a, [wNumFBTiles]
 	cp c
 	jp nz, .loop ; go back up if there are more tiles to draw
-.afterDrawingTiles
+; after drawing tiles
 	ld a, [wFBMode]
 	cp FRAMEBLOCKMODE_02
 	jr z, .advanceFrameBlockDestAddr ; skip delay and don't clean OAM buffer
 	ld a, [wSubAnimFrameDelay]
 	ld c, a
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, [wFBMode]
 	cp FRAMEBLOCKMODE_03
 	jr z, .advanceFrameBlockDestAddr ; skip cleaning OAM buffer
@@ -216,7 +216,7 @@ PlayAnimation:
 	ret z
 	cp FIRST_SE_ID ; is this subanimation or a special effect?
 	jr c, .playSubanimation
-.doSpecialEffect
+; do Special Effect
 	ld c, a
 	ld de, SpecialEffectPointers
 .searchSpecialEffectTableLoop
@@ -331,11 +331,11 @@ LoadSubanimation:
 	and %11100000
 	cp SUBANIMTYPE_ENEMY << 5
 	vc_hook_blue Reduce_move_anim_flashing_Blizzard
-	jr nz, .isNotType5
-.isType5
+	jr nz, .isNotTypeEnemy
+; subanim type enemy
 	call GetSubanimationTransform2
 	jr .saveTransformation
-.isNotType5
+.isNotTypeEnemy
 	vc_hook Reduce_move_anim_flashing_Hyper_Beam
 	call GetSubanimationTransform1
 .saveTransformation
@@ -413,7 +413,8 @@ LoadMoveAnimationTiles:
 	ld a, 64 ; we load less tiles in the trade center
 .load
 	ld c, a ; number of tiles
-	jp CopyVideoData ; load tileset
+	; load tileset
+	jp CopyVideoData
 
 MACRO anim_tileset
 	db \1
@@ -477,11 +478,11 @@ MoveAnimationContent:
 	call PlayAnimation
 	vc_hook_red Stop_reducing_move_anim_flashing_Bubblebeam_Mega_Kick
 	vc_hook_blue Stop_reducing_move_anim_flashing_Spore
-	jr .next4
+	jr .next
 .animationsDisabled
 	ld c, 10 ; PureRGBnote: CHANGED: less delay when animations are turned off to speed up gameplay.
-	rst _DelayFrames 
-.next4
+	rst DelayFrames 
+.next
 	vc_hook_red Stop_reducing_move_anim_flashing
 	vc_hook_blue Stop_reducing_move_anim_flashing_Rock_Slide_Dream_Eater
 	call PlayApplyingAttackAnimation ; shake the screen or flash the pic in and out (to show damage)
@@ -554,12 +555,12 @@ AnimationTypePointerTable:
 
 ShakeScreenVertically:
 	call PlayApplyingAttackSound
-	ld b, 8
+	ld d, 8
 	jp AnimationShakeScreenVertically
 
 ShakeScreenHorizontallyHeavy:
 	call PlayApplyingAttackSound
-	ld b, 8
+	ld d, 8
 	jp AnimationShakeScreenHorizontallyFast
 
 ShakeScreenHorizontallySlow:
@@ -572,7 +573,7 @@ BlinkEnemyMonSprite:
 
 ShakeScreenHorizontallyLight:
 	call PlayApplyingAttackSound
-	ld b, 2
+	ld d, 2
 	jp AnimationShakeScreenHorizontallyFast
 
 ShakeScreenHorizontallySlow2:
@@ -586,7 +587,7 @@ AnimationShakeScreenHorizontallySlow:
 	inc a
 	ldh [rWX], a
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	dec b
 	jr nz, .loop1
 	pop bc
@@ -595,7 +596,7 @@ AnimationShakeScreenHorizontallySlow:
 	dec a
 	ldh [rWX], a
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	dec b
 	jr nz, .loop2
 	pop bc
@@ -782,7 +783,7 @@ DoBallTossSpecialEffects:
 	rst _PlaySound
 .skipPlayingSound
 	ld a, [wIsInBattle]
-	cp 2 ; is it a trainer battle?
+	cp TRAINER_BATTLE
 	jr z, .isTrainerBattle
 	ld a, [wPokeBallAnimData]
 	cp $10 ; is the enemy pokemon the Ghost Marowak?
@@ -809,7 +810,7 @@ DoBallTossSpecialEffects:
 	dec b
 	jr nz, .loop
 	ld a, %00001000
-	ldh [rNR10], a ; Channel 1 sweep register
+	ldh [rAUD1SWEEP], a ; Channel 1 sweep register
 	ret
 .isTrainerBattle ; if it's a trainer battle, shorten the animation by one frame
 	ld a, [wSubAnimCounter]
@@ -827,7 +828,7 @@ DoBallShakeSpecialEffects:
 	ld a, SFX_TINK
 	rst _PlaySound
 	ld c, 40
-	rst _DelayFrames
+	rst DelayFrames
 .skipPlayingSound
 	ld a, [wSubAnimCounter]
 	dec a
@@ -894,7 +895,7 @@ DoPoofSpecialEffects:
 	ld [wFrequencyModifier], a
 	ld a, $80
 	ld [wTempoModifier], a
-	ld a, SFX_SILPH_SCOPE
+	ld a, SFX_TRAINER_APPEARED
 	call PlaySoundWaitForCurrent
 	jr .done
 .hyperBall
@@ -929,10 +930,10 @@ DoRockSlideSpecialEffects:
 	ret
 ; if the subanimation counter is between 8 and 11, shake the screen horizontally and vertically
 .shakeScreen
-	ld b, 1
-	predef PredefShakeScreenHorizontally ; shake horizontally
-	ld b, 1
-	predef_jump PredefShakeScreenVertically ; shake vertically
+	ld d, 1
+	call AnimationShakeScreenHorizontallyFast ; shake horizontally
+	ld d, 1
+	jp AnimationShakeScreenVertically ; shake vertically
 
 FlashScreenEveryEightFrameBlocks:
 	ld a, [wSubAnimCounter]
@@ -1110,7 +1111,7 @@ TradeJumpPokeball:
 .skipPlayingSound
 	push bc
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	ldh a, [hSCX] ; background scroll X
 	sub 8 ; scroll to the left
@@ -1127,7 +1128,7 @@ BallMoveDistances2:
 DoGrowlSpecialEffects:
 	ld hl, wShadowOAM
 	ld de, wShadowOAMSprite04
-	ld bc, $10
+	ld bc, OBJ_SIZE * 4
 	rst _CopyData ; copy the musical note graphic
 	ld a, [wSubAnimCounter]
 	dec a
@@ -1139,14 +1140,14 @@ TailWhipAnimationUnused:
 	ld a, 1
 	ld [wSubAnimCounter], a
 	ld c, 20
-	rst _DelayFrames
+	rst DelayFrames
 	ret
 
 INCLUDE "data/battle_anims/special_effect_pointers.asm"
 
 AnimationDelay10:
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	ret
 
 ; calls a function with the turn flipped from player to enemy or vice versa
@@ -1208,13 +1209,13 @@ AnimationFlashScreenLongLessFlashing::
 	push af
 	call AnimationDarkenMonPalette
 	ld c, 4
-	rst _DelayFrames
+	rst DelayFrames
 	call AnimationLightenMonPalette
 	ld c, 4
-	rst _DelayFrames
+	rst DelayFrames
 	call AnimationResetScreenPalette
 	ld c, 4
-	rst _DelayFrames
+	rst DelayFrames
 	pop af
 	dec a
 	jr nz, .loop2
@@ -1298,12 +1299,12 @@ AnimationFlashScreenCommon:
 	ldh [rBGP], a
 	call UpdateGBCPal_BGP ; shinpokerednote: gbcnote: gbc color facilitation
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	xor a ; white out background
 	ldh [rBGP], a
 	call UpdateGBCPal_BGP ; shinpokerednote: gbcnote: gbc color facilitation
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 .restore
 	pop af
 	ldh [rBGP], a ; restore initial palette
@@ -1315,7 +1316,7 @@ AnimationFlashScreenCommonLessDarkFlashing:
 	call z, AnimationDarkenMonPalette ; play a less intense sprite flicker instead of full screen flash if in default palettes 
 	; otherwise it will not flash
 	ld c, 4
-	rst _DelayFrames
+	rst DelayFrames
 	jr AnimationFlashScreenCommon.restore
 
 AnimationFlashScreenCommonLessLightFlashing:
@@ -1324,7 +1325,7 @@ AnimationFlashScreenCommonLessLightFlashing:
 	call z, AnimationLightenMonPalette ; play a less intense sprite flicker instead of full screen flash if in default palettes
 	; otherwise it will not flash
 	ld c, 4
-	rst _DelayFrames
+	rst DelayFrames
 	jr AnimationFlashScreenCommon.restore
 
 AnimationDarkScreenPalette:
@@ -1373,17 +1374,15 @@ SetAnimationBGPalette:
 	ldh [rBGP], a
 	jp UpdateGBCPal_BGP ; shinpokerednote: gbcnote: gbc color facilitation
 
-	;ld b, $5 ; unused label?
-
 AnimationShakeScreenVertically:
-	predef_jump PredefShakeScreenVertically
+	jpfar PredefShakeScreenVertically
 
 AnimationShakeScreen:
 ; Shakes the screen for a while. Used in Earthquake/Fissure/etc. animations.
-	ld b, $8
+	ld d, $8
 
 AnimationShakeScreenHorizontallyFast:
-	predef_jump PredefShakeScreenHorizontally
+	jpfar PredefShakeScreenHorizontally
 
 ;AnimationPoisonEverywhere: 
 ;	ld a, 1
@@ -1551,12 +1550,12 @@ _AnimationSlideMonUp:
 	push bc
 
 ; In each iteration, slide up all rows but the top one (which is overwritten).
-	ld b, 6
+	ld b, PIC_HEIGHT - 1
 .slideLoop
 	push bc
 	push de
 	push hl
-	ld bc, 7
+	ld bc, PIC_WIDTH
 	rst _CopyData
 ; Note that de and hl are popped in the same order they are pushed, swapping
 ; their values. When CopyData is called, hl points to a tile 1 row below
@@ -1580,15 +1579,15 @@ _AnimationSlideMonUp:
 	ld a, [wSlideMonUpBottomRowLeftTile]
 	inc a
 	ld [wSlideMonUpBottomRowLeftTile], a
-	ld c, 7
+	ld c, PIC_WIDTH
 .fillBottomRowLoop
 	ld [hli], a
-	add 7
+	add PIC_WIDTH
 	dec c
 	jr nz, .fillBottomRowLoop
 
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	pop hl
 	pop de
@@ -1685,7 +1684,7 @@ AdjustOAMBlockXPos:
 	ld h, d
 
 AdjustOAMBlockXPos2:
-	ld de, 4
+	ld de, OBJ_SIZE
 .loop
 	ld a, [wCoordAdjustmentAmount]
 	ld b, a
@@ -1695,7 +1694,7 @@ AdjustOAMBlockXPos2:
 	jr c, .skipPuttingEntryOffScreen
 ; put off-screen if X >= 168
 	dec hl
-	ld a, 160
+	ld a, SCREEN_HEIGHT_PX + OAM_Y_OFS
 	ld [hli], a
 .skipPuttingEntryOffScreen
 	ld [hl], a
@@ -1709,7 +1708,7 @@ AdjustOAMBlockYPos:
 	ld h, d
 
 AdjustOAMBlockYPos2:
-	ld de, 4
+	ld de, OBJ_SIZE
 .loop
 	ld a, [wCoordAdjustmentAmount]
 	ld b, a
@@ -1745,10 +1744,10 @@ BlinkMonCommon::
 	push bc
 	call AnimationHideMonPic
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	call AnimationShowMonPic
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	dec c
 	jr nz, .loop
@@ -1802,7 +1801,7 @@ AnimationEnemyShakeBackAndForth:
 	call CallWithTurnFlipped
 	call AnimationShowEnemyMonPic
 	ld c, 8
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	dec b
 	jr nz, .loop
@@ -2012,7 +2011,7 @@ AnimationSpiralBallsInward:
 	ld a, SFX_BATTLE_1E
 	rst _PlaySound
 .frameDelay
-	rst _DelayFrames
+	rst DelayFrames
 	pop hl
 	inc hl
 	inc hl
@@ -2100,7 +2099,7 @@ _AnimationSquishMonPic:
 	call AnimCopyRowRight
 	inc hl
 .next
-	ld [hl], " "
+	ld [hl], ' '
 	pop hl
 	ld de, SCREEN_WIDTH
 	add hl, de
@@ -2168,11 +2167,11 @@ _AnimationShootBallsUpward:
 	dec a
 	ld [wNumShootingBalls], a
 .next
-	ld de, 4
+	ld de, OBJ_SIZE
 	add hl, de ; next OAM entry
 	dec b
 	jr nz, .innerLoop
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	ld a, [wNumShootingBalls]
 	and a
@@ -2230,10 +2229,10 @@ AnimationMinimizeMon:
 	ld hl, wTempPic
 	push hl
 	xor a
-	ld bc, 7 * 7 * $10
+	ld bc, PIC_SIZE tiles
 	call FillMemory
 	pop hl
-	ld de, 7 * 3 * $10 + 4 * $10 + 4
+	ld de, (PIC_WIDTH * 3 + 4) tiles + TILE_SIZE / 4
 	add hl, de
 	ld de, MinimizedMonSprite
 	ld c, MinimizedMonSpriteEnd - MinimizedMonSprite
@@ -2280,7 +2279,7 @@ AnimationSlideMonDownAndHide:
 	call GetMonSpriteTileMapPointerFromRowCount
 	call CopyPicTiles
 	ld c, 15
-	rst _DelayFrames
+	rst DelayFrames
 	pop af
 	inc a
 	pop bc
@@ -2288,7 +2287,7 @@ AnimationSlideMonDownAndHide:
 	jr nz, .loop
 	call AnimationHideMonPic
 	ld c, 30
-	rst _DelayFrames
+	rst DelayFrames
 	jp AnimationShowMonPic
 
 _AnimationSlideMonOff:
@@ -2328,7 +2327,7 @@ _AnimationSlideMonOff:
 	jr nz, .rowLoop
 	ld a, [wSlideMonDelay]
 	ld c, a
-	rst _DelayFrames
+	rst DelayFrames
 	pop hl
 	dec d
 	dec e
@@ -2350,7 +2349,7 @@ _AnimationSlideMonOff:
 ; plus one instead. 
 	cp $62 ; PureRGBnote: CHANGED: now it's plus one as the above comment indicates
 	ret c
-	ld a, " "
+	ld a, ' '
 	ret
 
 .EnemyNextTile
@@ -2360,7 +2359,7 @@ _AnimationSlideMonOff:
 ; the lower right tile is in the first column to slide off the screen.
 	cp $30
 	ret c
-	ld a, " "
+	ld a, ' '
 	ret
 
 ;;;;;;;;;; PureRGBnote: ADDED: new animation used in some moves like Filthy Slam.
@@ -2386,8 +2385,8 @@ CopyTempPicToMonPic:
 	ld hl, vFrontPic ; enemy turn
 .next
 	ld de, wTempPic
-	ld bc, 7 * 7
-	jp CopyVideoData
+	ld bc, PIC_SIZE
+	jp CopyVideoDataHBlank
 
 AnimationWavyScreen::
 ; used in Psywave/Psychic etc.
@@ -2464,45 +2463,53 @@ AnimationSubstitute:
 ; Changes the pokemon's sprite to the mini sprite
 	ld hl, wTempPic
 	xor a
-	ld bc, 7 * 7 tiles
+	ld bc, PIC_SIZE tiles
 	call FillMemory
 	ldh a, [hWhoseTurn]
 	and a
 	jr z, .playerTurn
 	ld hl, MonsterSprite tile 0 ; facing down sprite
-	ld de, wTempPic + $120
-	call CopyMonsterSpriteData
-	ld hl, MonsterSprite tile 1
-	ld de, wTempPic + $120 + $70
-	call CopyMonsterSpriteData
-	ld hl, MonsterSprite tile 2
-	ld de, wTempPic + $120 + $10
-	call CopyMonsterSpriteData
-	ld hl, MonsterSprite tile 3
-	ld de, wTempPic + $120 + $10 + $70
-	call CopyMonsterSpriteData
-	jr .next
+	ld de, SubstituteDownSpriteLocations
+	jr .copyToTempPic
 .playerTurn
 	ld hl, MonsterSprite tile 4 ; facing up sprite
-	ld de, wTempPic + $120 + $70
-	call CopyMonsterSpriteData
-	ld hl, MonsterSprite tile 5
-	ld de, wTempPic + $120 + $e0
-	call CopyMonsterSpriteData
-	ld hl, MonsterSprite tile 6
-	ld de, wTempPic + $120 + $80
-	call CopyMonsterSpriteData
-	ld hl, MonsterSprite tile 7
-	ld de, wTempPic + $120 + $f0
-	call CopyMonsterSpriteData
+	ld de, SubstituteUpSpriteLocations
+	; fall through
+.copyToTempPic
+	ld b, 4 ; number of tiles to be copied
+.copyToTempPicLoop
+	push bc
+	push de
+	ld a, [de]
+	inc de
+	ld b, a
+	ld a, [de]
+	ld d, a
+	ld e, b
+	ld bc, TILE_SIZE
+	ld a, BANK(MonsterSprite)
+	call FarCopyData2
+	pop de
+	inc de
+	inc de
+	pop bc
+	dec b
+	jr nz, .copyToTempPicLoop
 .next
 	call CopyTempPicToMonPic
 	jp AnimationShowMonPic
 
-CopyMonsterSpriteData:
-	ld bc, 1 tiles
-	ld a, BANK(MonsterSprite)
-	jp FarCopyData2
+SubstituteDownSpriteLocations:
+	dw wTempPic + tile (PIC_HEIGHT * 2 + 4)
+	dw wTempPic + tile (PIC_HEIGHT * 3 + 4)
+	dw wTempPic + tile (PIC_HEIGHT * 2 + 5)
+	dw wTempPic + tile (PIC_HEIGHT * 3 + 5)
+
+SubstituteUpSpriteLocations:
+	dw wTempPic + tile (PIC_HEIGHT * 3 + 4)
+	dw wTempPic + tile (PIC_HEIGHT * 4 + 4)
+	dw wTempPic + tile (PIC_HEIGHT * 3 + 5)
+	dw wTempPic + tile (PIC_HEIGHT * 4 + 5)
 
 HideSubstituteShowMonAnim:
 	ldh a, [hWhoseTurn]
@@ -2574,7 +2581,7 @@ ChangeMonPic:
 	ld [wBattleMonSpecies2], a
 	ld [wCurSpecies], a
 	call GetMonHeader
-	predef LoadMonBackPic
+	callfar LoadMonBackPic
 	xor a ; TILEMAP_MON_PIC
 	call GetTileIDList
 	call GetMonSpriteTileMapPointerFromRowCount
@@ -2582,7 +2589,7 @@ ChangeMonPic:
 	pop af
 	ld [wBattleMonSpecies2], a
 .done
-	ld b, SET_PAL_BATTLE
+	ld d, SET_PAL_BATTLE
 	jp RunPaletteCommand
 
 AnimationHideEnemyMonPic:
@@ -2911,7 +2918,7 @@ FallingObjects_UpdateOAMEntry:
 	inc a
 	cp 112
 	jr c, .next
-	ld a, 160 ; if Y >= 112, put it off-screen
+	ld a, SCREEN_HEIGHT_PX + OAM_Y_OFS ; if Y >= 112, put it off-screen
 .next
 	ld [hli], a ; Y
 ;;;;;;;;;; shinpokerednote: gbcnote: oam updates from pokemon yellow
@@ -2966,7 +2973,7 @@ FallingObjects_UpdateOAMEntry:
 .asm_79e5c
 ;;;;;;;;;;
 	inc hl
-	ld a, 1 << OAM_X_FLIP
+	ld a, OAM_XFLIP
 .next2
 ;;;;;;;;;; shinpokerednote: gbcnote: oam updates from pokemon yellow
 	ld b, a
@@ -3036,8 +3043,8 @@ AnimationShakeEnemyHUD:
 ; Make a copy of the back pic's tile patterns in sprite tile pattern VRAM.
 	ld de, vBackPic
 	ld hl, vSprites
-	ld bc, 7 * 7
-	call CopyVideoData
+	ld bc, PIC_SIZE
+	call CopyVideoDataHBlankAnySource
 
 	xor a
 	ldh [hSCX], a
@@ -3054,7 +3061,7 @@ AnimationShakeEnemyHUD:
 
 ; Copy wTileMap to VRAM such that the row below the enemy HUD (in wTileMap) is
 ; lined up with row 0 of the window.
-	ld hl, vBGMap1 - $20 * 7
+	ld hl, vBGMap1 - TILEMAP_WIDTH * 7
 	call BattleAnimCopyTileMapToVRAM
 
 ;;;;;;;;;; shinpokerednote: gbcnote: from pokemon yellow: update BGMap attributes
@@ -3070,7 +3077,7 @@ AnimationShakeEnemyHUD:
 ; with the top row of the window on the screen. This makes it so that the window
 ; covers everything below the enemy HD with a copy that looks just like what
 ; was there before.
-	ld a, 7 * 8
+	ld a, 7 * TILE_HEIGHT
 	ldh [hWY], a
 
 ; Write OAM entries so that the copy of the back pic from the top of this
@@ -3140,12 +3147,12 @@ ShakeEnemyHUD_ShakeBG:
 	add d
 	ldh [hSCX], a
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, [wTempSCX]
 	sub d
 	ldh [hSCX], a
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	dec e
 	jr nz, .loop
 	ld a, [wTempSCX]
@@ -3161,8 +3168,8 @@ BattleAnimCopyTileMapToVRAM:
 
 TossBallAnimation:
 	ld a, [wIsInBattle]
-	cp 2
-	jr z, .BlockBall ; if in trainer battle, play different animation
+	cp TRAINER_BATTLE
+	jr z, .BlockBall
 	ld a, [wPokeBallAnimData]
 	ld b, a
 
@@ -3237,7 +3244,21 @@ PlayApplyingAttackSound:
 	jp PlaySound
 
 ;;;;;;;;;; PureRGBnote: ADDED: code for setting moves as seen for the movedex
+; for moves that skip MoveAnimation entirely when battle animations are turned off (transform, substitute)
+MarkCurrentMoveSeenInMovedex::
+	ldh a, [hWhoseTurn]
+	and a
+	ld a, [wPlayerMoveNum]
+	jr z, .gotMove
+	ld a, [wEnemyMoveNum]
+.gotMove
+	ld [wAnimationID], a
+	; fall through
 SetMoveDexSeen:
+	; the flag only applies to this animation, so always clear it.
+	; otherwise a non-move animation would leave it set and a later move animation (like pound when hurting itself in confusion) would get logged.
+	ld hl, wBattleFunctionalFlags
+	res 0, [hl]
 	ld a, [wAnimationID]
 	and a
 	ret z ; NO_MOVE doesn't count
@@ -3247,10 +3268,7 @@ SetMoveDexSeen:
 	ld c, a
 	ld b, FLAG_SET
 	ld hl, wMovedexSeen
-	predef FlagActionPredef ; mark this move as seen in the movedex
-	ld hl, wBattleFunctionalFlags
-	res 0, [hl]
-	ret
+	jp FlagAction ; mark this move as seen in the movedex
 ;;;;;;;;;;
 
 ;;;;;; PureRGBnote: ADDED: new animation for Conversion's Attack mode using new graphics.
@@ -3350,16 +3368,16 @@ AnimationCrosshairScansOpponent:
 	ld de, wShadowOAMSprite05Attributes
 	call .functionForEachCrosshairTile
 	ld c, 20
-	rst _DelayFrames
+	rst DelayFrames
 	call AnimationCleanOAM
 	call AnimationLightScreenPalette
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, $01
 	ld [wFrequencyModifier], a
 	ld a, $80
 	ld [wTempoModifier], a
-	ld a, SFX_SILPH_SCOPE
+	ld a, SFX_TRAINER_APPEARED
 	rst _PlaySound
 	jp AnimationResetScreenPalette
 .functionForEachCrosshairTile
@@ -3488,11 +3506,11 @@ AnimationLoadPokeDoll:
 	ld hl, vSprites tile $3B
 	ld de, FairySprite
 	lb bc, BANK(FairySprite), 2
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, vSprites tile $4B
 	ld de, FairySprite tile 2
 	lb bc, BANK(FairySprite), 2
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld a, SFX_BALL_TOSS
 	rst _PlaySound
 	ret

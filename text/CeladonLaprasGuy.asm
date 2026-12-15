@@ -15,10 +15,10 @@ _CeladonLaprasGuyIntro::
 _CeladonLaprasGuyReady::
 	text "Так это ты" 
 	line "надрал зад"
-	cont "<TEAM><ROCKET>"
+	cont "<ROCKET>АМ"
 	cont "в их логове?"
 
-	para "Эти <ROCKET>ы"
+	para "Эти <ROCKET>Ы"
 	line "теперь совсем"
 	cont "приуныли. Ха!"
 

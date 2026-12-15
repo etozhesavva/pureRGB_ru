@@ -19,6 +19,7 @@ _ViridianMartClerkParcelQuestText::
 
 	para "<PLAYER> получил"
 	line "ПОСЫЛКУ ОУКА!@"
+	sound_get_key_item
 	text_end
 
 _ViridianMartYoungsterText::

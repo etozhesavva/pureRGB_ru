@@ -28,6 +28,8 @@ _SaffronGymSabrinaReceivedMarshBadgeText::
 
 	para "Ты заслужил"
 	line "ЗНАЧОК-БОЛОТО!@"
+	sound_get_key_item ; actually plays the second channel of SFX_BALL_POOF due to the wrong music bank being loaded
+	text_promptbutton
 	text_end
 
 _SaffronGymSabrinaPostBattleAdviceText::

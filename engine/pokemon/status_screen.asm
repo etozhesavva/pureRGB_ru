@@ -1,13 +1,8 @@
-DrawHP:
-; Draws the HP bar in the stats screen
-	call GetPredefRegisters
-	ld a, $1
-	jr DrawHP_
-
-DrawHP2:
-; Draws the HP bar in the party screen
-	call GetPredefRegisters
-	ld a, $2
+DrawHP::
+; Draws the HP bar, c = 1 (stats screen), c = 2 (party screen)
+	ld h, d
+	ld l, e
+	ld a, c
 
 DrawHP_:
 	ld [wHPBarType], a
@@ -58,14 +53,12 @@ PlaceHPText:
 	ld de, wLoadedMonHP
 	lb bc, 2, 3
 	call PrintNumber
-	ld a, "/"
+	ld a, '/'
 	ld [hli], a
 	ld de, wLoadedMonMaxHP
 	lb bc, 2, 3
 	jp PrintNumber
 
-
-; Predef 0x37
 StatusScreen:
 	call LoadMonData
 	ld a, [wMonDataLocation]
@@ -78,7 +71,7 @@ StatusScreen:
 	ld hl, wLoadedMonHPExp - 1
 	ld de, wLoadedMonStats
 	ld b, $1
-	call CalcStats ; Recalculate stats
+	call CalcStats
 .DontRecalculate
 	call HalfVolume
 	call GBPalWhiteOutWithDelay3
@@ -88,29 +81,29 @@ StatusScreen:
 	ld de, BattleHudTiles1  ; source
 	ld hl, vChars2 tile $6d ; dest
 	lb bc, BANK(BattleHudTiles1), 3
-	call CopyVideoDataDouble ; ·│ :L and halfarrow line end
+	call CopyVideoDataHBlankDouble ; ·│ :L and halfarrow line end
 	ld de, BattleHudTiles2
 	ld hl, vChars2 tile $78
 	lb bc, BANK(BattleHudTiles2), 1
-	call CopyVideoDataDouble ; │
+	call CopyVideoDataHBlankDouble ; │
 	ld de, BattleHudTiles3
 	ld hl, vChars2 tile $76
 	lb bc, BANK(BattleHudTiles3), 2
-	call CopyVideoDataDouble ; ─ ┘
+	call CopyVideoDataHBlankDouble ; ─ ┘
 	ld de, PTile
 	ld hl, vChars2 tile $72
 	lb bc, BANK(PTile), 1
-	call CopyVideoDataDouble ; bold P (for PP)
+	call CopyVideoDataHBlankDouble ; bold P (for PP)
 	; copy the apex prompt and the stat exp prompt, which is next to it in memory
 	ld hl, vFont tile 73
 	ld de, ApexPrompt
 	lb bc, BANK(ApexPrompt), 7
-	call CopyVideoDataDouble
+	call CopyVideoDataHBlankDouble
 	ASSERT BANK(StatExpPrompt) == BANK(ApexPrompt)
 	ld hl, vFont tile 80
 	ld de, PokeBallSprite
 	lb bc, BANK(PokeBallSprite), 4
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ldh a, [hTileAnimations]
 	push af
 	ld a, [wUpdateSpritesEnabled]
@@ -123,21 +116,22 @@ StatusScreen:
 	call DrawLineBox ; Draws the box around name, HP and status
 	ld de, -6
 	add hl, de
-	ld a, "<DOT>"
+	ld a, '<DOT>'
 	ld [hld], a
-	ld [hl], "№"
+	ld [hl], '№'
 	hlcoord 19, 9
 	lb bc, 8, 6
 	call DrawLineBox ; Draws the box around types, ID No. and OT
 	hlcoord 10, 9
-	ld de, Type1Text
-	call PlaceString ; "TYPE1/"
-	hlcoord 11, 3
-	predef DrawHP
+	ld de, TypesIDNoOTText
+	call PlaceString
+	decoord 11, 3
+	ld c, 1
+	callfar DrawHP
 	ld hl, wStatusScreenHPBarColor
 	call GetHealthBarColor
-	ld b, SET_PAL_STATUS_SCREEN
-	call RunPaletteCommand
+	ld d, SET_PAL_STATUS_SCREEN
+	call RunPaletteCommandWithoutGBCDelay
 	hlcoord 16, 6
 	ld de, wLoadedMonStatus
 	call PrintStatusCondition
@@ -150,17 +144,17 @@ StatusScreen:
 	ld de, StatusText
 	call PlaceString ; "STATUS/"
 	hlcoord 14, 2
-	call PrintLevel ; Pokémon level
+	call PrintLevel
 	ld a, [wMonHIndex]
 	ld [wPokedexNum], a
 	ld [wCurSpecies], a
-	predef IndexToPokedex
+	call IndexToPokedex
 	hlcoord 3, 7
 	ld de, wPokedexNum
 	lb bc, LEADING_ZEROES | 1, 3
 	call PrintNumber ; Pokémon no.
-	hlcoord 11, 10
-	predef PrintMonType
+	decoord 11, 10
+	callfar PrintMonType
 	ld hl, NamePointers2
 	call .GetStringPointer
 	ld d, h
@@ -177,7 +171,7 @@ StatusScreen:
 	ld de, wLoadedMonOTID
 	lb bc, LEADING_ZEROES | 2, 5
 	call PrintNumber ; ID Number
-	ld d, $0
+	ld d, STATUS_SCREEN_STATS_BOX
 	call PrintStatsBox
 ;;;;; PureRGBnote: ADDED: If the pokemon has max DVs, display the APEX prompt on their status screen.
 	call DoesLoadedMonHaveMaxDVs
@@ -233,20 +227,11 @@ NamePointers2:
 	dw wBoxMonNicks
 	dw wDayCareMonName
 
-Type1Text:
-	db   "ТИП 1/"
-	next ""
-	; fallthrough
-Type2Text:
-	db   "ТИП 2/"
-	next ""
-	; fallthrough
-IDNoText:
-	db   "<ID>№/"
-	next ""
-	; fallthrough
-OTText:
-	db   "ИТ/"
+TypesIDNoOTText:
+	db   "ТИП1/"
+	next "ТИП2/"
+	next "<ID>№/"
+	next "ИТ/"
 	next "@"
 
 StatusText:
@@ -277,22 +262,23 @@ PTile: INCBIN "gfx/font/P.1bpp"
 
 PrintStatsBox:
 	ld a, d
+	ASSERT STATUS_SCREEN_STATS_BOX == 0
 	and a
-	jr nz, .DifferentBox
+	jr nz, .LevelUpStatsBox
 	hlcoord 0, 8
 	lb bc, 8, 8
 	call TextBoxBorder ; Draws the box
 .default
 	hlcoord 1, 9 ; Start printing stats from here
-	ld bc, $19 ; Number offset
+	ld bc, SCREEN_WIDTH + 5 ; one row down and 5 columns right
 	jr .PrintStats
-.DifferentBox
+.LevelUpStatsBox
 	push de
 	hlcoord 9, 2
 	lb bc, 8, 9
 	call TextBoxBorder
 	hlcoord 11, 3
-	ld bc, $18
+	ld bc, SCREEN_WIDTH + 4 ; one row down and 4 columns right
 	pop de
 .PrintStats
 	push de
@@ -390,17 +376,17 @@ StatusScreen2:
 	ld a, [wNumMovesMinusOne]
 	inc a
 	ld c, a
-	n_sub_a 4
+	n_sub_a NUM_MOVES
 	ld b, a ; Number of moves ?
 	hlcoord 11, 10
 	ld de, SCREEN_WIDTH * 2
-	ld a, "<BOLD_P>"
+	ld a, '<BOLD_P>'
 	call StatusScreen_PrintPP ; Print "PP"
 	ld a, b
 	and a
 	jr z, .InitPP
 	ld c, a
-	ld a, "-"
+	ld a, '-'
 	call StatusScreen_PrintPP ; Fill the rest with --
 .InitPP
 	ld hl, wLoadedMonMoves
@@ -426,7 +412,7 @@ StatusScreen2:
 	pop de
 	pop hl
 	push hl
-	ld bc, wPartyMon1PP - wPartyMon1Moves - 1
+	ld bc, MON_PP - MON_MOVES - 1
 	add hl, bc
 	ld a, [hl]
 	and PP_MASK
@@ -437,7 +423,7 @@ StatusScreen2:
 	ld de, wStatusScreenCurrentPP
 	lb bc, 1, 2
 	call PrintNumber
-	ld a, "/"
+	ld a, '/'
 	ld [hli], a
 	ld de, wMaxPP
 	lb bc, 1, 2
@@ -451,7 +437,7 @@ StatusScreen2:
 	pop bc
 	inc b
 	ld a, b
-	cp $4
+	cp NUM_MOVES
 	jr nz, .PrintPP
 .PPDone
 	hlcoord 9, 3
@@ -465,7 +451,7 @@ StatusScreen2:
 	ld [wLoadedMonLevel], a ; Increase temporarily if not 100
 .Level100
 	hlcoord 14, 6
-	ld a, "<to>"
+	ld a, '<to>'
 	ld [hli], a
 	inc hl
 	call PrintLevel
@@ -480,8 +466,11 @@ StatusScreen2:
 	hlcoord 7, 6
 	lb bc, 3, 7
 	call PrintNumber ; exp needed to level up
+
+	; unneeded, this clears the diacritic characters in JPN versions
 	hlcoord 9, 0
 	call StatusScreen_ClearName
+
 	hlcoord 9, 1
 	call StatusScreen_ClearName
 	ld a, [wMonHIndex]
@@ -526,8 +515,8 @@ StatusScreenExpText:
 	next "НОВЫЙ УРВ@"
 
 StatusScreen_ClearName:
-	ld bc, 10
-	ld a, " "
+	ld bc, NAME_LENGTH - 1
+	ld a, ' '
 	jp FillMemory
 
 StatusScreen_PrintPP:
@@ -546,15 +535,15 @@ StatusScreenOriginal:
 	push af
 	call StatusScreen
 .continue
-	ld b, A_BUTTON | B_BUTTON | SELECT
+	ld b, PAD_A | PAD_B | PAD_SELECT
 	call PokedexStatusWaitForButtonPressLoop
-	bit BIT_SELECT, a
+	bit B_PAD_SELECT, a
 	jr nz, ExitStatusScreen.select
 	ResetEvent FLAG_STAT_EXP_SHOWING_IN_STATUS_SCREEN
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr nz, ExitStatusScreen
 	call StatusScreen2
-	ld b, A_BUTTON | B_BUTTON
+	ld b, PAD_A | PAD_B
 	call PokedexStatusWaitForButtonPressLoop
 ExitStatusScreen:
 	pop af
@@ -576,23 +565,23 @@ StatusScreenLoop:
 .displayNextMon
 	call StatusScreen
 .continue
-	ld a, A_BUTTON | B_BUTTON | SELECT
+	ld a, PAD_A | PAD_B | PAD_SELECT
 	call PokemonStatusWaitForButtonPress
-	bit BIT_SELECT, a
+	bit B_PAD_SELECT, a
 	jr nz, .changeStatData
 	ResetEvent FLAG_STAT_EXP_SHOWING_IN_STATUS_SCREEN
-	bit BIT_D_UP, a
+	bit B_PAD_UP, a
 	jr nz, .prevMon
-	bit BIT_D_DOWN, a
+	bit B_PAD_DOWN, a
 	jr nz, .nextMon
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr nz, .exitStatus
 	call StatusScreen2
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	call PokemonStatusWaitForButtonPress
-	bit BIT_D_UP, a
+	bit B_PAD_UP, a
 	jr nz, .prevMon
-	bit BIT_D_DOWN, a
+	bit B_PAD_DOWN, a
 	jr nz, .nextMon
 .exitStatus
 	jp ExitStatusScreen
@@ -645,7 +634,7 @@ PokemonStatusWaitForButtonPress:
 	and a
 	jr z, .checkRight
 	ld a, b
-	or D_UP
+	or PAD_UP
 	ld b, a
 .checkRight
 	ld a, [wPartyCount]
@@ -655,7 +644,7 @@ PokemonStatusWaitForButtonPress:
 	cp c
 	jr z, PokedexStatusWaitForButtonPressLoop
 	ld a, b
-	or D_DOWN
+	or PAD_DOWN
 	ld b, a
 PokedexStatusWaitForButtonPressLoop:
 .waitForButtonPress
@@ -673,7 +662,8 @@ DoesLoadedMonHaveMaxDVs:
 	ld hl, wLoadedMonDVs
 	ld a, [hli]
 	ld b, [hl]
-	xor b
+	and b
+	inc a ; if a and b are $FF this will = 0
 	jr nz, .no
 	scf
 	ret

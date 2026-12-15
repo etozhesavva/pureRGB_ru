@@ -38,9 +38,13 @@ _CeladonMansion3FGameDesignerCompletedDexText::
 	text "Вау! Отлично!"
 	line "Ты заполнил"
 	cont "свой #ДЕКС!"
-	cont "Поздравляю!"
 	cont "<...>@"
 	text_end
+	
+_GenericCongratulationsText:
+_CeladonMansion3FGameDesignerCongratsText::
+	text "Поздравляю!"
+	done
 
 _CeladonMansion3FGameProgramPCText::
 	text "Это программный"

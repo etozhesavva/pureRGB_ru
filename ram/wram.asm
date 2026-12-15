@@ -3,6 +3,7 @@ SECTION "Audio RAM", WRAM0
 wUnusedC000::
 wUnusedMusicByte:: db ; PureRGBnote: CHANGED: used for various temporary flags
 
+wAudioWRAMStart::
 wSoundID:: db
 
 ; bit 7: whether sound has been muted
@@ -93,6 +94,7 @@ wChannel5Transposition::db
 wChannel6Transposition::db
 	; unused audio wram 4 bytes
 ENDU
+wAudioWRAMEnd::
 
 
 SECTION "Sprite State Data", WRAM0
@@ -164,7 +166,7 @@ SECTION "OAM Buffer", WRAM0
 ; buffer for OAM data. Copied to OAM by DMA
 wShadowOAM::
 ; wShadowOAMSprite00 - wShadowOAMSprite39
-FOR n, NUM_SPRITE_OAM_STRUCTS
+FOR n, OAM_COUNT
 wShadowOAMSprite{02d:n}:: sprite_oam_struct wShadowOAMSprite{02d:n}
 ENDR
 wShadowOAMEnd::
@@ -173,13 +175,13 @@ wShadowOAMEnd::
 SECTION "Tilemap", WRAM0
 
 ; buffer for tiles that are visible on screen (20 columns by 18 rows)
-wTileMap:: ds SCREEN_WIDTH * SCREEN_HEIGHT
+wTileMap:: ds SCREEN_AREA
 
 ; This union spans 480 bytes.
 UNION
 ; buffer for temporarily saving and restoring current screen's tiles
 ; (e.g. if menus are drawn on top)
-wTileMapBackup:: ds SCREEN_WIDTH * SCREEN_HEIGHT ; 360
+wTileMapBackup:: ds SCREEN_AREA
 
 NEXTU
 ; buffer for the blocks surrounding the player (6 columns by 5 rows of 4x4-tile blocks)
@@ -189,7 +191,7 @@ NEXTU
 ; buffer for temporarily saving and restoring shadow OAM
 wShadowOAMBackup::
 ; wShadowOAMBackupSprite00 - wShadowOAMBackupSprite39
-FOR n, NUM_SPRITE_OAM_STRUCTS
+FOR n, OAM_COUNT
 wShadowOAMBackupSprite{02d:n}:: sprite_oam_struct wShadowOAMBackupSprite{02d:n}
 ENDR
 wShadowOAMBackupEnd::
@@ -205,12 +207,13 @@ ENDU
 
 SECTION "Overworld Map", WRAM0
 
+; This union spans 1300 bytes.
 UNION
 wOverworldMap:: ds 1300
 wOverworldMapEnd::
 
 NEXTU
-wTempPic:: ds 7 * 7 tiles
+wTempPic:: ds PIC_SIZE tiles
 ENDU
 
 
@@ -300,7 +303,8 @@ wTextDest:: dw
 ; if non-zero, skip waiting for a button press after displaying text in DisplayTextID
 wDoNotWaitForButtonPressAfterDisplayingText:: db
 
-; this union spans 11 bytes
+
+; This union spans 12 bytes.
 UNION
 ; the received menu selection is stored twice
 wLinkMenuSelectionReceiveBuffer:: dw
@@ -322,7 +326,7 @@ wSerialExchangeNybbleReceiveData:: db
 ; this nybble is sent when using Serial_SyncAndExchangeNybble or Serial_ExchangeNybble
 wSerialExchangeNybbleSendData:: db
 	ds 4
-wUnknownSerialCounter:: dw
+wLinkTimeoutFrames:: dw
 ENDU
 
 ; $00 = player mons
@@ -351,7 +355,7 @@ wDirectionChangeModeCounter:: db
 ; PureRGBnote: when running the generic palette setting function, we can force it to use a different palette by loading one here
 wGenericPaletteOverride:: db
 
-wMissableObjectIndex:: db
+	ds 1 ; used to be wToggleableObjectIndex but that wasn't needed after moving the hide/show object routines into home bank
 
 wPredefID:: db
 wPredefHL:: dw
@@ -375,7 +379,7 @@ wOverworldAnimationCooldown:: db ; used to make sure occasional animations don't
 
 ; This union spans 180 bytes.
 UNION
-wVermilionDockTileMapBuffer:: ds 5 * BG_MAP_WIDTH + SCREEN_WIDTH
+wVermilionDockTileMapBuffer:: ds 5 * TILEMAP_WIDTH + SCREEN_WIDTH
 wVermilionDockTileMapBufferEnd::
 
 NEXTU
@@ -410,7 +414,7 @@ wFilteredBagItems:: ds 4
 NEXTU
 ; Saved copy of OAM for the first frame of the animation to make it easy to
 ; flip back from the second frame.
-wMonPartySpritesSavedOAM:: ds $60
+wMonPartySpritesSavedOAM:: ds OBJ_SIZE * 4 * PARTY_LENGTH
 
 NEXTU
 wTrainerCardBlkPacket:: ds $40
@@ -433,7 +437,7 @@ wNPCMovementDirections:: ds 180
 NEXTU
 wDexRatingNumMonsSeen:: db
 wDexRatingNumMonsOwned:: db
-wDexRatingText:: ; PureRGBnote: actually uses 5 bytes from here, not just 1
+wDexRatingText:: ; PureRGBnote: actually uses 4 bytes from here, not just 1
 wTrainerCardBadgeAttributes:: db
 ; shinpokerednote: gbcnote: modified to match yellow
 
@@ -448,7 +452,7 @@ wSlotMachineSevenAndBarModeChance:: db
 ; ROM back to return to when the player is done with the slot machine
 wSlotMachineSavedROMBank:: db
 	ds 166
-wLuckySlotHiddenObjectIndex:: db
+wLuckySlotHiddenEventIndex:: db
 
 NEXTU
 ; values between 0-6. Shake screen horizontally, shake screen vertically, blink Pokemon...
@@ -459,7 +463,7 @@ wAnimPalette:: db
 NEXTU
 	ds 60
 ; temporary buffer when swapping party mon data
-wSwitchPartyMonTempBuffer:: ds 44 ; party_struct size
+wSwitchPartyMonTempBuffer:: ds PARTYMON_STRUCT_LENGTH
 
 NEXTU
 	ds 120
@@ -565,7 +569,14 @@ wLowHealthAlarmDisabled:: db
 
 wPlayerMonMinimized:: db
 
-	ds 13
+	ds 2
+
+;shinpokerednote: ADDED: exp bar wram values (only needed in battle)
+wEXPBarPixelLength::  ds 1
+wEXPBarBaseEXP::      ds 3
+wEXPBarCurEXP::       ds 3
+wEXPBarNeededEXP::    ds 3
+wEXPBarKeepFullFlag:: ds 1
 
 ; number of hits by enemy in attacks like Double Slap, etc.
 wEnemyNumHits:: db
@@ -760,7 +771,11 @@ NEXTU
 	ds 1
 ; difference in X between the next ball and the current one
 wHUDPokeballGfxOffsetX:: db
-wHUDGraphicsTiles:: ds 3
+wHUDGraphicsTiles::
+wHUDUnusedTopTile:: db
+wHUDCornerTile:: db
+wHUDTriangleTile:: db
+wHUDGraphicsTilesEnd::
 
 NEXTU
 ; the level of the mon at the time it entered day care
@@ -803,8 +818,7 @@ wSlotMachineRerollCounter:: db
 wSlotMachineBet:: db
 
 NEXTU
-wCanPlaySlots:: db
-	ds 8
+	ds 9
 ; PureRGBnote: CHANGED: temporary variable used to add payout amount to the player's coins, also used in vending machine code
 wTempFlag0::
 wTempCoins1:: dw
@@ -813,12 +827,12 @@ wTempCoins1:: dw
 wTempCoins2:: dw
 
 NEXTU
-wHiddenObjectFunctionArgument:: db
-wHiddenObjectFunctionRomBank:: db
-wHiddenObjectIndex:: db
-wHiddenObjectY:: db
+wHiddenEventFunctionArgument:: db
+wHiddenEventFunctionRomBank:: db
+wHiddenEventIndex:: db
+wHiddenEventY:: db
 wHiddenItemOrCoinsIndex::
-wHiddenObjectX:: db
+wHiddenEventX:: db
 
 NEXTU
 wPlayerSpinInPlaceAnimFrameDelay:: db
@@ -903,15 +917,11 @@ wEmotionBubbleSpriteIndex:: db
 wWhichEmotionBubble:: db
 
 NEXTU
-wChangeBoxSavedMapTextPointer:: dw
-
-NEXTU
 wSavedY::
 wTempSCX::
 wDexMaxSeenMove::
 wDexMaxSeenMon::
 wDexLearnsetListCount::
-wPPRestoreItem::
 wWereAnyMonsAsleep::
 wNumShakes::
 wWhichBadge::
@@ -1005,6 +1015,7 @@ wDownscaledMonSize::
 ; FormatMovesString stores the number of moves minus one here
 wNumMovesMinusOne:: db
 
+; This union spans 20 bytes.
 UNION
 ; storage buffer for various name strings
 wNameBuffer:: ds NAME_BUFFER_LENGTH
@@ -1020,7 +1031,8 @@ wPayDayMoney:: ds 3
 
 NEXTU
 ; evolution data for one mon
-wEvoDataBuffer:: ds 4 * 3 + 1 ; enough for Eevee's three 4-byte evolutions and 0 terminator
+wEvoDataBuffer:: ds NUM_EVOS_IN_BUFFER * 4 + 1 ; enough for Eevee's three 4-byte evolutions and 0 terminator
+wEvoDataBufferEnd::
 
 NEXTU
 wBattleMenuCurrentPP:: db
@@ -1033,15 +1045,15 @@ ENDU
 
 ; This union spans 360 bytes
 UNION
-; buffer for transferring the random number list generated by the other gameboy
-wSerialOtherGameboyRandomNumberListBlock:: ds $11
-NEXTU
 ; buffer for storing tile block replacements for ReplaceMultipleTileBlocks
 wTileBlockReplaceCount::db
 wTileBlockReplaceData:: ds 31 ; replace up to 10 tile blocks loaded into this space
 NEXTU
 ; second buffer for temporarily saving and restoring current screen's tiles (e.g. if menus are drawn on top)
-wTileMapBackup2:: ds SCREEN_WIDTH * SCREEN_HEIGHT
+wTileMapBackup2:: ds SCREEN_AREA
+NEXTU
+; buffer for transferring the random number list generated by the other gameboy
+wSerialOtherGameboyRandomNumberListBlock:: ds $11
 ENDU
 
 ; This union spans 30 bytes.
@@ -1130,18 +1142,18 @@ wNPCNumScriptedSteps:: db
 ; wNPCMovementScriptPointerTableNum
 wNPCMovementScriptFunctionNum:: db
 
-; bit 0: set when printing a text predef so that DisplayTextID doesn't switch
-;        to the current map's bank
-wTextPredefFlag:: db
+wTextPredefID:: db
 
-wPredefParentBank:: db
+ds 1 ; used to be wPredefParentBank but this wasn't needed
 
 wSpriteIndex:: db
 
 ; movement byte 2 of current sprite
 wCurSpriteMovement2:: db
 
-	ds 2 ; unused 2 bytes
+; PureRGBnote: ADDED: used to check whether music should be resumed when the REDO MUSIC option is turned off
+wPausedAudioSoundID:: db
+wPausedAudioBank:: db
 
 ; sprite offset of sprite being controlled by NPC movement script
 wNPCMovementScriptSpriteOffset:: db
@@ -1163,13 +1175,7 @@ wOnSGB:: db
 
 wDefaultPaletteCommand:: db
 
-UNION
 wPlayerHPBarColor:: db
-
-NEXTU
-; species of the mon whose palette is used for the whole screen
-wWholeScreenPaletteMonSpecies:: db
-ENDU
 
 wEnemyHPBarColor:: db
 
@@ -1180,6 +1186,7 @@ wPartyMenuHPBarColors:: ds PARTY_LENGTH
 
 wStatusScreenHPBarColor:: db
 
+; TODO: can reuse this space outside of the lab
 wSecretLabPasswordTracker::	ds 7 ; PureRGBnote: ADDED: in the secret lab this will keep track of the password you enter
 
 wCopyingSGBTileData::
@@ -1190,7 +1197,6 @@ wPalPacket::
 ; This union spans 49 bytes.
 UNION
 wPartyMenuBlkPacket::
-; $30 bytes
 	ds 9
 ;shinpokerednote: gbcnote: modified to match yellow
 wPartyHPBarAttributes::	
@@ -1202,7 +1208,7 @@ NEXTU
 wSuperRodCount::db
 wSuperRodMons:: ds 8
 ; storage buffer for various strings
-wStringBuffer:: ds 20
+wStringBuffer:: ds NAME_BUFFER_LENGTH
 
 NEXTU
 	ds 29
@@ -1391,7 +1397,6 @@ wEnemyMonBaseExp:: db
 wBattleMonNick:: ds NAME_LENGTH
 wBattleMon:: battle_struct wBattleMon
 
-
 ; which entry from TradeMons to select for in game trades
 wWhichTrade::
 ; which trainer class is being fought against
@@ -1404,8 +1409,11 @@ wTrainerPicPointer:: dw
 	ds 1 ; unused lone byte
 
 UNION
-wTempMoveNameBuffer:: ds 14
 
+wSwitchOrHoleCoordList:: ds 5
+
+NEXTU
+wTempMoveNameBuffer:: ds MOVE_NAME_LENGTH
 NEXTU
 ; The name of the mon that is learning a move.
 wLearnMoveMonName:: ds NAME_LENGTH
@@ -1417,7 +1425,7 @@ wEnemyLastSelectedMove::db ; Last used move by the opponent, regardless of switc
 ; money received after battle = base money × level of last enemy mon
 wTrainerBaseMoney:: dw ; BCD
 
-wMissableObjectCounter:: db
+wToggleableObjectCounter:: db
 
 	ds 1 ; unused byte
 
@@ -1467,6 +1475,7 @@ wCriticalHitOrOHKO:: db
 
 wMoveMissed:: db
 
+wBattleStatusData::
 ; always 0
 wPlayerStatsToDouble:: db
 ; always 0
@@ -1538,26 +1547,20 @@ wEnemyDisabledMove:: db
 UNION
 ; the amount of damage accumulated by the player while biding
 ; wPlayerBideAccumulatedDamage:: dw ; PureRGBnote: CHANGED: bide effect changed to normal move
-; NEXTU
-wUnknownSerialCounter2:: dw
-
-NEXTU
+;NEXTU
 ; number of hits by player in attacks like Double Slap, etc.
 wPlayerNumHits:: db
+NEXTU
+wLinkByteTimeout:: dw
 ENDU
 
 	ds 2 ; unused 2 bytes
+wBattleStatusDataEnd::
 
 ; non-zero when an item or move that allows escape from battle was used
 wEscapedFromBattle:: db
 
-UNION
 wAmountMoneyWon:: ds 3 ; BCD
-
-NEXTU
-wObjectToHide:: db
-wObjectToShow:: db
-ENDU
 
 ; the map you will start at when the debug bit is set
 wDefaultMap::
@@ -1601,6 +1604,7 @@ wSaveFileStatus:: db
 ; number of tiles in current battle animation frame block
 wNumFBTiles:: db
 
+; This union spans 2 bytes.
 UNION
 wSpiralBallsBaseY:: db
 wSpiralBallsBaseX:: db
@@ -1616,7 +1620,6 @@ wFlashScreenLongCounter::
 wNumShootingBalls::
 ; $01 if mon is moving from left gameboy to right gameboy; $00 if vice versa
 wTradedMonMovingRight::
-wOptionsInitialized::
 wNewSlotMachineBallTile::
 ; how much to add to the X/Y coord
 wCoordAdjustmentAmount::
@@ -1652,7 +1655,6 @@ ENDU
 UNION
 ; the address of the current subentry of the current subanimation
 wSubAnimSubEntryAddr:: dw
-
 NEXTU
 ; If non-zero, the allow matches flag is always set.
 ; There is a 1/256 (~0.4%) chance that this value will be set to 60, which is
@@ -1661,7 +1663,8 @@ NEXTU
 wSlotMachineAllowMatchesCounter:: db
 ENDU
 
-	ds 2 ; unused 2 bytes
+; PureRGBnote: ADDED: engine state that isn't saved (after wBoxDataEnd, so not part of the saved box data)
+wHBlankCopySourceTemp:: ds 2
 
 wOutwardSpiralTileMapPointer:: db
 
@@ -1804,14 +1807,10 @@ wMoveNum:: db
 wTutorMoveList::
 wItemList:: 
 wLearnsetList::
-wMovesString:: ds 56
+; concatenated move name list where intermediate '@' are replaced with '<NEXT>'
+wMovesString:: ds NUM_MOVES * MOVE_NAME_LENGTH ; 56
 
-wUnusedCurMapTilesetCopy:: db
-
-; wWalkBikeSurfState is sometimes copied here, but it doesn't seem to be used for anything
-wWalkBikeSurfStateCopy:: db
-
-ds 1 ; unused byte (used to be wInitListType but that was a pointless waste of a variable)
+ds 3 ; unused 3 bytes (used to be wUnusedCurMapTilesetCopy and wWalkBikeSurfStateCopy and wInitListType but that was a pointless waste)
 
 ; 0 if no mon was captured
 wCapturedMonSpecies:: db
@@ -1892,11 +1891,6 @@ wOutOfBattleBlackout:: db
 ; $02 = the user pressed B or pressed A with the second menu item selected
 wMenuExitMethod:: db
 
-; the size is always 6, so they didn't need a variable in RAM for this
-wDungeonWarpDataEntrySize::
-; 0 = museum guy
-; 1 = gym guy
-wWhichPewterGuy::
 ; there are 3 windows, from 0 to 2
 wWhichPrizeWindow::
 ; a horizontal or vertical gate block
@@ -1948,15 +1942,18 @@ wStepCounter:: db
 ; after a battle, you have at least 3 steps before a random battle can occur
 wNumberOfNoRandomBattleStepsLeft:: db
 
+wPartyWhichItemIndex::
 wWhichCustomBallSelected::
 wLearnsetIndex::
 wPrize1:: db
 wLearnsetPage::
 wPrize2:: db
+wPartyItemID::
 wPrize3:: db
 
-	ds 1 ; unused lone byte
+wCurMapROMBank:: db
 
+; This union spans 17 bytes.
 UNION
 wSerialRandomNumberListBlock:: ds $11
 
@@ -1984,7 +1981,9 @@ wUnusedAlreadyOwnedFlag:: db
 
 	ds 2 ; unused 2 bytes
 
-wEvoStoneItemID:: db
+; not needed?
+;wEvoStoneItemID:: db
+	ds 1 ; unused byte
 
 wSavedNPCMovementDirections2Index:: db
 
@@ -2043,8 +2042,8 @@ wOriginalGameBagItemsData::db ; this data originally started here
 NEXTU
 
 ; PureRGBnote: ADDED: we use this empty space currently for a store of extra flags to hide/show objects in the safari zone.
-wExtraMissableObjectFlags:: flag_array NUM_EXTRA_HS_OBJECTS ; max size 20 bytes or 152 flags
-wExtraMissableObjectFlagsEnd::
+wExtraToggleableObjectFlags:: flag_array NUM_EXTRA_TOGGLEABLE_OBJECTS ; max size 20 bytes or 152 flags
+wExtraToggleableObjectFlagsEnd::
 
 ENDU
 
@@ -2110,7 +2109,7 @@ wYBlockCoord:: db
 wXBlockCoord:: db
 
 wLastMap:: db
-wUnusedLastMapWidth:: db ; unused save file byte
+wOptionsInitialized:: db
 
 wCurMapHeader::
 wCurMapTileset:: db
@@ -2128,22 +2127,22 @@ wWestConnectionHeader::  map_connection_struct wWest
 wEastConnectionHeader::  map_connection_struct wEast
 
 ; sprite set for the current map (11 sprite picture ID's)
-wSpriteSet:: ds 11
+wSpriteSet:: ds SPRITE_SET_LENGTH
 ; sprite set ID for the current map
 wSpriteSetID:: db
 
-wObjectDataPointerTemp:: dw
+	ds 2 ; wObjectDataPointerTemp:: dw ; unused save file 2 bytes (needs save file update to use)
 
 	ds 2 ; unused save file 2 bytes
 
 ; the tile shown outside the boundaries of the map
 wMapBackgroundTile:: db
 
-; number of warps in current map (up to 32)
+; number of warps in current map (up to MAX_WARP_EVENTS)
 wNumberOfWarps:: db
 
 ; current map warp entries
-wWarpEntries:: ds 32 * 4 ; Y, X, warp ID, map ID
+wWarpEntries:: ds MAX_WARP_EVENTS * 4 ; Y, X, warp ID, map ID
 
 ; if $ff, the player's coordinates are not updated when entering the map
 wDestinationWarpID:: db
@@ -2179,13 +2178,13 @@ wBoxItems:: ds PC_ITEM_CAPACITY * 2 + 1 ; now holds 60 items
 ENDU
 ;;;;;;;;;;
 
-; number of signs in the current map (up to 16)
+; number of signs in the current map (up to MAX_BG_EVENTS)
 wNumSigns:: db
 
-wSignCoords:: ds 16 * 2 ; Y, X
-wSignTextIDs:: ds 16
+wSignCoords:: ds MAX_BG_EVENTS * 2 ; Y, X
+wSignTextIDs:: ds MAX_BG_EVENTS
 
-; number of sprites on the current map (up to 16)
+; number of sprites on the current map (up to MAX_OBJECT_EVENTS)
 wNumSprites:: db
 
 ; these two variables track the X and Y offset in blocks from the last special warp used
@@ -2193,8 +2192,8 @@ wNumSprites:: db
 wYOffsetSinceLastSpecialWarp:: db
 wXOffsetSinceLastSpecialWarp:: db
 
-wMapSpriteData:: ds 16 * 2 ; movement byte 2, text ID
-wMapSpriteExtraData:: ds 16 * 2 ; trainer class/item ID, trainer set ID
+wMapSpriteData:: ds MAX_OBJECT_EVENTS * 2 ; movement byte 2, text ID
+wMapSpriteExtraData:: ds MAX_OBJECT_EVENTS * 2 ; trainer class/item ID, trainer set ID
 
 ; map height in 2x2 meta-tiles
 wCurrentMapHeight2:: db
@@ -2271,22 +2270,23 @@ wUnusedMapVariable:: db ; unused save file byte?
 
 wPlayerCoins:: dw ; BCD
 
-; bit array of missable objects. set = removed
-wMissableObjectFlags:: flag_array $100
-wMissableObjectFlagsEnd::
+; bit array of toggleable objects; bit set = toggled off
+wToggleableObjectFlags:: flag_array $100
+wToggleableObjectFlagsEnd::
 
 	ds 7 ; unused save file 7 bytes
 
 ; saved copy of SPRITESTATEDATA1_IMAGEINDEX (used for sprite facing/anim)
 wSavedSpriteImageIndex:: db
 
-; each entry consists of 2 bytes
-; * the sprite ID (depending on the current map)
-; * the missable object index (global, used for wMissableObjectFlags)
-; terminated with $FF
-wMissableObjectList:: ds 16 * 2 + 1
+; PureRGBnote: CHANGED: used to be wToggleableObjectList, a $ff-terminated list of 2-byte entries
+; (sprite ID, global toggleable object index) that had to be searched.
+; Now indexed directly by sprite ID: holds the toggleable object index (global, used for wToggleableObjectFlags)
+; of each sprite on the current map, or $ff if the sprite isn't toggleable. Rebuilt every time a map loads.
+wSpriteToggleableObjectIndices:: ds NUM_SPRITESTATEDATA_STRUCTS
 
-	ds 1 ; unused save file byte
+	ds 18 ; unused save file bytes (first 17 used to be used by wToggleAbleObjectFlags, save file updater necessary to use)
+
 ; PureRGBnote: ADDED: additional new script variables replaced previously empty space for maps that now need script tracking
 wGameProgressFlags::
 wOaksLabCurScript:: db
@@ -2578,6 +2578,7 @@ wStatusFlags6:: db
 ; bit 7: used fly out of battle
 wStatusFlags7:: db
 
+; TODO: change to an event?
 ; bit 1: set when you beat Lorelei and reset in Indigo Plateau lobby
 ; the game uses this to tell when Elite 4 events need to be reset
 wElite4Flags:: db
@@ -2597,12 +2598,7 @@ wCompletedInGameTradeFlags:: dw
 wWarpedFromWhichWarp:: db
 wWarpedFromWhichMap:: db
 
-	ds 2 ; unused save file 2 bytes
-
-wCardKeyDoorY:: db
-wCardKeyDoorX:: db
-
-	ds 2 ; unused save file 2 bytes
+	ds 6 ; unused save file 6 bytes
 
 wFirstLockTrashCanIndex:: db
 wSecondLockTrashCanIndex:: db
@@ -2635,14 +2631,15 @@ NEXTU
 wCustomBallPhotoSnappedFlags:: ds 2
 ENDU
 
+; This union spans 293 bytes.
 UNION
 wGrassRate:: db
-wGrassMons:: ds 10 * 2
+wGrassMons:: ds WILDDATA_LENGTH - 1
 
 	ds 8
 
 wWaterRate:: db
-wWaterMons:: ds 10 * 2
+wWaterMons:: ds WILDDATA_LENGTH - 1
 
 NEXTU
 ; linked game's trainer name
@@ -2663,6 +2660,8 @@ FOR n, 1, PARTY_LENGTH + 1
 wEnemyMon{d:n}:: party_struct wEnemyMon{d:n}
 ENDR
 
+ENDU
+
 wEnemyMonOT::
 ; wEnemyMon1OT - wEnemyMon6OT
 FOR n, 1, PARTY_LENGTH + 1
@@ -2674,9 +2673,6 @@ wEnemyMonNicks::
 FOR n, 1, PARTY_LENGTH + 1
 wEnemyMon{d:n}Nick:: ds NAME_LENGTH
 ENDR
-
-ENDU
-
 
 wTrainerHeaderPtr:: dw
 
@@ -2757,7 +2753,6 @@ wSafariZoneGameOver:: db
 wNumRangersLeft::
 wNumSafariBalls:: db
 
-
 ; 0 if no pokemon is in the daycare
 ; 1 if pokemon is in the daycare
 wDayCareInUse:: db
@@ -2798,13 +2793,7 @@ wBoxMonNicksEnd::
 
 wBoxDataEnd::
 
-;shinpokerednote: ADDED: exp bar wram values
-wEXPBarPixelLength::  ds 1
-wEXPBarBaseEXP::      ds 3
-wEXPBarCurEXP::       ds 3
-wEXPBarNeededEXP::    ds 3
-wEXPBarKeepFullFlag:: ds 1
-
+ds 11 ; used to be exp bar space here, could use this many bytes without issue possibly
 
 SECTION "Stack", WRAMX
 

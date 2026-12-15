@@ -10,8 +10,9 @@ _Route16FlyHouseBrunetteGirlText::
 
 _Route16FlyHouseBrunetteGirlReceivedHM02Text::
 	text "<PLAYER> получил"
-	line "ХМ02!"
-	done
+	line "ХМ02!@"
+	sound_get_key_item
+	text_end
 
 _Route16FlyHouseBrunetteGirlHM02ExplanationText::
 	text "HM02 это ПОЛЕТ"

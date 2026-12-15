@@ -1,5 +1,12 @@
 ; PureRGBnote: ADDED: text pointers for the descriptions that show up in the movedex.
 
+; input de = which text below to print
+PrintMovedexText::
+	ld h, d
+	ld l, e
+	bccoord 1, 11
+	jp TextCommandProcessor
+
 _PoundDexEntry::
 	text "Удар по врагу"
 	next "ногой, хвостом"
@@ -81,12 +88,9 @@ _Generic10PercentBurnText::
 _IcePunchDexEntry::
 	text "Бьёт врага"
 	next "морозным"
-	next "кулаком."
+	next "кулаком.@"
 
-	bage "10% шанс"
-	next "заморозить"
-	next "врага"
-	dex
+	text_jump _Generic10PercentFreezeText
 
 _ThunderPunchDexEntry::
 	text "Бьёт врага"
@@ -607,10 +611,10 @@ _SurfDexEntry::
 _IceBeamDexEntry::
 	text "Леденящий луч"
 	next "вечного льда"
-	next "разит"
+	next "разит врага."
 
-	bage "<opponent>."
-	next "10% шанс"
+_Generic10PercentFreezeText::
+	bage "10% шанс"
 	next "заморозить врага"
 	dex
 
@@ -619,10 +623,9 @@ _BlizzardDexEntry::
 	next "лютую метель"
 	next "что нещадно"
 
-	bage "разит врага."
-	next "10% шанс"
-	next "заморозить врага"
-	dex
+	bage "разит врага.@"
+	
+	text_jump _Generic10PercentFreezeText
 
 _PsybeamDexEntry::
 	text "Телепатическая"
@@ -1512,10 +1515,9 @@ _KinesisDexEntry::
 
 _SoftboiledDexEntry::
 	text "Вкусное яйцо"
-	next "лечит бойца."
+	next "лечит бойца.@"
 
-	bage "Даёт ОЗ равные"
-	next "половинее макс ОЗ"
+	text_call _GenericHealsHalfText
 
 	bage "Годен вне боя,"
 	next "чтобы лечить"
@@ -1559,11 +1561,10 @@ _DreamEaterDexEntry::
 _PoisonGasDexEntry::
 	text "Выпускает облако"
 	next "едкого и"
-	next "удушливого газа."
+	next "удушливого газа.@"
 
-	bage "Часто наносит"
-	next "критический урон.@"
-
+	text_call _GenericOftenLandsCriticalHitsText
+	text_end
 	text_jump _Generic20PercentPoisonText
 
 _BarrageDexEntry::

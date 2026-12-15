@@ -179,18 +179,15 @@ _Route13TrainerTips1Text::
 
 _Route13TrainerTips2Text::
 	text "<TIPS>"
-
-	para "Жми СЕЛЕКТ для"
-	line "перестановки"
-	cont "вещей в СУМКЕ!"
-
-	para "Это работает и"
-	line "в бою для атак"
-	cont "твоих #МОНов!"
-
-	para "И даже меняет"
-	line "порядок  <PK><MN>,"
-	cont "попробуй!"
+	para "Жми СЕЛЕКТ при"
+	line "осмотре СТАТОВ"
+	cont "#МОНа, чтобы"
+	cont "увидеть ОПЫТ!"
+	para "Этот ОПЫТ растет"
+	line "в битвах и от"
+	cont "витаминов!"
+	para "Больше ОПЫТА -"
+	line "выше СТАТЫ!"
 	done
 
 _Route13SignText::

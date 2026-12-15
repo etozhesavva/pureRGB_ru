@@ -1,15 +1,15 @@
 PlayerStepOutFromDoor::
-	ld hl, wStatusFlags5 ; should this be wMovementFlags?
-	res BIT_EXITING_DOOR, [hl]
+	ld hl, wStatusFlags5
+	res BIT_UNKNOWN_5_1, [hl]
 	call IsPlayerStandingOnDoorTile
 ;;;;;;;;;; PureRGBnote: CHANGED: this code was slightly updated to allow calling from arbitrary places
 	jr nc, ForceStepFromDoor.notStandingOnDoor
 ForceStepOutFromDoor::
-	ld d, D_DOWN
+	ld d, PAD_DOWN
 ForceStepFromDoor::
 	ld a, d
 	push af
-	ld a, SELECT | START | D_RIGHT | D_LEFT | D_UP | D_DOWN
+	ld a, PAD_SELECT | PAD_START | PAD_CTRL_PAD
 	ld [wJoyIgnore], a
 	ld hl, wMovementFlags
 	set BIT_EXITING_DOOR, [hl]
@@ -28,13 +28,10 @@ ForceStepFromDoor::
 	ld hl, wMovementFlags
 	res BIT_STANDING_ON_DOOR, [hl]
 	res BIT_EXITING_DOOR, [hl]
-	ld hl, wStatusFlags5
-	res BIT_SCRIPTED_MOVEMENT_STATE, [hl]
-	ret
+	jp StopPlayerAutoMoving
 
 _EndNPCMovementScript::
-	ld hl, wStatusFlags5
-	res BIT_SCRIPTED_MOVEMENT_STATE, [hl]
+	call StopPlayerAutoMoving
 	ld hl, wStatusFlags4
 	res BIT_INIT_SCRIPTED_MOVEMENT, [hl]
 	ld hl, wMovementFlags
@@ -85,18 +82,17 @@ PalletMovementScript_OakMoveLeft:
 .done
 	ld hl, wStatusFlags7
 	set BIT_NO_MAP_MUSIC, [hl]
-	ld a, SELECT | START | D_RIGHT | D_LEFT | D_UP | D_DOWN
+	ld a, PAD_SELECT | PAD_START | PAD_CTRL_PAD
 	ld [wJoyIgnore], a
 	ret
 
 PalletMovementScript_PlayerMoveLeft:
-	ld a, [wStatusFlags5]
-	bit BIT_SCRIPTED_NPC_MOVEMENT, a
+	call IsNPCAutoMoving
 	ret nz ; return if Oak is still moving
 	ld a, [wNumStepsToTake]
 	ld [wSimulatedJoypadStatesIndex], a
 	ldh [hNPCMovementDirections2Index], a
-	predef ConvertNPCMovementDirectionsToJoypadMasks
+	callfar ConvertNPCMovementDirectionsToJoypadMasks
 	call StartSimulatingJoypadStates
 	ld a, $2
 	ld [wNPCMovementScriptFunctionNum], a
@@ -125,8 +121,7 @@ PalletMovementScript_WalkToLab:
 	call DecodeRLEList
 	ld hl, wStatusFlags4
 	res BIT_INIT_SCRIPTED_MOVEMENT, [hl]
-	ld hl, wStatusFlags5
-	set BIT_SCRIPTED_MOVEMENT_STATE, [hl]
+	call SetPlayerAutoMoving
 	ld a, $4
 	ld [wNPCMovementScriptFunctionNum], a
 	ret
@@ -141,22 +136,20 @@ RLEList_ProfOakWalkToLab:
 	db -1 ; end
 
 RLEList_PlayerWalkToLab:
-	db D_UP, 2
-	db D_RIGHT, 3
-	db D_DOWN, 5
-	db D_LEFT, 1
-	db D_DOWN, 6
+	db PAD_UP, 2
+	db PAD_RIGHT, 3
+	db PAD_DOWN, 5
+	db PAD_LEFT, 1
+	db PAD_DOWN, 6
 	db -1 ; end
 
 PalletMovementScript_Done:
 	ld a, [wSimulatedJoypadStatesIndex]
 	and a
 	ret nz
-	ld a, HS_PALLET_TOWN_OAK
-	ld [wMissableObjectIndex], a
-	predef HideObject
-	ld hl, wStatusFlags5
-	res BIT_SCRIPTED_MOVEMENT_STATE, [hl]
+	ld c, TOGGLE_PALLET_TOWN_OAK
+	call HideObject
+	call StopPlayerAutoMoving
 	ld hl, wStatusFlags4
 	res BIT_INIT_SCRIPTED_MOVEMENT, [hl]
 	jp EndNPCMovementScript
@@ -183,8 +176,8 @@ PewterMovementScript_WalkToMuseum:
 	dec a
 	ld [wSimulatedJoypadStatesIndex], a
 	xor a
-	ld [wWhichPewterGuy], a
-	predef PewterGuys
+	ld d, a ; which pewter guy
+	callfar PewterGuys
 	ld hl, wNPCMovementDirections2
 	ld de, RLEList_PewterMuseumGuy
 	call DecodeRLEList
@@ -196,9 +189,9 @@ PewterMovementScript_WalkToMuseum:
 
 RLEList_PewterMuseumPlayer:
 	db NO_INPUT, 1
-	db D_UP, 3
-	db D_LEFT, 13
-	db D_UP, 6
+	db PAD_UP, 3
+	db PAD_LEFT, 13
+	db PAD_UP, 6
 	db -1 ; end
 
 RLEList_PewterMuseumGuy:
@@ -212,8 +205,7 @@ PewterMovementScript_Done:
 	ld a, [wSimulatedJoypadStatesIndex]
 	and a
 	ret nz
-	ld hl, wStatusFlags5
-	res BIT_SCRIPTED_MOVEMENT_STATE, [hl]
+	call StopPlayerAutoMoving
 	ld hl, wStatusFlags4
 	res BIT_INIT_SCRIPTED_MOVEMENT, [hl]
 	jp EndNPCMovementScript
@@ -241,26 +233,25 @@ PewterMovementScript_WalkToGym:
 	dec a
 	ld [wSimulatedJoypadStatesIndex], a
 	ld a, 1
-	ld [wWhichPewterGuy], a
-	predef PewterGuys
+	ld d, a ; which pewter guy
+	callfar PewterGuys
 	ld hl, wNPCMovementDirections2
 	ld de, RLEList_PewterGymGuy
 	call DecodeRLEList
 	ld hl, wStatusFlags4
 	res BIT_INIT_SCRIPTED_MOVEMENT, [hl]
-	ld hl, wStatusFlags5
-	set BIT_SCRIPTED_MOVEMENT_STATE, [hl]
+	call SetPlayerAutoMoving
 	ld a, $1
 	ld [wNPCMovementScriptFunctionNum], a
 	ret
 
 RLEList_PewterGymPlayer:
 	db NO_INPUT, 1
-	db D_RIGHT, 2
-	db D_DOWN, 5
-	db D_LEFT, 11
-	db D_UP, 5
-	db D_LEFT, 15
+	db PAD_RIGHT, 2
+	db PAD_DOWN, 5
+	db PAD_LEFT, 11
+	db PAD_UP, 5
+	db PAD_LEFT, 15
 	db -1 ; end
 
 RLEList_PewterGymGuy:

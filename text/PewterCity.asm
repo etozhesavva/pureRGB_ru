@@ -106,11 +106,7 @@ _PewterCityMuseumSignText::
 	done
 
 _PewterCityGymSignText::
-	text "ПЬЮТЕР СИТИ"
-	line "ЛИДЕР ЗАЛА"
-	cont "#МОНов: БРОК"
-
-	para "Твёрдый как скала"
+	text "Твёрдый как скала"
 	line "тренер #МОНов!"
 	done
 

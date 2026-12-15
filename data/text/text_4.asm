@@ -153,6 +153,7 @@ _PoofText::
 
 _ForgotAndText::
 	text_start
+
 	para "@"
 	text_ram wLearnMoveMonName
 	text " забыл"
@@ -225,6 +226,7 @@ _CableClubNPCPleaseApplyHereHaveToSaveText::
 
 _CableClubNPCPleaseWaitText::
 	text "Подождите.@"
+	text_pause
 	text_end
 
 _CableClubNPCLinkClosedBecauseOfInactivityText::

@@ -10,7 +10,7 @@ LearnMove:
 
 DontAbandonLearning:
 	ld hl, wPartyMon1Moves
-	ld bc, wPartyMon2Moves - wPartyMon1Moves
+	ld bc, PARTYMON_STRUCT_LENGTH
 	ld a, [wWhichPokemon]
 	call AddNTimes
 	ld a, [wMoveNum]
@@ -44,7 +44,7 @@ DontAbandonLearning:
 .next
 	ld a, [wMoveNum]
 	ld [hl], a
-	ld bc, wPartyMon1PP - wPartyMon1Moves
+	ld bc, MON_PP - MON_MOVES
 	add hl, bc
 	push hl
 	push de
@@ -55,7 +55,7 @@ DontAbandonLearning:
 	ld de, wBuffer
 	ld a, BANK(Moves)
 	call FarCopyData
-	ld a, [wBuffer + 5] ; a = move's max PP
+	ld a, [wBuffer + MOVE_PP]
 	pop de
 	pop hl
 	ld [hl], a
@@ -72,7 +72,7 @@ DontAbandonLearning:
 	ld de, wBattleMonMoves
 	ld bc, NUM_MOVES
 	rst _CopyData
-	ld bc, wPartyMon1PP - wPartyMon1OTID
+	ld bc, MON_PP - MON_OTID
 	add hl, bc
 	ld de, wBattleMonPP
 	ld bc, NUM_MOVES
@@ -104,8 +104,7 @@ AbandonLearning:
 	rst _PrintText
 	jr .exit
 .alreadyKnowsText
-	text_far _AlreadyKnowsText
-	text_end
+	text_far_end _AlreadyKnowsText
 
 ; PureRGBnote: CHANGED: amount of text is reduced in some scenarios
 PrintLearnedMove:
@@ -133,7 +132,7 @@ TryingToLearn:
 	rst _PrintText
 	SetEvent FLAG_SKIP_MULTI_CHOICE_LOADGBPAL
 	ld hl, YesNoHideTM
-	ld b, A_BUTTON | B_BUTTON
+	ld b, PAD_A | PAD_B
 	call DisplayMultiChoiceTextBox
 	jr nz, .no ; if B button was pressed assume "no"
 	ld a, [wCurrentMenuItem]
@@ -193,14 +192,14 @@ TryingToLearn:
 	inc hl
 	ld a, [wNumMovesMinusOne]
 	ld [hli], a ; wMaxMenuItem
-	ld a, A_BUTTON | START | B_BUTTON ; PureRGBnote: ADDED: START button is tracked in this menu 
+	ld a, PAD_A | PAD_B | PAD_START  ; PureRGBnote: ADDED: START button is tracked in this menu 
 	ld [hli], a ; wMenuWatchedKeys
 	ld [hl], 0 ; wLastMenuItem
 	ld hl, hUILayoutFlags
 	set BIT_DOUBLE_SPACED_MENU, [hl]
 .menuLoop
 	call HandleMenuInput
-	bit BIT_A_BUTTON, a ; PureRGBnote: FIXED: Press START to learn a move instead of A to prevent accidental mashing A move-forget woes
+	bit B_PAD_A, a ; PureRGBnote: FIXED: Press START to learn a move instead of A to prevent accidental mashing A move-forget woes
 	jr nz, .pressStart
 	ld hl, hUILayoutFlags
 	res BIT_DOUBLE_SPACED_MENU, [hl]
@@ -208,7 +207,7 @@ TryingToLearn:
 	call LoadScreenTilesFromBuffer1
 	pop af
 	pop hl
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr nz, .cancel
 	push hl
 	ld a, [wCurrentMenuItem]
@@ -286,24 +285,19 @@ LearnedMove1Text:
 	text_end
 
 WhichMoveToForgetText:
-	text_far _WhichMoveToForgetText
-	text_end
+	text_far_end _WhichMoveToForgetText
 
 AbandonLearningText:
-	text_far _AbandonLearningText
-	text_end
+	text_far_end _AbandonLearningText
 
 DidNotLearnText:
-	text_far _DidNotLearnText
-	text_end
+	text_far_end _DidNotLearnText
 
 TryingToLearnText:
-	text_far _TryingToLearnText
-	text_end
+	text_far_end _TryingToLearnText
 
 PressStartToLearnText:
-	text_far _PressStartToLearnText
-	text_end
+	text_far_end _PressStartToLearnText
 
 OneTwoAndText:
 	text_far _OneTwoAndText
@@ -327,19 +321,16 @@ PoofText:
 	text_far _PoofText
 	text_pause
 ForgotAndText:
-	text_far _ForgotAndText
-	text_end
+	text_far_end _ForgotAndText
 
 ButCantLearnMoreThanFourMoves:
 	text_far _ButCantLearnMoreThanFourMoves
 	; fall through
 CantLearnMoreThanFourMoves:
-	text_far _CantLearnMoreThanFourMoves
-	text_end
+	text_far_end _CantLearnMoreThanFourMoves
 
 SkippedForeverText2:
-	text_far _SkippedForever
-	text_end
+	text_far_end _SkippedForever
 
 ;HMCantDeleteText: ; PureRGBnote: FIXED: moves are never considered HMs and can always be deleted if desired
 ;	text_far _HMCantDeleteText

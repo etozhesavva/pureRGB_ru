@@ -239,11 +239,7 @@ _CeruleanCityBikeShopSign::
 	done
 
 _CeruleanCityGymSign::
-	text "ЛАЗУРЬ"
-	line "ЗАЛ #МОНов"
-	cont "ЛИДЕР: МИСТИ"
-
-	para "Пацанка-"
+	text "Пацанка-"
 	line "русалка!"
 	done
 
@@ -337,4 +333,5 @@ _OakFirstLoseText::
 	para "..."
 	para "ПРОФ. ОУК пишет"
 	line "вам записку!@"
+	sound_pokedex_rating
 	text_end

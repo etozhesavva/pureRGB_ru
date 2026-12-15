@@ -19,14 +19,14 @@ DisplayTownMap:
 	hlcoord 1, 0
 	ld de, wNameBuffer
 	call PlaceString
-	ld hl, wShadowOAM
+	ld hl, wShadowOAMSprite00
 	ld de, wTownMapSavedOAM
-	ld bc, 4 * 4
+	ld bc, OBJ_SIZE * 4
 	rst _CopyData
 	ld hl, vSprites tile BIRD_BASE_TILE
 	ld de, TownMapCursor
-	lb bc, BANK(TownMapCursor), (TownMapCursorEnd - TownMapCursor) / $8
-	call CopyVideoDataDouble
+	lb bc, BANK(TownMapCursor), (TownMapCursorEnd - TownMapCursor) / TILE_1BPP_SIZE
+	call CopyVideoDataHBlankDouble
 	ResetEvent FLAG_INTERACTED_WITH_TOWN_MAP
 	ld a, [wCurMap]
 	call GetWildDataTownMapID
@@ -56,30 +56,30 @@ DisplayTownMap:
 	ld a, [hli]
 	ld [de], a
 	inc de
-	cp "@"
+	cp '@'
 	jr nz, .copyMapName
 	hlcoord 1, 0
 	ld de, wNameBuffer
 	call PlaceString
 	ld hl, wShadowOAMSprite04
 	ld de, wTownMapSavedOAM + 16
-	ld bc, 4 * 4
+	ld bc, OBJ_SIZE * 4
 	rst _CopyData
 .inputLoop
 	call TownMapSpriteBlinkingAnimation
 	call JoypadLowSensitivity
 	ldh a, [hJoy5]
 	ld b, a
-	and A_BUTTON | B_BUTTON | D_UP | D_DOWN
+	and PAD_A | PAD_B | PAD_UP | PAD_DOWN
 	jr z, .inputLoop
 	ld a, SFX_TINK
 	rst _PlaySound
-	bit BIT_A_BUTTON, b
+	bit B_PAD_A, b
 	jr nz, .pressedA
 	SetEvent FLAG_INTERACTED_WITH_TOWN_MAP
-	bit BIT_D_UP, b
+	bit B_PAD_UP, b
 	jr nz, .pressedUp
-	bit BIT_D_DOWN, b
+	bit B_PAD_DOWN, b
 	jr nz, .pressedDown
 .exit
 	xor a
@@ -142,7 +142,7 @@ TownMapCursor:
 	INCBIN "gfx/town_map/town_map_cursor.1bpp"
 TownMapCursorEnd:
 
-LoadTownMap_Nest:
+LoadTownMap_Nest::
 	call LoadTownMap
 	ld hl, wUpdateSpritesEnabled
 	ld a, [hl]
@@ -198,20 +198,20 @@ LoadTownMap_Fly_Common:
 	pop bc
 	pop de
 	ld hl, vSprites tile BIRD_BASE_TILE
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	pop af
 	and a
 	jr z, .notDiglett
 	ld de, PartyMonSprites2 tile 54 ; diglett sprite
 	lb bc, BANK(PartyMonSprites2), 2
 	ld hl, vSprites tile 6
-	call CopyVideoData
+	call CopyVideoDataHBlank
 .notDiglett
 ;;;;;;;;;;
 	ld de, TownMapUpArrow
 	ld hl, vChars1 tile $6d
-	lb bc, BANK(TownMapUpArrow), (TownMapUpArrowEnd - TownMapUpArrow) / $8
-	call CopyVideoDataDouble
+	lb bc, BANK(TownMapUpArrow), (TownMapUpArrowEnd - TownMapUpArrow) / TILE_1BPP_SIZE
+	call CopyVideoDataHBlankDouble
 	call BuildFlyLocationsList
 	ld hl, wUpdateSpritesEnabled
 	ld a, [hl]
@@ -227,7 +227,7 @@ LoadTownMap_Fly_Common:
 	ld hl, wFlyLocationsList
 	decoord 18, 0
 .townMapFlyLoop
-	ld a, " "
+	ld a, ' '
 	ld [de], a
 	push hl
 	push hl
@@ -242,11 +242,11 @@ LoadTownMap_Fly_Common:
 	ld de, wNameBuffer
 	call PlaceString
 	ld c, 5 ; PureRGBnote: CHANGED: cut the artificial delay between fly selections to 1/3 of what it was in the vanilla game
-	rst _DelayFrames
+	rst DelayFrames
 	hlcoord 18, 0
-	ld [hl], "▲"
+	ld [hl], '▲'
 	hlcoord 19, 0
-	ld [hl], "▼"
+	ld [hl], '▼'
 	pop hl
 .inputLoop
 	push hl
@@ -255,15 +255,15 @@ LoadTownMap_Fly_Common:
 	ldh a, [hJoy5]
 	ld b, a
 	pop hl
-	and A_BUTTON | B_BUTTON | D_UP | D_DOWN
+	and PAD_A | PAD_B | PAD_UP | PAD_DOWN
 	jr z, .inputLoop
-	bit BIT_A_BUTTON, b
+	bit B_PAD_A, b
 	jr nz, .pressedA
 	ld a, SFX_TINK
 	rst _PlaySound
-	bit BIT_D_UP, b
+	bit B_PAD_UP, b
 	jr nz, .pressedUp
-	bit BIT_D_DOWN, b
+	bit B_PAD_DOWN, b
 	jr nz, .pressedDown
 	jr .pressedB
 .pressedA
@@ -339,6 +339,7 @@ TownMapUpArrow:
 	INCBIN "gfx/town_map/up_arrow.1bpp"
 TownMapUpArrowEnd:
 
+; PureRGBnote: CHANGED: no need to disable LCD during loading of tiles here, it's ~16 tiles, which CopyVideoDataHBlank can do in 1 frame
 LoadTownMap:
 	call GBPalWhiteOutWithDelay3
 	call ClearScreen
@@ -346,17 +347,14 @@ LoadTownMap:
 	hlcoord 0, 0
 	lb bc, $12, $12
 	call TextBoxBorder
-	call DisableLCD
-	ld hl, WorldMapTileGraphics
-	ld de, vChars2 tile $60
-	ld bc, WorldMapTileGraphicsEnd - WorldMapTileGraphics
-	ld a, BANK(WorldMapTileGraphics)
-	call FarCopyData2
-	ld hl, MonNestIcon
-	ld de, vSprites tile $04
-	ld bc, MonNestIconEnd - MonNestIcon
-	ld a, BANK(MonNestIcon)
-	call FarCopyDataDouble
+	ld de, WorldMapTileGraphics
+	ld hl, vChars2 tile $60
+	lb bc, BANK(WorldMapTileGraphics), (WorldMapTileGraphicsEnd - WorldMapTileGraphics) / TILE_SIZE
+	call CopyVideoDataHBlank
+	ld de, MonNestIcon
+	ld hl, vSprites tile $04
+	lb bc, BANK(MonNestIcon), (MonNestIconEnd - MonNestIcon) / TILE_1BPP_SIZE
+	call CopyVideoDataHBlankDouble
 	hlcoord 0, 0
 	ld de, CompressedMap
 .nextTile
@@ -382,10 +380,9 @@ LoadTownMap:
 	hlcoord 3, 14
 	ld [hl], $6C
 .noVolcanoMarker
-	call EnableLCD
-	ld b, SET_PAL_TOWN_MAP
+	ld d, SET_PAL_TOWN_MAP
 	call RunPaletteCommand
-	call Delay3
+	call Delay3IfNotGBC
 	call GBPalNormal
 ;	ld hl, wViewingTownMap
 ;	set VIEWING_TOWN_MAP, [hl]
@@ -436,11 +433,11 @@ DrawPlayerOrBirdSprite:
 	ld a, [hli]
 	ld [de], a
 	inc de
-	cp "@"
+	cp '@'
 	jr nz, .loop
 	ld hl, wShadowOAM
 	ld de, wTownMapSavedOAM
-	ld bc, NUM_SPRITE_OAM_STRUCTS * 4
+	ld bc, OAM_COUNT * 4
 	jp CopyData
 
 TownMapCoordsToOAMCoords:
@@ -451,14 +448,12 @@ TownMapCoordsToOAMCoords:
 	srl a
 	add 24
 	ld b, a
-	ld [hli], a
 	pop af
 	and $f
 	swap a
 	srl a
 	add 24
 	ld c, a
-	ld [hli], a
 	ret
 
 WritePlayerOrBirdSpriteOAM:
@@ -533,7 +528,7 @@ WriteSymmetricMonPartySpriteOAM:
 	ld [hli], a ; tile
 	ld a, [wSymmetricSpriteOAMAttributes]
 	ld [hli], a ; attributes
-	xor 1 << OAM_X_FLIP
+	xor OAM_XFLIP
 	ld [wSymmetricSpriteOAMAttributes], a
 	inc d
 	ld a, 8
@@ -645,16 +640,16 @@ TownMapSpriteBlinkingAnimation::
 ; show sprites when the counter reaches 50
 	ld hl, wTownMapSavedOAM
 	ld de, wShadowOAM
-	ld bc, (NUM_SPRITE_OAM_STRUCTS - 4) * 4
+	ld bc, (OAM_COUNT - 4) * 4
 	rst _CopyData
 	xor a
 	jr .done
 .hideSprites
-	ld hl, wShadowOAM
-	ld b, NUM_SPRITE_OAM_STRUCTS - 4
-	ld de, $4
+	ld hl, wShadowOAMSprite00YCoord
+	ld b, OAM_COUNT - 4
+	ld de, OBJ_SIZE
 .hideSpritesLoop
-	ld [hl], $a0
+	ld [hl], SCREEN_HEIGHT_PX + OAM_Y_OFS
 	add hl, de
 	dec b
 	jr nz, .hideSpritesLoop

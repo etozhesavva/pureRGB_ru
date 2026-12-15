@@ -48,9 +48,7 @@ DoInGameTradeDialogue:
 	ld a, [wWhichTrade]
 	ld c, a
 	ld b, FLAG_TEST
-	predef FlagActionPredef
-	ld a, c
-	and a
+	call FlagAction
 	ld a, TRADETEXT_AFTER_TRADE
 	ld [wInGameTradeTextPointerTableIndex], a
 	jr nz, .printText
@@ -116,7 +114,7 @@ InGameTrade_DoTrade:
 	ld a, [wWhichPokemon]
 ;;;;;;;;;; PureRGBnote: ADDED: check if we need to store whether the player's pokemon uses alternate palette to make the trade animation correct
 	ld hl, wPartyMon1Flags
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 	ld a, [hl]
 	and 1
@@ -130,7 +128,7 @@ InGameTrade_DoTrade:
 	ld a, [wWhichTrade]
 	ld c, a
 	ld b, FLAG_SET
-	predef FlagActionPredef
+	call FlagAction
 	ld hl, ConnectCableText
 	rst _PrintText
 	call PlayInGameTradeMusic
@@ -141,7 +139,7 @@ InGameTrade_DoTrade:
 	call GetTradeMonPalette ; PureRGBnote: ADDED: stores whether mon you receive via trade has an alternate palette into wIsAltPalettePkmnData
 	call LoadHpBarAndStatusTilePatterns
 	call InGameTrade_PrepareTradeData
-	predef InternalClockTradeAnim
+	callfar InternalClockTradeAnim
 	pop af
 	ld [wCurEnemyLevel], a
 	pop af
@@ -198,10 +196,10 @@ InGameTrade_RestoreScreen::
 	call RestoreScreenTilesAndReloadTilePatterns
 	call ReloadTilesetTilePatterns
 	call LoadScreenTilesFromBuffer2
-	call Delay3
+	call Delay3IfNotGBC
 	call LoadGBPal
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	farjp LoadWildData
 
 InGameTrade_PrepareTradeData:
@@ -223,7 +221,7 @@ InGameTrade_PrepareTradeData:
 	ld de, wLinkEnemyTrainerName
 	call InGameTrade_CopyData
 	ld hl, wPartyMon1OTID
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	ld a, [wWhichPokemon]
 	call AddNTimes
 	ld de, wTradedPlayerMonOTID
@@ -255,10 +253,10 @@ InGameTrade_CopyDataToReceivedMon:
 	call GetInGameTradeTrainerName
 	rst _CopyData
 	ld hl, wPartyMon1OTID
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call InGameTrade_GetReceivedMonPointer
 	ld hl, wTradedEnemyMonOTID
-	ld bc, $2
+	ld bc, 2
 	jp CopyData
 
 ; the received mon's index is (partyCount - 1),
@@ -283,18 +281,21 @@ GetInGameTradeTrainerName:
 	jr nz, .loop
 	ret
 
-InGameTrade_TrainerStrings:
-	db "БОБО@@@@@@@"
-	db "ГЕЙБ@@@@@@@"
-	db "КРОКЕТ@@@@@"
-	db "ДР.ГРИН@@@@"
-	db "МИМИ@@@@@@@"
-	db "ШИН@@@@@@@@"
-	db "ЭДМУНД@@@@@"
-	db "МАЙК@@@@@@@"
-	db "ГРЕЙСИ@@@@@"
-	db "ЛИЛИАН@@@@@"
+MACRO trade_npc_name
+	dname \1, NAME_LENGTH
+ENDM
 
+InGameTrade_TrainerStrings:
+	trade_npc_name "БОБО"
+	trade_npc_name "ГЕЙБ"
+	trade_npc_name "КРОКЕТ"
+	trade_npc_name "ДР.ГРИН"
+	trade_npc_name "МИМИ"
+	trade_npc_name "ШИН"
+	trade_npc_name "ЭДМУНД"
+	trade_npc_name "МАЙК"
+	trade_npc_name "ГРЕЙСИ"
+	trade_npc_name "ЛИЛИАН"
 
 InGameTradeTextPointers:
 ; entries correspond to TRADE_DIALOGSET_* constants
@@ -369,8 +370,7 @@ TradeTextPointers7:
 
 
 ConnectCableText:
-	text_far _ConnectCableText
-	text_end
+	text_far_end _ConnectCableText
 
 TradedForText:
 	text_far _TradedForText
@@ -385,8 +385,7 @@ TradedForText:
 	text_end
 
 WannaTrade1Text:
-	text_far _WannaTrade1Text
-	text_end
+	text_far_end _WannaTrade1Text
 
 WannaTrade1TextPrompt:
 	text_far _WannaTrade1Text
@@ -394,35 +393,30 @@ WannaTrade1TextPrompt:
 	text_end
 
 WannaTradeColorPaletteText:
-	text_far _TradeColorPaletteText
-	text_end
+	text_far_end _TradeColorPaletteText
 
 WannaTrade1ColorText:
 	text_asm
 	ld a, [wOptions2]
 	bit BIT_ALT_PKMN_PALETTES, a ; do we have alt palettes enabled
-	jr nz, .altPalettesOn
 	ld hl, WannaTrade1Text
-	jr .done
+	jr z, .done
 .altPalettesOn
-	ld hl, WannaTrade1TextPrompt
 	rst _PrintText
+	call DisplayTextPromptButton
 	ld hl, WannaTradeColorPaletteText
 .done
 	rst _PrintText
 	rst TextScriptEnd
 
 NoTrade1Text:
-	text_far _NoTrade1Text
-	text_end
+	text_far_end _NoTrade1Text
 
 WrongMon1Text:
-	text_far _WrongMon1Text
-	text_end
+	text_far_end _WrongMon1Text
 
 Thanks1Text:
-	text_far _Thanks1Text
-	text_end
+	text_far_end _Thanks1Text
 
 Thanks1TextPrompt:
 	text_far _Thanks1Text
@@ -430,85 +424,62 @@ Thanks1TextPrompt:
 	text_end
 
 AfterTrade1Text:
-	text_far _AfterTrade1Text
-	text_end
+	text_far_end _AfterTrade1Text
 
 WannaTrade2Text:
-	text_far _WannaTrade2Text
-	text_end
-
-WannaTrade2TextPrompt:
-	text_far _WannaTrade2Text
-	text_promptbutton
-	text_end
+	text_far_end _WannaTrade2Text
 
 WannaTrade2ColorText:
 	text_asm
 	ld a, [wOptions2]
 	bit BIT_ALT_PKMN_PALETTES, a ; do we have alt palettes enabled
-	jr nz, .altPalettesOn
 	ld hl, WannaTrade2Text
-	jr .done
+	jr z, .printDone
 .altPalettesOn
-	ld hl, WannaTrade2TextPrompt
 	rst _PrintText
+	call DisplayTextPromptButton
 	ld hl, WannaTradeColorPaletteText
-.done
+.printDone
 	rst _PrintText
 	rst TextScriptEnd
 
 NoTrade2Text:
-	text_far _NoTrade2Text
-	text_end
+	text_far_end _NoTrade2Text
 
 WrongMon2Text:
-	text_far _WrongMon2Text
-	text_end
+	text_far_end _WrongMon2Text
 
 Thanks2Text:
-	text_far _Thanks2Text
-	text_end
+	text_far_end _Thanks2Text
 
 AfterTrade2Text:
-	text_far _AfterTrade2Text
-	text_end
+	text_far_end _AfterTrade2Text
 
 WannaTrade3Text:
-	text_far _WannaTrade3Text
-	text_end
-
-WannaTrade3TextPrompt:
-	text_far _WannaTrade3Text
-	text_promptbutton
-	text_end
+	text_far_end _WannaTrade3Text
 
 WannaTrade3ColorText:
 	text_asm
 	ld a, [wOptions2]
 	bit BIT_ALT_PKMN_PALETTES, a ; do we have alt palettes enabled
-	jr nz, .altPalettesOn
 	ld hl, WannaTrade3Text
-	jr .done
+	jr z, .printDone
 .altPalettesOn
-	ld hl, WannaTrade3TextPrompt
 	rst _PrintText
+	call DisplayTextPromptButton
 	ld hl, WannaTradeColorPaletteText
-.done
+.printDone
 	rst _PrintText
 	rst TextScriptEnd
 
 NoTrade3Text:
-	text_far _NoTrade3Text
-	text_end
+	text_far_end _NoTrade3Text
 
 WrongMon3Text:
-	text_far _WrongMon3Text
-	text_end
+	text_far_end _WrongMon3Text
 
 Thanks3Text:
-	text_far _Thanks3Text
-	text_end
+	text_far_end _Thanks3Text
 
 AfterTrade3Text:
-	text_far _AfterTrade3Text
-	text_end
+	text_far_end _AfterTrade3Text

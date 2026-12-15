@@ -3,9 +3,16 @@ _CeladonMart1FReceptionistText::
 	line "видеть тебя в"
 	cont "УНИВЕРМАГЕ."
 
-	para "Справа висит"
-	line "схема этажей"
-	cont "нашего здания."
+	para "Стенд справа"
+	line "описывает план"
+	cont "нашего магазина."
+
+	para "Я тоже с радостью"
+	line "тебе помогу!"
+	done
+
+_CeladonMart1FReceptionistText2::
+	text "Готов помочь!"
 	done
 
 _CeladonMart1FCurrentFloorSignText::
@@ -29,7 +36,7 @@ _CeladonMart3FCurrentFloorSignText::
 
 _CeladonMart4FDirectorySignText::
 	text "4Э: ПОДАРКИ"
-	prompt
+	done
 
 _CeladonMart5FCurrentFloorSignText::
 	text "5Э: АПТЕКА"
@@ -38,6 +45,36 @@ _CeladonMart5FCurrentFloorSignText::
 _CeladonMartRoofCurrentFloorSignText::
 	text "КРЫША: АВТОМАТЫ"
 	line "С НАПИТКАМИ"
+	done
+
+_CeladonMart1FCurrentFloorClerkText::
+	text "Место моей рабо-"
+	line "ты! Ты сейчас тут"
+	done
+
+_CeladonMart2FDirectoryClerkText::
+	text "Столько отличных"
+	line "ТМ! Просто клад!"
+	done
+
+_CeladonMart3FCurrentFloorClerkText::
+	text "Этаж для всех"
+	line "любителей игр!"
+	done
+
+_CeladonMart4FDirectoryClerkText::
+	text "Купи здесь по-"
+	line "дарок любимым!"
+	done
+
+_CeladonMart5FCurrentFloorClerkText::
+	text "Витамины для"
+	line "милых #МОН тут!"
+	done
+
+_CeladonMartRoofCurrentFloorClerkText::
+	text "Отдохни с видом"
+	line "на весь ЦЕЛАДОН!"
 	done
 
 _CeladonMartUsePhoneText::
@@ -238,40 +275,3 @@ _CeladonMartCallMomGoodbyeSweetSon::
 _CeladonMartCallMomGoodbyeComplete::
 	text "Пока-пока!"
 	prompt
-
-_CeladonMartCallDadText::
-	text "ПАПА: Кто это?"
-	para "<PLAYER>?"
-	para "Ты ушёл, даже"
-	line "не попрощавшись"
-	cont "со стариком!"
-	para "Ха-ха, я знаю,"
-	line "тебе не терпе-"
-	cont "лось ловить"
-	cont "#МОНОВ."
-	para "Я слышал, ты"
-	line "выбрал"
-	cont "@"
-	text_ram_namebuffer
-	text "!"
-	prompt
-
-_CeladonMartCallDadText2::
-	text "У тебя уже @"
-	text_ram w2CharStringBuffer
-	text " "
-	line "значков<...>"
-	para "Я впечатлён!"
-	para "Ты делаешь"
-	line "большие успехи!"
-	para "Так держать!"
-	para "Я сейчас дома,"
-	line "почему бы тебе"
-	cont "не заглянуть?"
-	para "Мы можем вместе"
-	line "сыграть в КИРБИ"
-	cont "на СНЕС."
-	para "Буду ждать!"
-	line "Ну, пока!"
-	prompt
-

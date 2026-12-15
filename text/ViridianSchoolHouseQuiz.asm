@@ -152,8 +152,10 @@ _SchoolB1FLeftTeacherQuizFinish::
 
 _ReceivedMovedexText::
 	text "<PLAYER> получает"
-    line "КОДЕКС!"
-    done
+    line "КОДЕКС!@"
+    sound_get_item_2
+	text_promptbutton
+	text_end
 
 
 _SchoolB1FLeftTeacherQuizFinalInfo::

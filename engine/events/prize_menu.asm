@@ -1,18 +1,17 @@
 CeladonPrizeMenu::
 	CheckEvent EVENT_GOT_COIN_CASE ; PureRGBnote: CHANGED: coin case was made into an event rather than an item in your bag.
 	jr nz, .havingCoinCase
-	ld hl, RequireCoinCaseTextPtr
+	ld hl, RequireCoinCaseText
 	jp PrintText
 .havingCoinCase
-	ld hl, wStatusFlags5
-	set BIT_NO_TEXT_DELAY, [hl]
-	ld hl, ExchangeCoinsForPrizesTextPtr
+	call DisableTextDelay
+	ld hl, ExchangeCoinsForPrizesText
 	rst _PrintText
 ; the following are the menu settings
 	xor a
 	ld [wCurrentMenuItem], a
 	ld [wLastMenuItem], a
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	ld [wMenuWatchedKeys], a
 	ld a, $03
 	ld [wMaxMenuItem], a
@@ -25,31 +24,25 @@ CeladonPrizeMenu::
 	lb bc, 8, 16
 	call TextBoxBorderUpdateSprites
 	call GetPrizeMenuId
-	ld hl, WhichPrizeTextPtr
+	ld hl, WhichPrizeText
 	rst _PrintText
 	call HandleMenuInput ; menu choice handler
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr nz, .noChoice
 	ld a, [wCurrentMenuItem]
 	cp 3 ; "NO,THANKS" choice
 	call nz, HandlePrizeChoice
 .noChoice
-	ld hl, wStatusFlags5
-	res BIT_NO_TEXT_DELAY, [hl]
-	ret
+	jp EnableTextDelay
 
-RequireCoinCaseTextPtr:
-	text_far _RequireCoinCaseText
-	text_waitbutton
-	text_end
+RequireCoinCaseText:
+	text_far_end _RequireCoinCaseText
 
-ExchangeCoinsForPrizesTextPtr:
-	text_far _ExchangeCoinsForPrizesText
-	text_end
+ExchangeCoinsForPrizesText:
+	text_far_end _ExchangeCoinsForPrizesText
 
-WhichPrizeTextPtr:
-	text_far _WhichPrizeText
-	text_end
+WhichPrizeText:
+	text_far_end _WhichPrizeText
 
 GetPrizeMenuId:
 ; determine which one among the three prize texts has been selected using the text ID (stored in [hTextID])
@@ -185,7 +178,7 @@ HandlePrizeChoice:
 .getMonName
 	call GetMonName
 .givePrize
-	ld hl, SoYouWantPrizeTextPtr
+	ld hl, SoYouWantPrizeText
 	rst _PrintText
 	call YesNoChoice
 	jr nz, .printOhFineThen
@@ -235,54 +228,45 @@ HandlePrizeChoice:
 	call WaitForSoundToFinish
 	ld a, [wWhichPrizeWindow]
 	cp 2
-	ld hl, HereYouGoTextPtr
+	ld hl, HereYouGoText
 	jr z, .gotText
 	ld hl, GoodChoiceText
 .gotText
 	rst _PrintText
 	ret
 .bagFull
-	ld hl, PrizeRoomBagIsFullTextPtr
+	ld hl, PrizeRoomBagIsFullText
 	jp PrintText
 .notEnoughCoins
 	ld hl, SorryNeedMoreCoinsText
 	jp PrintText
 .printOhFineThen
-	ld hl, OhFineThenTextPtr
+	ld hl, OhFineThenText
 	jp PrintText
 
 ;UnknownPrizeData:
 ; XXX what's this?
 ;	db $00,$01,$00,$01,$00,$01,$00,$00,$01
 
-HereYouGoTextPtr:
+HereYouGoText:
 	text_far _HereYouGoText
 	text_waitbutton
 	text_end
 
-SoYouWantPrizeTextPtr:
-	text_far _SoYouWantPrizeText
-	text_end
+SoYouWantPrizeText:
+	text_far_end _SoYouWantPrizeText
 
 SorryNeedMoreCoinsText:
-	text_far _SorryNeedMoreCoinsText
-	text_waitbutton
-	text_end
+	text_far_end _SorryNeedMoreCoinsText
 
-PrizeRoomBagIsFullTextPtr:
-	text_far _OopsYouDontHaveEnoughRoomText
-	text_waitbutton
-	text_end
+PrizeRoomBagIsFullText:
+	text_far_end _OopsYouDontHaveEnoughRoomText
 
-OhFineThenTextPtr:
-	text_far _OhFineThenText
-	text_waitbutton
-	text_end
+OhFineThenText:
+	text_far_end _OhFineThenText
 
 GoodChoiceText::
-	text_far _GoodChoice
-	text_waitbutton
-	text_end
+	text_far_end _GoodChoice
 
 IsMonAPrizePokemon::
 	ld a, [wCurPartySpecies]

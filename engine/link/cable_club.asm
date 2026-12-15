@@ -3,7 +3,7 @@
 ; Before doing either action, it swaps random numbers, trainer names and party data with the other gameboy.
 CableClub_DoBattleOrTrade:
 	ld c, 80
-	rst _DelayFrames
+	rst DelayFrames
 	call ClearScreen
 	call UpdateSprites
 	call LoadFontTilePatterns
@@ -15,10 +15,11 @@ CableClub_DoBattleOrTrade:
 	hlcoord 4, 10
 	ld de, PleaseWaitString
 	call PlaceString
-	ld hl, wPlayerNumHits
+	ld hl, wLinkByteTimeout
+	ASSERT LOW(SERIAL_LINK_BYTE_TIMEOUT) == 0
 	xor a
 	ld [hli], a
-	ld [hl], $50
+	ld [hl], HIGH(SERIAL_LINK_BYTE_TIMEOUT)
 	; fall through
 
 ; This is called after completing a trade.
@@ -109,16 +110,16 @@ CableClub_DoBattleOrTradeAgain:
 	call Delay3
 	xor a
 	ldh [hSerialSendData], a
-	ld a, START_TRANSFER_INTERNAL_CLOCK
+	ld a, SC_START | SC_INTERNAL
 	ldh [rSC], a
 	rst _DelayFrame
 	xor a
 	ldh [hSerialSendData], a
-	ld a, START_TRANSFER_INTERNAL_CLOCK
+	ld a, SC_START | SC_INTERNAL
 	ldh [rSC], a
 .skipSendingTwoZeroBytes
 	call Delay3
-	ld a, 1 << SERIAL
+	ld a, IE_SERIAL
 	ldh [rIE], a
 	ld hl, wSerialRandomNumberListBlock
 	ld de, wSerialOtherGameboyRandomNumberListBlock
@@ -139,7 +140,7 @@ CableClub_DoBattleOrTradeAgain:
 	ld bc, 200
 	vc_hook Wireless_ExchangeBytes_patch_lists
 	call Serial_ExchangeBytes
-	ld a, (1 << SERIAL) | (1 << TIMER) | (1 << VBLANK)
+	ld a, IE_SERIAL | IE_TIMER | IE_VBLANK
 	ldh [rIE], a
 	ld a, SFX_STOP_ALL_MUSIC
 	rst _PlaySound
@@ -274,11 +275,11 @@ CableClub_DoBattleOrTradeAgain:
 	ld [wCurOpponent], a
 	call ClearScreen
 	call Delay3
-	ld b, SET_PAL_OVERWORLD
+	ld d, SET_PAL_OVERWORLD
 	call RunPaletteCommand ;shinpokerednote: gbcnote: refresh pal
 	ld hl, wOptions
 	res BIT_BATTLE_ANIMATION, [hl]
-	predef InitOpponent
+	callfar InitOpponent
 	predef HealParty
 	jp ReturnToCableClubRoom
 .trading
@@ -307,7 +308,7 @@ CallCurrentTradeCenterFunction:
 TradeCenter_SelectMon:
 	call ClearScreen
 	call Delay3
-	ld b, SET_PAL_OVERWORLD
+	ld d, SET_PAL_OVERWORLD
 	call RunPaletteCommand ;shinpokerednote: gbcnote: refresh pal
 	call LoadTrainerInfoTextBoxTiles
 	call TradeCenter_DrawPartyLists
@@ -330,7 +331,7 @@ TradeCenter_SelectMon:
 	ld [wMenuWatchMovingOutOfBounds], a
 	inc a
 	ld [wWhichTradeMonSelectionMenu], a
-	ld a, D_DOWN | D_LEFT | A_BUTTON
+	ld a, PAD_DOWN | PAD_LEFT | PAD_A
 	ld [wMenuWatchedKeys], a
 	ld a, [wEnemyPartyCount]
 	ld [wMaxMenuItem], a
@@ -346,7 +347,7 @@ TradeCenter_SelectMon:
 	res BIT_DOUBLE_SPACED_MENU, [hl]
 	and a
 	jp z, .getNewInput
-	bit BIT_A_BUTTON, a
+	bit B_PAD_A, a
 	jr z, .enemyMonMenu_ANotPressed
 ; if A button pressed
 	ld a, [wMaxMenuItem]
@@ -363,7 +364,7 @@ TradeCenter_SelectMon:
 	call TradeCenter_DisplayStats
 	jp .getNewInput
 .enemyMonMenu_ANotPressed
-	bit BIT_D_LEFT, a
+	bit B_PAD_LEFT, a
 	jr z, .enemyMonMenu_LeftNotPressed
 ; if Left pressed, switch back to the player mon menu
 	xor a ; player mon menu
@@ -380,14 +381,14 @@ TradeCenter_SelectMon:
 	ld [wCurrentMenuItem], a
 	jr .playerMonMenu
 .enemyMonMenu_LeftNotPressed
-	bit BIT_D_DOWN, a
+	bit B_PAD_DOWN, a
 	jp z, .getNewInput
 	jp .selectedCancelMenuItem ; jump if Down pressed
 .playerMonMenu
 	xor a ; player mon menu
 	ld [wWhichTradeMonSelectionMenu], a
 	ld [wMenuWatchMovingOutOfBounds], a
-	ld a, D_DOWN | D_RIGHT | A_BUTTON
+	ld a, PAD_DOWN | PAD_RIGHT | PAD_A
 	ld [wMenuWatchedKeys], a
 	ld a, [wPartyCount]
 	ld [wMaxMenuItem], a
@@ -407,7 +408,7 @@ TradeCenter_SelectMon:
 	and a ; was anything pressed?
 	jp z, .getNewInput
 .playerMonMenu_SomethingPressed
-	bit BIT_A_BUTTON, a
+	bit B_PAD_A, a
 	jr z, .playerMonMenu_ANotPressed
 	jp .chosePlayerMon ; jump if A button pressed
 ; unreachable code
@@ -415,7 +416,7 @@ TradeCenter_SelectMon:
 	call TradeCenter_DisplayStats
 	jp .getNewInput
 .playerMonMenu_ANotPressed
-	bit BIT_D_RIGHT, a
+	bit B_PAD_RIGHT, a
 	jr z, .playerMonMenu_RightNotPressed
 ; if Right pressed, switch to the enemy mon menu
 	ld a, $1 ; enemy mon menu
@@ -434,7 +435,7 @@ TradeCenter_SelectMon:
 .notPastLastEnemyMon
 	jp .enemyMonMenu
 .playerMonMenu_RightNotPressed
-	bit BIT_D_DOWN, a
+	bit B_PAD_DOWN, a
 	jp nz, .selectedCancelMenuItem ; jump if Down pressed
 .getNewInput
 	ld a, [wWhichTradeMonSelectionMenu]
@@ -467,16 +468,16 @@ TradeCenter_SelectMon:
 	ld a, 16
 	ld [wTopMenuItemY], a
 .selectStatsMenuItem
-	ld a, " "
+	ld a, ' '
 	ldcoord_a 11, 16
-	ld a, D_RIGHT | B_BUTTON | A_BUTTON
+	ld a, PAD_RIGHT | PAD_B | PAD_A
 	ld [wMenuWatchedKeys], a
 	ld a, 1
 	ld [wTopMenuItemX], a
 	call HandleMenuInput
-	bit BIT_D_RIGHT, a
+	bit B_PAD_RIGHT, a
 	jr nz, .selectTradeMenuItem
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr z, .displayPlayerMonStats
 .cancelPlayerMonChoice
 	pop af
@@ -484,16 +485,16 @@ TradeCenter_SelectMon:
 	call LoadScreenTilesFromBuffer1
 	jp .playerMonMenu
 .selectTradeMenuItem
-	ld a, " "
+	ld a, ' '
 	ldcoord_a 1, 16
-	ld a, D_LEFT | B_BUTTON | A_BUTTON
+	ld a, PAD_LEFT | PAD_B | PAD_A
 	ld [wMenuWatchedKeys], a
 	ld a, 11
 	ld [wTopMenuItemX], a
 	call HandleMenuInput
-	bit BIT_D_LEFT, a
+	bit B_PAD_LEFT, a
 	jr nz, .selectStatsMenuItem
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr nz, .cancelPlayerMonChoice
 	jr .choseTrade
 .displayPlayerMonStats
@@ -527,28 +528,28 @@ TradeCenter_SelectMon:
 	cp b
 	jp nz, .getNewInput
 	hl_deref wMenuCursorLocation
-	ld [hl], " "
+	ld [hl], ' '
 .cancelMenuItem_Loop
-	ld a, "▶" ; filled arrow cursor
+	ld a, '▶' ; filled arrow cursor
 	ldcoord_a 1, 16
 .cancelMenuItem_JoypadLoop
 	call JoypadLowSensitivity
 	ldh a, [hJoy5]
 	and a ; pressed anything?
 	jr z, .cancelMenuItem_JoypadLoop
-	bit BIT_A_BUTTON, a
+	bit B_PAD_A, a
 	jr nz, .cancelMenuItem_APressed
-	bit BIT_D_UP, a
+	bit B_PAD_UP, a
 	jr z, .cancelMenuItem_JoypadLoop
 ; if Up pressed
-	ld a, " "
+	ld a, ' '
 	ldcoord_a 1, 16
 	ld a, [wPartyCount]
 	dec a
 	ld [wCurrentMenuItem], a
 	jp .playerMonMenu
 .cancelMenuItem_APressed
-	ld a, "▷" ; unfilled arrow cursor
+	ld a, '▷' ; unfilled arrow cursor
 	ldcoord_a 1, 16
 	ld a, $f
 	ld [wSerialExchangeNybbleSendData], a
@@ -596,15 +597,15 @@ TradeCenter_PlaceSelectedEnemyMonMenuCursor:
 	hlcoord 1, 9
 	ld bc, SCREEN_WIDTH
 	call AddNTimes
-	ld [hl], "▷" ; cursor
+	ld [hl], '▷' ; cursor
 	ret
 
 TradeCenter_DisplayStats:
 	ld a, [wCurrentMenuItem]
 	ld [wWhichPokemon], a
-	predef StatusScreenOriginal
+	callfar StatusScreenOriginal
 	call Delay3
-	ld b, SET_PAL_OVERWORLD
+	ld d, SET_PAL_OVERWORLD
 	call RunPaletteCommand ;shinpokerednote: gbcnote: refresh pal
 	call GBPalNormal
 	call LoadTrainerInfoTextBoxTiles
@@ -650,7 +651,7 @@ TradeCenter_PrintPartyListNames:
 	pop de
 	inc de
 	pop hl
-	ld bc, 20
+	ld bc, SCREEN_WIDTH
 	add hl, bc
 	pop bc
 	inc c
@@ -658,7 +659,7 @@ TradeCenter_PrintPartyListNames:
 
 TradeCenter_Trade:
 	ld c, 100
-	rst _DelayFrames
+	rst DelayFrames
 	xor a
 	ld [wSerialExchangeNybbleSendData + 1], a ; unnecessary
 	ld [wSerialExchangeNybbleReceiveData], a
@@ -737,7 +738,7 @@ TradeCenter_Trade:
 	rst _CopyData
 	ld hl, wPartyMon1Species
 	ld a, [wTradingWhichPlayerMon]
-	ld bc, wPartyMon2 - wPartyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 ;;;;;;;;;; PureRGBnote: ADDED: need to show alternate palette pokemon for the player's pokemon if the flag is set
 	ld bc, wPartyMon1Flags - wPartyMon1
@@ -760,7 +761,7 @@ TradeCenter_Trade:
 	rst _CopyData
 	ld hl, wEnemyMons
 	ld a, [wTradingWhichEnemyMon]
-	ld bc, wEnemyMon2 - wEnemyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 ;;;;;;;;;; PureRGBnote: ADDED: need to show alternate palette pokemon for the received pokemon if the flag is set
 	ld bc, wEnemyMon1Flags - wEnemyMon1
@@ -796,10 +797,10 @@ TradeCenter_Trade:
 	ld [wCurPartySpecies], a
 	ld hl, wEnemyMons
 	ld a, c
-	ld bc, wEnemyMon2 - wEnemyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	call AddNTimes
 	ld de, wLoadedMon
-	ld bc, wEnemyMon2 - wEnemyMon1
+	ld bc, PARTYMON_STRUCT_LENGTH
 	rst _CopyData
 	call AddEnemyMonToPlayerParty
 	ld a, [wPartyCount]
@@ -823,7 +824,7 @@ TradeCenter_Trade:
 	ld [wNewSoundID], a
 	rst _PlaySound
 	ld c, 100
-	rst _DelayFrames
+	rst DelayFrames
 	call ClearScreen
 	call LoadHpBarAndStatusTilePatterns
 	xor a
@@ -831,43 +832,42 @@ TradeCenter_Trade:
 	ldh a, [hSerialConnectionStatus]
 	cp USING_EXTERNAL_CLOCK
 	jr z, .usingExternalClock
-	predef InternalClockTradeAnim
+	callfar InternalClockTradeAnim
 	jr .tradeCompleted
 .usingExternalClock
-	predef ExternalClockTradeAnim
+	callfar ExternalClockTradeAnim
 .tradeCompleted
 	callfar TryEvolvingMon
 	call ClearScreen
 	call LoadTrainerInfoTextBoxTiles
 	call Delay3
-	ld b, SET_PAL_OVERWORLD
+	ld d, SET_PAL_OVERWORLD
 	call RunPaletteCommand ;shinpokerednote: gbcnote: refresh pal
 	call Serial_PrintWaitingTextAndSyncAndExchangeNybble
 	ld c, 40
-	rst _DelayFrames
+	rst DelayFrames
 	hlcoord 0, 12
 	lb bc, 4, 18
 	call CableClub_TextBoxBorder
 	hlcoord 1, 14
 	ld de, TradeCompleted
 	call PlaceString
-	predef SaveSAVtoSRAM2
+	callfar SavePartyAndDexData ; this allows reset into Pokecenter
 	vc_hook Trade_save_game_end
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	xor a
 	ld [wTradeCenterPointerTableIndex], a
 	jp CableClub_DoBattleOrTradeAgain
 .tradeCancelled
 	ld c, 100
-	rst _DelayFrames
+	rst DelayFrames
 	xor a ; TradeCenter_SelectMon
 	ld [wTradeCenterPointerTableIndex], a
 	jp CallCurrentTradeCenterFunction
 
 WillBeTradedText:
-	text_far _WillBeTradedText
-	text_end
+	text_far_end _WillBeTradedText
 
 TradeCompleted:
 	db "Обмен завершён!@"
@@ -880,7 +880,7 @@ TradeCenterPointerTable:
 	dw TradeCenter_SelectMon
 	dw TradeCenter_Trade
 
-CableClub_Run:
+CableClub_Run::
 	ld a, [wLinkState]
 	cp LINK_STATE_START_TRADE
 	jr z, .doBattleOrTrade
@@ -922,8 +922,9 @@ CableClub_Run:
 ;	ret
 
 Diploma_TextBoxBorder:
-	call GetPredefRegisters
-
+	hlcoord 0, 0
+	lb bc, 16, 18
+	; fall through
 ; b = height
 ; c = width
 CableClub_TextBoxBorder:
@@ -941,7 +942,7 @@ CableClub_TextBoxBorder:
 	push hl
 	ld a, $7b ; border left vertical line tile
 	ld [hli], a
-	ld a, " "
+	ld a, ' '
 	call CableClub_DrawHorizontalLine
 	ld [hl], $77 ; border right vertical line tile
 	pop hl
@@ -968,5 +969,5 @@ CableClub_DrawHorizontalLine:
 LoadTrainerInfoTextBoxTiles:
 	ld de, TrainerInfoTextBoxTileGraphics
 	ld hl, vChars2 tile $76
-	lb bc, BANK(TrainerInfoTextBoxTileGraphics), (TrainerInfoTextBoxTileGraphicsEnd - TrainerInfoTextBoxTileGraphics) / $10
-	jp CopyVideoData
+	lb bc, BANK(TrainerInfoTextBoxTileGraphics), (TrainerInfoTextBoxTileGraphicsEnd - TrainerInfoTextBoxTileGraphics) / TILE_SIZE
+	jp CopyVideoDataHBlank

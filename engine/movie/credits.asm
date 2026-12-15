@@ -1,17 +1,17 @@
-HallOfFamePC:
+HallOfFamePC::
 	farcall AnimateHallOfFame
 	call ClearScreen
 	ld c, 100
-	rst _DelayFrames
+	rst DelayFrames
 	call DisableLCD
 	ld hl, vFont
 	ld bc, ($80 tiles) / 2
-	call ZeroMemory
+	call ShiftFontColorIndex
 	ld hl, vChars2 tile $60
 	ld bc, ($20 tiles) / 2
-	call ZeroMemory
+	call ShiftFontColorIndex
 	ld hl, vChars2 tile $7e
-	ld bc, 1 tiles
+	ld bc, TILE_SIZE
 	ld a, $ff ; solid black
 	call FillMemory
 	hlcoord 0, 0
@@ -28,12 +28,12 @@ HallOfFamePC:
 	ld a, MUSIC_CREDITS
 	call PlayMusic
 	ld c, 128
-	rst _DelayFrames
+	rst DelayFrames
 	xor a
 	ld [wNumCreditsMonsDisplayed], a
 	jp Credits
 
-FadeInCreditsText:
+FadeInCredits:
 	ld hl, HoFGBPalettes
 	ld b, 4
 .loop
@@ -41,7 +41,7 @@ FadeInCreditsText:
 	ldh [rBGP], a
 	call UpdateGBCPal_BGP ; shinpokerednote: gbcnote: gbc color code from yellow 
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	dec b
 	jr nz, .loop
 	ret
@@ -142,7 +142,11 @@ CreditsCopyTileMapToVRAM:
 	ldh [hAutoBGTransferEnabled], a
 	jp Delay3
 
-ZeroMemory:
+ShiftFontColorIndex:
+; Zero every second byte at hl, writing a total of bc bytes.
+; When used on VRAM font characters that contain only black and white shades,
+; it shifts the color index: black -> light gray, allowing palette-controlled
+; text fade-in during the Credits roll, while the black bars remain solid.
 ; zero bc bytes at hl
 	xor a
 	ld [hli], a
@@ -150,7 +154,7 @@ ZeroMemory:
 	dec bc
 	ld a, b
 	or c
-	jr nz, ZeroMemory
+	jr nz, ShiftFontColorIndex
 	ret
 
 FillFourRowsWithBlack:
@@ -161,7 +165,7 @@ FillFourRowsWithBlack:
 FillMiddleOfScreenWithWhite:
 	hlcoord 0, 4
 	ld bc, SCREEN_WIDTH * 10
-	ld a, " "
+	ld a, ' '
 	jp FillMemory
 
 Credits:
@@ -212,23 +216,23 @@ Credits:
 	pop de
 	jr .nextCreditsCommand
 .fadeInTextAndShowMon
-	call FadeInCreditsText
+	call FadeInCredits
 	ld c, 90
 	jr .next1
 .showTextAndShowMon
 	ld c, 110
 .next1
-	rst _DelayFrames
+	rst DelayFrames
 	call DisplayCreditsMon
 	jr .nextCreditsScreen
 .fadeInText
-	call FadeInCreditsText
+	call FadeInCredits
 	ld c, 120
 	jr .next2
 .showText
 	ld c, 140
 .next2
-	rst _DelayFrames
+	rst DelayFrames
 	jr .nextCreditsScreen
 .showCopyrightText
 	push de
@@ -238,12 +242,12 @@ Credits:
 	jr .nextCreditsCommand
 .showTheEnd
 	ld c, 16
-	rst _DelayFrames
+	rst DelayFrames
 	call FillMiddleOfScreenWithWhite
 	pop de
 	ld de, TheEndGfx
 	ld hl, vChars2 tile $60
-	lb bc, BANK(TheEndGfx), (TheEndGfxEnd - TheEndGfx) / $10
+	lb bc, BANK(TheEndGfx), (TheEndGfxEnd - TheEndGfx) / TILE_SIZE
 	call CopyVideoData
 	hlcoord 4, 8
 	ld de, TheEndTextString
@@ -251,7 +255,7 @@ Credits:
 	hlcoord 4, 9
 	inc de
 	call PlaceString
-	jp FadeInCreditsText
+	jp FadeInCredits
 
 TheEndTextString:
 ; "T H E  E N D"

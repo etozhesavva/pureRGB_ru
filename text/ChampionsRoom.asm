@@ -90,7 +90,9 @@ _ChampionsRoomOakText::
 
 _ChampionsRoomOakCongratulatesPlayerText::
 	text "ОУК: Ты победил!"
-	line "Поздравляю!"
+	line "@"
+	text_far _GenericCongratulationsText
+	text_start
 	cont "Ты новый чемпион"
 	cont "ЛИГИ #МОНОВ!"
 

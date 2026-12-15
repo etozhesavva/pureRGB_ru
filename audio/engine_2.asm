@@ -34,7 +34,7 @@ PlaySfx:
 	ld a, l
 	ld [wSfxHeaderPointer + 1], a
 	ld a, [hl]
-	and $c0
+	and %11000000
 	rlca
 	rlca
 	ld c, a
@@ -49,7 +49,7 @@ PlaySfx:
 	add hl, bc
 	ld c, d
 	ld a, [hl]
-	and $f
+	and %1111
 	ld e, a
 	ld d, $0
 	ld hl, wChannelSoundIDs
@@ -101,10 +101,10 @@ PlaySoundCommon_2:
 	ld b, a
 	rlca
 	rlca
-	and $3
+	and %11
 	ld c, a
 	ld a, b
-	and $f
+	and %1111
 	ld b, c
 	inc b
 	inc de
@@ -254,124 +254,38 @@ Audio2_InitMusicVariables::
 	;call FillAudioRAM2
 	;ld hl, wChannelCutoffs
 	;call FillAudioRAM2
-	ldh [rNR50], a
-	ld a, $8
-	ldh [rNR10], a
+	ldh [rAUDVOL], a
+	ld a, AUD1SWEEP_DOWN
+	ldh [rAUD1SWEEP], a
 	xor a
-	ldh [rNR51], a
-	ldh [rNR30], a
-	ld a, $80
-	ldh [rNR30], a
+	ldh [rAUDTERM], a
+	ldh [rAUD3ENA], a
+	ld a, AUD3ENA_ON
+	ldh [rAUD3ENA], a
 	ld a, $77
-	ldh [rNR50], a
+	ldh [rAUDVOL], a
 	ret
 
-Audio2_InitSFXVariables::
-	xor a
-	push de
-	ld h, d
-	ld l, e
-	add hl, hl
-	ld d, h
-	ld e, l
-	ld hl, wChannelReturnAddresses
-	add hl, de
-	ld [hli], a
-	ld [hl], a
-	ld hl, wChannelCommandPointers
-	add hl, de
-	ld [hli], a
-	ld [hl], a
-	pop de
-	ld hl, wChannelSoundIDs
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelFlags1
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelDutyCycles
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelDutyCyclePatterns
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelVibratoDelayCounters
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelVibratoExtents
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelVibratoRates
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelFrequencyLowBytes
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelVibratoDelayCounterReloadValues
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideLengthModifiers
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideFrequencySteps
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideFrequencyStepsFractionalPart
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideCurrentFrequencyFractionalPart
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideCurrentFrequencyHighBytes
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideCurrentFrequencyLowBytes
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideTargetFrequencyHighBytes
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelPitchSlideTargetFrequencyLowBytes
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelFlags2
-	add hl, de
-	ld [hl], a
-	ld a, $1
-	ld hl, wChannelLoopCounters
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelNoteDelayCounters
-	add hl, de
-	ld [hl], a
-	ld hl, wChannelNoteSpeeds
-	add hl, de
-	ld [hl], a
-	ld a, e
-	cp CHAN5
-	ret nz
-	ld a, $8
-	ldh [rNR10], a
-	ret
+; PureRGBnote: MOVED: Audio2_InitSFXVariables was replaced by a faster InitSFXVariables in home/audio.asm
 
 Audio2_StopAllAudio::
-	ld a, $80
-	ldh [rNR52], a
-	ldh [rNR30], a
+	ld a, AUDENA_ON
+	ldh [rAUDENA], a
+	ldh [rAUD3ENA], a
 	xor a
-	ldh [rNR51], a
-	ldh [rNR32], a
-	ld a, $8
-	ldh [rNR10], a
-	ldh [rNR12], a
-	ldh [rNR22], a
-	ldh [rNR42], a
-	ld a, $40
-	ldh [rNR14], a
-	ldh [rNR24], a
-	ldh [rNR44], a
+	ldh [rAUDTERM], a
+	ldh [rAUD3LEVEL], a
+	ld a, AUD1SWEEP_DOWN
+	ldh [rAUD1SWEEP], a
+	ldh [rAUD1ENV], a
+	ldh [rAUD2ENV], a
+	ldh [rAUD4ENV], a
+	ld a, AUD1HIGH_LENGTH_ON
+	ldh [rAUD1HIGH], a
+	ldh [rAUD2HIGH], a
+	ldh [rAUD4GO], a
 	ld a, $77
-	ldh [rNR50], a
+	ldh [rAUDVOL], a
 	call ResumeMusic
 	; a = 0 after ResumeMusic
 	;ld [wUnusedMusicByte], a
@@ -446,3 +360,4 @@ Drumkits_2: INCLUDE "audio/drumkits.asm"
 ;	add hl, bc
 ;	ld [hl], a ; resultant simulated rest
 ;	ret
+

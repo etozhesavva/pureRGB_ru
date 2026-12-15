@@ -90,8 +90,9 @@ _MomFoodPokemonChowedDownText::
 
 _MomFoodPokemonShowText::
 	text "МАМА выглядела"
-	line "очень счастливой"
-	done
+	line "очень счастливой!@"
+	sound_get_item_1
+	text_end
 
 _MomFoodDone::
 	text "Тебе пора в"

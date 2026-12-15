@@ -44,6 +44,7 @@ _CeladonDinerCoinCaseGuyImFlatOutBustedText::
 _CeladonDinerCoinCaseGuyReceivedCoinCaseText::
 	text "<PLAYER> получает"
 	line "ЧЕХОЛ ДЛЯ МОНЕТ!@"
+	sound_get_key_item
 	text_end
 	
 ;_CeladonDinerCoinCaseGuyCoinCaseNoRoomText::

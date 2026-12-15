@@ -1,9 +1,8 @@
 GiveFossilToCinnabarLab::
-	ld hl, wStatusFlags5
-	set BIT_NO_TEXT_DELAY, [hl]
+	call DisableTextDelay
 	xor a
 	ld [wCurrentMenuItem], a
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	ld [wMenuWatchedKeys], a
 	ld a, [wFilteredBagItemsCount]
 	dec a
@@ -23,10 +22,9 @@ GiveFossilToCinnabarLab::
 	hlcoord 0, 0
 	call TextBoxBorderUpdateSprites
 	call PrintFossilsInBag
-	ld hl, wStatusFlags5
-	res BIT_NO_TEXT_DELAY, [hl]
+	call EnableTextDelay
 	call HandleMenuInput
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jr nz, .cancelledGivingFossil
 	ld hl, wFilteredBagItems
 	ld a, [wCurrentMenuItem]
@@ -66,20 +64,16 @@ GiveFossilToCinnabarLab::
 	ret
 
 .ScientistSeesFossilText:
-	text_far _CinnabarLabFossilRoomScientist1SeesFossilText
-	text_end
+	text_far_end _CinnabarLabFossilRoomScientist1SeesFossilText
 
 .ScientistTakesFossilText:
-	text_far _CinnabarLabFossilRoomScientist1TakesFossilText
-	text_end
+	text_far_end _CinnabarLabFossilRoomScientist1TakesFossilText
 
 .GoForAWalkText:
-	text_far _CinnabarLabFossilRoomScientist1GoForAWalkText2
-	text_end
+	text_far_end _CinnabarLabFossilRoomScientist1GoForAWalkText2
 
 .ComeAgainText:
-	text_far _CinnabarLabFossilRoomScientist1ComeAgainText
-	text_end
+	text_far_end _CinnabarLabFossilRoomScientist1ComeAgainText
 
 PrintFossilsInBag:
 ; Prints each fossil in the player's bag on a separate line in the menu.

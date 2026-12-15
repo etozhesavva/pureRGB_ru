@@ -168,7 +168,7 @@ ENDC
 ; place tiles for title screen copyright
 	hlcoord 2, 17
 	ld de, .tileScreenCopyrightTiles
-	ld b, $10
+	ld b, .tileScreenCopyrightTilesEnd - .tileScreenCopyrightTiles
 .tileScreenCopyrightTilesLoop
 	ld a, [de]
 	ld [hli], a
@@ -180,6 +180,7 @@ ENDC
 
 .tileScreenCopyrightTiles
 	db $41,$42,$43,$42,$44,$42,$45,$46,$47,$48,$49,$4A,$4B,$4C,$4D,$4E ; ©'95.'96.'98 GAME FREAK inc.
+.tileScreenCopyrightTilesEnd
 
 .next
 	call SaveScreenTilesToBuffer2
@@ -217,7 +218,7 @@ ENDC
 	call LoadScreenTilesFromBuffer2
 	ld a, HIGH(vBGMap0)
 	call TitleScreenCopyTileMapToVRAM
-	ld b, SET_PAL_TITLE_SCREEN
+	ld d, SET_PAL_TITLE_SCREEN
 	call RunPaletteCommand
 	call GBPalNormal
 	ld a, %11100100
@@ -272,7 +273,7 @@ ENDC
 .finishedBouncingPokemonLogo
 	call LoadScreenTilesFromBuffer1
 	ld c, 36
-	rst _DelayFrames
+	rst DelayFrames
 	call IsPureTitleScreenEnabled
 	jr z, .skipNewTitleStuff1
 	ld a, HIGH(vBGMap0)
@@ -361,14 +362,14 @@ ENDC
 	ld hl, vChars2 tile $4F
 	ld de, PureTitlePlayerSpritePointing
 	lb bc, BANK(PureTitlePlayerSpritePointing), 7 * 6
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	call DrawPlayerPointingSpriteBGTiles
 	call ClearSprites
 	ld a, SFX_INTRO_HOP
 	rst _PlaySound
 	call WaitForSoundToFinish
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	pop af
 	ld [wTitleMonSpecies], a
 
@@ -587,8 +588,8 @@ DrawPlayerPointingSpriteBGTiles:
 
 ClearBothBGMaps:
 	ld hl, vBGMap0
-	ld bc, $400 * 2
-	ld a, " "
+	ld bc, 2 * TILEMAP_AREA
+	ld a, ' '
 	jp FillMemory
 
 LoadTitleMonSprite:
@@ -611,8 +612,8 @@ LoadCopyrightAndTextBoxTiles:
 LoadCopyrightTiles:
 	ld de, NintendoCopyrightLogoGraphics
 	ld hl, vChars2 tile $60
-	lb bc, BANK(NintendoCopyrightLogoGraphics), (GameFreakLogoGraphicsEnd - NintendoCopyrightLogoGraphics) / $10
-	call CopyVideoData
+	lb bc, BANK(NintendoCopyrightLogoGraphics), (GameFreakLogoGraphicsEnd - NintendoCopyrightLogoGraphics) / TILE_SIZE
+	call CopyVideoDataHBlank
 	hlcoord 2, 7
 	ld de, CopyrightTextString
 	jp PlaceString
@@ -695,7 +696,7 @@ IF DEF(_RED)
 	jr nz, .loopAnimateFire
 	call PureTitleClearNonPlayerOAM
 	ld c, 22
-	rst _DelayFrames
+	rst DelayFrames
 	call StopAllMusic
 	call Delay3
 	;callfar PlaySparkleShort
@@ -852,7 +853,7 @@ IF DEF(_GREEN)
 	jr nz, .loopMoveEnergy
 	call PureTitleClearNonPlayerOAM
 	ld c, 12
-	rst _DelayFrames
+	rst DelayFrames
 	call StopAllMusic
 	call Delay3
 	;callfar PlaySparkleShort
@@ -1009,7 +1010,7 @@ ENDC
 .doneShineAcross
 	call PureTitleClearNonPlayerOAM
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	jp StopAllMusic
 
 PureTitleClearNonPlayerOAM:
@@ -1230,7 +1231,7 @@ IF DEF(_GREEN)
 ENDC
 	call .loadBlinkingData
 	ld c, 6
-	rst _DelayFrames
+	rst DelayFrames
 IF DEF(_RED)
 	ld de, CharizardNotBlinkingTileData
 ENDC
@@ -1247,7 +1248,7 @@ IF DEF(_GREEN)
 ENDC
 	call .loadBlinkingData
 	ld c, 6
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	dec b
 	jr nz, .loopBlink
@@ -1312,13 +1313,13 @@ CopyFromBattleAnim1_2:
 IF DEF(_GREEN)
 PureGreenVersionAnimationEnergyOAM:
 	db 0, 0, $43, 4
-	db 0, 0, $43, OAM_HFLIP | 4
-	db 0, 0, $43, OAM_VFLIP | 4
-	db 0, 0, $43, OAM_HFLIP | OAM_VFLIP | 4
+	db 0, 0, $43, OAM_XFLIP | 4
+	db 0, 0, $43, OAM_YFLIP | 4
+	db 0, 0, $43, OAM_XFLIP | OAM_YFLIP | 4
 	db 0, 0, $40, 1
-	db 0, 0, $40, OAM_HFLIP | 1
-	db 0, 0, $40, OAM_VFLIP | 1
-	db 0, 0, $40, OAM_HFLIP | OAM_VFLIP | 1
+	db 0, 0, $40, OAM_XFLIP | 1
+	db 0, 0, $40, OAM_YFLIP | 1
+	db 0, 0, $40, OAM_XFLIP | OAM_YFLIP | 1
 	db 0, 0, $41, 1
 	db 0, 0, $41, 1
 	db 0, 0, $41, 1
@@ -1327,16 +1328,16 @@ ELSE
 PureRedVersionAnimationFireOAM:
 PureBlueVersionAnimationPumpOAM:
 	db 0, 0, $40, 1
-	db 0, 0, $40, OAM_HFLIP | 1
+	db 0, 0, $40, OAM_XFLIP | 1
 	db 0, 0, $42, 1
-	db 0, 0, $42, OAM_HFLIP | 1
+	db 0, 0, $42, OAM_XFLIP | 1
 
 PureRedVersionAnimationFireOAMFrame2:
 PureBlueVersionAnimationPumpOAMFrame2:
 	db 0, 0, $41, 1
-	db 0, 0, $41, OAM_HFLIP | 1
+	db 0, 0, $41, OAM_XFLIP | 1
 	db 0, 0, $43, 1
-	db 0, 0, $43, OAM_HFLIP | 1
+	db 0, 0, $43, OAM_XFLIP | 1
 ENDC
 
 StartingShineOAM:

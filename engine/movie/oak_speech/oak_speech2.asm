@@ -16,7 +16,7 @@ ChoosePlayerName:
 	ld [wNamingScreenType], a
 	call DisplayNamingScreen
 	ld a, [wStringBuffer]
-	cp "@"
+	cp '@'
 	jr z, .customName
 	call ClearScreen
 	call Delay3
@@ -28,8 +28,7 @@ ChoosePlayerName:
 	jp PrintText
 
 YourNameIsText:
-	text_far _YourNameIsText
-	text_end
+	text_far_end _YourNameIsText
 
 ChooseRivalName:
 	call OakSpeechSlidePicRight
@@ -49,7 +48,7 @@ ChooseRivalName:
 	ld [wNamingScreenType], a
 	call DisplayNamingScreen
 	ld a, [wStringBuffer]
-	cp "@"
+	cp '@'
 	jr z, .customName
 	call ClearScreen
 	call Delay3
@@ -61,8 +60,7 @@ ChooseRivalName:
 	jp PrintText
 
 HisNameIsText:
-	text_far _HisNameIsText
-	text_end
+	text_far_end _HisNameIsText
 
 OakSpeechSlidePicLeft:
 	push de
@@ -70,7 +68,7 @@ OakSpeechSlidePicLeft:
 	lb bc, 12, 11
 	call ClearScreenArea ; clear the name list text box
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	pop de
 	ld hl, wNameBuffer
 	ld bc, NAME_LENGTH
@@ -176,7 +174,7 @@ DisplayIntroNameTextBox:
 	ld [wLastMenuItem], a
 	inc a
 	ld [wTopMenuItemX], a
-	ld [wMenuWatchedKeys], a ; A_BUTTON
+	ld [wMenuWatchedKeys], a ; PAD_A
 	inc a
 	ld [wTopMenuItemY], a
 	inc a
@@ -186,7 +184,7 @@ DisplayIntroNameTextBox:
 .namestring
 	db "ИМЯ@"
 
-INCLUDE "data/player_names.asm"
+INCLUDE "data/player/names.asm"
 
 GetDefaultName:
 ; a = name index
@@ -198,7 +196,7 @@ GetDefaultName:
 	ld e, l
 .innerLoop
 	ld a, [hli]
-	cp "@"
+	cp '@'
 	jr nz, .innerLoop
 	ld a, b
 	cp c
@@ -212,7 +210,7 @@ GetDefaultName:
 	ld bc, NAME_BUFFER_LENGTH
 	jp CopyData
 
-INCLUDE "data/player_names_list.asm"
+INCLUDE "data/player/names_list.asm"
 
 LinkMenuEmptyText:
 	text_end

@@ -6,14 +6,12 @@ MainMenu:
 	inc a
 	ld [wSaveFileStatus], a
 	call ClearScreen
-	call DisableLCD
 	call LoadFontTilePatterns
 	call LoadTextBoxTilePatterns
-	call EnableLCD
 	call CheckForPlayerNameInSRAM
 	jr nc, .mainMenuLoop
 
-	callfar LoadSAV
+	callfar TryLoadSaveFile
 
 .mainMenuLoopResetCurrentMenuItem
 
@@ -22,7 +20,7 @@ MainMenu:
 
 .mainMenuLoop
 	; ld c, 20
-	; rst _DelayFrames
+	; rst DelayFrames
 	xor a ; LINK_STATE_NONE
 	ld [wLinkState], a
 	ld hl, wPartyAndBillsPCSavedMenuItem
@@ -73,15 +71,15 @@ MainMenu:
 	ld [wTopMenuItemX], a
 	inc a
 	ld [wTopMenuItemY], a
-	ld a, A_BUTTON | B_BUTTON | START
+	ld a, PAD_A | PAD_B | PAD_START
 	ld [wMenuWatchedKeys], a
 	ld a, [wSaveFileStatus]
 	ld [wMaxMenuItem], a
 	call HandleMenuInput
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jp nz, DisplayTitleScreen ; if so, go back to the title screen
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, [wCurrentMenuItem]
 	ld b, a
 	ld a, [wSaveFileStatus]
@@ -103,8 +101,15 @@ MainMenu:
 	ld [wOptionsCancelCursorX], a
 	ld [wTopMenuItemY], a
 	callfar DisplayOptionMenu
-	ld a, TRUE
-	ld [wOptionsInitialized], a
+	callfar CheckForPlayerNameInSRAM
+	jr nc, .partialOptionsSave
+	; if player has created save data, we will save all data (prevents checksum issues)
+	callfar SaveGameData
+	jr .doneSavingOptions
+.partialOptionsSave
+	; if player hasn't created save data yet, we will only save options data
+	callfar CopyOptionsToSRAM
+.doneSavingOptions
 	pop af
 	ld [wCurrentMenuItem], a
 	jp .mainMenuLoop
@@ -119,9 +124,9 @@ MainMenu:
 	ldh [hJoyHeld], a
 	call Joypad
 	ldh a, [hJoyPressed]
-	bit BIT_A_BUTTON, a
+	bit B_PAD_A, a
 	jr nz, .pressedA
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jp nz, .mainMenuLoop
 	jr .inputLoop
 .pressedA
@@ -148,8 +153,22 @@ MainMenu:
 	ld a, PLAYER_DIR_DOWN
 	ld [wPlayerDirection], a
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 	ret
+	; fixes an issue with the shaking visually in cinnabar volcano after loading into the map
+	ld a, [wCurMap]
+	cp CINNABAR_VOLCANO
+	jr z, .volcanoOrRoute21
+	cp ROUTE_21
+	jr z, .volcanoOrRoute21
+	ret
+.volcanoOrRoute21
+	call DisableLCD
+	ld a, $10
+	ld hl, vBGMap0
+	ld bc, TILEMAP_AREA
+	call FillMemory
+	jp EnableLCD
 .saveUpdateWarp
 	call .getReadyToLoad
 	jr .palletTownWarp
@@ -194,7 +213,7 @@ LinkMenu:
 	ld a, 2
 	ld [hli], a
 	ASSERT wMaxMenuItem + 1 == wMenuWatchedKeys
-	ASSERT 2 + 1 == A_BUTTON | B_BUTTON
+	ASSERT 2 + 1 == PAD_A | PAD_B
 	inc a
 	ld [hli], a
 	ASSERT wMenuWatchedKeys + 1 == wLastMenuItem
@@ -202,7 +221,7 @@ LinkMenu:
 	ld [hl], a
 .waitForInputLoop
 	call HandleMenuInput
-	and A_BUTTON | B_BUTTON
+	and PAD_A | PAD_B
 	add a
 	add a
 	ld b, a
@@ -252,13 +271,13 @@ LinkMenu:
 	jr nz, .skipStartingTransfer
 	rst _DelayFrame
 	rst _DelayFrame
-	ld a, START_TRANSFER_INTERNAL_CLOCK
+	ld a, SC_START | SC_INTERNAL
 	ldh [rSC], a
 .skipStartingTransfer
-	lb bc, " ", " "
-	ld d, "▷"
+	lb bc, ' ', ' '
+	ld d, '▷'
 	ld a, [wLinkMenuSelectionSendBuffer]
-	and B_BUTTON << 2 ; was B button pressed?
+	and PAD_B << 2 ; was B button pressed?
 	jr nz, .updateCursorPosition
 ; A button was pressed
 	ld a, [wCurrentMenuItem]
@@ -278,10 +297,10 @@ LinkMenu:
 	ld a, d
 	ldcoord_a 6, 11
 	ld c, 40
-	rst _DelayFrames
+	rst DelayFrames
 	call LoadScreenTilesFromBuffer1
 	ld a, [wLinkMenuSelectionSendBuffer]
-	and B_BUTTON << 2 ; was B button pressed?
+	and PAD_B << 2 ; was B button pressed?
 	jr nz, .choseCancel ; cancel if B pressed
 	ld a, [wCurrentMenuItem]
 	cp $2
@@ -298,14 +317,14 @@ LinkMenu:
 	ld hl, PleaseWaitText
 	rst _PrintText
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	ld hl, wStatusFlags6
 	res BIT_DEBUG_MODE, [hl]
 	ld a, [wDefaultMap]
 	ld [wDestinationMap], a
 	call PrepareForSpecialWarp
 	ld c, 20
-	rst _DelayFrames
+	rst DelayFrames
 	xor a
 	ld [wMenuJoypadPollCount], a
 	ld [wSerialExchangeNybbleSendData], a
@@ -327,16 +346,13 @@ LinkMenu:
 	ret
 
 WhereWouldYouLikeText:
-	text_far _WhereWouldYouLikeText
-	text_end
+	text_far_end _WhereWouldYouLikeText
 
 PleaseWaitText:
-	text_far _PleaseWaitText
-	text_end
+	text_far_end _PleaseWaitText
 
 LinkCanceledText:
-	text_far _LinkCanceledText
-	text_end
+	text_far_end _LinkCanceledText
 
 StartNewGame:
 	ld hl, wStatusFlags6
@@ -358,7 +374,7 @@ IF DEF(_DEBUG)
 .normal
 ENDC
 	ld c, 5
-	rst _DelayFrames
+	rst DelayFrames
 
 ; enter map after using a special warp or loading the game from the main menu
 SpecialEnterMap::
@@ -375,7 +391,7 @@ SpecialEnterMap::
 	set BIT_GAME_TIMER_COUNTING, [hl]
 	call ResetPlayerSpriteData
 	ld c, 20
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, [wEnteringCableClub]
 	and a
 	ret nz
@@ -452,7 +468,7 @@ PrintSaveScreenText:
 	ld a, $1
 	ldh [hAutoBGTransferEnabled], a
 	ld c, 5 ; PureRGBnote: CHANGED: reduce the artificial delay when displaying this screen.
-	rst _DelayFrames
+	rst DelayFrames
 	ret
 
 PrintNumBadges:
@@ -484,7 +500,7 @@ PrintPlayTime:
 	lb bc, 2, 5
 .noPlayTimeHourUpdateYet
 	call PrintNumber
-	ld a, $6d
+	ld a, '<COLON>'
 	ld [hli], a
 	ld de, wPlayTimeMinutes
 	lb bc, LEADING_ZEROES | 1, 2
@@ -500,15 +516,16 @@ CheckForPlayerNameInSRAM:
 ; Check if the player name data in SRAM has a string terminator character
 ; (indicating that a name may have been saved there) and return whether it does
 ; in carry.
-	ld a, SRAM_ENABLE
-	ld [MBC1SRamEnable], a
-	ld a, 1
-	ld [MBC1SRamBankingMode], a
-	ld [MBC1SRamBank], a
+	ld a, RAMG_SRAM_ENABLE
+	ld [rRAMG], a
+	ld a, BMODE_ADVANCED
+	ld [rBMODE], a
+	ASSERT BANK(sPlayerName) == BMODE_ADVANCED
+	ld [rRAMB], a
 	call CheckSaveFileExists ; PureRGBnote: MOVED: this code was moved to home since it is used on booting the game to load options early.
 	ld a, 0
-	ld [MBC1SRamEnable], a
-	ld [MBC1SRamBankingMode], a
+	ld [rRAMG], a
+	ld [rBMODE], a
 	jr c, .found
 ; not found
 	and a
@@ -523,7 +540,7 @@ CheckSaveFileExists::
 	ld hl, sPlayerName
 .loop
 	ld a, [hli]
-	cp "@"
+	cp '@'
 	jr z, .found
 	dec b
 	jr nz, .loop

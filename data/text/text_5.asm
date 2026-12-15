@@ -57,10 +57,10 @@ _ToLastPkmnCenterText::
 
 _PocketAbraFlavorText1::
 	text_ram wPocketAbraNick
-	text " "
-	line "схватил твою"
-	cont "руку в"
-	cont "ожидании."
+	text_start
+	line "быстро схватил"
+	cont "тебя за руку в"
+	cont "предвкушении."
 	prompt
 
 _PocketAbraFlavorText2::
@@ -86,8 +86,28 @@ _PocketAbraFlavorText4::
 _PocketAbraFlavorText5::
 	text_ram wPocketAbraNick
 	text_start
-	line "сфокусировал"
-	cont "всю силу!"
+	line "сосредоточился"
+	cont "изо всех сил!"
+	prompt
+
+_PocketAbraFlavorText6::
+	text_ram wPocketAbraNick
+	text_start
+	line "принял эффект-"
+	cont "ную позу!"
+	prompt
+
+_PocketAbraFlavorText7::
+	text_ram wPocketAbraNick
+	text_start
+	line "жевал твою еду!"
+	prompt
+
+_PocketAbraFlavorText8::
+	text_ram wPocketAbraNick
+	text_start
+	line "листал твой"
+	cont "#ДЕКС!"
 	prompt
 
 _PocketAbraNo::

@@ -72,6 +72,12 @@ ENDM
 
 ;\1 source map
 MACRO def_warps_to
+	ASSERT {_NUM_WARP_EVENTS} <= MAX_WARP_EVENTS, \
+		"Too many warp_events (above {d:MAX_WARP_EVENTS})!"
+	ASSERT {_NUM_BG_EVENTS} <= MAX_BG_EVENTS, \
+		"Too many bg_events (above {d:MAX_BG_EVENTS})!"
+	ASSERT {_NUM_OBJECT_EVENTS} <= MAX_OBJECT_EVENTS, \
+		"Too many object_events (above {d:MAX_OBJECT_EVENTS})!"
 	; text ID values are significant (see DisplayTextID in home/text_scripts.asm)
 	FOR n, {_NUM_BG_EVENTS}
 		ASSERT {_BG_EVENT_{d:n}_TEXT_ID} > {_NUM_OBJECT_EVENTS}, \
@@ -116,7 +122,7 @@ MACRO trainer
 	db CURRENT_TRAINER_BIT
 	db \2 << 4
 	dw wEventFlags + (\1 - CURRENT_TRAINER_BIT) / 8
-	dw \3, \5, \4, \4
+	dba \3, \5, \4
 	DEF CURRENT_TRAINER_BIT += 1
 ENDM
 
@@ -132,8 +138,8 @@ ENDM
 ;\1 map name
 ;\2 map id
 ;\3 tileset
-;\4 connections: combo of NORTH, SOUTH, WEST, and/or EAST, or 0 for none
 MACRO map_header
+	REDEF CURRENT_MAP_ID EQUS "\2"
 	DEF CURRENT_MAP_WIDTH = \2_WIDTH
 	DEF CURRENT_MAP_HEIGHT = \2_HEIGHT
 	DEF CURRENT_MAP_OBJECT EQUS "\1_Object"
@@ -143,7 +149,10 @@ MACRO map_header
 	dw \1_Blocks
 	dw \1_TextPointers
 	dw \1_Script
-	db \4
+	db MAP_CONNECTIONS_\2
+	; Define `MAP_CONNECTIONS_\2` after `db`ing it so that the `db`ed value
+	; gets updated when subsequent `connection`s modify `MAP_CONNECTIONS_\2`.
+	DEF MAP_CONNECTIONS_\2 = 0
 ENDM
 
 ; Comes after map_header and connection macros
@@ -168,7 +177,11 @@ MACRO connection
 		DEF _tgt = 0
 	ENDC
 
-	IF !STRCMP("\1", "north")
+	IF "\1" === "north"
+		IF MAP_CONNECTIONS_{CURRENT_MAP_ID} & (NORTH | SOUTH | WEST | EAST)
+			fail "Invalid order for 'connection' (must be north, south, west, east)"
+		ENDC
+		DEF MAP_CONNECTIONS_{CURRENT_MAP_ID} |= NORTH
 		DEF _blk = \3_WIDTH * (\3_HEIGHT - 3) + _src
 		DEF _map = _tgt
 		DEF _win = (\3_WIDTH + 6) * \3_HEIGHT + 1
@@ -179,7 +192,11 @@ MACRO connection
 			DEF _len = \3_WIDTH
 		ENDC
 
-	ELIF !STRCMP("\1", "south")
+	ELIF "\1" === "south"
+		IF MAP_CONNECTIONS_{CURRENT_MAP_ID} & (SOUTH | WEST | EAST)
+			fail "Invalid order for 'connection' (must be north, south, west, east)"
+		ENDC
+		DEF MAP_CONNECTIONS_{CURRENT_MAP_ID} |= SOUTH
 		DEF _blk = _src
 		DEF _map = (CURRENT_MAP_WIDTH + 6) * (CURRENT_MAP_HEIGHT + 3) + _tgt
 		DEF _win = \3_WIDTH + 7
@@ -190,7 +207,11 @@ MACRO connection
 			DEF _len = \3_WIDTH
 		ENDC
 
-	ELIF !STRCMP("\1", "west")
+	ELIF "\1" === "west"
+		IF MAP_CONNECTIONS_{CURRENT_MAP_ID} & (WEST | EAST)
+			fail "Invalid order for 'connection' (must be north, south, west, east)"
+		ENDC
+		DEF MAP_CONNECTIONS_{CURRENT_MAP_ID} |= WEST
 		DEF _blk = (\3_WIDTH * _src) + \3_WIDTH - 3
 		DEF _map = (CURRENT_MAP_WIDTH + 6) * _tgt
 		DEF _win = (\3_WIDTH + 6) * 2 - 6
@@ -201,7 +222,11 @@ MACRO connection
 			DEF _len = \3_HEIGHT
 		ENDC
 
-	ELIF !STRCMP("\1", "east")
+	ELIF "\1" === "east"
+		IF MAP_CONNECTIONS_{CURRENT_MAP_ID} & EAST
+			fail "Invalid order for 'connection' (must be north, south, west, east)"
+		ENDC
+		DEF MAP_CONNECTIONS_{CURRENT_MAP_ID} |= EAST
 		DEF _blk = (\3_WIDTH * _src)
 		DEF _map = (CURRENT_MAP_WIDTH + 6) * _tgt + CURRENT_MAP_WIDTH + 3
 		DEF _win = \3_WIDTH + 7
@@ -211,7 +236,6 @@ MACRO connection
 		IF _len > \3_HEIGHT
 			DEF _len = \3_HEIGHT
 		ENDC
-
 	ELSE
 		fail "Invalid direction for 'connection'."
 	ENDC
@@ -223,6 +247,10 @@ MACRO connection
 	db \3_WIDTH
 	db _y, _x
 	dw wOverworldMap + _win
+ENDM
+
+MACRO map_setting
+	DEF MAP_CONNECTIONS_{CURRENT_MAP_ID} |= \1
 ENDM
 
 MACRO def_script_pointers

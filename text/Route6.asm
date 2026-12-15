@@ -161,16 +161,19 @@ _Route6UndergroundPathSignText::
 	cont "ВЕРМИЛИОН"
 	done
 
+; PureRGBnote: CHANGED: this trainer tips text to be on route 13, but it's pretty useful info, so moved it earlier in the game.
 _Route6TrainerTipsText::
 	text "<TIPS>"
-	para "В ПК прокрути до"
-	line "ЗАБРАТЬ, затем"
-	cont "нажми СЕЛЕКТ."
-	para "Ты увидешь инфор-"
-	line "мацию о"
-	cont "#МОНах"
-	cont "в этом БОКСе."
-	para "Это доступно,"
-	line "даже если вся"
-	cont "команда полна!"
+
+	para "Жми СЕЛЕКТ для"
+	line "смены вещей в"
+	cont "окне ПРЕДМЕТОВ!"
+
+	para "Это работает и"
+	line "в бою с атаками"
+	cont "твоих #МОНов!"
+
+	para "И даже при смене"
+	line "порядка <PK><MN>,"
+	cont "попробуй сам!"
 	done

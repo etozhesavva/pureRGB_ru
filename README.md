@@ -2,7 +2,7 @@
 
 ![covers](/box_art/PureRGB_Covers.png?raw=true)
 
-A purist's enhancement of Pokémon Red, Green, and Blue based on the pokered disassembly.
+An enhancement of Pokémon Red, Green, and Blue made by a purist, based on the pokered disassembly.
 
 To download the latest version of this romhack, [**go here**](https://github.com/Vortyne/pureRGB/releases/latest)
 
@@ -14,10 +14,11 @@ If you experience a bug or have an issue while playing, report it [**Here**](htt
 
 If you played through the romhack and want to leave a review, you can review it [**Here**](https://github.com/Vortyne/pureRGB/issues/new?assignees=&labels=review&projects=&template=review.yml&title=%5BReview%5D%3A+Summarize+your+review+here)
 
-This is a purist's enhancement of Pokemon Red/Blue/Green. The goal is to enhance the original games for excellent replayability without bringing in mechanics, moves, sprites, visuals, type matchups, or pokemon that were introduced in later games. 
+This is an enhancement of Pokemon Red/Blue/Green made by a purist. The goal is to enhance the original games for excellent replayability without bringing in swathes of mechanics, moves, sprites, visuals, type matchups, or pokemon that were introduced in later games. It's considered "pure" in that it means to repurpose or expand on ideas that already existed in the gen 1 games in interesting ways, and in many cases leaves the best or unique / interesting aspects of gen 1 completely alone, instead of bringing in countless ideas from later games. Picture gen 1 with another year of development time after 1996, that's what it aims to be like.
 - It makes the bulk of the 151 original pokemon all more obtainable and usable in the early game, with better movesets and more balanced stats. 
-- Many moves in the game were rebalanced or modified. When I say "rebalanced", I mean "the useless things were made more useful!" 
-- There are more bug, poison, and ghost type moves available. The focus is on getting a useful set of moves available for every single pokemon in the game. 
+- Many moves in the game were rebalanced or modified. When I say "rebalanced", I mean "the useless things were made more useful!" For clarity, there are 165 moves in the original game, in PureRGB, 56 are exactly the same, 23 are effectively the same (slight accuracy or power tweak), 61 have minor changes or minor added effects (changed type, changed power, or added an existing effect), and 25 have more considerably different effects than their original ones and are more heavily modified (Created an entirely new effect, or made more significant changes to the move). So most of the moves only have minor changes or no changes at all.
+- There are more bug, poison, and ghost type moves available. The focus is on getting a useful set of moves available for every single pokemon in the game.
+- There are 5 added moves, based on beta development moves, that replace/repurpose moves people would never/rarely use. (TAKE DOWN, CONSTRICT, KINESIS, FURY SWIPES, SLAM) These are the only "new" moves. Although new wouldn't exactly be the best description, as they're inspired both by those beta moves and the moves they replaced.
 - Front sprites were updated to be just about the best set of sprites from Red/Green/Blue/Spaceworld 1997 overall.
 - All 151 pokemon are obtainable in all versions of this hack.
 - HMs are deletable anytime you like and new code to prevent softlocks by deleting them was introduced.
@@ -32,6 +33,7 @@ This is a purist's enhancement of Pokemon Red/Blue/Green. The goal is to enhance
 - There is an arena to rematch gym leaders and other important trainers after becoming CHAMP.
 - Train up low level pokemon to a level cap quickly at CLUBS! You can find these in Vermilion City, Celadon City, and Saffron City. You can turn off this feature.
 - There are multiple secret areas to be found after becoming CHAMP. Bills Garden, Team Rocket / Mewtwo lore, and more...
+- COUNTER was replaced by DRAIN PUNCH, RAZOR WIND was replaced by ROOST. These are the only moves from later games. These were permitted as they use effects that already existed in gen 1 games, and make movepools a bit more interesting.
 - [Many options to enhance the game visually and mechanically were added.](https://github.com/Vortyne/pureRGB/blob/master/FEATURES.md#new-options-in-the-options-menu) **(You must turn them on via the options in-game!)** Including:
   - Switchable color palettes (Choose between original colors, Super Gameboy Colors, or Pokemon Yellow Colors in-game whenever you like! Works on GBC and Super Gameboy. Yes, this romhack has GBC support!)
   - Optional Spaceworld 1997 Back Sprites
@@ -56,13 +58,9 @@ This is a purist's enhancement of Pokemon Red/Blue/Green. The goal is to enhance
   - An NPC who will give you LAPRAS a bit earlier in the game.
   - An NPC who will teach you how to DIG in between towns just like you can FLY in between towns.
   
-![blue gb](/screenshots/blue_title_gb_no_color.png?raw=true) ![blue gbc default](/screenshots/blue_title_default_gbc_color.png?raw=true) ![blue sgb colors](/screenshots/blue_title_sgb_colors_on_gbc.png?raw=true) ![blue sgb2 colors](/screenshots/blue_title_sgb2_colors_on_gbc.png?raw=true) ![blue gbc colors](/screenshots/blue_title_gbc_colors_on_gbc.png?raw=true) 
+![titles](/screenshots/title_screens.png?raw=true)
 
-![red gb](/screenshots/red_title_gb_no_color.png?raw=true) ![red gbc default](/screenshots/red_title_default_gbc_color.png?raw=true)  ![red sgb colors](/screenshots/red_title_sgb_colors_on_gbc.png?raw=true) ![red sgb2 colors](/screenshots/red_title_sgb2_colors_on_gbc.png?raw=true) ![red gbc colors](/screenshots/red_title_gbc_colors_on_gbc.png?raw=true) 
-
-![green gb](/screenshots/green_title_gb_no_color.png?raw=true) ![green gbc default](/screenshots/green_title_default_gbc_color.png?raw=true)  ![green sgb colors](/screenshots/green_title_sgb_colors_on_gbc.png?raw=true) ![green sgb2 colors](/screenshots/green_title_sgb2_colors_on_gbc.png?raw=true) ![green gbc colors](/screenshots/green_title_gbc_colors_on_gbc.png?raw=true) 
-
-Pictured: GB Monochrome, Original GBC color, SGB Colors, Alternate SGB Colors, GBC Colors (can choose between the 4 color options on GBC in-game)
+Rows from top to bottom: GB Monochrome, Original GBC color, SGB Colors, Alternate SGB Colors, Raw GBC Colors, On-screen GBC Colors (can choose between these color options on GBC in-game)
 
 ## Contact the creator
 
@@ -85,6 +83,8 @@ Mechanicalpen - enhanced menu icons code
 LJSTAR - Most of the work creating the type icons used in the movedex
 
 Mord - Most of the work creating LT.Surge and Erika overworld sprites
+
+NarishmaGB - Info on how to trim SGB border data to save 900 bytes
 
 pret discord and pret in general for their original disassembly work on Red / Blue
 

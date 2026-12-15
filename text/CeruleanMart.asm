@@ -32,8 +32,8 @@ _TMKidQuick::
 
 _CeruleanMartTMKidFlavor::
 	text "<PARA>Мы с папой"
-	line "много ездим,"
-	cont "так что увидимся"
+	line "много ездим!"
+	para "Так что увидимся"
 	cont "в МАГАЗИНАХ и в"
 	cont "других местах!@"
 	text_end

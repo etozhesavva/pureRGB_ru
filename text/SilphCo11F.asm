@@ -23,6 +23,7 @@ _SilphCo11FSilphPresidentReceivedMasterBallText::
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
+	sound_get_key_item
 	text_end
 
 _SilphCo11FSilphPresidentMasterBallDescriptionText::
@@ -73,9 +74,9 @@ _SilphCo11FGiovanniText::
 	line "мир боли!"
 	done
 
-_SilphCo10FGiovanniILostAgainText::
+_SilphCo11FGiovanniILostAgainText::
 	text "Аргх!!"
-	line "Я снова проиграл"
+	line "Я снова проиграл?"
 	prompt
 
 _SilphCo11FGiovanniYouRuinedOurPlansText::

@@ -5,7 +5,7 @@ CableClubNPC::
 	jp nz, .receivedPokedex
 ; if the player hasn't received the pokedex
 	ld c, 60
-	rst _DelayFrames
+	rst DelayFrames
 	ld hl, CableClubNPCMakingPreparationsText
 	rst _PrintText
 	jp .didNotConnect
@@ -26,7 +26,7 @@ CableClubNPC::
 	ldh [rSB], a
 	xor a
 	ldh [hSerialReceiveData], a
-	ld a, START_TRANSFER_EXTERNAL_CLOCK
+	ld a, SC_START | SC_EXTERNAL
 ; This vc_hook causes the Virtual Console to set [hSerialConnectionStatus] to
 ; USING_INTERNAL_CLOCK, which allows the player to proceed past the link
 ; receptionist's "Please wait." It assumes that hSerialConnectionStatus is at
@@ -46,7 +46,7 @@ CableClubNPC::
 	jr z, .failedToEstablishConnection
 	ld a, ESTABLISH_CONNECTION_WITH_INTERNAL_CLOCK
 	ldh [rSB], a
-	ld a, START_TRANSFER_INTERNAL_CLOCK
+	ld a, SC_START | SC_INTERNAL
 	ldh [rSC], a
 	rst _DelayFrame
 	jr .establishConnectionLoop
@@ -55,7 +55,7 @@ CableClubNPC::
 	rst _DelayFrame
 	call Serial_SendZeroByte
 	ld c, 50
-	rst _DelayFrames
+	rst DelayFrames
 	ld hl, CableClubNPCPleaseApplyHereHaveToSaveText
 	rst _PrintText
 	xor a
@@ -65,13 +65,13 @@ CableClubNPC::
 	ld [wMenuJoypadPollCount], a
 	jr nz, .choseNo
 	vc_hook Wireless_TryQuickSave_block_input
-	callfar SaveSAVtoSRAM
+	callfar SaveGameData
 	call WaitForSoundToFinish
 	ld a, SFX_SAVE
 	call PlaySoundWaitForCurrent
 	ld hl, CableClubNPCPleaseWaitText
 	rst _PrintText
-	ld hl, wUnknownSerialCounter
+	ld hl, wLinkTimeoutFrames
 	ld a, $3
 	ld [hli], a
 	xor a
@@ -81,7 +81,7 @@ CableClubNPC::
 	ld [wSerialExchangeNybbleSendData], a
 	call Serial_SyncAndExchangeNybble
 	vc_hook Wireless_net_recheck
-	ld hl, wUnknownSerialCounter
+	ld hl, wLinkTimeoutFrames
 	ld a, [hli]
 	inc a
 	jr nz, .connected
@@ -108,7 +108,7 @@ CableClubNPC::
 	rst _PrintText
 .didNotConnect
 	xor a
-	ld hl, wUnknownSerialCounter
+	ld hl, wLinkTimeoutFrames
 	ld [hli], a
 	ld [hl], a
 	ld hl, wStatusFlags4
@@ -123,33 +123,25 @@ CableClubNPC::
 	jpfar LinkMenu
 
 CableClubNPCAreaReservedFor2FriendsLinkedByCableText:
-	text_far _CableClubNPCAreaReservedFor2FriendsLinkedByCableText
-	text_end
+	text_far_end _CableClubNPCAreaReservedFor2FriendsLinkedByCableText
 
 CableClubNPCWelcomeText:
-	text_far _CableClubNPCWelcomeText
-	text_end
+	text_far_end _CableClubNPCWelcomeText
 
 CableClubNPCPleaseApplyHereHaveToSaveText:
-	text_far _CableClubNPCPleaseApplyHereHaveToSaveText
-	text_end
+	text_far_end _CableClubNPCPleaseApplyHereHaveToSaveText
 
 CableClubNPCPleaseWaitText:
-	text_far _CableClubNPCPleaseWaitText
-	text_pause
-	text_end
+	text_far_end _CableClubNPCPleaseWaitText
 
 CableClubNPCLinkClosedBecauseOfInactivityText:
-	text_far _CableClubNPCLinkClosedBecauseOfInactivityText
-	text_end
+	text_far_end _CableClubNPCLinkClosedBecauseOfInactivityText
 
 CableClubNPCPleaseComeAgainText:
-	text_far _CableClubNPCPleaseComeAgainText
-	text_end
+	text_far_end _CableClubNPCPleaseComeAgainText
 
 CableClubNPCMakingPreparationsText:
-	text_far _CableClubNPCMakingPreparationsText
-	text_end
+	text_far_end _CableClubNPCMakingPreparationsText
 
 CloseLinkConnection:
 	call Delay3
@@ -159,6 +151,6 @@ CloseLinkConnection:
 	ldh [rSB], a
 	xor a
 	ldh [hSerialReceiveData], a
-	ld a, START_TRANSFER_EXTERNAL_CLOCK
+	ld a, SC_START | SC_EXTERNAL
 	ldh [rSC], a
 	ret

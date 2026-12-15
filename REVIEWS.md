@@ -1,6 +1,100 @@
 # Reviews
 
-Want to leave a review? Go [here](https://www.romhacking.net/?page=reviews&action=addentrypage&section=Hacks&subid=8803) or [here](https://github.com/Vortyne/pureRGB/issues/new?assignees=&labels=review&projects=&template=review.yml&title=%5BReview%5D%3A+Summarize+your+review+here).
+Want to leave a review? Go [here](https://github.com/Vortyne/pureRGB/issues/new?assignees=&labels=review&projects=&template=review.yml&title=%5BReview%5D%3A+Summarize+your+review+here).
+
+### Review by Skikkipazzii on 2.7.8 - The best gen 1 remake I played
+
+I loved everything about your game. I played it for 40 hours and it's been the best gen 1 experience I had (and I played gen 1 at least 4/5 times before). What hooked the most was probably the amount of cut content, side quests and little easter eggs added to the game, they felt natural and fit well in the pacing and progression of the game.
+Good luck for your future works :)
+
+### Review by lucas3500-lab on 2.7.6 - Wonderful
+
+I played your game for 50 hours and I’d like to share a few thoughts.
+
+First of all, this is one of the best first-generation ROM hacks I've ever experienced. I'm not a "purist" type, and I actually like it when creators take certain liberties with their versions of the games that many of us spent hours and hours playing during our childhood. I especially like it when they manage to preserve the game's core identity with a few extra touches—and I’m not just talking about "quality of life" mechanics, but having the courage to add genuinely new mechanics instead of simply importing types or attacks from later generations. I believe your hack fits these criteria, and that said, I'll set aside those minor tweaks we can find in others, like "running with B," etc.
+
+I liked the color selection and sprites—not just a generic "colored" version of RGB. It’s a minor detail, but besides preserving the coloration present in the originals, it brings new ways of looking at those games. Back then, everyone had a different experience with the same game: some remember it in black and white, others in shades of green, others in color. Here, we get to experience something we never had, but that was always there, much like the Super Game Boy functions and their own palettes.
+
+The music you composed pleased me. I’m not a guy who pays much attention or cares much about that sort of thing, but I played the entire game on the "OG+" option and I liked what I heard. They synchronize well with the game itself, no further comments.
+
+I didn't mess with the sprites, but I know some people consider that a good feature. I left them as they were because I figured that would be the "author's vision" of the hack—also no further comments.
+
+The "side quests" are good and genuinely add to the gameplay. Things like that, which expand the imagination, are what draw me to a ROM hack. Blame in a volcano, Dragonite researchers... I won't mention the last one because I don't know if it counts as a spoiler, but they are very interesting, and I'd love to see more things like that in future updates. They will always be what sets one hack apart from another. PS: It took me longer than it should have to complete the camera missions.
+
+Complementing the side quests, I believe what drew me most to your hack were not just the changes to some Pokémon's types, but special boosts for "weak" Pokémon that are now viable in battle and on a minimally "competitive" team. A shoutout to Magneton, which I used all the way until beating everyone in the final arena; it is absolute monster and a Pokémon I never thought of using before, but with your touch, it becomes highly viable without ever feeling "broken."
+
+About the attacks: This is the part I was most interested in. I play a lot of Gen 2 and Gen 1 online, and your changes shook up the competitive meta we were used to, which is very welcome. Stat buffs for Pokémon and especially move alterations made Pokémon that weren't used much—like Fire, Grass, and even Bug—become practically meta, I'd say. The fact that Bug affects Psychic and vice versa helped a lot, too.
+
+Given this last point, I’d also like to give a suggestion regarding one specific move: Screech. You were brilliant in inventing this thing about waking up sleeping Pokémon. The first generation is well known for "annoying" moves, like Sleep lasting around 6 turns, wrap and clamp spam, etc. And that was put to rest both by the changes to restriction moves and by Screech itself. My suggestion is that Screech should also have a turn duration, like Sleep. Because by lasting "forever," you traded one annoying thing for another. If before everyone carried one or two Pokémon to put the opponent to sleep, now every team carries one with Screech—mainly Onix—which makes any sleep move useless.
+
+Another thing that bothers me in Gen 1 is Freeze. I know it doesn't always happen, and with the new Fire Pokémon being used like Magmar and Arcanine, there is a "strategy" to switch Pokémon and get them out of it. Even though I also carry a Pokémon like Venusaur to use the new move and thaw out frozen Pokémon, a mechanic where you stay frozen forever is really annoying.
+
+Other than that, that's it. I'll be right here following your excellent work. Thank you so much for the hack—it's one of my favorites, if not my absolute favorite way to experience the first generation.
+
+### Review by H4T3M4CH1N3 on 2.7.6 - The ultimate way to experience first-generation games.
+
+I started playing RGB when I was 9. I’m 34 now and my love for Gen 1 Pokémon games hasn’t faded at all with time. If anything it’s gotten stronger. I’m not usually into custom or modded games, but this one caught my eye. It rekindled that old spark I’ve always kept for these games. Definitely giving it a shot. Thanks in advance for the work!
+
+Update #1: Sooo guys, I’m currently playing PureRed and I’m about to head through Rock Tunnel into Lavender Town. I’d really recommend giving these patches a try. The improvements and extra dynamics are totally worth it. Looking forward to finishing R/G/B all over again. Stuff like the Apex Chips makes leveling your team feel smoother and more rewarding. I also love the better variety of wild Pokémon. It’s got me catching and training them again the same way I did when I first started my Pokémon journey. A lot of small changes just hit the right balance. Feels like the definitive way to experience R/G/B.
+
+Update #2: Just became Kanto Champion and already caught Mewtwo. Working through the side quests now and hunting down all 151. It’s been a really fun run and worth every minute spent on this upgrade to the original Pokémon Red. The difficulty ramps up in a smart, dynamic way so you can’t just brute-force your way past rivals. There are also some cool new ways to train your team (won’t spoil them).
+
+Huge thanks to Vortyne and everyone involved for making this the best way to replay the Pokémon games or introduce it to a new generation.
+
+### Review by 2jaimz1994 on 2.7.4
+
+What a trip! PureRGB was absolutely fantastic. QoL improvements, Pokemon/stat improvements, move/movepool improvements, access, difficulty (only slightly because of Pokemon improvements), and more! This is everything I imagined Gen 1 should have been, and stayed pretty true to Gen 1 mechanics.
+
+Yes, there are “new” types, like Crystal for ‘Hardened’ Onix, but it’s only after a quest to improve a normal Rock/Ground Onix. But it’s not something every Onix has, or something you have to do. I think the game had to have a new type to help code its improved defensive resistances, but it functions as Rock offensively. He was my absolute favorite here, right in front of the newly reworked Ground/Ghost Marowak. There’s a few others that are equally as awesome, they just couldn’t all work into the team I wanted. I will be trying some of them next time! Onix, Magneton, Magmar, Weezing, and Dragonair all get side quests to improve them in some way.
+
+Highly recommend!!!! 12/10! If you haven’t played it, yet, stop the game you’re playing and try this one out!
+
+### Review by Sandokhan9 on 2.7.4 - A sublime authentic gen 1 experience
+
+PureRGB perfectly preserves the spirit of gen 1 and improves upon it in every conceivable way. Didn't feel the same way since I played pokemon on GBA 20 years ago.
+Insane amount of customization, smarter and harder enemies, rebalanced stats of both Pokémon and moves, optional hard mode, just great. But the new content is where the hack completely takes the cake. Customizable pokeballs, new areas and sidequests, Pokédex with base stats and learnsets, Movedex, signature moves, alt formes and colors... All of it perfectly fits the vibe of early pokemon games and anime and massively expands on the charm of RGB.
+
+Whether you want to replay gen 1 or to experience it for the first time, PureRGB is (currently) the definitive and best way to do it. Still, there are some issues that I believe need to be addressed.
+
+In my opinion, the balancing and difficulty need could be improved, but it's largely nitpicking.
+
+- Random trainers hit the perfect level of difficulty for me, but the gym leaders felt a lot easier than they were supposed to be. They felt like standard trainers with better music and narrow teams with easily exploitable weaknesses. They could use a bit more power. Considering gen 1 limitations, better movesets are probably out of the question, but higher levels or some off type but still fitting Pokémon, especially on hard mode would be nice.
+
+- The stat buffs make Pokemon too bland and similar to each other. Most of Pokemon have most stats in the 70-90 range, with too little variation to make most of them stand out. Especially when you combine it with the stat exp. A bit more varied and extreme values would make teambuilding more exciting
+
+- Everyone and their mother gets powerful fighting and bug moves and a stupidly wide movepool in general. Sure, this is authentic gen 1 move distribution, so I guess I have no problems with that, but it feels weird that Tauros, Rhydon and Exeggutor are a lot worse than they were, while Onix, Hitmons and Pinsir, for example, are borderline overpowered.
+
+Rant over, still the best gen 1 Kanto hack there is.
+
+
+### Review by Toshiba-3 on 2.7.4 - Had a blast
+
+Really had such a blast playing RGB once again with this mod. Did a 40 hour playthrough and did all (I think) the post-elite4 content too, enjoyed it all. I find this mod very inspiring in how it breathes life into a game already played to death all the while staying true to its original design. Even all the additional content was tastefully managed.
+Impressive stuff, thanks for your hard work.
+
+### Review by samuellaw178 on 2.7.4
+
+I just wanted to leave a comment and review to say that you did a fantastic job! I thoroughly enjoyed the game, and I could see how much attention to detail went into it. This game gave me a sense of closure I didn’t know I needed!
+
+### Review by OmegaHadangeki on 2.7.0
+
+Hello I would like to begin off saying this real quick. I started playing pokemon when I was 3 years old. I am now 33. I also have played and beaten Radical Red once, Blue Kaizo and Crystal Kaizo twice. I also use to play competetive pokemon starting way back in gen 4. So I have much pokemon experience under my belt.
+
+As for Pokemon Pure RGB, I have to say it is indeed the best rom hack for Red, Blue and Green. I just finish the game yesterday 100%. Caught all 151 Pokemon, become champion twice, did all the new side quest stuff and completed the champions tournament. I beat my final rival who ironically used my brother's team back then. It felt awesome, like I got to have that final rematch with my brother before he quit. As for the game itself. Wow its a lot to say so where do I begin.
+
+Ill start here, obtaining a variety of pokemon is way easier. Training is easier with the new movepools. Movepools are straight up better and diverse. The new moves are really cool and very effective. The new areas and updates to the old areas, like the Power Plant were great touches. I got to the volcano and finally found out you have running shoes. All the extra battles. But my 2 favorite things about this mod is the difficulty curve and the champion's tournament. The difficulty curve is perfect. You will have to slightly train here and there as long as you fight every trainer. While the game was challenging, my first hard opponent was Koga. That Weezing literally had me weezing. It was the first closest battle I had to whiting out. The level curve has to be literally perfect in my opinion and trainers are very smart at using their new setups. The Champion's Tournament was amazing. To infintely rematch the leaders, updated elite four and the special quest I wont spoil. Just to find out the Champ has 3 rematch teams. That final battle was great. TM selection was done great. All in all I have to give this mod a solid 5/5. It is a true polish of the original RBY and I highly suggest playing it wheather, your new, experienced or looking for another good play through of Gen 1.
+
+### Review by ElKabieri on 2.7.1
+
+I caught them all
+
+And it was gloriously nostalgic.
+
+### Review by sidman1324 on 2.7.1
+
+I just have to say how much I am loving this version of the game! There are so many cool features I am still experiencing and its just so freaking awesome - for example, i just found out my kadabra could evolve when thats not possible in the original version! and the new moves from newer gen here is epic!
+
+thank you so freaking much for this :D I cant go back to playing the game the vanilla way anymore! :)
 
 ### Review by xWildz on v2.6.4
 

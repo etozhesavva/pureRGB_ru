@@ -25,3 +25,24 @@ _SafariZoneNorthRestHouseGentlemanText::
 	cont "ВАПОРЕОНА!"
 	cont "Почему так?"
 	done
+
+_SafariZoneCatchGirl::
+	text "Хочу наловить"
+	line "#МОНов но мне"
+	para "не везет с"
+	line "САФАРИ-БОЛЛАМИ."
+	done
+
+_SafariZoneCatchGirl2::
+	text "Ого!"
+	para "Тот ГИПЕР-БОЛЛ"
+	line "отлично поймал"
+	cont "даже редкого"
+	cont "#МОНа!"
+	para "Я поймала им"
+	line "САЙЗЕРА!"
+	para "Зеленый #МОН"
+	line "в зеленом БОЛЛЕ!"
+	para "Всё в мире"
+	line "на своих местах!"
+	done

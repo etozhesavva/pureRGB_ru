@@ -10,7 +10,9 @@ _SafariZoneSecretHouseFishingGuruYouHaveWonText::
 	cont "выиграет наш"
 	cont "главный приз."
 
-	para "Поздравляю!"
+	para "@"
+	text_far _GenericCongratulationsText
+	text_start
 	line "Ты победил!"
 	prompt
 

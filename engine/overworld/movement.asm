@@ -1,5 +1,4 @@
 ; PureRGBnote: CHANGED: file was updated to deal with higher framerate (60fps) overworld.
-DEF MAP_TILESET_SIZE EQU $60
 
 UpdatePlayerSprite:
 	CheckFlag FLAG_HIDE_PLAYER_SPRITE
@@ -25,16 +24,17 @@ UpdatePlayerSprite:
 	ld [wSpritePlayerStateData1ImageIndex], a
 	ret
 .lowerLeftTileIsMapTile
-	call DetectCollisionBetweenSprites
 	ld h, HIGH(wSpriteStateData1)
 	ld a, [wWalkCounter]
 	and a
-	jr nz, .moving
+	jr nz, .moving ; PureRGBnote: OPTIMIZED: player collision data is only read at the start of a step, so skip detecting it mid-step
+	call DetectCollisionBetweenSprites
+	ld h, HIGH(wSpriteStateData1)
 	ld a, [wPlayerMovingDirection]
 ; check if down
 	bit PLAYER_DIR_BIT_DOWN, a
 	jr z, .checkIfUp
-	xor a ; ld a, SPRITE_FACING_DOWN
+	xor a ; SPRITE_FACING_DOWN
 	jr .next
 .checkIfUp
 	bit PLAYER_DIR_BIT_UP, a
@@ -83,7 +83,7 @@ UpdatePlayerSprite:
 	and a
 	jr nz, .doneSpeed
 	ldh a, [hJoyHeld]
-	and B_BUTTON
+	and PAD_B
 	jr z, .doneSpeed
 	ld c, 2
 .doneSpeed
@@ -115,7 +115,7 @@ UpdatePlayerSprite:
 	call TestGrassTile2
 	ld a, 0
 	jr nz, .next2
-	ld a, OAM_BEHIND_BG
+	ld a, OAM_PRIO
 .next2
 	ld [wSpritePlayerStateData2GrassPriority], a
 	ret
@@ -195,7 +195,7 @@ UpdateNPCSprite:
 	ld b, a
 	ld a, [wFontLoaded]
 	bit BIT_FONT_LOADED, a
-	jp nz, notYetMoving
+	jp nz, NotYetMoving
 	ld a, b
 	cp $2
 	jp z, UpdateSpriteMovementDelay  ; [x#SPRITESTATEDATA1_MOVEMENTSTATUS] == 2
@@ -361,7 +361,8 @@ UpdateSpriteInWalkingAnimation:
 	ld a, [hl]                       ; x#SPRITESTATEDATA1_INTRAANIMFRAMECOUNTER
 	inc a
 ;shinpokerednote: 60fps - updated xy every other tick
-	call sprite60fps	
+	call sprite60fps
+	call CheckScriptedNPCRunStep ; PureRGBnote: ADDED: scripted "run" steps update every tick and move 2 pixels per tick
 	push bc
 	sub b
 ;
@@ -382,20 +383,23 @@ UpdateSpriteInWalkingAnimation:
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;shinpokerednote: 60fps - updated xy every other tick
 	pop bc
-	push bc
 	ld a, b
 	and a 
 	jr nz, .xydone
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;	
 	ld a, [hli]                      ; x#SPRITESTATEDATA1_YSTEPVECTOR
-	ld b, a
-	ld a, [hl]                       ; x#SPRITESTATEDATA1_YPIXELS
-	add b
+	bit 0, c ; PureRGBnote: ADDED: scripted run step moves 2 pixels per tick
+	jr z, .notRunningY
+	add a
+.notRunningY
+	add [hl]
 	ld [hli], a                      ; update [x#SPRITESTATEDATA1_YPIXELS]
 	ld a, [hli]                      ; x#SPRITESTATEDATA1_XSTEPVECTOR
-	ld b, a
-	ld a, [hl]                       ; x#SPRITESTATEDATA1_XPIXELS
-	add b
+	bit 0, c ; PureRGBnote: ADDED: scripted run step moves 2 pixels per tick
+	jr z, .notRunningX
+	add a
+.notRunningX
+	add [hl]
 	ld [hl], a                       ; update [x#SPRITESTATEDATA1_XPIXELS]
 .xydone
 	ldh a, [hCurrentSpriteOffset]
@@ -403,11 +407,17 @@ UpdateSpriteInWalkingAnimation:
 	inc h
 	ld a, [hl]                       ; x#SPRITESTATEDATA2_WALKANIMATIONCOUNTER
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;shinpokerednote: 60fps - make the delay decounter update every other tick	
-	pop bc
+;shinpokerednote: 60fps - make the delay decounter update every other tick
 	add b	;60fps
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 	dec a
+;;;;;;;;;; PureRGBnote: ADDED: scripted run step moved 2 pixels this tick (the counter starts at 16 so it always lands on 0)
+	bit 0, c
+	jr z, .notRunningCounter
+	dec a
+.notRunningCounter
+	and a
+;;;;;;;;;;
 	ld [hl], a                       ; update walk animation counter
 	ret nz
 	ld a, $6                         ; walking finished, update state
@@ -462,6 +472,43 @@ sprite60fps:
 	pop hl
 	ret
 
+; PureRGBnote: ADDED: in scripted NPC movement data (see MoveSprite), a direction ORed with NPC_RUN makes the NPC
+; run that step: it updates every tick instead of every other tick and moves 2 pixels per tick,
+; so 4x as fast as an NPC walking (the same speed as the player running).
+; if the current sprite is in the middle of a scripted run step, sets b to 0 (update this tick) and c to 1 (2 pixels),
+; otherwise sets c to 0. preserves af and hl.
+CheckScriptedNPCRunStep:
+	ld c, 0
+	push hl
+	push af
+	ld h, HIGH(wSpriteStateData2)
+	ldh a, [hCurrentSpriteOffset]
+	add SPRITESTATEDATA2_MOVEMENTBYTE1
+	ld l, a
+	ld a, [hl] ; movement data index of the NEXT step, or WALK/STAY if the sprite isn't doing scripted movement
+	cp WALK
+	jr nc, .done
+	and a
+	jr z, .done
+	dec a ; movement data index of the current step
+	ld hl, wNPCMovementDirections
+	add l
+	ld l, a
+	jr nc, .noCarry
+	inc h
+.noCarry
+	ld a, [hl]
+	cp NPC_CHANGE_FACING
+	jr nc, .done ; not a direction
+	bit BIT_NPC_RUN, a
+	jr z, .done
+	ld b, 0
+	inc c
+.done
+	pop af
+	pop hl
+	ret
+
 ; update [x#SPRITESTATEDATA2_MOVEMENTDELAY] for sprites in the delayed state (x#SPRITESTATEDATA1_MOVEMENTSTATUS)
 UpdateSpriteMovementDelay:
 	ld h, HIGH(wSpriteStateData2)
@@ -484,14 +531,15 @@ UpdateSpriteMovementDelay:
 	ld [hl], a
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 	dec [hl]                ; x#SPRITESTATEDATA2_MOVEMENTDELAY
-	jr nz, notYetMoving
+	jr nz, NotYetMoving
 .moving
 	dec h
 	ldh a, [hCurrentSpriteOffset]
 	inc a
 	ld l, a
 	ld [hl], $1             ; [x#SPRITESTATEDATA1_MOVEMENTSTATUS] = 1 (mark as ready to move)
-notYetMoving:
+	; fallthrough
+NotYetMoving:
 	ld h, HIGH(wSpriteStateData1)
 	ldh a, [hCurrentSpriteOffset]
 	add SPRITESTATEDATA1_ANIMFRAMECOUNTER
@@ -506,7 +554,7 @@ MakeNPCFacePlayer:
 ; disabled. This is only done when rubbing the S.S. Anne captain's back.
 	ld a, [wStatusFlags3]
 	bit BIT_NO_NPC_FACE_PLAYER, a
-	jr nz, notYetMoving
+	jr nz, NotYetMoving
 	res BIT_FACE_PLAYER, [hl]
 	ld a, [wPlayerDirection]
 	bit PLAYER_DIR_BIT_UP, a
@@ -528,7 +576,7 @@ MakeNPCFacePlayer:
 	add $9
 	ld l, a
 	ld [hl], c              ; [x#SPRITESTATEDATA1_FACINGDIRECTION]: set facing direction
-	jr notYetMoving
+	jr NotYetMoving
 
 InitializeSpriteStatus:
 	ld [hl], $1   ; [x#SPRITESTATEDATA1_MOVEMENTSTATUS] = ready
@@ -554,6 +602,7 @@ InitializeSpriteScreenPosition:
 	ld a, [hl]      ; x#SPRITESTATEDATA2_MAPY
 	sub b           ; relative to player position
 	swap a          ; * 16
+	and $f0         ; PureRGBnote: FIXED: without this, swap a isn't * 16 for negative values (scripted NPCs 1 tile above the screen would appear on screen)
 	sub $4          ; - 4
 	dec h
 	ld [hli], a     ; [x#SPRITESTATEDATA1_YPIXELS]
@@ -563,14 +612,41 @@ InitializeSpriteScreenPosition:
 	ld a, [hli]     ; x#SPRITESTATEDATA2_MAPX
 	sub b           ; relative to player position
 	swap a          ; * 16
+	and $f0         ; PureRGBnote: FIXED: same as above (scripted NPCs 1 tile left of the screen would appear on screen)
 	dec h
 	ld [hl], a      ; [x#SPRITESTATEDATA1_XPIXELS]
 	ret
 
 ; tests if sprite is off screen or otherwise unable to do anything
 CheckSpriteAvailability:
-	predef IsObjectHidden
-	ldh a, [hIsHiddenMissableObject]
+;;;; IsObjectHidden: ; tests if current object is toggled off/has been hidden ; was moved here because it was only used once anyway
+;;;;;;;;;; PureRGBnote: OPTIMIZED: read the sprite's toggleable object index from a table built on map load instead of searching a list
+	ldh a, [hCurrentSpriteOffset]
+	swap a
+	ld c, a
+	ld b, 0
+	ld hl, wSpriteToggleableObjectIndices
+	add hl, bc
+	ld a, [hl]
+	cp -1
+	jr z, .notHidden ; not toggleable -> not hidden
+	ld c, a
+;;;;;;;;;;
+;;;;;;;;;; PureRGBnote: ADDED: when in certain maps we use a different set of flags for hiding/showing objects.
+	CheckEvent EVENT_IN_EXTRA_TOGGLEABLE_OBJECTS_MAP
+	ld hl, wToggleableObjectFlags
+	jr z, .doAction
+.extraMap
+	ld hl, wExtraToggleableObjectFlags
+.doAction
+;;;;;;;;;;
+	call TestFlag ; PureRGBnote: OPTIMIZED: read-only flag test is faster than FlagAction (runs every frame per sprite)
+	and a
+	jr nz, .hidden
+.notHidden
+	xor a
+.hidden
+;;;;
 	and a
 	jp nz, .spriteInvisible
 	ld h, HIGH(wSpriteStateData2)
@@ -641,7 +717,7 @@ CheckSpriteAvailability:
 	call TestGrassTile2
 	ld a, 0
 	jr nz, .notInGrass
-	ld a, OAM_BEHIND_BG
+	ld a, OAM_PRIO
 .notInGrass
 	ld [hl], a       ; x#SPRITESTATEDATA2_GRASSPRIORITY
 	and a
@@ -849,8 +925,7 @@ DoScriptedNPCMovement:
 ; a few times in the game. It is used when the NPC and player must walk together
 ; in sync, such as when the player is following the NPC somewhere. An NPC can't
 ; be moved in sync with the player using the other method.
-	ld a, [wStatusFlags5]
-	bit BIT_SCRIPTED_MOVEMENT_STATE, a
+	call IsPlayerAutoMoving
 	ret z
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ; shinpokerednote: 60fps - update animations every other frame and halve movement

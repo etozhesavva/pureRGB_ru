@@ -19,7 +19,7 @@ Music_DoLowHealthAlarm::
 	jr .do_alarm_tone_check_dec
 .no_alarm_check_battle
 	ld a, [wIsInBattle]
-	and a
+	and a ; NO_BATTLE
 	jr z, .no_alarm_no_battle
 	cp $FF
 	jr z, .no_alarm_no_battle
@@ -94,7 +94,7 @@ Music_DoLowHealthAlarm::
 
 ;update sound channel 1 to play the alarm, overriding all other sounds.
 .playTone
-	ld hl, rNR10 ;channel 1 sound register
+	ld hl, rAUD1SWEEP ;channel 1 sound register
 	ld c, $5
 	xor a
 

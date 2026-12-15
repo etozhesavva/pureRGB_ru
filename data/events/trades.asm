@@ -1,26 +1,25 @@
 ; PureRGBnote: CHANGED: different in-game trades
+MACRO npctrade
+; give mon, get mon, dialog id, nickname
+	db \1, \2, \3
+	dname \4, NAME_LENGTH
+ENDM
 
 TradeMons:
 ; entries correspond to TRADE_FOR_* constants
 	table_width 3 + NAME_LENGTH
-	; give mon, get mon, dialog id, nickname
-	; The two instances of TRADE_DIALOGSET_EVOLUTION are a leftover
-	; from the Japanese Blue trades, which used species that evolve.
-	; TRADE_DIALOGSET_EVOLUTION did not refer to evolution in Japanese
-	; Red/Green. Japanese Blue changed _AfterTrade2Text to say your Pokémon
-	; "went and evolved" and also changed the trades to match. English
-	; Red/Blue uses the original JP Red/Green trades but with the JP Blue
-	; post-trade text.
-	db ODDISH,     PONYTA,    TRADE_DIALOGSET_CASUAL, "МорскойКорж" ; route 11
-	db DROWZEE,    GRIMER,    TRADE_DIALOGSET_CASUAL, "Жижанатор@@" ; route 2
-	db ALAKAZAM,   MAGNETON,  TRADE_DIALOGSET_SPROCKET, "Шестерня@@@" ; cerulean city rocket house basement
-	db PONYTA,     MACHOP,    TRADE_DIALOGSET_CASUAL_COLOR, "ХалкБить@@@" ; cinnabar lab
-	db ONIX,       GASTLY,    TRADE_DIALOGSET_HAPPY,  "Небула@@@@@" ; vermilion city
-	db TAUROS,     LICKITUNG, TRADE_DIALOGSET_CASUAL_COLOR, "Слюня@@@@@@" ; route 18 
-	db PIDGEOTTO,  SEEL,      TRADE_DIALOGSET_EVOLUTION, "Шлёпа@@@@@@" ; cerulean city
-	db KRABBY,     ZUBAT,     TRADE_DIALOGSET_EVOLUTION_COLOR, "ИзумрудСДБ@" ; cinnabar lab
-	db LAPRAS,     SNORLAX,   TRADE_DIALOGSET_HAPPY_COLOR,  "Пухляш@@@@@" ; cinnabar lab 
-	db VOLTORB,    TANGELA,   TRADE_DIALOGSET_HAPPY,  "Конфуз@@@@@" ; route 5
+	; post-trade text. English Yellow changed _AfterTrade2Text to
+	; not mention evolution.
+	npctrade ODDISH,     PONYTA,    TRADE_DIALOGSET_CASUAL, "МорскойКорж" ; used in ROUTE_11_GATE_2F
+	npctrade DROWZEE,    GRIMER,    TRADE_DIALOGSET_CASUAL, "Жижанатор" ; used in ROUTE_2_TRADE_HOUSE
+	npctrade ALAKAZAM,   MAGNETON,  TRADE_DIALOGSET_SPROCKET, "Шестерня" ; used in CERULEAN_ROCKET_HOUSE_B1F
+	npctrade PONYTA,     MACHOP,    TRADE_DIALOGSET_CASUAL_COLOR, "ХалкБить" ; used in CINNABAR_LAB_FOSSIL_ROOM
+	npctrade ONIX,       GASTLY,    TRADE_DIALOGSET_HAPPY,  "Небула" ; used in VERMILION_TRADE_HOUSE
+	npctrade TAUROS,     LICKITUNG, TRADE_DIALOGSET_CASUAL_COLOR, "Слюня" ; used in ROUTE_18_GATE_2F
+	npctrade PIDGEOTTO,  SEEL,      TRADE_DIALOGSET_EVOLUTION, "Шлёпа" ; used in CERULEAN_TRADE_HOUSE
+	npctrade KRABBY,     ZUBAT,     TRADE_DIALOGSET_EVOLUTION_COLOR, "ИзумрудСДБ" ; used in CINNABAR_LAB_TRADE_ROOM
+	npctrade LAPRAS,     SNORLAX,   TRADE_DIALOGSET_HAPPY_COLOR,  "Пухляш" ; used in CINNABAR_LAB_TRADE_ROOM
+	npctrade VOLTORB,    TANGELA,   TRADE_DIALOGSET_HAPPY,  "Конфуз" ; used in UNDERGROUND_PATH_ROUTE_5
 	assert_table_length NUM_NPC_TRADES
 
 ; PureRGBnote: ADDED: some received pokemon use alternate color palettes if the feature is enabled
@@ -36,4 +35,3 @@ TradeMonFlags:
 	db BALL_DATA_HYPER << 3 | TRUE ; ZUBAT cinnabar lab
 	db BALL_DATA_ULTRA << 3 | TRUE ; SNORLAX cinnabar lab
 	db BALL_DATA_ULTRA << 3 | FALSE ; TANGELA route 5
-	assert_table_length NUM_NPC_TRADES

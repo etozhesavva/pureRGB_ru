@@ -28,7 +28,7 @@ _SiphonSnagEffect::
 	and a
 	jr z, .continue
 	ld a, [wIsInBattle]
-	cp 1
+	cp WILD_BATTLE
 	ret z ; wild battle enemy turn, can't heal party
 .continue
 	ld a, b
@@ -88,21 +88,19 @@ _SiphonSnagEffect::
 	rst _PrintText
 	ret
 .healedUser
-	text_far _SiphonSnagHealedUserText
-	text_end
+	text_far_end _SiphonSnagHealedUserText
 .healedPartyMember
-	text_far _SiphonSnagHealedPartyText
-	text_end
+	text_far_end _SiphonSnagHealedPartyText
 
 _AnimationSiphonSnagAttack::
 	ld hl, vSprites tile $31
 	ld de, SiphonSnagTiles
 	lb bc, BANK(SiphonSnagTiles), 3
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, vSprites tile $34
 	ld de, MoveAnimationTiles0 tile 73
 	lb bc, BANK(MoveAnimationTiles0), 1
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	call ClearSprites
 	ld hl, wShadowOAMSprite08TileID
 	ld [hl], $33
@@ -110,7 +108,7 @@ _AnimationSiphonSnagAttack::
 	and a
 	jr z, .next
 	inc hl
-	ld [hl], OAM_HFLIP | OAM_VFLIP
+	ld [hl], OAM_XFLIP | OAM_YFLIP
 .next
 	ld hl, wShadowOAMSprite09TileID
 	ld b, 4
@@ -259,7 +257,7 @@ _AnimationSiphonSnagAttack::
 	ldh a, [hWhoseTurn]
 	and a
 	jr z, .skipTendrilInit
-	ld [hl], OAM_HFLIP | OAM_VFLIP
+	ld [hl], OAM_XFLIP | OAM_YFLIP
 .skipTendrilInit
 	jp GoToNextOAMEntry
 .getTendrilCoordChange
@@ -327,22 +325,22 @@ AnimationSiphonSnagHealParty:
 	ld hl, vSprites tile $31
 	ld de, MoveAnimationTiles0 tile 67
 	lb bc, BANK(MoveAnimationTiles0), 1
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	call ClearSprites
 	ld hl, wShadowOAMSprite36TileID
 	ld [hl], $31
 	call GoToNextOAMEntry4
 	ld [hl], $31
 	inc hl
-	ld [hl], OAM_HFLIP
+	ld [hl], OAM_XFLIP
 	call GoToNextOAMEntry
 	ld [hl], $31
 	inc hl
-	ld [hl], OAM_VFLIP
+	ld [hl], OAM_YFLIP
 	call GoToNextOAMEntry
 	ld [hl], $31
 	inc hl
-	ld [hl], OAM_VFLIP | OAM_HFLIP
+	ld [hl], OAM_YFLIP | OAM_XFLIP
 
 	ld a, $d0
 	ld [wFrequencyModifier], a
@@ -368,7 +366,7 @@ AnimationSiphonSnagHealParty:
 	dec c
 	jr nz, .loopMoveBall
 	ld c, 20
-	rst _DelayFrames
+	rst DelayFrames
 	ld c, 18
 .loopMoveBallFast
 	dec d
@@ -380,7 +378,7 @@ AnimationSiphonSnagHealParty:
 	dec c
 	jr nz, .loopMoveBallFast
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	ld a, SFX_HEAL_AILMENT
 	rst _PlaySound
 	jpfar AnimationFlashLightScreen

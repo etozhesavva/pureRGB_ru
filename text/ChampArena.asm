@@ -512,7 +512,10 @@ _ChampArenaAssistantDefeatedAllTrainers::
 	text "Вау! <PLAYER>"
 	line "одолел всех"
 	cont "претендентов!"
-	para "Поздравляю!@"
+	para "@"
+	text_far _GenericCongratulationsText
+	sound_get_item_2
+	text_promptbutton
 	text_end
 
 _ChampArenaAssistantCallInChallengers::

@@ -1,11 +1,8 @@
-_MtMoonB2FDomeFossilYouWantText::
-	text "Хочешь взять"
-	line "КАМЕНЬ ПАНЦИРЬ?"
-	done
-
-_MtMoonB2FHelixFossilYouWantText::
-	text "Хочешь взять"
-	line "КАМЕНЬ СПИРАЛЬ?"
+_MtMoonB2FFossilYouWantText::
+	text "Хочешь"
+	line "@"
+	text_ram_namebuffer
+	text "?"
 	done
 
 _MtMoonB2FReceivedFossilText::
@@ -13,11 +10,14 @@ _MtMoonB2FReceivedFossilText::
 	line "@"
 	text_ram_stringbuffer
 	text "!@"
+	sound_get_key_item
+	text_waitbutton
 	text_end
 
 _MtMoonB2FYouHaveNoRoomText::
-	text "Слушай, у тебя"
-	line "нет места в сумке@"
+	text "У тебя нет места"
+	line "для этого.@"
+	text_waitbutton
 	text_end
 
 _MtMoonB2FSuperNerdTheyreBothMineText::
@@ -73,17 +73,20 @@ _MtMoon3TextSuperNerdNoFossil::
 	cont "возьми её!"
 	done
 
+; TODO: parameterize
 _MtMoon3TextSuperNerdGaveHelix::
 	text "<PLAYER> отдал"
 	line "КАМЕНЬ СПИРАЛЬ"
-	cont "СУПЕР-ГИКУ!"
-	done
+	cont "СУПЕР-ГИКУ!@"
+	sound_get_item_1
+	text_end
 
 _MtMoon3TextSuperNerdGaveDome::
 	text "<PLAYER> отдал"
 	line "КАМЕНЬ ПАНЦИРЬ"
-	cont "СУПЕР-ГИКУ!"
-	done
+	cont "СУПЕР-ГИКУ!@"
+	sound_get_item_1
+	text_end
 
 _MtMoon3TextSuperNerdGaveFossil::
 	text "Супер! Попробую"
@@ -121,6 +124,7 @@ _MtMoon3TextSuperNerdLookingForMoreFossils::
 _MtMoonB2FSuperNerdThenThisIsMineText::
 	text "Хорошо. Тогда"
 	line "эта моя!@"
+	sound_get_key_item
 	text_end
 
 _MtMoonB2FRocket1BattleText::

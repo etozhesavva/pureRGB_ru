@@ -58,6 +58,8 @@ _LabColorChangerColorChangeDone::
 	text "Дас ист гут!"
 	para "Смена цвета"
 	line "завершена!@"
+	sound_get_item_2
+	text_promptbutton
 	text_end
 
 _LabColorChangerNoChangesLeft::
@@ -80,6 +82,8 @@ _LabColorChangerVasIsDas::
 	para "О, майн гот!"
 	para "Вот вам еще 10"
 	line "смен цвета!@"
+	sound_get_item_2
+	text_promptbutton
 	text_end
 
 _LabColorChangerResearchingColors::

@@ -4,7 +4,7 @@ AnimateHealingMachine:
 	ld de, PokeCenterFlashingMonitorAndHealBall
 	ld hl, vChars0 tile $7c
 	lb bc, BANK(PokeCenterFlashingMonitorAndHealBall), 3 ; should be 2
-	call CopyVideoData
+	call CopyVideoDataHBlank
 	ld hl, wUpdateSpritesEnabled
 	ld a, [hl]
 	push af
@@ -43,7 +43,7 @@ AnimateHealingMachine:
 	jr nz, .doDelay ; NEW: if you're holding b when you start talking to the nurse, it'll do healing faster
 	ld c, 30
 .doDelay	
-	rst _DelayFrames
+	rst DelayFrames
 	dec b
 	jr nz, .partyLoop
 	ld a, [wAudioROMBank]
@@ -66,7 +66,7 @@ AnimateHealingMachine:
 	cp MUSIC_PKMN_HEALED ; is the healed music still playing?
 	jr z, .waitLoop2 ; if so, check gain
 	ld c, 32
-	rst _DelayFrames
+	rst DelayFrames
 	pop af
 	ldh [rOBP1], a
 	call UpdateGBCPal_OBP1 ; shinpokerednote: gbcnote: gbc color code from yellow 
@@ -79,6 +79,7 @@ PokeCenterFlashingMonitorAndHealBall:
 	INCBIN "gfx/overworld/heal_machine.2bpp"
 
 PokeCenterOAMData:
+; TODO: update to use OAM palettes like OAM_PAL1 like in pokered
 ; shinpokerednote: gbcnote: updated for GBC
 	db $24,$34,$7C,$14 ; heal machine monitor
 	db $2B,$30,$7D,$14 ; pokeballs 1-6
@@ -97,7 +98,7 @@ FlashSprite8Times:
 	ldh [rOBP1], a
 	call UpdateGBCPal_OBP1 ; shinpokerednote: gbcnote: gbc color code from yellow 
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	dec b
 	jr nz, .loop
 	ret

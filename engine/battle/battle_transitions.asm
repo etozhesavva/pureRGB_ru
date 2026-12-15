@@ -1,4 +1,4 @@
-BattleTransition:
+BattleTransition::
 	ld a, 1
 	ldh [hAutoBGTransferEnabled], a
 	call Delay3
@@ -18,7 +18,7 @@ BattleTransition:
 	ldh a, [hSpriteIndex] ; enemy trainer sprite index (0 if wild battle)
 	ld c, a
 	ld b, 0
-	ld de, $10
+	ld de, SPRITESTATEDATA1_LENGTH
 .loop1
 	ld a, [hl]
 	cp $ff
@@ -39,13 +39,13 @@ BattleTransition:
 	jr z, .skip2 ; skip clearing the block if the enemy trainer is using it
 	push hl
 	push bc
-	ld bc, $10
+	ld bc, OBJ_SIZE * 4
 	xor a
 	call FillMemory
 	pop bc
 	pop hl
 .skip2
-	ld de, $10
+	ld de, OBJ_SIZE * 4
 	add hl, de
 	dec c
 	jr nz, .loop2
@@ -109,11 +109,11 @@ GetBattleTransitionID_CompareLevels:
 	ld a, [hli]
 	or [hl]
 	jr nz, .notFainted
-	ld de, wPartyMon2 - (wPartyMon1 + 1)
+	ld de, PARTYMON_STRUCT_LENGTH - 1
 	add hl, de
 	jr .faintedLoop
 .notFainted
-	ld de, wPartyMon1Level - (wPartyMon1HP + 1)
+	ld de, MON_LEVEL - (MON_HP + 1)
 	add hl, de
 	ld a, [hl]
 	add $3
@@ -167,7 +167,7 @@ LoadBattleTransitionTile:
 	ld hl, vChars1 tile $7f
 	ld de, BattleTransitionTile
 	lb bc, BANK(BattleTransitionTile), 1
-	jp CopyVideoData
+	jp CopyVideoDataHBlank
 
 BattleTransitionTile: INCBIN "gfx/overworld/battle_transition.2bpp"
 
@@ -345,7 +345,7 @@ BattleTransition_FlashScreen_:
 	ldh [rBGP], a
 	call UpdateGBCPal_BGP ; shinpokerednote: gbcnote: color support from yellow
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	jr .loop
 .done
 	dec b
@@ -395,7 +395,7 @@ BattleTransition_Shrink:
 	ld a, $1
 	ldh [hAutoBGTransferEnabled], a
 	ld c, 6
-	rst _DelayFrames
+	rst DelayFrames
 	pop bc
 	dec c
 	jr nz, .loop

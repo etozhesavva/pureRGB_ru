@@ -267,13 +267,15 @@ _SecretLabMewtwoTransformNormalText::
 
 _SecretLabMewtwoGotArmorText::
 	text "Машина надела"
-	line "броню на МЬЮТУ!"
-	done
+	line "броню на МЬЮТУ!@"
+	sound_get_item_2
+	text_end
 
 _SecretLabMewtwoRemovedArmorText::
 	text "Броня МЬЮТУ"
-	line "была снята!"
-	done
+	line "была снята!@"
+	sound_get_item_1
+	text_end
 
 _SecretLabMewtwoTransformCompleteText::
 	text "ПРОЦЕСС"

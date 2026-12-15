@@ -65,7 +65,7 @@ DrawSpriteOptionsMenu:
 
 SpriteOptionsAorSelectButton:
 	ld a, [hJoy5]
-	bit BIT_A_BUTTON, a
+	bit B_PAD_A, a
 	jp z, OptionsPageAorSelectButtonDefault
 	; fall through
 SpriteOptionsAButton:
@@ -91,7 +91,7 @@ SpriteOptionsAButton:
 	call nz, ReloadMapData
 .noTilesetReload
 	hlcoord 14, PAGE_CONTROLS_Y_COORD
-	ld a, " "
+	ld a, ' '
 	ld [hli], a
 	ld [hl], a
 	pop af
@@ -157,13 +157,10 @@ SpriteInfoTextJumpTable:
 	dw FrontSpriteText
 
 BackSpriteText:
-	text_far _BackSpriteText
-	text_end
+	text_far_end _BackSpriteText
 
 IconsOptionText:
-	text_far _IconsOptionText
-	text_end
+	text_far_end _IconsOptionText
 
 FrontSpriteText:
-	text_far _FrontSpriteText
-	text_end
+	text_far_end _FrontSpriteText

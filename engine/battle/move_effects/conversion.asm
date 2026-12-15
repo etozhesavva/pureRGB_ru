@@ -3,13 +3,14 @@
 ShowConversionMenu::
 	ld a, [wLinkState]
 	cp LINK_STATE_BATTLING
-	ret z ; in link battles we will always use ATTACK mode
+	ld a, 0
+	jr z, .choseMode2 ; in link battles we will always use ATTACK mode
 	call LoadScreenTilesFromBuffer1
 	call Delay3
 	ld hl, .chooseConversionMode
 	rst _PrintText
 	ld hl, ConversionMenu
-	ld b, A_BUTTON | B_BUTTON
+	ld b, PAD_A | PAD_B
 	call DisplayMultiChoiceTextBox
 	jr nz, .back
 	call LoadScreenTilesFromBuffer1
@@ -27,6 +28,7 @@ ShowConversionMenu::
 	jr ShowConversionMenu
 .choseMode
 	ld a, [wCurrentMenuItem]
+.choseMode2
 	ld [wPlayerConversionMode], a
 	scf
 	ret
@@ -34,11 +36,9 @@ ShowConversionMenu::
 	and a
 	ret
 .chooseConversionMode
-	text_far _ConversionChooseModeText
-	text_end
+	text_far_end _ConversionChooseModeText
 .alreadyDefenseMode
-	text_far _ConversionAlreadyDefenseModeText
-	text_end
+	text_far_end _ConversionAlreadyDefenseModeText
 
 ConversionEffect_:
 	callfar PlayCurrentMoveAnimation
@@ -67,7 +67,7 @@ ConversionEffect_:
 .noForcedModeEnemy
 	; NPC enemy using conversion
 	ld a, [wIsInBattle]
-	cp 1 ; is it a wild battle?
+	cp WILD_BATTLE
 	jr nz, .trainerBattle
 	call Random
 	rrca
@@ -124,11 +124,9 @@ ConversionEffect_:
 	and a ; clear carry so we don't execute another move when returning from this
 	ret
 .enteredDefenseMode
-	text_far _ConversionEnteredDefenseModeText
-	text_end
+	text_far_end _ConversionEnteredDefenseModeText
 .enteredAttackMode
-	text_far _ConversionEnteredAttackModeText
-	text_end
+	text_far_end _ConversionEnteredAttackModeText
 .getBattleStatus3
 	ldh a, [hWhoseTurn]
 	and a

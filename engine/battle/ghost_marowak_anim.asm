@@ -23,7 +23,7 @@ MarowakAnim:
 	call FlashSprite8Times
 .fadeOutGhostLoop
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	ldh a, [rOBP1]
 	add a
 	add a
@@ -35,7 +35,7 @@ MarowakAnim:
 	ld b, $e4
 .fadeInMarowakLoop
 	ld c, 10
-	rst _DelayFrames
+	rst DelayFrames
 	ldh a, [rOBP1]
 	srl b
 	rra
@@ -51,12 +51,12 @@ MarowakAnim:
 	call Delay3
 	jp ClearSprites
 
-; copies a mon pic's  from background VRAM to sprite VRAM and sets up OAM
+; copies a mon pic's from background VRAM to sprite VRAM and sets up OAM
 CopyMonPicFromBGToSpriteVRAM:
 	ld de, vFrontPic
 	ld hl, vSprites
-	ld bc, 7 * 7
-	call CopyVideoData
+	ld bc, PIC_SIZE
+	call CopyVideoDataHBlankAnySource
 	ld a, $10
 	ld [wBaseCoordY], a
 	ld a, $70
@@ -77,7 +77,7 @@ CopyMonPicFromBGToSpriteVRAM:
 	ld [hli], a
 	ld a, d
 	ld [hli], a
-	ld a, $14 ; use OBP1	;shinpokerednote: gbcnote - updated oam setting for GBC
+	ld a, $14 ; use OBP1	;shinpokerednote: gbcnote - updated oam setting for GBC ; TODO: OAM_PAL1 ?
 	ld [hli], a
 	inc d
 	dec c

@@ -11,7 +11,7 @@ VendingMachineMenu::
 	ld a, MONEY_BOX
 	ld [wTextBoxID], a
 	call DisplayTextBoxID
-	ld a, A_BUTTON | B_BUTTON
+	ld a, PAD_A | PAD_B
 	ld [wMenuWatchedKeys], a
 	ld a, 3
 	ld [wMaxMenuItem], a
@@ -19,8 +19,7 @@ VendingMachineMenu::
 	ld [wTopMenuItemY], a
 	ld a, 1
 	ld [wTopMenuItemX], a
-	ld hl, wStatusFlags5
-	set BIT_NO_TEXT_DELAY, [hl]
+	call DisableTextDelay
 	hlcoord 0, 3
 	lb bc, 8, 12
 	call TextBoxBorderUpdateSprites
@@ -42,10 +41,9 @@ VendingMachineMenu::
 	ld de, DrinkPriceText2
 	call PlaceString
 .menu
-	ld hl, wStatusFlags5
-	res BIT_NO_TEXT_DELAY, [hl]
+	call EnableTextDelay
 	call HandleMenuInput
-	bit BIT_B_BUTTON, a
+	bit B_PAD_B, a
 	jp nz, .notThirsty
 	ld a, [wCurrentMenuItem]
 	cp 3 ; chose Cancel?
@@ -116,7 +114,7 @@ VendingMachineMenu::
 	ld b, 5 ; shorter for the rarecandy machine
 .playDeliverySound
 	ld c, 2
-	rst _DelayFrames
+	rst DelayFrames
 	push bc
 	ld a, SFX_PUSH_BOULDER
 	rst _PlaySound
@@ -151,8 +149,7 @@ VendingMachineMenu::
 	ret
 
 VendingMachineText1:
-	text_far _VendingMachineText1
-	text_end
+	text_far_end _VendingMachineText1
 
 DrinkText:
 	db   "ВОДА"
@@ -179,24 +176,19 @@ DrinkPriceText2:
 	next "@"
 
 VendingMachineText4:
-	text_far _VendingMachineText4
-	text_end
+	text_far_end _VendingMachineText4
 
 VendingMachineText5:
-	text_far _VendingMachineText5
-	text_end
+	text_far_end _VendingMachineText5
 
 VendingMachineText6:
-	text_far _VendingMachineText6
-	text_end
+	text_far_end _VendingMachineText6
 
 VendingMachineText7:
-	text_far _VendingMachineText7
-	text_end
+	text_far_end _VendingMachineText7
 
 VendingMachineText8:
-	text_far _VendingMachineText8
-	text_end
+	text_far_end _VendingMachineText8
 
 LoadVendingMachineItem:
 	ld hl, VendingPrices

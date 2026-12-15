@@ -83,7 +83,7 @@ CureVolatileStatuses:
 	ret
 
 ResetStatMods:
-	ld b, $8
+	ld b, NUM_STAT_MODS
 .loop
 	ld [hli], a
 	dec b
@@ -91,7 +91,7 @@ ResetStatMods:
 	ret
 
 ResetStats:
-	ld b, $8
+	ld b, (NUM_STATS - 1) * 2 ; doesn't reset STAT_HEALTH
 .loop
 	ld a, [hli]
 	ld [de], a
@@ -101,10 +101,7 @@ ResetStats:
 	ret
 
 StatusChangesEliminatedText:
-	text_far _StatusChangesEliminatedText
-	text_end
+	text_far_end _StatusChangesEliminatedText
 
 ImmuneToPsychicText:
-	text_far _ImmuneToPsychicText
-	text_end
-
+	text_far_end _ImmuneToPsychicText

@@ -15,9 +15,8 @@ DoClearSaveDialogue:
 	ld a, [wCurrentMenuItem]
 	and a
 	jp z, Init
-	farcall ClearSAV
+	farcall ClearAllSRAMBanks
 	jp Init
 
 ClearSaveDataText:
-	text_far _ClearSaveDataText
-	text_end
+	text_far_end _ClearSaveDataText

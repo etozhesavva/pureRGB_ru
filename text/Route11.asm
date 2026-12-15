@@ -93,7 +93,7 @@ _Route11Youngster2EndBattleText::
 	cont "не смогли!"
 	prompt
 
-_Route11Youngster2AfterBattleText5::
+_Route11Youngster2AfterBattleText::
 	text "Что тебе нужно?"
 	line "Оставь меня!"
 	done

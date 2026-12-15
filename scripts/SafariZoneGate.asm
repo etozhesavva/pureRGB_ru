@@ -1,10 +1,9 @@
 ; PureRGBnote: ADDED: lots of code pertaining to the new safari zone game types.
 
 SafariZoneGate_Script:
-	call EnableAutoTextBoxDrawing
 	ld hl, SafariZoneGate_ScriptPointers
-	ld a, [wSafariZoneGateCurScript]
-	jp CallFunctionInTable
+	ld de, wSafariZoneGateCurScript
+	jp CallMapScriptInTable
 
 SafariZoneGate_ScriptPointers:
 	def_script_pointers
@@ -16,7 +15,7 @@ SafariZoneGate_ScriptPointers:
 	dw_const SafariZoneGateLeavingSafariScript,          SCRIPT_SAFARIZONEGATE_LEAVING_SAFARI
 	dw_const SafariZoneGateSetScriptAfterMoveScript,     SCRIPT_SAFARIZONEGATE_SET_SCRIPT_AFTER_MOVE
 	dw_const SafariZoneGateScript7,                      SCRIPT_SAFARIZONEGATE_7
-	EXPORT SCRIPT_SAFARIZONEGATE_LEAVING_SAFARI ; used by engine/events/hidden_objects/safari_game.asm
+	EXPORT SCRIPT_SAFARIZONEGATE_LEAVING_SAFARI ; used by engine/events/hidden_events/safari_game.asm
 
 SafariZoneGateDefaultScript:
 	ld hl, .PlayerNextToSafariZoneWorker1CoordsArray
@@ -25,8 +24,7 @@ SafariZoneGateDefaultScript:
 	ld a, TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_1
 	ldh [hTextID], a
 	call DisplayTextID
-	ld a, A_BUTTON | B_BUTTON | SELECT | START | D_RIGHT | D_LEFT | D_UP | D_DOWN
-	ld [wJoyIgnore], a
+	call DisableAllJoypad
 	xor a
 	ldh [hJoyHeld], a
 	ld a, SPRITE_FACING_RIGHT
@@ -38,11 +36,10 @@ SafariZoneGateDefaultScript:
 	ld [wSafariZoneGateCurScript], a
 	ret
 .player_not_next_to_worker
-	ld a, D_RIGHT
+	ld a, PAD_RIGHT
 	ld c, 1
 	call SafariZoneEntranceAutoWalk
-	ld a, D_RIGHT | D_LEFT | D_UP | D_DOWN
-	ld [wJoyIgnore], a
+	call DisableDpad
 	ld a, SCRIPT_SAFARIZONEGATE_PLAYER_MOVING_RIGHT
 	ld [wSafariZoneGateCurScript], a
 	ret
@@ -56,22 +53,18 @@ SafariZoneGatePlayerMovingRightScript:
 	call SafariZoneGateReturnSimulatedJoypadStateScript
 	ret nz
 SafariZoneGateWouldYouLikeToJoinScript:
-	xor a
+	call EnableAllJoypad
 	ldh [hJoyHeld], a
-	ld [wJoyIgnore], a
 	call UpdateSprites
 	ld a, TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_WOULD_YOU_LIKE_TO_JOIN
 	ldh [hTextID], a
 	call DisplayTextID
-	ld a, A_BUTTON | B_BUTTON | SELECT | START | D_RIGHT | D_LEFT | D_UP | D_DOWN
-	ld [wJoyIgnore], a
-	ret
+	jp DisableAllJoypad
 
 SafariZoneGatePlayerMovingUpScript:
 	call SafariZoneGateReturnSimulatedJoypadStateScript
 	ret nz
-	xor a
-	ld [wJoyIgnore], a
+	call EnableAllJoypad
 	ld a, SCRIPT_SAFARIZONEGATE_LEAVING_SAFARI
 	ld [wSafariZoneGateCurScript], a
 	ret
@@ -83,8 +76,7 @@ SafariZoneGateLeavingSafariScript:
 	jr z, .leaving_early
 	ResetEventReuseHL EVENT_IN_SAFARI_ZONE
 	call UpdateSprites
-	ld a, D_RIGHT | D_LEFT | D_UP | D_DOWN
-	ld [wJoyIgnore], a
+	call DisableDpad
 	ld a, [wSafariType]
 	and a
 	jr nz, .rangerHuntDone
@@ -102,7 +94,7 @@ SafariZoneGateLeavingSafariScript:
 	call DisplayTextID
 	xor a
 	ld [wNumRangersLeft], a
-	ld a, D_DOWN
+	ld a, PAD_DOWN
 	ld c, $2
 	call SafariZoneEntranceAutoWalk
 	ld a, SCRIPT_SAFARIZONEGATE_7
@@ -113,7 +105,7 @@ SafariZoneGateLeavingSafariScript:
 	call DisplayTextID
 	xor a
 	ld [wNumSafariBalls], a
-	ld a, D_DOWN
+	ld a, PAD_DOWN
 	ld c, 3
 	call SafariZoneEntranceAutoWalk
 	ld a, SCRIPT_SAFARIZONEGATE_PLAYER_MOVING_DOWN
@@ -127,8 +119,7 @@ SafariZoneGateLeavingSafariScript:
 SafariZoneGatePlayerMovingDownScript:
 	call SafariZoneGateReturnSimulatedJoypadStateScript
 	ret nz
-	xor a
-	ld [wJoyIgnore], a
+	call EnableAllJoypad
 	ld a, SCRIPT_SAFARIZONEGATE_DEFAULT
 	ld [wSafariZoneGateCurScript], a
 	ret
@@ -149,7 +140,7 @@ SafariZoneGateScript7:
 	ld a, $9
 	ldh [hTextID], a
 	call DisplayTextID
-	ld a, D_DOWN
+	ld a, PAD_DOWN
 	ld c, $1
 	call SafariZoneEntranceAutoWalk
 	ld a, SCRIPT_SAFARIZONEGATE_PLAYER_MOVING_DOWN
@@ -173,23 +164,21 @@ SafariZoneGateReturnSimulatedJoypadStateScript:
 
 SafariZoneGate_TextPointers:
 	def_text_pointers
-	dw_const SafariZoneGateSafariZoneWorker1Text,                   TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1
-	dw_const SafariZoneGateSafariZoneWorker2Text,                   TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER2
-	dw_const SafariZoneGateSafariZoneWorker1Text,                   TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_1
-	dw_const SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText, TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_WOULD_YOU_LIKE_TO_JOIN
-	dw_const SafariZoneGateSafariZoneWorker1LeavingEarlyText,       TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_LEAVING_EARLY
-	dw_const SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText,  TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_GOOD_HAUL_COME_AGAIN
-	dw_const SafariZoneEntranceText7,                               TEXT_SAFARIZONEGATE_FAILED_RANGER_HUNT
-	dw_const SafariZoneEntranceText8,                               TEXT_SAFARIZONEGATE_RANGER_HUNT_SUCCESS
-	dw_const SafariZoneEntranceText9,                               TEXT_SAFARIZONEGATE_OWED_HYPER_BALL
+	dba_const SafariZoneGateSafariZoneWorker1Text,                   TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1
+	dba_const SafariZoneGateSafariZoneWorker2Text,                   TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER2
+	dba_const SafariZoneGateSafariZoneWorker1Text,                   TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_1
+	dba_const SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText, TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_WOULD_YOU_LIKE_TO_JOIN
+	dba_const SafariZoneGateSafariZoneWorker1LeavingEarlyText,       TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_LEAVING_EARLY
+	dba_const SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText,  TEXT_SAFARIZONEGATE_SAFARI_ZONE_WORKER1_GOOD_HAUL_COME_AGAIN
+	dba_const _RangerHuntDoneFailText,                               TEXT_SAFARIZONEGATE_FAILED_RANGER_HUNT
+	dba_const SafariZoneEntranceText8,                               TEXT_SAFARIZONEGATE_RANGER_HUNT_SUCCESS
+	dba_const SafariZoneEntranceText9,                               TEXT_SAFARIZONEGATE_OWED_HYPER_BALL
 
 SafariZoneEntranceText1Get:
-	text_far _SafariZoneGateSafariZoneWorker1Text
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker1Text
 
 SafariZoneEntranceHyperBallOwedText:
-	text_far _SafariZoneEntranceHyperBallOwedText
-	text_end
+	text_far_end _SafariZoneEntranceHyperBallOwedText
 
 SafariZoneGateSafariZoneWorker1Text:
 	text_asm
@@ -203,8 +192,7 @@ SafariZoneGateSafariZoneWorker1Text:
 	
 
 SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinTextGet:
-	text_far _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText
-	text_end	
+	text_far_end _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText	
 
 SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	text_asm
@@ -250,7 +238,7 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	rst _PrintText
 	call AskGameType
 	jr c, .PleaseComeAgain ; if we cancelled, don't continue
-	ld a, D_UP
+	ld a, PAD_UP
 	ld c, 3
 	call SafariZoneEntranceAutoWalk
 	SetEvent EVENT_IN_SAFARI_ZONE
@@ -263,7 +251,7 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	ld hl, PleaseComeAgainText
 	rst _PrintText
 .CantPayWalkDown
-	ld a, D_DOWN
+	ld a, PAD_DOWN
 	ld c, 1
 	call SafariZoneEntranceAutoWalk
 	ld a, SCRIPT_SAFARIZONEGATE_PLAYER_MOVING_DOWN
@@ -272,12 +260,10 @@ SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText:
 	rst TextScriptEnd
 
 .MakePaymentText
-	text_far _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText
 
 .NotEnoughMoneyText
-	text_far _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText
 
 SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	text_far _SafariZoneGateSafariZoneWorker1LeavingEarlyText
@@ -288,7 +274,7 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	rst _PrintText
 	xor a
 	ld [wSpritePlayerStateData1FacingDirection], a
-	ld a, D_DOWN
+	ld a, PAD_DOWN
 	ld c, 3
 	call SafariZoneEntranceAutoWalk
 	ResetEvents EVENT_SAFARI_GAME_OVER, EVENT_IN_SAFARI_ZONE
@@ -300,7 +286,7 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	rst _PrintText
 	ld a, SPRITE_FACING_UP
 	ld [wSpritePlayerStateData1FacingDirection], a
-	ld a, D_UP
+	ld a, PAD_UP
 	ld c, 1
 	call SafariZoneEntranceAutoWalk
 	ld a, SCRIPT_SAFARIZONEGATE_LEAVING_SAFARI
@@ -311,21 +297,13 @@ SafariZoneGateSafariZoneWorker1LeavingEarlyText:
 	rst TextScriptEnd
 
 .ReturnSafariBallsText
-	text_far _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText
 
 .GoodLuckText
-	text_far _SafariZoneGateSafariZoneWorker1GoodLuckText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker1GoodLuckText
 
 SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText:
-	text_far _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText
-	text_end
-
-SafariZoneEntranceText7:
-	text_far _RangerHuntDoneFailText
-	text_end
-
+	text_far_end _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText
 SafariZoneEntranceText8:
 	text_asm 
 	ld hl, .RangerHuntDoneSuccessText
@@ -334,8 +312,7 @@ SafariZoneEntranceText8:
 	rst TextScriptEnd
 
 .RangerHuntDoneSuccessText
-	text_far _RangerHuntDoneSuccessText
-	text_end
+	text_far_end _RangerHuntDoneSuccessText
 
 SafariZoneGateSafariZoneWorker2Text:
 	text_asm
@@ -354,12 +331,10 @@ SafariZoneGateSafariZoneWorker2Text:
 	rst TextScriptEnd
 
 .FirstTimeHereText
-	text_far _SafariZoneGateSafariZoneWorker2FirstTimeHereText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker2FirstTimeHereText
 
 .YoureARegularHereText
-	text_far _SafariZoneGateSafariZoneWorker2YoureARegularHereText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker2YoureARegularHereText
 
 SafariZoneEntranceText9:
 	text_asm
@@ -370,7 +345,7 @@ AskGameType:
 	ld hl, SafariZoneEntranceWhatGame
 	rst _PrintText
 	ld hl, SafariTypeOptions
-	ld b, A_BUTTON | B_BUTTON
+	ld b, PAD_A | PAD_B
 	call DisplayMultiChoiceTextBox
 	jr nz, .goodbye
 	ld hl, TextPointers_SafariGames
@@ -397,12 +372,10 @@ TextPointers_SafariGames:
 	dw SafariFreeRoamPaidInfo
 
 SafariZoneEntranceWhatGame:
-	text_far _SafariZoneEntranceWhatGame
-	text_end
+	text_far_end _SafariZoneEntranceWhatGame
 
 PleaseComeAgainText:
-	text_far _SafariZoneGateSafariZoneWorker1PleaseComeAgainText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker1PleaseComeAgainText
 
 SafariClassicPaidInfo:
 	text_asm
@@ -453,29 +426,16 @@ SafariFreeRoamPaidInfo:
 	rst TextScriptEnd
 
 SafariZoneClassicText:
-	text_far _SafariZoneClassic
-	text_end
+	text_far_end _SafariZoneClassic
 
 SafariZoneEntranceSafariBallsReceived:
-	text_far _SafariZoneEntranceSafariBallsReceived
-	sound_get_item_1
-	text_end
+	text_far_end _SafariZoneEntranceSafariBallsReceived
 
 SafariZonePAText:
-	text_far _SafariZoneEntranceText_75360
-	text_end
-
-SafariZoneRangerHunt:
-	text_far _SafariZoneRangerHunt
-	text_end
-
-SafariZoneFreeRoam:
-	text_far _SafariZoneFreeRoam
-	text_end
+	text_far_end _SafariZoneEntranceText_75360
 
 SafariZonePATextNoBalls:
-	text_far _SafariZonePATextNoBalls
-	text_end
+	text_far_end _SafariZonePATextNoBalls
 
 GiveHyperBall:
 	lb bc, ITEM_RANGER_HUNT_COMPLETION_PRIZE_NEW, 1
@@ -497,41 +457,40 @@ ReceivedHyperBallText:
 	text_end
 
 HyperBallNoRoomText:
-	text_far _PewterGymTM34NoRoomText
-	text_end
+	text_far_end _PewterGymTM34NoRoomText
 
 HideShowRangers:
-	db HS_SAFARI_ZONE_NORTH_RANGER_0
-	db HS_SAFARI_ZONE_WEST_RANGER_0
-	db HS_SAFARI_ZONE_WEST_RANGER_1
-	db HS_SAFARI_ZONE_CENTER_RANGER_0
-	db HS_SAFARI_ZONE_EAST_RANGER_0
+	db TOGGLE_SAFARI_ZONE_NORTH_RANGER_0
+	db TOGGLE_SAFARI_ZONE_WEST_RANGER_0
+	db TOGGLE_SAFARI_ZONE_WEST_RANGER_1
+	db TOGGLE_SAFARI_ZONE_CENTER_RANGER_0
+	db TOGGLE_SAFARI_ZONE_EAST_RANGER_0
 	db -1 ; end
 
 HideShowTrainers:
-	db HS_SAFARI_ZONE_EAST_RANGER_0     
-	db HS_SAFARI_ZONE_EAST_TRAINER_0    
-	db HS_SAFARI_ZONE_EAST_TRAINER_1    
-	db HS_SAFARI_ZONE_EAST_TRAINER_2    
-	db HS_SAFARI_ZONE_EAST_TRAINER_3    
-	db HS_SAFARI_ZONE_NORTH_RANGER_0    
-	db HS_SAFARI_ZONE_NORTH_TRAINER_0   
-	db HS_SAFARI_ZONE_NORTH_TRAINER_1   
-	db HS_SAFARI_ZONE_NORTH_TRAINER_2   
-	db HS_SAFARI_ZONE_NORTH_TRAINER_3   
-	db HS_SAFARI_ZONE_NORTH_TRAINER_4   
-	db HS_SAFARI_ZONE_WEST_RANGER_0    
-	db HS_SAFARI_ZONE_WEST_RANGER_1    
-	db HS_SAFARI_ZONE_WEST_TRAINER_0   
-	db HS_SAFARI_ZONE_WEST_TRAINER_1   
-	db HS_SAFARI_ZONE_WEST_TRAINER_2   
-	db HS_SAFARI_ZONE_WEST_TRAINER_3   
-	db HS_SAFARI_ZONE_WEST_TRAINER_4   
-	db HS_SAFARI_ZONE_CENTER_RANGER_0     
-	db HS_SAFARI_ZONE_CENTER_TRAINER_0    
-	db HS_SAFARI_ZONE_CENTER_TRAINER_1    
-	db HS_SAFARI_ZONE_CENTER_TRAINER_2    
-	db HS_SAFARI_ZONE_CENTER_TRAINER_3
+	db TOGGLE_SAFARI_ZONE_EAST_RANGER_0     
+	db TOGGLE_SAFARI_ZONE_EAST_TRAINER_0    
+	db TOGGLE_SAFARI_ZONE_EAST_TRAINER_1    
+	db TOGGLE_SAFARI_ZONE_EAST_TRAINER_2    
+	db TOGGLE_SAFARI_ZONE_EAST_TRAINER_3    
+	db TOGGLE_SAFARI_ZONE_NORTH_RANGER_0    
+	db TOGGLE_SAFARI_ZONE_NORTH_TRAINER_0   
+	db TOGGLE_SAFARI_ZONE_NORTH_TRAINER_1   
+	db TOGGLE_SAFARI_ZONE_NORTH_TRAINER_2   
+	db TOGGLE_SAFARI_ZONE_NORTH_TRAINER_3   
+	db TOGGLE_SAFARI_ZONE_NORTH_TRAINER_4   
+	db TOGGLE_SAFARI_ZONE_WEST_RANGER_0    
+	db TOGGLE_SAFARI_ZONE_WEST_RANGER_1    
+	db TOGGLE_SAFARI_ZONE_WEST_TRAINER_0   
+	db TOGGLE_SAFARI_ZONE_WEST_TRAINER_1   
+	db TOGGLE_SAFARI_ZONE_WEST_TRAINER_2   
+	db TOGGLE_SAFARI_ZONE_WEST_TRAINER_3   
+	db TOGGLE_SAFARI_ZONE_WEST_TRAINER_4   
+	db TOGGLE_SAFARI_ZONE_CENTER_RANGER_0     
+	db TOGGLE_SAFARI_ZONE_CENTER_TRAINER_0    
+	db TOGGLE_SAFARI_ZONE_CENTER_TRAINER_1    
+	db TOGGLE_SAFARI_ZONE_CENTER_TRAINER_2    
+	db TOGGLE_SAFARI_ZONE_CENTER_TRAINER_3
 	db -1 ; end 
 
 ShowAllTrainers:
@@ -542,9 +501,9 @@ ShowAllHl:
 	ld a, [hli]                  ; read move from move table
 	cp -1
 	ret z
-	ld [wMissableObjectIndex], a
+	ld c, a
 	push hl
-	predef ShowExtraObject
+	call ShowExtraObject
 	pop hl
 	jr .loop
 
@@ -561,9 +520,9 @@ HideAllHl:
 	ld a, [hli]                  ; read move from move table
 	cp -1
 	ret z
-	ld [wMissableObjectIndex], a
+	ld c, a
 	push hl
-	predef HideExtraObject
+	call HideExtraObject
 	pop hl
 	jr .loop
 
@@ -571,12 +530,16 @@ AskGameTypeExplanation:
 	ld hl, SafariZoneHelp
 	rst _PrintText
 	ld hl, SafariTypeOptions
-	ld b, A_BUTTON | B_BUTTON
+	ld b, PAD_A | PAD_B
 	call DisplayMultiChoiceTextBox
 	jr nz, .goodbye
 	ld hl, TextPointers_SafariExplanations
 	ld a, [wCurrentMenuItem]
-	call GetAddressFromPointerArray
+	add a
+	add a ; multiply by TEXT_FAR_TABLE_ENTRY_SIZE
+	ld d, 0
+	ld e, a
+	add hl, de
 	rst _PrintText
 	and a
 	ret
@@ -584,15 +547,13 @@ AskGameTypeExplanation:
 	scf
 	ret
 
-TextPointers_SafariExplanations:
-	dw ExplanationText
-	dw SafariZoneRangerHunt
-	dw SafariZoneFreeRoam
-
 SafariZoneHelp:
-	text_far _SafariZoneHelp
-	text_end
+	text_far_end _SafariZoneHelp
 
+TextPointers_SafariExplanations:
 ExplanationText:
-	text_far _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText
-	text_end
+	text_far_end _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText
+SafariZoneRangerHunt:
+	text_far_end _SafariZoneRangerHunt
+SafariZoneFreeRoam:
+	text_far_end _SafariZoneFreeRoam

@@ -40,9 +40,8 @@ _AgathaAfterBattleText::
 	line "чего сказать!"
 	cont "Ступай же, дитя!"
 	done
-_LoreleisRoomLoreleiDontRunAwayText::
-_BrunosRoomBrunoDontRunAwayText::
-_AgathasRoomAgathaDontRunAwayText::
+	
+_EliteFourDontRunAwayText::
 	text "Чей-то голос:"
 	line "Не убегай!"
 	done

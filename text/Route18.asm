@@ -102,16 +102,3 @@ _Route18CyclingRoadSignText::
 	line "Пешеходам вход"
 	cont "воспрещен!"
 	done
-
-_Route18TipsSign::
-	text "<TIPS>"
-	para "Нажмите СЕЛЕКТ"
-	line "смотря на СТАТЫ"
-	cont "#МОНа, чтобы уви-"
-	cont "деть СТАТ ОПЫТ!"
-	para "СТАТ ОПЫТ растет"
-	line "в битвах и от"
-	cont "витаминов!"
-	para "Больше ОПЫТА -"
-	line "выше СТАТЫ!"
-	done

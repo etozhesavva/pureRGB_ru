@@ -117,7 +117,9 @@ _DexRatingText_Own140To149::
 	done
 
 _DexRatingText_Own150To151::
-	text "Поздравляю!"
+	text "@"
+	text_far _GenericCongratulationsText
+	text_start
 	para "Твой #ДЕКС"
-	line "полностью готов!"
+	line "завершён!"
 	done

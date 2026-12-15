@@ -10,12 +10,19 @@ _CeruleanBadgeHouseMiddleAgedManText::
 	line "чудесные секреты!"
 	prompt
 
-_CeruleanBadgeHouseMiddleAgedManWhichBadgeText::
+_CeruleanBadgeHouseNowThenText::
 	text "Итак<...>"
+	done
 
-	para "О каком из 8"
+_CeruleanBadgeHouseMiddleAgedManWhichBadgeText::
+	text "<PARA>О каком из 8"
 	line "ЗНАЧКОВ мне"
 	cont "рассказать?"
+	done
+
+_CeruleanBadgeHouseAnyMoreText::
+	text "<PARA>Нужна инфа о"
+	line "других ЗНАЧКАХ?"
 	done
 
 _CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText::
@@ -24,65 +31,29 @@ _CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText::
 	done
 
 _CeruleanBadgeHouseBoulderBadgeText::
-	text "АТАКА всех твоих"
-	line "#МОНов немного"
-	cont "повышается."
-
-	para "Также ты сможешь"
-	line "использовать"
-	cont "ВСПЫШКА всегда."
-	prompt
+	text "АТАКА@"
+	text_jump _CeruleanBadgeHouseIncreasesALittleBit
 
 _CeruleanBadgeHouseCascadeBadgeText::
-	text "#МОНы до ур. 30"
-	line "будут слушаться."
-
-	para "Те, кто выше,"
-	line "станут упрямы!"
-
-	para "Также ты сможешь"
-	line "использовать"
-	cont "ПОРЕЗ вне боя."
-	prompt
+	text_call _CeruleanBadgeHouseUpToLevel
+	text "@"
+	text_jump _CeruleanBadgeHouseAlsoLetsYouUseHM
 
 _CeruleanBadgeHouseThunderBadgeText::
-	text "СКОРОСТЬ всех"
-	line "#МОНов немного"
-	cont "повышается."
-
-	para "Также ты сможешь"
-	line "использовать"
-	cont "ПОЛЁТ вне боя."
-	prompt
+	text "СКОРОСТЬ@"
+	text_jump _CeruleanBadgeHouseIncreasesALittleBit
 
 _CeruleanBadgeHouseRainbowBadgeText::
-	text "#МОНы до ур. 50"
-	line "будут слушаться."
-
-	para "Те, кто выше,"
-	line "станут упрямы!"
-
-	para "Также ты сможешь"
-	line "использовать СИЛУ"
-	cont "вне боя."
-	prompt
+	text_call _CeruleanBadgeHouseUpToLevel
+	text "@"
+	text_jump _CeruleanBadgeHouseAlsoLetsYouUseHM
 
 _CeruleanBadgeHouseSoulBadgeText::
-	text "ЗАЩИТА всех твоих"
-	line "#МОНов немного"
-	cont "повышается."
-
-	para "Также ты сможешь"
-	line "использовать"
-	cont "СЁРФ вне боя."
-	prompt
+	text "ЗАЩИТА@"
+	text_jump _CeruleanBadgeHouseIncreasesALittleBit
 
 _CeruleanBadgeHouseMarshBadgeText::
-	text "#МОНы до ур. 70"
-	line "будут слушаться."
-
-	para "Те, кто выше,"
-	line "станут упрямы!"
+	text_call _CeruleanBadgeHouseUpToLevel
 	prompt
 
 _CeruleanBadgeHouseVolcanoBadgeText::
@@ -94,6 +65,27 @@ _CeruleanBadgeHouseVolcanoBadgeText::
 _CeruleanBadgeHouseEarthBadgeText::
 	text "Все #МОНы будут"
 	line "слушаться тебя!"
+	prompt
+
+_CeruleanBadgeHouseUpToLevel::
+	db "#МОН до УР@"
+	text_decimal w2CharStringBuffer, 1, 2
+	text "<LINE>слушаются тебя."
+
+	para "Если выше - они"
+	line "выйдут из-под"
+	cont "контроля!"
+	done
+
+_CeruleanBadgeHouseIncreasesALittleBit::
+	text "всех #МОНов"
+	line "немного"
+	cont "вырастет."
+_CeruleanBadgeHouseAlsoLetsYouUseHM::
+	para "Позволяет исп."
+	line "@"
+	text_ram wNameBuffer
+	text " вне боя."
 	prompt
 
 _GarbageCrumpledUpPaper::

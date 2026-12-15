@@ -69,8 +69,9 @@ _ProspectorsHouseProspectorText4::
 	text "<PLAYER> обучился"
 	line "ПОДКАПЫВАТЬ"
 	cont "проходы между"
-	cont "городами!"
-	done
+	cont "городами!@"
+	sound_get_item_2
+	text_end
 
 _ProspectorsHouseBookcase1Text::
 	text "ПОДЗЕМНЫЕ СРЕДЫ"
