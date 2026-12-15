@@ -18,7 +18,7 @@
 
 Инфо\Вики по ромхаку (например по выучке), сюда (английская вики) [**The Wiki**](https://github.com/Vortyne/pureRGB/wiki)
 
-Если столкнулись с багом\кривым переводом, обязательно пишите тикет [**Здесь**](https://github.com/Vortyne/pureRGB/issues/new?assignees=&labels=&template=blank_issue.md)
+Если столкнулись с багом\кривым переводом, обязательно пишите тикет [**Здесь**](https://github.com/etozhesavva/pureRGB_ru/issues/new?assignees=&labels=&template=blank_issue.md)
 
 Для самостоятельной сборки .gbc файла требуется установленный компилятор RGBDS (той же версии, что и для оригинального PureRGB):
 
