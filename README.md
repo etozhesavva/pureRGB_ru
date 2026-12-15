@@ -1,4 +1,4 @@
-#Pokémon PureRGB — Русский перевод
+# Pokémon PureRGB — Русский перевод
 
 ![covers](/box_art/PureRGB_Covers.png?raw=true)
 
