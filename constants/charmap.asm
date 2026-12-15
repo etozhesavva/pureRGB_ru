@@ -4,22 +4,22 @@
 
 	charmap "<NULL>",    $00
 	DEF FIRST_TEXT_SHORTCUT_ID EQU $33
-	charmap "like",      $33
-	charmap "an",        $34
-	charmap "You",       $35
-	charmap "er",        $36
-	charmap "with",      $37
-	charmap "at",        $38
-	charmap "ight",      $39
-	charmap "have",      $3A ; PureRGBnote: Added: single byte verion of have
-	charmap " a ",       $3B ; PureRGBnote: Added: single byte verion of " a "
-	charmap "here",      $3C ; PureRGBnote: Added: single byte verion of here
-	charmap "to ",       $3D ; PureRGBnote: Added: single byte verion of "to "
-	charmap " to",       $3E ; PureRGBnote: Added: single byte verion of " to"
-	charmap "or",        $3F ; PureRGBnote: ADDED: single byte version of or
-	charmap "ing",       $40 ; PureRGBnote: ADDED: single byte version of ing
-	charmap "the",       $41 ; PureRGBnote: ADDED: single byte version of the
-	charmap "you",       $42 ; PureRGBnote: ADDED: single byte version of you
+	charmap "очень",     $33
+	charmap "что",       $34
+	charmap "тебя",      $35
+	charmap "ться",      $36
+	charmap "тебе",      $37
+	charmap "ого ",      $38
+	charmap "ние",       $39
+	charmap "про",       $3A ; PureRGBnote: Added: single byte verion of have
+	charmap " не ",      $3B ; PureRGBnote: Added: single byte verion of " a "
+	charmap "здесь",     $3C ; PureRGBnote: Added: single byte verion of here
+	charmap " на ",      $3D ; PureRGBnote: Added: single byte verion of "to "
+	charmap " по ",      $3E ; PureRGBnote: Added: single byte verion of " to"
+	charmap "это",        $3F ; PureRGBnote: ADDED: single byte version of or
+	charmap "как",       $40 ; PureRGBnote: ADDED: single byte version of ing
+	charmap "для",       $41 ; PureRGBnote: ADDED: single byte version of the
+	charmap "мои",       $42 ; PureRGBnote: ADDED: single byte version of you
 	charmap "<opponent>",$43 ; PureRGBnote: ADDED: single byte version of opponent
 	charmap "<user>",    $44 ; PureRGBnote: ADDED: single byte version of user
 	charmap "#МОН",      $45 ; POKéMON
@@ -30,7 +30,7 @@
 	charmap "<PKMN>",    $4a ; "<PK><MN>"
 	charmap "<_CONT>",   $4b ; implements "<CONT>"
 	charmap "<SCROLL>",  $4c
-	charmap "is",        $4d ; PureRGBnote: ADDED: single byte version of is
+	charmap " ты ",        $4d ; PureRGBnote: ADDED: single byte version of is
 	charmap "<NEXT>",    $4e
 	charmap "<LINE>",    $4f
 	charmap "@",         $50 ; string terminator
