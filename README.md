@@ -33,3 +33,5 @@
 • Оригинальный ромхак PureRGB: Vortyne/PureRGB
 
 • Дизассемблирование Pokémon Red: pret/pokered
+
+• Обложка титульного экрана и капелька текста Shararamosh/pokered-ru
