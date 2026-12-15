@@ -62,7 +62,7 @@ SECTION "rst30", ROM0[$0030]
 _PlaySound::
 	jp PlaySound
 
-LikeText::        db "о", "чень@"
+LikeText::        db "ч", "его@"
 
 SECTION "rst38", ROM0[$0038]
 ; PureRGBnote: MOVED: We save a lot of space by moving TextScriptEnd here and using rst TextScriptEnd to jump to it instead

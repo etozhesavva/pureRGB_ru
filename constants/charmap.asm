@@ -4,7 +4,7 @@
 
 	charmap "<NULL>",    $00
 	DEF FIRST_TEXT_SHORTCUT_ID EQU $33
-	charmap "очень",     $33
+	charmap "чего",      $33
 	charmap "что",       $34
 	charmap "тебя",      $35
 	charmap "ться",      $36

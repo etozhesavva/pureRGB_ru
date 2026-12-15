@@ -44,7 +44,7 @@ LoadLearnsetTiles:
 	call PlaceString
 	call FindFirstBlankTile
 	; put 's in this blank tile next to the pokemon's name
-	ld [hl], " "
+	ld [hl], ' '
 	ret
 
 ShowMonLearnsetMenu:

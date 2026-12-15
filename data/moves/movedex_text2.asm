@@ -12,71 +12,68 @@ _SharpenDexEntry::
 	dex
 
 _ConversionDexEntry::
-	text "The user analyzes"
-	next "the opponent and"
-	next "upgrades its body"
+	text "Изучает"
+	next "врага и меняет"
+	next "свое тело так,"
 
-	bage "to be better"
-	next "suited for taking"
-	next "down its enemy."
+	bage "чтобы легче"
+	next "одолеть своего"
+	next "противника."
 
-	bage "Greatly raises"
-	next "user's SPECIAL."
-	next "(+2 SPECIAL)"
+	bage "Сильно повышает"
+	next "ОСОБЫЙ"
+	next "(+2 к ОСОБЫЙ)"
 	dex
 
 _TriAttackDexEntry::
-	text "Shoots triangles"
-	next "with properties"
-	next "of 3 elements:"
+	text "Выпускает лучи"
+	next "свойств 3 стихий:"
+	next "Огня, льда и"
 
-	bage "Fire, ice, and"
-	next "electricity."
+	bage "электричества."
 
-	bage "10% chance each"
-	next "of burn, freeze"
-	next "or paralysis"
+	bage "Шанс 10% на ожог,"
+	next "заморозку или"
+	next "паралич."
 	dex
 
 _SuperFangDexEntry::
-	text "The user chomps"
-	next "hard on the"
-	next "foe with razor"
+	text "Сильно"
+	next "кусает врага"
+	next "острыми как"
 
-	bage "-sharp front"
-	next "fangs."
+	bage "бритва передними"
+	next "клыками."
 
-	bage "Always does 2/3"
-	next "of the opponent's"
-	next "current HP"
+	bage "Наносит урон 2/3"
+	next "текущих ОЗ врага."
 	dex
 
 _SlashDexEntry::
-	text "User heavily"
-	next "slashes the foe"
-	next "with claws or"
+	text "Рубит врага"
+	next "когтями или чем-"
+	next "то острым."
 
-	bage "anything sharp."
-	next "Often lands"
-	next "critical hits"
+	bage "Часто наносит"
+	next "критический удар."
 	dex
 
 _SubstituteDexEntry::
-	text "A decoy doll"
-	next "replaces the user"
-	next "and takes damage"
+	text "Кукла-приманка"
+	next "заменяет бойца"
+	next "и принимает весь"
 
-	bage "instead of it."
-	next "Need to sacrifice"
-	next "1/4 HP to use"
+	bage "урон на себя."
+	next "Требует жертвы"
+	next "1/4 ОЗ бойца."
 	dex
 
 _StruggleDexEntry::
-	text "A last ditch"
-	next "move only usable"
-	next "when all moves"
+	text "Отчаянный прием,"
+	next "доступный лишь"
+	next "когда у всех атак"
 
-	bage "have 0 PP left."
-	next "Does heavy recoil"
-	next "to the user"
+	bage "кончились ОД."
+	next "Сильно ранит"
+	next "самого бойца."
 	dex
