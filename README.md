@@ -1,4 +1,6 @@
-Pokémon PureRGB — Русский перевод
+#Pokémon PureRGB — Русский перевод
+
+![covers](/box_art/PureRGB_Covers.png?raw=true)
 
 Полный перевод ромхака Pokémon PureRGB (на базе Pokémon Red/Blue) на русский язык.
 
