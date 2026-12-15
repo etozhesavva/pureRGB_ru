@@ -455,17 +455,17 @@ GetChampArenaMusicName:
 	jr .loop
 
 ChampArenaMusicTextData::
-	li "ДРУЖЕЛЮБНО"
+	li "ДРУЖЕСКИ"
 	li "МИЛО"
 	li "МАЧО"
 	li "ДЖАЗОВО"
 	li "КРУТО"
-	li "РОК-Н-РОЛЛ"
+	li "РОК-РОЛЛ"
 	li "ГИМН"
 	li "ГЕНИАЛЬНО"
 	li "СЕРЬЁЗНО"
-	li "ВДОХНОВЛЯЮЩЕ"
-	li "НАПРЯЖЁННО"
+	li "БОДРО"
+	li "СУРОВО"
 	db -1
 
 ConversionMenu::

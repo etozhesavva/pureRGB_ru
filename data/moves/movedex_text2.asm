@@ -2,13 +2,13 @@
 ; Separated into two files because it doesn't fit in a single bank.
 
 _SharpenDexEntry::
-	text "The user sharpens"
-	next "its claws or"
-	next "edges."
+	text "Заостряет"
+	next "свои когти или"
+	next "края тела."
 
-	bage "Raises ATTACK"
-	next "and ACCURACY."
-	next "(+1 Each)"
+	bage "Повышает АТАКУ"
+	next "и ТОЧНОСТЬ."
+	next "(+1 каждый)"
 	dex
 
 _ConversionDexEntry::

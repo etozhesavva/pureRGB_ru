@@ -1,6 +1,5 @@
 MonsterNames::
 	table_width NAME_LENGTH - 1
-<<<<<<< HEAD
 	dname "РАЙДОН"
 	dname "КАНГАСХАН"
 	dname "НИДОРАН♂"
@@ -191,5 +190,4 @@ MonsterNames::
 	dname "БЕЛЛСПРУТ"
 	dname "ВИПИНБЕЛЛ"
 	dname "ВИКТРИБЕЛЛ"
->>>>>>> upstream/master
 	assert_table_length NUM_POKEMON_INDEXES

@@ -570,7 +570,7 @@ ShowEvolutions:
 	push de
 	call .printEvolveText
 	call FindFirstBlankTile
-	ld [hl], ''
+	ld [hl], ' '
 	inc hl
 	inc hl
 	pop de

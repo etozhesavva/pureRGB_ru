@@ -1763,16 +1763,6 @@ _HyperFangDexEntry::
 
 	text_jump _Generic10PercentFlinchText
 
-_SharpenDexEntry::
-	text "<user> заостряет"
-	next "свои когти или"
-	next "края тела."
-
-	bage "Повышает АТАКУ"
-	next "и ТОЧНОСТЬ."
-	next "(+1 каждый)"
-	dex
-
 _ConversionDexEntry::
 	text "<user> изучает"
 	next "<opponent> и улуч-"
